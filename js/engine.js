@@ -185,3 +185,16 @@ export function recommendations(sum, dash) {
 }
 
 export const timerFor = (session, q) => (q && (q.tags || []).includes('rapid') && session.timer === -1) ? RAPID_SECONDS : Math.max(session.timer, 0);
+
+// ---------- achievements --------------------------------------------------------------------------
+// Counters that live in profile.sb: surprise (Surprise me presses), overconf (certain but wrong),
+// improved (right after being wrong before), run (current correct-in-a-row), best (longest run).
+export const sbOf = p => ({ surprise: 0, overconf: 0, improved: 0, run: 0, best: 0, ...(p.sb || {}) });
+export function achievementContext(state, bank, extra = {}) {
+  const st = Object.values(state.stats), p = state.profile, now = new Date(), t = today();
+  const spec = Object.fromEntries(specialtyStats(bank, state.stats).map(s => [s.key, { n: s.n, acc: s.acc || 0 }]));
+  const before = Object.keys(p.dayCounts || {}).filter(d => d < t && p.dayCounts[d] > 0).sort().pop();
+  return { total: st.reduce((a, s) => a + s.attempts, 0), bookmarks: st.filter(s => s.bookmarked).length, spec, sb: sbOf(p),
+    streak: streakInfo(p).streak, month: now.getMonth() + 1, day: now.getDate(),
+    gap: before && !(p.dayCounts || {})[t] ? dayDiff(before, t) : 0, ...extra };
+}

@@ -31,6 +31,7 @@ The same files also run as a Claude artifact, where progress syncs to the viewer
 | `data/src/*.json` | Question sources in compact authoring format |
 | `data/questions.json` | Built bank (`node tools/build-questions.mjs`) |
 | `tools/cutout.py` | Rebuilds the transparent mascot images from the originals |
+| `tools/cutout-stickers.py` | Cuts the achievement stickers (`img/ach-*.webp`) out of the sticker sheets |
 
 ## Question bank
 
@@ -41,6 +42,12 @@ More questions can be added in either of two ways:
 - In the source: add to `data/src/*.json`, then run `node tools/build-questions.mjs`, which validates and rebuilds.
 
 Set `"source": "past-exam-verified"` only for genuinely verified past exam questions. They get a distinct label.
+
+## Achievements book
+
+There are 33 stickers, each unlocked by a milestone (Dashboard → Open the achievements book). Their definitions, unlock rules and the chick's unlock lines are in `ACHIEVEMENTS` in `js/content.js`. The stickers are used only in the book and in the popup when one unlocks. Unlocked stickers are stored in `profile.milestones` as `a:<key>`, and the counters behind them (Surprise me presses, certain-but-wrong answers, comebacks, longest correct run) in `profile.sb`. Both merge across devices. The "How sure are you?" buttons on SCQs feed the Overconfident sticker.
+
+Ten specialty stickers (Germ Hunter to Paperwork) have no artwork yet and show a placeholder. To add them, save the sheet as `specialty-2.webp`, add its boxes in `tools/cutout-stickers.py`, run it, and remove `false` from those entries in `js/content.js`.
 
 ## Spaced repetition
 

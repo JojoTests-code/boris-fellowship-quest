@@ -193,3 +193,25 @@ select{min-height:44px;border-radius:12px;border:1.5px solid var(--line);backgro
 .petals b{display:block;width:var(--s);height:calc(var(--s)*.78);border-radius:150% 0 150% 0;opacity:.95;box-shadow:0 1px 3px rgba(89,68,94,.12);animation:flutter 1.4s ease-in-out infinite alternate}
 @keyframes pfall{0%{transform:translate(0,0)}100%{transform:translate(var(--dx),112vh)}}
 @keyframes flutter{0%{transform:rotate(-25deg) rotateX(0) scaleX(1)}50%{transform:rotate(15deg) rotateX(50deg) scaleX(.85) translateX(12px)}100%{transform:rotate(55deg) rotateX(0) scaleX(1) translateX(-10px)}}
+
+/* confidence */
+.conf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.conf span{margin-right:4px}
+/* achievements book */
+.achs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.ach{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:12px 10px;border-radius:18px;border:1.5px solid var(--line);background:#fff;color:var(--ink);transition:transform .15s}
+.ach:hover{transform:translateY(-2px)}
+.ach img,.ach .ach-none{width:100%;max-width:140px;aspect-ratio:1;object-fit:contain}
+.ach.on{background:linear-gradient(160deg,#fff 0%,#FCEFF5 100%);border-color:var(--rose)}
+.ach.on img{filter:drop-shadow(0 6px 10px rgba(89,68,94,.18))}
+.ach.off img{filter:grayscale(1) brightness(0) opacity(.13)}
+.ach b{color:var(--plum);font-size:15px}
+.ach-none{display:grid;place-items:center;border-radius:50%;background:#F6EEF6;color:var(--mauve);font:600 42px var(--serif);max-width:110px!important;margin:15px}
+.ach.on .ach-none{background:#FCE7F1;color:var(--rose)}
+.ach-prog{display:block;width:80%;height:6px;border-radius:99px;background:#F4E8F0;overflow:hidden;margin-top:4px}
+.ach-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--lav))}
+.modal img.ach-big{width:min(240px,64vw);animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+.modal .ach-none.ach-big{width:140px;height:140px;margin:0 auto}
+.ach-few{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.modal .ach-few img,.modal .ach-few .ach-none{width:76px;height:76px;object-fit:contain;margin:0;font-size:24px}
+@keyframes pop{from{transform:scale(.4) rotate(-8deg);opacity:0}}

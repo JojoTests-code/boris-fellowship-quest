@@ -233,3 +233,65 @@ export function chickMessage(ctx) {
   const [, lines, mood] = pick(c.filter(x => x[0] >= top - 1));
   return { text: pick(lines), mood };
 }
+
+// ---------- achievements book ---------------------------------------------------------------
+// Each achievement has its own sticker (img/ach-<key>.webp, name banner included), shown only in the
+// achievements book and in the popup when it unlocks. `art: false` means its sticker isn't drawn yet:
+// the book shows a placeholder until the image is added (see tools/cutout-stickers.py).
+// test(c) gets the context from engine.achievementContext(); c.fin is set only when a session just finished,
+// c.open only when the dashboard opens. prog(c) returns [have, need] for the progress hint on locked entries.
+const spec = (key, name, line, art = true) => ({ key, name, group: 'spec', art,
+  how: `Score 80% or more over at least 15 ${SPEC[key].toLowerCase()} questions.`,
+  test: c => c.spec[key].n >= 15 && c.spec[key].acc >= 0.8, prog: c => [Math.min(c.spec[key].n, 15), 15], line });
+export const ACH_GROUPS = [['common', 'Getting started'], ['spec', 'Specialties'], ['rare', 'Rare'], ['secret', 'Secret']];
+export const ACHIEVEMENTS = [
+  { key: 'fledgling', name: 'Fledgling', group: 'common', how: 'Finish your first session.', test: c => !!c.fin,
+    line: 'You finished a session. The egg has hatched. Don\'t get comfortable, mister.' },
+  { key: 'night-shift', name: 'Night Shift', group: 'common', how: 'Finish a session between midnight and 5 am.', test: c => c.fin && c.fin.hour < 5,
+    line: 'Studying at this hour? Respect. Now go to bed. 🔪' },
+  { key: 'early-bird', name: 'Early Bird', group: 'common', how: 'Finish a session between 5 am and 7 am.', test: c => c.fin && c.fin.hour >= 5 && c.fin.hour < 7,
+    line: 'Before 7 am? Who are you? The chick is suspicious but impressed.' },
+  { key: 'back-again', name: 'Back Again', group: 'common', how: 'Practise three days in a row.', test: c => c.streak >= 3, prog: c => [Math.min(c.streak, 3), 3],
+    line: 'Three days in a row. Look at you, coming back like you mean it.' },
+  { key: 'bookworm', name: 'Bookworm', group: 'common', how: 'Save 10 questions for revision.', test: c => c.bookmarks >= 10, prog: c => [Math.min(c.bookmarks, 10), 10],
+    line: 'Ten questions saved. A personal library of things you didn\'t know.' },
+  { key: 'not-gentle', name: 'Not Gentle', group: 'common', how: 'Get five questions wrong in one session.', test: c => c.ses && c.ses.wrong >= 5,
+    line: 'Five wrong in one session. I told you I wouldn\'t be gentle. Here\'s a sticker. For shame.' },
+  spec('resus', 'Code Chick', 'Resus mastered. The chick would let you run her arrest. Probably.'),
+  spec('cardio', 'Heart Throb', 'Cardiology at 80%. Hot. Next.'),
+  spec('resp', 'Puff Puff', 'Respiratory sorted. The chick can breathe again.'),
+  spec('neuro', 'Big Brain', 'Neurology mastered. A functioning frontal lobe, confirmed.'),
+  spec('trauma', 'Trauma Queen', 'Trauma at 80%. Unbothered. Moisturised. In your lane.'),
+  spec('tox', 'Poison Chick', 'Toxicology mastered. The chick is slightly worried what you\'ll do with this.'),
+  spec('paeds', 'Big Sibling', 'Paediatrics at 80%. You. Paeds. Mister, I\'m genuinely proud. Don\'t tell anyone.'),
+  spec('og', 'Stork Duty', 'Obstetrics sorted. The stork has been notified.'),
+  spec('id', 'Germ Hunter', 'Infectious diseases mastered. The germs are scared now.', false),
+  spec('renal', 'Kidney Bean', 'Renal and metabolic at 80%. Two kidneys, both impressed.', false),
+  spec('endo', 'Sugar Rush', 'Endocrinology sorted. Sweet. Literally.', false),
+  spec('gi', 'Gut Feeling', 'Gastroenterology mastered. Trust your gut now. Only now.', false),
+  spec('env', 'Frostbite', 'Environmental emergencies mastered. Cool. Very cool.', false),
+  spec('msk', 'Bone Chick', 'Musculoskeletal at 80%. Not a single bone broken. Yet.', false),
+  spec('entoph', 'Eye Spy', 'ENT and ophthalmology mastered. The chick sees you. And now you see it.', false),
+  spec('psych', 'Head Case', 'Psychiatry at 80%. How does that make you feel, mister?', false),
+  spec('proc', 'Steady Hands', 'Procedures mastered. Steady hands. Mostly.', false),
+  spec('gov', 'Paperwork', 'Clinical governance at 80%. Nobody likes it. You did it anyway. Character.', false),
+  { key: 'flawless', name: 'Flawless', group: 'rare', how: 'Score 100% on a session of 20 or more questions.', test: c => c.fin && c.fin.total >= 20 && c.fin.correct === c.fin.total,
+    line: 'Fine. FINE. I\'m impressed. Don\'t tell anyone.' },
+  { key: 'on-fire', name: 'On Fire', group: 'rare', how: 'Get 15 questions right in a row.', test: c => c.sb.best >= 15, prog: c => [Math.min(c.sb.best, 15), 15],
+    line: 'Fifteen in a row. Someone call the fire brigade. Or the examiners.' },
+  { key: 'devoted', name: 'Devoted', group: 'rare', how: 'Keep a 30-day streak.', test: c => c.streak >= 30, prog: c => [Math.min(c.streak, 30), 30],
+    line: 'Thirty days straight. You have earned the cushion. And the crown. And 7,000 USD of self-respect.' },
+  { key: 'overconfident', name: 'Overconfident', group: 'rare', how: 'Say you\'re certain and get it wrong, five times.', test: c => c.sb.overconf >= 5, prog: c => [Math.min(c.sb.overconf, 5), 5],
+    line: '"Certain", he said. Five times. Mister. The chick dropped her knife.' },
+  { key: 'comeback', name: 'Comeback', group: 'rare', how: 'Get three questions right that you used to get wrong.', test: c => c.sb.improved >= 3, prog: c => [Math.min(c.sb.improved, 3), 3],
+    line: 'Three old enemies defeated. We love a redemption arc.' },
+  { key: 'phoenix', name: 'Fellowship Phoenix', group: 'rare', how: 'Answer 1,000 questions.', test: c => c.total >= 1000, prog: c => [Math.min(c.total, 1000), 1000],
+    line: 'One thousand questions. You have risen. Japan, here we come.' },
+  { key: 'knife-down', name: 'Knife Down', group: 'secret', how: 'Open the app on Christmas Day.', test: c => c.open && c.month === 12 && c.day === 25,
+    line: 'It\'s Christmas, mister. The knife is down. For today. Merry Christmas. ❤️' },
+  { key: 'chaos', name: 'Chaos', group: 'secret', how: 'Press "Surprise me" 10 times.', test: c => c.sb.surprise >= 10,
+    line: 'Ten surprises. You like chaos. The chick respects chaos.' },
+  { key: 'ghost', name: 'Ghost Chick', group: 'secret', how: 'Come back after a week or more without practising.', test: c => c.open && c.gap >= 8,
+    line: 'Oh. You\'re alive. The chick thought you\'d become a ghost. Sit down. Questions. Now.' },
+];
+export const ACH = Object.fromEntries(ACHIEVEMENTS.map(a => [a.key, a]));

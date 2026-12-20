@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -78,7 +78,7 @@ function go(name, extra = {}) {
 }
 function render() {
   stopTicker();
-  const fn = { welcome: vWelcome, dash: vDash, setup: vSetup, quiz: vQuiz, results: vResults, mistakes: vMistakes, daily: vDaily, bank: vBank }[view.name] || vDash;
+  const fn = { welcome: vWelcome, dash: vDash, setup: vSetup, quiz: vQuiz, results: vResults, mistakes: vMistakes, daily: vDaily, bank: vBank, achievements: vAch }[view.name] || vDash;
   fn();
   syncPill();
 }
@@ -87,10 +87,10 @@ function syncPill() { const el = $('#sync'); if (!el) return; const [t, c] = SYN
 const topbar = (title, back = 'dash', right = '') => `<div class="top">${back ? `<button class="btn ghost" data-act="go" data-to="${back}" aria-label="Back">${I.back}</button>` : ''}<span class="title grow">${title}</span>${right}</div>`;
 
 function toast(msg) { document.querySelector('.toast')?.remove(); const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 3200); }
-function modal(html, onAct) {
+function modal(html, onAct, onClose) {
   const m = document.createElement('div'); m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
   m.innerHTML = `<div class="card stack">${html}</div>`;
-  m.addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (e.target === m || b) { const v = b?.dataset.m; m.remove(); if (v && onAct) onAct(v); } });
+  m.addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (e.target === m || b) { const v = b?.dataset.m; m.remove(); if (v && onAct) onAct(v); if (onClose) onClose(); } });
   document.body.append(m); m.querySelector('button')?.focus();
 }
 function confetti() {
@@ -133,6 +133,7 @@ function vDash() {
   const d = E.dashboardStats(S(), bank);
   if (!view.msg) view.msg = chickMessage(d);
   const m = view.msg;
+  const got = ACHIEVEMENTS.filter(a => has(a.key)).length;
   const date = new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' });
   const recent = d.sessions.filter(s => s.status === 'done').slice(0, 5);
   const modeName = s => ({ practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Daily challenge', repeat: 'Repeat incorrect' })[s.mode] || 'Session';
@@ -160,6 +161,10 @@ function vDash() {
           <div class="stat"><div class="n">${pct(d.acc)}</div><div class="l">overall accuracy</div></div>
           <div class="stat"><div class="n">${d.week}</div><div class="l">this week</div></div>
         </div></section>
+      <section class="card stack"><h3>Achievements</h3>
+        <p class="small muted">${got ? `${got} of ${ACHIEVEMENTS.length} stickers collected.` : 'Not a single sticker yet. The book is empty. The chick is judging.'}</p>
+        <div class="bar"><span class="small">Sticker book</span><b class="small">${got} / ${ACHIEVEMENTS.length}</b><div class="track"><div class="fill" style="width:${Math.max(2, Math.round(got / ACHIEVEMENTS.length * 100))}%"></div></div></div>
+        <button class="btn soft block" data-act="go" data-to="achievements">Open the achievements book</button></section>
       <section class="card stack"><h3>Weakest specialties</h3>
         ${d.weakList.length ? `<div class="bars">${d.weakList.map(bar).join('')}</div><button class="btn soft block" data-act="drill" data-spec="${d.weakList[0].key}">Drill ${esc(d.weakList[0].name)}</button>` : '<p class="muted small">Answer at least two questions in a specialty and your weak spots show up here. The chick will not be gentle about them.</p>'}
       </section>
@@ -170,6 +175,7 @@ function vDash() {
     </div>
   </div>
   <p class="footer">Examiner mode (another person quizzing you from their own phone) arrives in phase 2.</p>`;
+  if (!view.checked) { view.checked = true; checkAchievements({ open: true }); }
 }
 const bar = s => `<div class="bar"><span>${esc(s.name)}</span><b>${pct(s.acc)}</b><div class="track"><div class="fill ${s.acc < .6 ? 'low' : ''}" style="width:${Math.max(4, Math.round((s.acc || 0) * 100))}%"></div></div></div>`;
 const scorePill = p => `<span class="pill ${p >= .75 ? 'ok' : p >= .5 ? 'mid' : 'bad'}">${pct(p)}</span>`;
@@ -278,7 +284,7 @@ function scqBlock(q, it) {
       why = q.whyWrong?.[oi] ? `<div class="why">${esc(q.whyWrong[oi])}</div>` : (oi === q.answer ? '<div class="why"><b>Correct answer.</b></div>' : '');
     }
     return `<button class="opt ${cls}" role="radio" aria-checked="${it.choice === oi}" data-act="choose" data-o="${oi}" ${it.submitted ? 'disabled' : ''}><span class="k">${LETTERS[k]}</span><span>${esc(q.options[oi])}</span>${why}</button>`;
-  }).join('')}</div>`;
+  }).join('')}</div>${it.submitted ? '' : `<div class="conf" role="group" aria-label="How sure are you?"><span class="small muted">How sure are you?</span>${[['guess', 'Guess'], ['think', 'Think so'], ['certain', 'Certain']].map(([v, l]) => `<button class="chip small" data-act="conf" data-v="${v}" aria-pressed="${it.conf === v}">${l}</button>`).join('')}</div>`}`;
 }
 function saqBlock(q, it) {
   if (!it.submitted) return `<label class="vh" for="saq">Your answer</label><textarea id="saq" placeholder="Write your answer as you would in the exam. Bullet points are fine.">${esc(it.text)}</textarea>
@@ -334,19 +340,68 @@ function confirmMarks() {
   afterRecord(s, q);
 }
 function afterRecord(s, q) {
-  sfx(s.items[s.cursor].result);
+  const it = s.items[s.cursor], p = S().profile, sb = E.sbOf(p);
+  if (it.result === 'correct') { sb.run++; sb.best = Math.max(sb.best, sb.run); if (it.prev && it.prev.wrong > 0) sb.improved++; }
+  else sb.run = 0;
+  if (it.conf === 'certain' && it.result === 'wrong') sb.overconf++;
+  p.sb = sb;
+  sfx(it.result);
   store.touch('stats', q.id); store.touch('sessions', s.id); store.touch('profile');
   render();
   const fb = $('#fb'); if (fb) fb.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   checkMilestones();
+  checkAchievements({ ses: { wrong: s.items.filter(i => i.result === 'wrong').length } });
 }
 function checkMilestones() {
   const d = E.dashboardStats(S(), bank), p = S().profile;
   const hit = MILESTONES.find(m => !(p.milestones || []).includes(m.key) && m.test(d));
   if (!hit) return;
   p.milestones = [...(p.milestones || []), hit.key]; store.touch('profile');
+  celebrate(`${sticker(pick(['book-party', 'sunrise', 'wave-heart']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
+}
+
+// ---------- achievements --------------------------------------------------------------------------
+// Unlocked keys live in profile.milestones as 'a:<key>', so they merge across devices like milestones do.
+const has = k => (S().profile.milestones || []).includes('a:' + k);
+const achImg = (a, cls = '') => a.art === false ? `<div class="ach-none ${cls}" aria-hidden="true">✦</div>` : `<img src="img/ach-${a.key}.webp" alt="" class="${cls}" draggable="false">`;
+// Popups (milestones and new stickers) wait their turn, so two never stack on top of each other.
+const queue = [];
+function celebrate(html) { queue.push(html); if (queue.length === 1) showNext(); }
+function showNext() {
+  if (!queue.length) return;
   confetti();
-  modal(`${sticker(pick(['book-party', 'sunrise', 'wave-heart']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
+  modal(queue[0], v => { if (v === 'book') { queue.length = 0; go('achievements'); } }, () => { queue.shift(); setTimeout(showNext, 250); });
+}
+function checkAchievements(extra = {}) {
+  const p = S().profile, c = E.achievementContext(S(), bank, extra);
+  const fresh = ACHIEVEMENTS.filter(a => !has(a.key) && a.test(c));
+  if (!fresh.length) return;
+  p.milestones = [...(p.milestones || []), ...fresh.map(a => 'a:' + a.key)];
+  p.achAt = { ...(p.achAt || {}) }; for (const a of fresh) p.achAt[a.key] = Date.now();
+  store.touch('profile');
+  const buttons = '<div class="row"><button class="btn soft grow" data-m="ok">Back to work</button><button class="btn grow" data-m="book">See the book</button></div>';
+  if (fresh.length > 3) return celebrate(`<p class="tiny muted" style="letter-spacing:.08em">NEW STICKERS UNLOCKED</p><h2>${fresh.length} at once</h2><p>You've been busy, mister. The chick has been keeping score.</p><div class="ach-few">${fresh.map(a => achImg(a)).join('')}</div>${buttons}`);
+  for (const a of fresh) celebrate(`<p class="tiny muted" style="letter-spacing:.08em">NEW STICKER UNLOCKED</p>${achImg(a, 'ach-big')}<h2>${esc(a.name)}</h2><p>${esc(a.line)}</p>${buttons}`);
+}
+function vAch() {
+  const c = E.achievementContext(S(), bank), at = S().profile.achAt || {};
+  const got = ACHIEVEMENTS.filter(a => has(a.key)).length;
+  const tile = a => {
+    const on = has(a.key), secret = a.group === 'secret' && !on;
+    const pr = !on && a.prog ? a.prog(c) : null;
+    const when = at[a.key] ? 'Unlocked ' + new Date(at[a.key]).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' }) : 'Unlocked';
+    return `<button class="ach ${on ? 'on' : 'off'}" data-act="ach" data-k="${a.key}" aria-label="${secret ? 'Secret sticker, locked' : esc(a.name) + (on ? ', unlocked' : ', locked')}">
+      ${secret ? '<div class="ach-none" aria-hidden="true">?</div>' : achImg(a)}
+      <b>${secret ? '???' : esc(a.name)}</b>
+      <span class="tiny muted">${on ? when : secret ? 'Secret. The chick isn\'t telling.' : esc(a.how)}</span>
+      ${pr ? `<span class="ach-prog" aria-hidden="true"><i style="width:${Math.round(pr[0] / pr[1] * 100)}%"></i></span><span class="tiny muted">${pr[0]} / ${pr[1]}</span>` : ''}
+    </button>`;
+  };
+  app.innerHTML = `${topbar('Achievements book')}
+  <div class="stack enter">
+    <section class="card"><h2>${got} of ${ACHIEVEMENTS.length} stickers</h2><p class="muted small">${got === ACHIEVEMENTS.length ? 'Every single one. The chick has nothing left to give you. Go pass the exam.' : got ? 'Keep going, mister. The empty spaces are watching you.' : 'Empty. Completely empty. Answer some questions and this fills up.'}</p></section>
+    ${ACH_GROUPS.map(([g, name]) => { const list = ACHIEVEMENTS.filter(a => a.group === g); return `<section class="card stack"><h3>${name} <span class="small muted" style="font-family:var(--sans)">${list.filter(a => has(a.key)).length} / ${list.length}</span></h3><div class="achs">${list.map(tile).join('')}</div></section>`; }).join('')}
+  </div>`;
 }
 function finish() {
   const s = sess();
@@ -392,6 +447,7 @@ function vResults() {
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
   if (!view.sticker) view.sticker = /go to bed/.test(view.line) ? 'nightcap' : perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel', 'wave-heart', 'sunrise'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail', 'zap']);
   const perfect = sm.total > 0 && sm.correct === sm.total;
+  const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct } : null;
   if (view.fresh) { if (perfect) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
   const time = mins >= 60 ? `${Math.floor(mins / 60)} min ${mins % 60} s` : `${mins} s`;
@@ -421,6 +477,7 @@ function vResults() {
     </section>
     <div class="btnrow">${sm.wrongIds.length ? `<button class="btn rose" data-act="repeat">${I.redo}Repeat incorrect (${sm.wrongIds.length})</button>` : ''}<button class="btn soft" data-act="go" data-to="dash">Back to dashboard</button></div>
   </div>`;
+  if (fin) checkAchievements({ fin });
 }
 
 // ---------- mistakes ---------------------------------------------------------------------------------
@@ -526,7 +583,11 @@ document.addEventListener('click', e => {
     case 'count': getSetup().count = +el.dataset.v; render(); break;
     case 'timer': getSetup().timer = +el.dataset.v; render(); break;
     case 'start': startPractice({ ...getSetup() }); break;
-    case 'surprise': startPractice({ ...defaultSetup(), count: 10 }); break;
+    case 'surprise': { const p = S().profile, sb = E.sbOf(p); sb.surprise++; p.sb = sb; store.touch('profile'); startPractice({ ...defaultSetup(), count: 10 }); checkAchievements(); break; }
+    case 'conf': if (s && !s.items[s.cursor].submitted) { const it = s.items[s.cursor]; it.conf = it.conf === el.dataset.v ? null : el.dataset.v; store.touch('sessions', s.id); render(); } break;
+    case 'ach': { const a = ACH[el.dataset.k]; if (!a) break;
+      if (!has(a.key)) { toast(a.group === 'secret' ? 'Secret. Keep studying and maybe you\'ll find out.' : a.how); break; }
+      modal(`${achImg(a, 'ach-big')}<h2>${esc(a.name)}</h2><p>${esc(a.line)}</p><p class="tiny muted">${esc(a.how)}</p><button class="btn" data-m="ok">Close</button>`); break; }
     // quiz
     case 'choose': if (s && !s.items[s.cursor].submitted) { s.items[s.cursor].choice = +el.dataset.o; store.touch('sessions', s.id); render(); } break;
     case 'submit': submit(); break;
@@ -536,7 +597,7 @@ document.addEventListener('click', e => {
     case 'jump': moveTo(+el.dataset.i); break;
     case 'finish': finish(); break;
     case 'sound': { const p = S().profile; p.prefs = { ...(p.prefs || {}), sound: !soundOn() }; store.touch('profile'); if (soundOn()) play('correct'); toast(soundOn() ? 'Sound on.' : 'Sound off.'); render(); break; }
-    case 'bookmark': { const it = s.items[s.cursor]; const on = E.toggleBookmark(S(), it.qid); store.touch('stats', it.qid); toast(on ? 'Saved for revision. It will haunt you.' : 'Fine. Your loss.'); render(); break; }
+    case 'bookmark': { const it = s.items[s.cursor]; const on = E.toggleBookmark(S(), it.qid); store.touch('stats', it.qid); toast(on ? 'Saved for revision. It will haunt you.' : 'Fine. Your loss.'); render(); checkAchievements(); break; }
     case 'exit': {
       const left = s.items.filter(i => !E.isDone(i)).length;
       if (s.status !== 'active' || !left) { if (s.status === 'active' && !left) finish(); else go('dash'); break; }

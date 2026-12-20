@@ -123,6 +123,13 @@ export class Store {
     for (const [d, n] of Object.entries(r.dayCounts || {})) dc[d] = Math.max(dc[d] || 0, n);
     base.dayCounts = dc;
     base.milestones = [...new Set([...(l.milestones || []), ...(r.milestones || [])])].sort();
+    // Achievement counters only ever grow (except the current run), so take the larger of each.
+    const sb = { ...(r.sb || {}) };
+    for (const [k, v] of Object.entries(l.sb || {})) sb[k] = Math.max(sb[k] || 0, v);
+    if (l.sb || r.sb) base.sb = sb;
+    const at = { ...(r.achAt || {}) };
+    for (const [k, v] of Object.entries(l.achAt || {})) at[k] = Math.min(at[k] || v, v);
+    if (l.achAt || r.achAt) base.achAt = at;
     // Today's challenge: keep the one created first so both devices answer the same five.
     if (r.daily && l.daily && r.daily.date === l.daily.date) {
       const keep = (r.daily.createdAt || 0) <= (l.daily.createdAt || 0) ? r.daily : l.daily;

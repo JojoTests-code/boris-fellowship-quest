@@ -124,7 +124,7 @@ function vDash() {
       <section class="card hero">
         <div class="say"><p class="small muted">${esc(date)}</p><h1>Welcome back, Boris.</h1>
           <div class="bubble"><span class="who">The chick says</span>${esc(m.text)}</div></div>
-        <div>${chickImg(m.mood)}</div>
+        <div>${chickImg('love')}</div>
       </section>
       ${d.active ? `<section class="card resume"><div><b>Unfinished session</b><div class="small muted">${d.unanswered} of ${d.active.items.length} questions still unanswered.</div></div>
         <div class="row"><button class="btn" data-act="resume" data-sid="${d.active.id}">${I.play}Resume</button><button class="btn ghost" data-act="end" data-sid="${d.active.id}">End it</button></div></section>` : ''}

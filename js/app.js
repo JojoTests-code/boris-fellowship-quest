@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -291,13 +291,15 @@ function saqBlock(q, it) {
 function feedback(q, it, s) {
   const r = it.result, cls = { correct: 'ok', wrong: 'bad', partial: 'mid' }[r];
   const prevBad = it.prev && it.prev.wrong > 0;
-  let line = r === 'correct' ? (prevBad ? pick(Q.improved) : pick(Q.correct)) : r === 'partial' ? pick(Q.partial) : (prevBad ? pick(Q.rewrong) : pick(Q.wrong));
+  const kind = r === 'correct' ? (prevBad ? 'improved' : 'correct') : r === 'partial' ? 'partial' : (prevBad ? 'rewrong' : 'wrong');
+  let line = pick(Q[kind]);
   if (!it.quip) it.quip = line; else line = it.quip;
+  if (!it.react) it.react = reaction(kind, line);
   const head = { correct: 'Correct', wrong: it.choice == null && q.type === 'scq' ? 'No answer (time ran out)' : 'Incorrect', partial: 'Partially correct' }[r];
   const ans = q.type === 'scq' ? `<p><b>Correct answer:</b> ${LETTERS[(it.order || []).indexOf(q.answer)] || ''}. ${esc(q.options[q.answer])}</p>` : `<p><b>Score:</b> ${Math.round(it.score * q.maxMarks * 10) / 10} / ${q.maxMarks} (${pct(it.score)})</p>`;
   const src = q.source === 'past-exam-verified' ? 'Verified past examination question' : q.source === 'imported' ? 'Imported question' : 'Original practice question';
   return `<section class="stack" style="margin-top:14px" id="fb">
-    <div class="verdict ${cls}" role="status"><img src="${r === 'correct' ? CHICK.love : r === 'partial' ? CHICK.suspicious : CHICK.angry}" alt=""><div><h3>${head}</h3><p>${esc(line)}</p></div></div>
+    <div class="verdict ${cls}" role="status"><img src="${esc(it.react)}" alt=""><div><h3>${head}</h3><p>${esc(line)}</p></div></div>
     <div class="card stack">
       ${ans}
       <div class="sect"><h4>EXPLANATION</h4><p>${esc(q.explanation)}</p></div>

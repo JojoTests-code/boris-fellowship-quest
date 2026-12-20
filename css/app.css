@@ -136,7 +136,7 @@ textarea:focus{border-color:var(--plum);outline:none;box-shadow:0 0 0 3px rgba(8
 .navrow{display:flex;gap:10px;margin-top:16px;align-items:center}
 .navrow .btn{flex:1}
 .verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;border-radius:var(--r);padding:14px 16px}
-.verdict img{width:84px}
+.verdict img{width:104px}
 .verdict.ok{background:var(--okbg)}.verdict.bad{background:var(--badbg)}.verdict.mid{background:var(--midbg)}
 .verdict h3{font-family:var(--sans);font-size:20px;font-weight:800}
 .verdict.ok h3{color:var(--ok)}.verdict.bad h3{color:var(--bad)}.verdict.mid h3{color:var(--mid)}

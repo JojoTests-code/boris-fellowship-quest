@@ -23,6 +23,26 @@ export const CHICK = {
   suspicious: 'img/chick-suspicious.webp', love: 'img/chick-love.webp',
 };
 
+// Reaction stickers, shown only beside answer feedback (dashboard and home keep the original chick).
+const R = n => `img/react-${n}.webp`;
+export const REACT = {
+  correct: [R('angel'), R('heart'), R('cat-hug'), R('devil-tick')],
+  improved: [R('cat-hug'), R('angel'), R('heart')],
+  partial: [R('sleepy-tea'), R('tired-tea'), R('cat-halo')],
+  wrong: [R('cross'), R('devil-fail'), R('cross'), R('devil-fail'), R('boba-rage')],
+  rewrong: [R('boba-rage'), R('cross'), R('devil-fail')],
+};
+// Lines that have their own sticker.
+const LINE_REACT = [
+  [/pole/i, 'pole'], [/orange cat/i, 'cat-halo'], [/sharpening the knife/i, 'cross'],
+  [/lowers the knife|closer to Japan|redemption arc/i, 'angel'], [/put the knife down/i, 'cat-hug'],
+  [/^Hot\./, 'heart'], [/^Fine\. That one/, 'devil-tick'],
+];
+export function reaction(kind, line) {
+  const hit = LINE_REACT.find(([re]) => re.test(line));
+  return hit ? R(hit[1]) : pick(REACT[kind]);
+}
+
 export const pick = a => a[Math.floor(Math.random() * a.length)];
 
 // Feedback lines

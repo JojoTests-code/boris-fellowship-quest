@@ -33,48 +33,77 @@ export const Q = {
     'Look at that. A functioning frontal lobe.',
     'Correct. The chick lowers the knife. Slightly.',
     'Yes. One step closer to Japan.',
+    'Hot. Next.',
+    'Look at you, mister. Getting things right.',
+    'Not bad. I\'m almost impressed.',
     'Right answer. I\'m clapping from across the ocean, well done.',
   ],
   wrong: [
-    'Wrong. Read the explanation. All of it.',
-    'No. That costs 7,000 USD in the real exam.',
-    'Wrong. This isn\'t a gacha, you can\'t pull again for the right answer.',
+    'Wrong. Read the explanation. All of it 🔪.',
+    'No. That\'s 7,000 USD down the drain in the real exam.',
+    'Wrong. Mister, what are we doing here? 🔪',
     'Nope. The chick is sharpening the knife.',
-    'Wrong. Too much pole, not enough pharmacology?',
-    'Incorrect. Write it down. Then write it down again.',
+    'Too much pole, not enough pharmacology?',
+    'Boooo. Try again.',
+    'Mister. Please.',
+    'Wrong. That\'s embarrassing. For both of us.',
     'Incorrect. The chick is disappointed.',
   ],
   partial: [
     'Half marks. Half a FACEM is not a thing.',
     'Partially right. The examiners are not partially impressed.',
     'Some points. Not enough points. Look at what you missed.',
+    'Almost. And almost doesn\'t get you a fellowship, mister.',
+    'A little more effort, please. 🔪',
   ],
   rewrong: [
-    'Still wrong. We are going to be here all day, Boris.',
+    'Still wrong. We are going to be here all day, mister.',
     'You got this wrong before. And now. Impressive consistency.',
+    'Same question. Same mistake. Rude.',
+    'Mister, we\'ve discussed this.',
+    'Do I need to get an orange cat to explain it to you?',
     'Same question. Same mistake. The chick is not amused.',
   ],
   improved: [
-    'Improvement! Even the chicken is mildly impressed.',
-    'Got it this time. See? Repetition works.',
+    'There we go. See? Not a lost cause.',
+    'Got it this time. Look at you!',
     'Correct now. Your past self is embarrassed, as they should be.',
+    'Finally! The chick can put the knife down.',
+    'Hot. We love a redemption arc.',
   ],
   remember: [
     'Remember this one? Apparently your brain didn\'t.',
     'We\'ve met this question before. It did not go well for you.',
     'Mister, last time you lost. Again?',
-  ],
-  daily: [
-    'Congratulations. You\'ve completed the bare minimum.',
-    'Five questions down. The chicken approves. Temporarily.',
-    'One day closer to FACEM.',
-    'Daily done. Now go to bed at a normal hour. Ha.',
+    'Oh, this one. Your old enemy.',
+    'Let\'s see if you\'ve learned anything.',
+    'The chick remembers. Do you?',
   ],
   paeds: [
-    'Children. Your favourite. Do them anyway.',
-    'Yes, paediatrics. The examiners love tiny humans even if you don\'t.',
+    'Children. Your favourite. Enjoy, mister.',
+    'Yes, paediatrics. I know. Terrible news.',
     'Small patients, big marks. Deal with it.',
+    'Mister, you don\'t have to like children. You just have to know how to treat them.',
+    'Imagine failing because of a question about a toddler. Don\'t let that happen.',
+    'The children are not going away. Neither is this question.',
   ],
+  // Results screen headline
+  resHigh: ['Look at you. Not bad, mister.', 'Hot. The chick is almost proud.', 'Well, well. Someone has been studying.', 'Japan is getting closer.'],
+  resMid: ['Not terrible. Not great. We can do better.', 'Somewhere between competent and concerning.', 'Mister, there\'s room for improvement. Quite a bit of it.'],
+  resLow: ['Oh dear. Do I need to whoop your ass?', 'Mister, what happened here?', 'That\'s not a score. That\'s a cry for help.', '7,000 USD, mister. SEVEN THOUSAND.'],
+  daily: [
+    'Done. The bare minimum has been achieved.',
+    'Five questions down. The chick approves. Temporarily.',
+    'Look at you being productive. Weird.',
+    'Daily done. Now go to bed at a normal hour 🔪.',
+  ],
+  // Daily challenge screen
+  dailyStart: ['Five questions. You\'ve survived eight-hour pole sessions. You\'ll survive this.', 'Same five questions all day. Picked from your weak spots, plus a few surprises.'],
+  dailyDone: ['Done for today. The chick is temporarily satisfied.', 'Five down. Go have your bubble tea.'],
+  // Mistakes screen
+  mistakesDue: n => [`${n} question${n > 1 ? 's are' : ' is'} due. Answers stay hidden until you commit. No cheating, mister.`, 'Your mistakes are back. Don\'t run away this time.'],
+  mistakesNone: ['Nothing due today. Look at you being organised.', 'Nothing is due today. You can revise early. The chick respects initiative.'],
+  mistakesEmpty: ['Either you\'re brilliant, or you haven\'t done anything yet. Let\'s find out which.', 'Nothing on file yet. Suspicious, mister.'],
 };
 
 export const MILESTONES = [
@@ -83,34 +112,67 @@ export const MILESTONES = [
   { key: 'q100', test: s => s.total >= 100, title: '100 questions', text: 'One hundred questions. The chick is mildly proud. Do not tell anyone.' },
   { key: 'q250', test: s => s.total >= 250, title: '250 questions', text: 'Two hundred and fifty. That\'s more than your Genshin daily commissions. Probably.' },
   { key: 'q500', test: s => s.total >= 500, title: '500 questions', text: 'Five hundred. Japan is getting closer. Keep going.' },
-  { key: 's3', test: s => s.streak >= 3, title: '3-day streak', text: 'Three days in a row. Don\'t get complacent.' },
+  { key: 's3', test: s => s.streak >= 3, title: '3-day streak', text: 'Three days in a row. Don\'t get cocky.' },
   { key: 's7', test: s => s.streak >= 7, title: '7-day streak', text: 'A full week. Who are you, and what have you done with Boris?' },
   { key: 's14', test: s => s.streak >= 14, title: '14-day streak', text: 'Two weeks straight. The chick is putting the knife down. For now.' },
   { key: 's30', test: s => s.streak >= 30, title: '30-day streak', text: 'Thirty days. This is what 7,000 USD saved looks like.' },
 ];
 
 // Context-sensitive dashboard message. ctx comes from engine.dashboardStats().
+// Each situation has a weight and a pool of lines; the most relevant situation wins.
 export function chickMessage(ctx) {
-  const c = []; // [weight, text, mood]
+  const c = []; // [weight, lines, mood]
   const h = new Date().getHours();
-  if (ctx.total === 0) c.push([9, 'Zero questions answered. Zero. The exam costs 7,000 USD to retake. Time to call grandma or start studying.', 'angry']);
-  if (ctx.unanswered > 0) c.push([8, `You have ${ctx.unanswered} unanswered question${ctx.unanswered > 1 ? 's' : ''} from your last session. Get your shit together.`, 'angry']);
-  if (h >= 0 && h < 5) c.push([7, `It's ${h === 0 ? 'midnight' : h + 'am'}. Your sleep schedule is a crime. Do one set, then sleep.`, 'suspicious']);
-  if (ctx.weakest && ctx.weakest.acc < 0.6) c.push([7, `Your ${ctx.weakest.name.toLowerCase()} scores are pathetic (${Math.round(ctx.weakest.acc * 100)}%). Let's fix that.`, 'angry']);
-  if (ctx.due > 0) c.push([6, `${ctx.due} mistake${ctx.due > 1 ? 's are' : ' is'} due for revision. They won't fix themselves.`, 'suspicious']);
-  if (!ctx.dailyDone) c.push([5, 'Today\'s challenge is waiting. Five questions. You\'ve done longer pole sessions than this.', 'suspicious']);
-  if (ctx.streak >= 3) c.push([6, `You've been studying for ${ctx.streak} days straight. If you can do pole for 8 hours, you can do this.`, 'neutral']);
-  if (ctx.streak === 0 && ctx.total > 0) c.push([6, 'Your streak is dead. The chick held a small funeral. Start a new one.', 'angry']);
-  if (ctx.atRisk) c.push([7, 'Your streak dies at midnight unless you answer something. Chop chop.', 'suspicious']);
-  if (ctx.acc >= 0.75 && ctx.total >= 20) c.push([5, 'Look at you. One step closer to living between Japan and Australia.', 'love']);
-  if (ctx.paedsWeak) c.push([5, 'Paediatrics is weak. Yes, you dislike children. The examiners don\'t care.', 'angry']);
-  c.push([2, 'Look at you. You\'re one step closer to your dream of living in Japan.', 'love']);
-  c.push([2, 'Every question you skip is a Genshin pull you didn\'t earn.', 'suspicious']);
-  c.push([2, 'An orange cat with one brain cell is watching you from above. Don\'t embarrass yourself.', 'suspicious']);
-  c.push([2, 'Procrastination is not a hobby, Boris. You have enough hobbies.', 'angry']);
-  c.push([1, '7,000 USD is a lot of bubble tea in Tokyo. Pass the first time.', 'neutral']);
+  const t = h === 0 ? 'midnight' : h + 'am';
+  const n = ctx.unanswered;
+  if (ctx.total === 0) c.push([9, [
+    'Zero questions answered. Zero. The exam costs 7,000 USD to retake. Time to call grandma or start studying.',
+    'So. Are we studying today, or are we just admiring the dashboard?',
+    'Zero questions answered. Zero. Mister, what exactly have you been doing?'], 'angry']);
+  if (n > 0) c.push([8, [
+    `Mister, you left ${n} question${n > 1 ? 's' : ''} unanswered. Finish what you started. 🔪`,
+    `${n} question${n > 1 ? 's' : ''} abandoned. Bold strategy, mister.`], 'angry']);
+  if (h >= 0 && h < 5) c.push([7, [
+    `Mister, it's ${t}. Your sleep schedule is a crime. Do one set and go to bed.`,
+    `It's ${t}. Are we studying or auditioning for the sleep-deprived doctor Olympics?`,
+    'Go to bed, mister. But answer five questions first :p'], 'suspicious']);
+  if (ctx.weakest && ctx.weakest.acc < 0.6) {
+    const name = ctx.weakest.name, p = Math.round(ctx.weakest.acc * 100);
+    c.push([7, [
+      `Your ${name.toLowerCase()} scores are pathetic (${p}%). Let's fix that.`,
+      `Your ${name.toLowerCase()} scores are ${p}%. Rude. Let's fix that.`,
+      `${name} at ${p}%. Mister, explain yourself.`], 'angry']);
+  }
+  if (ctx.due > 0) c.push([6, [
+    `${ctx.due} mistake${ctx.due > 1 ? 's are' : ' is'} due for revision. They won't fix themselves.`,
+    'Mister, your personal hall of shame needs attention. 🔪'], 'suspicious']);
+  if (!ctx.dailyDone) c.push([5, [
+    'Five questions. You\'ve done longer pole sessions than this.',
+    'You\'ve got time for eight hours of pole but not five questions? Bold statement, mister.',
+    'Today\'s challenge is waiting. Do it, coward.'], 'suspicious']);
+  if (ctx.streak >= 7) c.push([6, ['A whole week of studying. Who are you, and what have you done with Boris?'], 'love']);
+  else if (ctx.streak >= 3) c.push([6, ['Three days in a row! Look at you, mister. Proud of you.'], 'love']);
+  if (ctx.streak === 0 && ctx.total > 0) c.push([6, ['Your streak is dead. The chick held a small funeral. Start a new one.'], 'angry']);
+  if (ctx.atRisk) c.push([7, ['Your streak is at risk. Chop chop, mister. 🔪'], 'suspicious']);
+  if (ctx.acc >= 0.75 && ctx.total >= 20) c.push([5, [
+    'Look at you. One step closer to Japan.',
+    'Not bad, mister. Maybe you do know a thing or two.',
+    'At this rate, you might actually get to live between Japan and Australia.',
+    'Hot. Keep going.'], 'love']);
+  if (ctx.paedsWeak) c.push([5, [
+    'You hate paediatrics. Unfortunately, the examiners don\'t care.',
+    'Small patients, big marks. Excuses won\'t help.',
+    'Children. Your favourite. Do them anyway.',
+    'Mister, you don\'t have to like children. You just have to know how to treat them.',
+    'Imagine failing because of a question about a toddler. Don\'t let that happen.'], 'angry']);
+  c.push([2, [
+    'Mister, procrastination is not a hobby. You already have about a thousand.',
+    'A chick with a knife is watching you. Don\'t embarrass yourself.',
+    '7,000 USD is a lot of bubble tea in Tokyo. Pass the first time.',
+    'You could be playing Genshin. Instead, you\'re here. Character development.',
+    'Japan isn\'t going anywhere. The exam date is, though.',
+    'Look at you. You\'re one step closer to your dream of living in Japan.'], 'suspicious']);
   const top = Math.max(...c.map(x => x[0]));
-  const pool = c.filter(x => x[0] >= top - 1);
-  const [, text, mood] = pick(pool);
-  return { text, mood };
+  const [, lines, mood] = pick(c.filter(x => x[0] >= top - 1));
+  return { text: pick(lines), mood };
 }

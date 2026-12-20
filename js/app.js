@@ -101,11 +101,11 @@ function confetti() {
 function vWelcome() {
   app.innerHTML = `<section class="welcome"><div class="inner">
     <div class="halo"><span class="moon">${I.moon}</span>${chickImg('neutral', 'The chick, holding a small knife, watching you')}</div>
-    <h1>Hi, Boris.</h1>
+    <h1>Hi, mister.</h1>
     <p class="lead">Are you ready to become a proper doctor, or what?</p>
     <p class="muted">The chick is watching you. Let's get to work.</p>
     <button class="btn" data-act="enter">LET'S GO.</button>
-    <p class="tiny muted" style="margin-top:12px">No excuses today.</p>
+    <p class="tiny muted" style="margin-top:12px">No excuses today 🔪</p>
   </div></section>`;
 }
 
@@ -264,7 +264,7 @@ function scqBlock(q, it) {
 }
 function saqBlock(q, it) {
   if (!it.submitted) return `<label class="vh" for="saq">Your answer</label><textarea id="saq" placeholder="Write your answer as you would in the exam. Bullet points are fine.">${esc(it.text)}</textarea>
-    <p class="tiny muted">The marking guide stays hidden until you submit. Then you mark yourself against it, honestly. The chick will know.</p>`;
+    <p class="tiny muted">The marking guide stays hidden until you submit. Then you mark yourself against it, HONESTLY. The chick will know 🔪.</p>`;
   const ticks = it.ticks || q.marking.map(() => false);
   const sc = E.saqScore(q, ticks);
   return `<div class="sect"><h4>YOUR ANSWER</h4><div class="yours">${esc(it.text || '(blank)')}</div></div>
@@ -367,7 +367,7 @@ function vResults() {
   const s = S().sessions[view.sid]; if (!s) return go('dash');
   const sm = E.summarise(s, bank), d = E.dashboardStats(S(), bank);
   const mood = sm.pct >= .75 ? 'love' : sm.pct >= .5 ? 'suspicious' : 'angry';
-  const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.correct) : sm.pct >= .5 ? pick(Q.partial) : pick(Q.wrong);
+  const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
   if (!view.line) view.line = line;
   if (view.fresh && (s.mode === 'daily' || sm.pct >= .8)) { confetti(); view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
@@ -405,14 +405,14 @@ function vMistakes() {
   const q = E.mistakeQueue(bank, S().stats), due = q.filter(x => x.due), bm = q.filter(x => x.s.bookmarked);
   const n = view.n || 10;
   if (!q.length) {
-    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${chickImg('suspicious')}<h2>No mistakes on file.</h2><p class="muted">Either you're brilliant, or you haven't done anything yet. Let's find out which.</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
+    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${chickImg('suspicious')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
     return;
   }
   const rows = q.slice(0, 8).map(x => { const qq = bank.get(x.id); return `<li><span>${esc(qq.topic)}<br><span class="small muted">${esc(SPEC[qq.specialty])} · wrong ${x.s.wrong}×${x.s.partial ? `, partial ${x.s.partial}×` : ''}${x.s.bookmarked ? ' · bookmarked' : ''}</span></span><span class="pill ${x.due ? 'bad' : ''}">${x.due ? (x.overdue > 0 ? `${x.overdue}d overdue` : 'due today') : `in ${-x.overdue}d`}</span></li>`; }).join('');
   app.innerHTML = `${topbar('Test me on my mistakes')}
   <div class="stack enter">
     <section class="card hero"><div class="say"><h2>Your personal hall of shame.</h2>
-      <div class="bubble"><span class="who">The chick says</span>${due.length ? `${due.length} question${due.length > 1 ? 's are' : ' is'} due. Answers stay hidden until you commit. No peeking at your old mistakes.` : 'Nothing is due today. You can revise early. The chick respects initiative.'}</div></div><div>${chickImg(due.length ? 'angry' : 'neutral')}</div></section>
+      <div class="bubble"><span class="who">The chick says</span>${esc(due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${chickImg(due.length ? 'angry' : 'neutral')}</div></section>
     <section class="stats"><div class="stat"><div class="n">${due.length}</div><div class="l">due now</div></div><div class="stat"><div class="n">${q.length}</div><div class="l">in revision queue</div></div><div class="stat"><div class="n">${bm.length}</div><div class="l">bookmarked</div></div><div class="stat"><div class="n">${Object.values(S().stats).filter(s => (s.wrong + s.partial) > 0 && s.box >= E.INTERVALS.length).length}</div><div class="l">mastered</div></div></section>
     <section class="card stack"><h3>How many?</h3><div class="seg">${[5, 10, 15, 20].map(v => `<button class="chip" data-act="mn" data-v="${v}" aria-pressed="${n === v}">${v}</button>`).join('')}</div>
       <button class="btn block" data-act="startMistakes">${I.redo}Start revision</button>
@@ -436,8 +436,8 @@ function vDaily() {
   const list = d.ids.map((id, k) => { const q = bank.get(id); const it = s?.items[k]; const r = it?.result; return `<li><span>${k + 1}. ${esc(SPEC[q?.specialty] || '')}<br><span class="small muted">${q?.type === 'saq' ? 'Short answer' : 'Single correct answer'} · ${esc(DIFF[q?.difficulty] || '')}</span></span>${r ? `<span class="pill ${{ correct: 'ok', wrong: 'bad', partial: 'mid' }[r]}">${RLABEL[r]}</span>` : '<span class="pill">to do</span>'}</li>`; }).join('');
   app.innerHTML = `${topbar('Today\'s challenge')}
   <div class="stack enter">
-    <section class="card hero"><div class="say"><p class="small muted">${new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h2>${d.done ? 'Done for today.' : 'Five questions. No excuses.'}</h2>
-      <div class="bubble"><span class="who">The chick says</span>${d.done ? `${esc(pick(Q.daily))} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started.` : 'Same five questions all day, on every device. Picked from your weak spots, plus a few surprises.'}</div></div>
+    <section class="card hero"><div class="say"><p class="small muted">${new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h2>Five questions. No excuses.</h2>
+      <div class="bubble"><span class="who">The chick says</span>${d.done ? `${esc(pick(Q.dailyDone))} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started, mister.` : esc(pick(Q.dailyStart))}</div></div>
       <div>${chickImg(d.done ? 'love' : 'suspicious')}</div></section>
     <section class="card stack"><div class="row"><h3 class="grow">Progress</h3><b>${d.done ? 5 : answered}/5</b></div>
       <div class="progress"><div style="width:${(d.done ? 5 : answered) * 20}%"></div></div><ul class="list">${list}</ul>
@@ -495,7 +495,7 @@ document.addEventListener('click', e => {
     case 'specAll': getSetup().specs = []; render(); break;
     case 'spec': { const c = getSetup(), k = el.dataset.v; c.specs = c.specs.includes(k) ? c.specs.filter(x => x !== k) : [...c.specs, k]; if (k === 'paeds' && c.specs.includes(k)) toast(pick(Q.paeds)); render(); break; }
     case 'format': getSetup().format = el.dataset.v; render(); break;
-    case 'diff': { const c = getSetup(), k = el.dataset.v; const nd = c.diffs.includes(k) ? c.diffs.filter(x => x !== k) : [...c.diffs, k]; if (nd.length) c.diffs = nd; else toast('Pick at least one difficulty. Nice try.'); render(); break; }
+    case 'diff': { const c = getSetup(), k = el.dataset.v; const nd = c.diffs.includes(k) ? c.diffs.filter(x => x !== k) : [...c.diffs, k]; if (nd.length) c.diffs = nd; else toast('Pick at least one difficulty. Nice try, mister.'); render(); break; }
     case 'count': getSetup().count = +el.dataset.v; render(); break;
     case 'timer': getSetup().timer = +el.dataset.v; render(); break;
     case 'start': startPractice({ ...getSetup() }); break;
@@ -508,11 +508,11 @@ document.addEventListener('click', e => {
     case 'next': next(); break;
     case 'jump': moveTo(+el.dataset.i); break;
     case 'finish': finish(); break;
-    case 'bookmark': { const it = s.items[s.cursor]; const on = E.toggleBookmark(S(), it.qid); store.touch('stats', it.qid); toast(on ? 'Saved for revision. It will haunt you.' : 'Bookmark removed.'); render(); break; }
+    case 'bookmark': { const it = s.items[s.cursor]; const on = E.toggleBookmark(S(), it.qid); store.touch('stats', it.qid); toast(on ? 'Saved for revision. It will haunt you.' : 'Fine. Your loss.'); render(); break; }
     case 'exit': {
       const left = s.items.filter(i => !E.isDone(i)).length;
       if (s.status !== 'active' || !left) { if (s.status === 'active' && !left) finish(); else go('dash'); break; }
-      modal(`${chickImg('suspicious')}<h3>Leaving already?</h3><p>${left} question${left > 1 ? 's' : ''} still unanswered. Your progress is saved; you can resume from the dashboard.</p><div class="row"><button class="btn grow" data-m="stay">Keep going</button><button class="btn soft grow" data-m="leave">Leave for now</button>${s.items.some(i => i.submitted) ? '<button class="btn ghost grow" data-m="end">End and see results</button>' : ''}</div>`,
+      modal(`${chickImg('suspicious')}<h3>Leaving already, mister?</h3><p>${left} question${left > 1 ? 's' : ''} still unanswered. Bold strategy.</p><div class="row"><button class="btn grow" data-m="stay">Keep going</button><button class="btn soft grow" data-m="leave">Leave for now</button>${s.items.some(i => i.submitted) ? '<button class="btn ghost grow" data-m="end">End and see results</button>' : ''}</div>`,
         v => { if (v === 'leave') { view.msg = null; go('dash'); } if (v === 'end') finish(); });
       break;
     }
@@ -527,9 +527,9 @@ document.addEventListener('click', e => {
     case 'unbm': E.toggleBookmark(S(), el.dataset.id); store.touch('stats', el.dataset.id); render(); break;
     case 'bmSession': startSession('mistakes', E.shuffle(Object.entries(S().stats).filter(([id, x]) => x.bookmarked && bank.get(id)).map(([id]) => id)).slice(0, 30), { title: 'Bookmarks' }); break;
     case 'clearImported': for (const id of Object.keys(S().custom)) store.remove('custom', id); refreshBank(); toast('Imported questions removed.'); render(); break;
-    case 'copyBackup': navigator.clipboard?.writeText(JSON.stringify(S())).then(() => toast('Backup copied. Paste it somewhere safe.'), () => toast('Copy was blocked by the browser.')); break;
-    case 'restore': modal(`<h3>Restore progress</h3><p class="small">Paste a backup copied with "Copy progress backup". It replaces the progress on this device.</p><label class="vh" for="bk">Backup</label><textarea id="bk" style="min-height:120px"></textarea><div class="row"><button class="btn soft grow" data-m="no">Cancel</button><button class="btn grow" id="bkgo">Restore</button></div>`); $('#bkgo').onclick = () => { try { const d = JSON.parse($('#bk').value); if (!d || !d.profile || !d.stats || !d.sessions) throw 0; Object.assign(S(), { custom: {}, ...d }); for (const k of ['stats', 'sessions', 'custom']) for (const id of Object.keys(S()[k])) store.touch(k, id); store.touch('profile'); store.flushLocal(); refreshBank(); document.querySelector('.modal')?.remove(); view = { name: 'dash' }; render(); toast('Progress restored. Back to work.'); } catch (e) { toast('That doesn\'t look like a backup from this app.'); } }; break;
-    case 'reset': modal(`${chickImg('angry')}<h3>Erase everything?</h3><p>All answers, streaks, mistakes and bookmarks will be deleted on every device. This cannot be undone.</p><div class="row"><button class="btn soft grow" data-m="no">Keep my progress</button><button class="btn grow" style="background:var(--bad)" data-m="yes">Erase it</button></div>`, v => { if (v === 'yes') { store.reset(); view = { name: 'dash' }; toast('Wiped. A fresh start. Don\'t waste it.'); render(); } }); break;
+    case 'copyBackup': navigator.clipboard?.writeText(JSON.stringify(S())).then(() => toast('Backup copied. Don\'t lose it, mister.'), () => toast('Copy was blocked by the browser.')); break;
+    case 'restore': modal(`<h3>Restore progress</h3><p class="small">Paste a backup copied with "Copy progress backup". It replaces the progress on this device.</p><label class="vh" for="bk">Backup</label><textarea id="bk" style="min-height:120px"></textarea><div class="row"><button class="btn soft grow" data-m="no">Cancel</button><button class="btn grow" id="bkgo">Restore</button></div>`); $('#bkgo').onclick = () => { try { const d = JSON.parse($('#bk').value); if (!d || !d.profile || !d.stats || !d.sessions) throw 0; Object.assign(S(), { custom: {}, ...d }); for (const k of ['stats', 'sessions', 'custom']) for (const id of Object.keys(S()[k])) store.touch(k, id); store.touch('profile'); store.flushLocal(); refreshBank(); document.querySelector('.modal')?.remove(); view = { name: 'dash' }; render(); toast('Back to work. 🔪'); } catch (e) { toast('That doesn\'t look like a backup from this app.'); } }; break;
+    case 'reset': modal(`${chickImg('angry')}<h3>Erase everything? Are you sure, mister?</h3><p>All answers, streaks, mistakes and bookmarks will be deleted. This cannot be undone.</p><div class="row"><button class="btn soft grow" data-m="no">Keep my progress</button><button class="btn grow" style="background:var(--bad)" data-m="yes">Erase it</button></div>`, v => { if (v === 'yes') { store.reset(); view = { name: 'dash' }; toast('Wiped. A fresh start. Don\'t waste it.'); render(); } }); break;
   }
 });
 document.addEventListener('change', e => {

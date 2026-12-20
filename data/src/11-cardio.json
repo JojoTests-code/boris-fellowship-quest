@@ -544,8 +544,8 @@ null,
 "a": 2,
 "w": [
 "Ondansetron prolongs QT in a dose-dependent way.",
-null,
 "Droperidol carries a QT warning, though risk at low dose is debated.",
+null,
 "Haloperidol prolongs QT."
 ],
 "e": "A QTc over 500 ms raises torsades risk. Metoclopramide has minimal QT effect at standard doses and is a reasonable choice; watch for akathisia and dystonia. Correct potassium and magnesium, and avoid stacking QT-prolonging drugs (antiemetics, antipsychotics, macrolides, fluoroquinolones, methadone, some antidepressants).",
@@ -796,8 +796,8 @@ null,
 "a": 2,
 "w": [
 "Imaging a PERC-negative, low-risk patient exposes her to radiation and incidental findings without benefit.",
-null,
 "D-dimer in PERC-negative low-risk patients leads to false positives and unnecessary imaging.",
+null,
 "V/Q is for patients needing imaging who can't have CTPA."
 ],
 "e": "The PERC rule (age under 50, HR under 100, SpO2 95% or more, no haemoptysis, no oestrogen, no prior VTE, no unilateral leg swelling, no surgery or trauma in the past 4 weeks) applies only to patients with low gestalt probability (under about 15%). If all criteria are met, the risk is low enough to stop testing. Otherwise, use Wells with D-dimer (age-adjusted over 50: age × 10 microgram/L FEU), then CTPA if positive.",

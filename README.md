@@ -47,7 +47,7 @@ Set `"source": "past-exam-verified"` only for genuinely verified past exam quest
 
 There are 33 stickers, each unlocked by a milestone (Dashboard → Open the achievements book). Their definitions, unlock rules and the chick's unlock lines are in `ACHIEVEMENTS` in `js/content.js`. The stickers are used only in the book and in the popup when one unlocks. Unlocked stickers are stored in `profile.milestones` as `a:<key>`, and the counters behind them (Surprise me presses, certain-but-wrong answers, comebacks, longest correct run) in `profile.sb`. Both merge across devices. The "How sure are you?" buttons on SCQs feed the Overconfident sticker.
 
-Ten specialty stickers (Germ Hunter to Paperwork) have no artwork yet and show a placeholder. To add them, save the sheet as `specialty-2.webp`, add its boxes in `tools/cutout-stickers.py`, run it, and remove `false` from those entries in `js/content.js`.
+To redraw or add stickers, save the sheets under the names in `tools/cutout-stickers.py` and run `python3 tools/cutout-stickers.py <sheets folder> img`.
 
 ## Spaced repetition
 

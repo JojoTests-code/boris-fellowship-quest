@@ -19,7 +19,9 @@ SHEETS = {  # sheet: {achievement key: (x0, y0, x1, y1)}
   'specialty-1.webp': {
     'resus': (75, 20, 362, 390), 'cardio': (372, 20, 678, 390), 'resp': (690, 20, 932, 390), 'neuro': (1000, 20, 1282, 390),
     'trauma': (85, 392, 355, 728), 'tox': (380, 392, 642, 728), 'paeds': (692, 392, 938, 728), 'og': (972, 392, 1252, 728)},
-  # 'specialty-2.webp': id, renal, endo, gi, env, msk, entoph, psych, proc, gov (sheet not made yet)
+  'specialty-2.webp': {
+    'id': (58, 88, 292, 394), 'renal': (318, 88, 535, 394), 'endo': (568, 80, 778, 394), 'gi': (812, 88, 1022, 394), 'env': (1042, 88, 1302, 394),
+    'msk': (62, 404, 268, 728), 'entoph': (322, 404, 518, 728), 'psych': (542, 430, 798, 728), 'proc': (802, 404, 1038, 728), 'gov': (1038, 430, 1306, 728)},
 }
 MIN_PART = 1500  # pixels; anything smaller that isn't attached to the sticker is a stray sliver
 

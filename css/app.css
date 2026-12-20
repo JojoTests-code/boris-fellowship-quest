@@ -150,7 +150,7 @@ textarea:focus{border-color:var(--plum);outline:none;box-shadow:0 0 0 3px rgba(8
 .yours{background:#FBF7FC;border-radius:14px;padding:12px 14px;white-space:pre-wrap;border:1px solid var(--line)}
 .prov{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:10px}
 .remember{display:flex;gap:10px;align-items:center;background:#FCE7F1;border-radius:14px;padding:8px 12px;font-size:14px;margin-bottom:10px}
-.remember img{width:40px}
+.remember img{width:54px}
 /* results */
 .ringwrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
 .ring{width:150px;height:150px}
@@ -184,7 +184,7 @@ select{min-height:44px;border-radius:12px;border:1.5px solid var(--line);backgro
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.ringwrap .chick{width:88px;flex:none;animation:bob 3.4s ease-in-out infinite}
+.ringwrap .chick{width:112px;flex:none;animation:bob 3.4s ease-in-out infinite}
 .btnrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
 
 .bm.snd{padding:8px 12px}

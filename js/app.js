@@ -29,6 +29,8 @@ const I = {
   moon: '<svg viewBox="0 0 64 64" fill="currentColor"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6z"/></svg>',
 };
 const chickImg = (mood, alt = 'The chick, holding a knife') => `<img src="${CHICK[mood] || CHICK.neutral}" alt="${esc(alt)}" class="chick" draggable="false">`;
+// Reaction stickers: used everywhere except the welcome screen and the dashboard, which keep the original chick.
+const sticker = (n, alt = 'The chick, holding a knife') => `<img src="img/react-${n}.webp" alt="${esc(alt)}" class="chick sticker" draggable="false">`;
 
 // ---------- boot -------------------------------------------------------------------
 function drawSky() {
@@ -47,7 +49,7 @@ async function boot() {
     const res = await fetch('data/questions.json');
     builtIn = (await res.json()).questions;
   } catch (e) {
-    app.innerHTML = `<div class="card empty">${chickImg('angry')}<h2>The question bank didn't load.</h2><p class="muted">Check your connection and reload. Offline use works once the app has loaded once.</p></div>`;
+    app.innerHTML = `<div class="card empty">${sticker('fire-sulk')}<h2>The question bank didn't load.</h2><p class="muted">Check your connection and reload. Offline use works once the app has loaded once.</p></div>`;
     return;
   }
   refreshBank();
@@ -234,8 +236,8 @@ function vQuiz() {
   if (showTimer && !it.deadline) { it.deadline = Date.now() + s.timer * 1000; store.touch('sessions', s.id); }
   const right = `${showTimer ? '<span id="timer" class="timer" aria-live="off"></span>' : ''}<button class="bm snd" data-act="sound" aria-pressed="${soundOn()}" aria-label="Sound effects">${I.sound(soundOn())}</button><button class="bm" data-act="bookmark" aria-pressed="${!!st?.bookmarked}" aria-label="Bookmark for revision">${I.mark(st?.bookmarked)}<span class="small">${st?.bookmarked ? 'Saved' : 'Save'}</span></button>`;
   const dot = (i, k) => { const cls = k === s.cursor ? 'cur ' : ''; const r = i.result ? { correct: 'ok', wrong: 'bad', partial: 'mid' }[i.result] : i.submitted ? 'pend' : ''; return `<button class="dot ${cls}${r}" data-act="jump" data-i="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`; };
-  if (!q) { app.innerHTML = `${topbar(title, 'dash')}<div class="card empty">${chickImg('suspicious')}<p>This question no longer exists in the bank.</p><button class="btn" data-act="next">Skip</button></div>`; return; }
-  const remember = !it.submitted && st && (st.wrong + st.partial) > 0 ? `<div class="remember"><img src="${CHICK.suspicious}" alt="">${esc(pick(Q.remember))} <span class="muted">(${st.wrong + st.partial} miss${st.wrong + st.partial > 1 ? 'es' : ''} on record)</span></div>` : '';
+  if (!q) { app.innerHTML = `${topbar(title, 'dash')}<div class="card empty">${sticker('cat-halo')}<p>This question no longer exists in the bank.</p><button class="btn" data-act="next">Skip</button></div>`; return; }
+  const remember = !it.submitted && st && (st.wrong + st.partial) > 0 ? `<div class="remember"><img src="img/react-devil-paper.webp" alt="">${esc(pick(Q.remember))} <span class="muted">(${st.wrong + st.partial} miss${st.wrong + st.partial > 1 ? 'es' : ''} on record)</span></div>` : '';
   const paeds = q.specialty === 'paeds' && !it.submitted ? `<p class="small muted">${esc(pick(Q.paeds))}</p>` : '';
   app.innerHTML = `${topbar(title, '', right)}
   <div class="qhead"><button class="btn ghost" data-act="exit" aria-label="Exit to dashboard">${I.back}<span class="small">Exit</span></button><b class="grow">Question ${s.cursor + 1} of ${n}</b><span class="small muted">${done}/${n} answered</span></div>
@@ -344,7 +346,7 @@ function checkMilestones() {
   if (!hit) return;
   p.milestones = [...(p.milestones || []), hit.key]; store.touch('profile');
   confetti();
-  modal(`${chickImg('love')}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
+  modal(`${sticker('book-party')}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
 }
 function finish() {
   const s = sess();
@@ -385,9 +387,10 @@ function stopTicker() { if (ticker) { clearInterval(ticker); ticker = null; cons
 function vResults() {
   const s = S().sessions[view.sid]; if (!s) return go('dash');
   const sm = E.summarise(s, bank), d = E.dashboardStats(S(), bank);
-  const mood = sm.pct >= .75 ? 'love' : sm.pct >= .5 ? 'suspicious' : 'angry';
   const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
   if (!view.line) view.line = line;
+  const perfectRun = sm.total > 0 && sm.correct === sm.total;
+  if (!view.sticker) view.sticker = perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo'] : ['fire-sulk', 'rage-aura', 'devil-fail']);
   const perfect = sm.total > 0 && sm.correct === sm.total;
   if (view.fresh) { if (perfect) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
@@ -405,7 +408,7 @@ function vResults() {
         <circle cx="75" cy="75" r="${R}" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${(C * sm.pct).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 75 75)"/>
         <defs><linearGradient id="g"><stop offset="0" stop-color="#E8A8C4"/><stop offset="1" stop-color="#987A9B"/></linearGradient></defs>
         <text x="75" y="84" text-anchor="middle" font-size="36">${pct(sm.pct)}</text></svg>
-      <div class="stack"><div class="row">${chickImg(mood)}<p class="grow" style="font-family:var(--serif);font-size:24px;color:var(--plum);line-height:1.2">${esc(view.line)}</p></div>
+      <div class="stack"><div class="row">${sticker(view.sticker)}<p class="grow" style="font-family:var(--serif);font-size:24px;color:var(--plum);line-height:1.2">${esc(view.line)}</p></div>
         <p class="small muted">${sm.attempted} of ${sm.total} attempted${sm.skipped ? ` (${sm.skipped} left unanswered)` : ''} · time on task ${time}</p></div>
     </section>
     <section class="tiles"><div class="tile ok"><div class="n">${sm.correct}</div><div class="l">correct</div></div><div class="tile mid"><div class="n">${sm.partial}</div><div class="l">partial</div></div><div class="tile bad"><div class="n">${sm.wrong}</div><div class="l">incorrect</div></div></section>
@@ -425,14 +428,14 @@ function vMistakes() {
   const q = E.mistakeQueue(bank, S().stats), due = q.filter(x => x.due), bm = q.filter(x => x.s.bookmarked);
   const n = view.n || 10;
   if (!q.length) {
-    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${chickImg('suspicious')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
+    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${sticker('cat-halo')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
     return;
   }
   const rows = q.slice(0, 8).map(x => { const qq = bank.get(x.id); return `<li><span>${esc(qq.topic)}<br><span class="small muted">${esc(SPEC[qq.specialty])} · wrong ${x.s.wrong}×${x.s.partial ? `, partial ${x.s.partial}×` : ''}${x.s.bookmarked ? ' · bookmarked' : ''}</span></span><span class="pill ${x.due ? 'bad' : ''}">${x.due ? (x.overdue > 0 ? `${x.overdue}d overdue` : 'due today') : `in ${-x.overdue}d`}</span></li>`; }).join('');
   app.innerHTML = `${topbar('Test me on my mistakes')}
   <div class="stack enter">
     <section class="card hero"><div class="say"><h2>Your personal hall of shame.</h2>
-      <div class="bubble"><span class="who">The chick says</span>${esc(due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${chickImg(due.length ? 'angry' : 'neutral')}</div></section>
+      <div class="bubble"><span class="who">The chick says</span>${esc(due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${sticker(due.length ? 'devil-paper' : 'halo-tick')}</div></section>
     <section class="stats"><div class="stat"><div class="n">${due.length}</div><div class="l">due now</div></div><div class="stat"><div class="n">${q.length}</div><div class="l">in revision queue</div></div><div class="stat"><div class="n">${bm.length}</div><div class="l">bookmarked</div></div><div class="stat"><div class="n">${Object.values(S().stats).filter(s => (s.wrong + s.partial) > 0 && s.box >= E.INTERVALS.length).length}</div><div class="l">mastered</div></div></section>
     <section class="card stack"><h3>How many?</h3><div class="seg">${[5, 10, 15, 20].map(v => `<button class="chip" data-act="mn" data-v="${v}" aria-pressed="${n === v}">${v}</button>`).join('')}</div>
       <button class="btn block" data-act="startMistakes">${I.redo}Start revision</button>
@@ -458,7 +461,7 @@ function vDaily() {
   <div class="stack enter">
     <section class="card hero"><div class="say"><p class="small muted">${new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h2>Five questions. No excuses.</h2>
       <div class="bubble"><span class="who">The chick says</span>${d.done ? `${esc(pick(Q.dailyDone))} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started, mister.` : esc(pick(Q.dailyStart))}</div></div>
-      <div>${chickImg(d.done ? 'love' : 'suspicious')}</div></section>
+      <div>${sticker(d.done ? 'cat-hug' : answered ? 'boba-rage' : 'pole')}</div></section>
     <section class="card stack"><div class="row"><h3 class="grow">Progress</h3><b>${d.done ? 5 : answered}/5</b></div>
       <div class="progress"><div style="width:${(d.done ? 5 : answered) * 20}%"></div></div><ul class="list">${list}</ul>
       ${d.done ? `<p class="small muted">A new challenge appears in about ${hrs} hour${hrs > 1 ? 's' : ''} (local midnight).</p><button class="btn soft block" data-act="results" data-sid="${d.sid}">Review today's answers</button>`
@@ -535,7 +538,7 @@ document.addEventListener('click', e => {
     case 'exit': {
       const left = s.items.filter(i => !E.isDone(i)).length;
       if (s.status !== 'active' || !left) { if (s.status === 'active' && !left) finish(); else go('dash'); break; }
-      modal(`${chickImg('suspicious')}<h3>Leaving already, mister?</h3><p>${left} question${left > 1 ? 's' : ''} still unanswered. Bold strategy.</p><div class="row"><button class="btn grow" data-m="stay">Keep going</button><button class="btn soft grow" data-m="leave">Leave for now</button>${s.items.some(i => i.submitted) ? '<button class="btn ghost grow" data-m="end">End and see results</button>' : ''}</div>`,
+      modal(`${sticker('fuji-cross')}<h3>Leaving already, mister?</h3><p>${left} question${left > 1 ? 's' : ''} still unanswered. Bold strategy.</p><div class="row"><button class="btn grow" data-m="stay">Keep going</button><button class="btn soft grow" data-m="leave">Leave for now</button>${s.items.some(i => i.submitted) ? '<button class="btn ghost grow" data-m="end">End and see results</button>' : ''}</div>`,
         v => { if (v === 'leave') { view.msg = null; go('dash'); } if (v === 'end') finish(); });
       break;
     }
@@ -552,7 +555,7 @@ document.addEventListener('click', e => {
     case 'clearImported': for (const id of Object.keys(S().custom)) store.remove('custom', id); refreshBank(); toast('Imported questions removed.'); render(); break;
     case 'copyBackup': navigator.clipboard?.writeText(JSON.stringify(S())).then(() => toast('Backup copied. Don\'t lose it, mister.'), () => toast('Copy was blocked by the browser.')); break;
     case 'restore': modal(`<h3>Restore progress</h3><p class="small">Paste a backup copied with "Copy progress backup". It replaces the progress on this device.</p><label class="vh" for="bk">Backup</label><textarea id="bk" style="min-height:120px"></textarea><div class="row"><button class="btn soft grow" data-m="no">Cancel</button><button class="btn grow" id="bkgo">Restore</button></div>`); $('#bkgo').onclick = () => { try { const d = JSON.parse($('#bk').value); if (!d || !d.profile || !d.stats || !d.sessions) throw 0; Object.assign(S(), { custom: {}, ...d }); for (const k of ['stats', 'sessions', 'custom']) for (const id of Object.keys(S()[k])) store.touch(k, id); store.touch('profile'); store.flushLocal(); refreshBank(); document.querySelector('.modal')?.remove(); view = { name: 'dash' }; render(); toast('Back to work. 🔪'); } catch (e) { toast('That doesn\'t look like a backup from this app.'); } }; break;
-    case 'reset': modal(`${chickImg('angry')}<h3>Erase everything? Are you sure, mister?</h3><p>All answers, streaks, mistakes and bookmarks will be deleted. This cannot be undone.</p><div class="row"><button class="btn soft grow" data-m="no">Keep my progress</button><button class="btn grow" style="background:var(--bad)" data-m="yes">Erase it</button></div>`, v => { if (v === 'yes') { store.reset(); view = { name: 'dash' }; toast('Wiped. A fresh start. Don\'t waste it.'); render(); } }); break;
+    case 'reset': modal(`${sticker('rage-aura')}<h3>Erase everything? Are you sure, mister?</h3><p>All answers, streaks, mistakes and bookmarks will be deleted. This cannot be undone.</p><div class="row"><button class="btn soft grow" data-m="no">Keep my progress</button><button class="btn grow" style="background:var(--bad)" data-m="yes">Erase it</button></div>`, v => { if (v === 'yes') { store.reset(); view = { name: 'dash' }; toast('Wiped. A fresh start. Don\'t waste it.'); render(); } }); break;
   }
 });
 document.addEventListener('change', e => {

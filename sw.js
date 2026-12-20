@@ -1,0 +1,13 @@
+// Offline support for the standalone PWA build: app shell + question bank cached.
+const CACHE = 'bfq-v2';
+const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/content.js', 'js/engine.js', 'js/store.js', 'js/importer.js',
+  'data/questions.json', 'manifest.webmanifest', 'img/chick-neutral.webp', 'img/chick-angry.webp', 'img/chick-suspicious.webp',
+  'img/chick-love.webp', 'img/icon-192.png', 'img/icon-512.png', 'img/apple-touch-icon.png'];
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+// Network first (fresh questions when online), cache fallback (offline).
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith(fetch(e.request).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return r; })
+    .catch(() => caches.match(e.request).then(r => r || caches.match('index.html'))));
+});

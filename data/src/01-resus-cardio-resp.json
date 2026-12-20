@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "res-01",
+  "s": "resus",
+  "t": "Shockable arrest – drug timing",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "drug-dosing"
+  ],
+  "q": "A 58-year-old man collapses in the waiting room. He is in VF. High-quality CPR is under way and he has now received his third DC shock with no change in rhythm. IV access is established. According to ANZCOR adult ALS guidance, which drug plan is most appropriate now?",
+  "o": [
+   "Amiodarone 150 mg IV now, then adrenaline 1 mg after the next shock",
+   "Amiodarone 300 mg IV now; adrenaline 1 mg IV continues every second loop (it was first due after the second shock)",
+   "Lignocaine 1 mg/kg IV as first-line antiarrhythmic, then adrenaline",
+   "Adrenaline 1 mg IV after every shock, starting with the first",
+   "Magnesium 2 g IV as routine adjunct for refractory VF"
+  ],
+  "a": 1,
+  "w": [
+   "150 mg is the supplementary dose; the initial bolus after three shocks is 300 mg.",
+   null,
+   "Lignocaine is an acceptable alternative where amiodarone is unavailable, but amiodarone is the ANZCOR first-line antiarrhythmic for shock-refractory VF/pVT.",
+   "In shockable rhythms ANZCOR gives adrenaline after the second shock and then every second loop (about 4 minutes), not after every shock.",
+   "Magnesium is reserved for torsades de pointes or suspected hypomagnesaemia; it has no role as a routine adjunct."
+  ],
+  "e": "For VF/pulseless VT, ANZCOR recommends adrenaline 1 mg IV/IO after the second shock and then every second loop, and amiodarone 300 mg IV after three shocks, with a further 150 mg considered for persistent VF. Priority sits with minimally interrupted compressions and early defibrillation; drugs are adjuncts with modest evidence (PARAMEDIC2 showed improved ROSC and survival with adrenaline but no clear improvement in favourable neurological outcome; ALPS showed no significant survival benefit for amiodarone or lignocaine overall, with a signal in witnessed arrests). In refractory VF, also consider changing pad position (anterior–posterior) and double sequential/vector change defibrillation (DOSE-VF).",
+  "p": [
+   "Refractory VF: think vector change (anterior–posterior pads) and DSED – DOSE-VF (2022) showed improved survival to discharge.",
+   "Look for and treat the 4 Hs and 4 Ts during every 2-minute loop, especially coronary occlusion → ECPR/cath lab pathways where available."
+  ],
+  "r": [
+   "ANZCOR Guideline 11.2 – Protocols for Adult Advanced Life Support",
+   "ANZCOR Guideline 11.5 – Medications in Adult Cardiac Arrest",
+   "Cheskes S et al. Defibrillation strategies for refractory VF (DOSE-VF). NEJM 2022",
+   "Rosen's Emergency Medicine (10th ed.) – Adult resuscitation chapter"
+  ]
+ },
+ {
+  "id": "res-02",
+  "s": "resus",
+  "t": "RSI in shock",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "management",
+   "drug-dosing"
+  ],
+  "q": "A 71-year-old woman with urosepsis has a GCS of 8, SpO2 89% on high-flow oxygen, HR 128 and BP 78/40 despite 2 L of crystalloid. You decide to intubate. Which approach is most appropriate?",
+  "o": [
+   "Propofol 2 mg/kg and suxamethonium 1.5 mg/kg, treat hypotension afterwards",
+   "Ketamine at a reduced dose (about 0.5–1 mg/kg) with rocuronium 1.2 mg/kg, a vasopressor running or drawn up, and preoxygenation with NIV or high-flow nasal oxygen",
+   "Midazolam 0.3 mg/kg alone without a paralytic to preserve spontaneous respiration",
+   "Fentanyl 3 mcg/kg and rocuronium 0.6 mg/kg",
+   "Delay intubation until a central line and arterial line are in place"
+  ],
+  "a": 1,
+  "w": [
+   "Full-dose propofol in a shocked patient risks peri-intubation cardiac arrest; haemodynamics must be optimised first, not afterwards.",
+   null,
+   "Large-dose midazolam without paralysis gives poor intubating conditions and still causes hypotension.",
+   "Fentanyl 3 mcg/kg removes sympathetic drive and causes hypotension; rocuronium 0.6 mg/kg gives slower onset than RSI dosing (1.2 mg/kg).",
+   "Waiting for lines while hypoxic and obtunded is unsafe; a peripheral vasopressor can be started now."
+  ],
+  "e": "Peri-intubation arrest risk is driven by hypotension, hypoxaemia and acidosis ('resuscitate before you intubate'). Optimise first: fluid where it helps, a peripheral noradrenaline infusion or push-dose metaraminol/adrenaline drawn up, and good preoxygenation (NIV or HFNO plus apnoeic oxygenation). Use a haemodynamically stable induction agent at reduced dose: ketamine about 0.5–1 mg/kg in shock, since even ketamine can drop BP in catecholamine-depleted patients. Use high-dose rocuronium (1.2 mg/kg) because poor circulation slows onset. Use a checklist, a shock-index trigger (SI > 0.9 means high risk) and a clear plan for post-intubation sedation and ventilation.",
+  "p": [
+   "Shock index > 0.9 predicts post-intubation hypotension and arrest.",
+   "Rocuronium onset is slowed by low cardiac output: dose up, don't dose down."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Airway management chapter",
+   "Russotto V et al. Intubation practices and adverse peri-intubation events in critically ill patients (INTUBE). JAMA 2021",
+   "Higgs A et al. Guidelines for the management of tracheal intubation in critically ill adults (DAS/ICS/FICM/RCoA). Br J Anaesth 2018"
+  ]
+ },
+ {
+  "id": "res-03",
+  "s": "resus",
+  "t": "Post-ROSC care",
+  "y": "saq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "management",
+   "prioritisation"
+  ],
+  "q": "A 54-year-old man has ROSC after a 20-minute out-of-hospital VF arrest. He is intubated, GCS 3, HR 105, BP 92/55. List the key priorities and targets of his post-resuscitation care in the first hours (10 marks).",
+  "m": [
+   [
+    "Oxygenation and ventilation: target SpO2 92–98% (avoid hyperoxia and hypoxia) and normocapnia (PaCO2 35–45 mmHg); lung-protective ventilation",
+    2,
+    [
+     "spo2",
+     "92",
+     "98",
+     "normocapnia",
+     "paco2",
+     "35",
+     "hyperoxia"
+    ]
+   ],
+   [
+    "Haemodynamics: avoid hypotension, MAP ≥ 65 mmHg (higher in some patients), fluids plus vasopressor or inotrope, arterial line",
+    2,
+    [
+     "map",
+     "65",
+     "vasopressor",
+     "noradrenaline",
+     "hypotension",
+     "arterial"
+    ]
+   ],
+   [
+    "12-lead ECG and coronary assessment: emergent angiography for STEMI; consider early cath where a cardiac cause is likely even without STEMI; echo",
+    2,
+    [
+     "ecg",
+     "stemi",
+     "angiography",
+     "cath",
+     "pci",
+     "echo"
+    ]
+   ],
+   [
+    "Temperature control: actively prevent fever (keep ≤ 37.7 °C) for at least 72 hours; temperature control device; avoid rewarming that overshoots",
+    2,
+    [
+     "temperature",
+     "fever",
+     "37.7",
+     "72",
+     "ttm",
+     "normothermia",
+     "cooling"
+    ]
+   ],
+   [
+    "Neuroprotection and other: glucose control (avoid hypoglycaemia), seizure detection and treatment (EEG), sedation, treat the cause, ICU, and no prognostication before 72 hours",
+    2,
+    [
+     "glucose",
+     "seizure",
+     "eeg",
+     "prognos",
+     "72",
+     "icu",
+     "sedation"
+    ]
+   ]
+  ],
+  "e": "Post-cardiac arrest syndrome combines brain injury, myocardial dysfunction, systemic ischaemia–reperfusion and the precipitating pathology. Model answer: secure the airway and ventilate to SpO2 92–98% and PaCO2 35–45 mmHg. Keep MAP ≥ 65 mmHg with an arterial line and noradrenaline (plus dobutamine if he has cardiogenic shock). Get a 12-lead ECG: STEMI means emergent PCI, and the 'no STEMI' cohort is individualised (COACT and TOMAHAWK showed no benefit for routine immediate angiography). Do a bedside echo. Temperature: TTM2 found no benefit of 33 °C over normothermia with active fever prevention, and ANZCOR/ILCOR now recommend actively preventing fever (> 37.7 °C) for at least 72 hours. Also cover glucose, seizure management (continuous EEG if possible), electrolytes and ICU admission. Multimodal prognostication waits until at least 72 hours after normothermia.",
+  "p": [
+   "TTM2 (2021): 33 °C did not beat normothermia with fever prevention.",
+   "COACT/TOMAHAWK: no routine immediate angiography for non-STEMI ROSC; decide case by case."
+  ],
+  "r": [
+   "ANZCOR Guideline 11.7 – Post-resuscitation Therapy in Adult Advanced Life Support",
+   "Dankiewicz J et al. Hypothermia versus normothermia after OHCA (TTM2). NEJM 2021",
+   "ILCOR Consensus on Science with Treatment Recommendations – Advanced Life Support"
+  ]
+ },
+ {
+  "id": "res-04",
+  "s": "resus",
+  "t": "Anaphylaxis – first-line adrenaline",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid",
+   "drug-dosing"
+  ],
+  "q": "A 75 kg woman develops widespread urticaria, wheeze and BP 85/50 minutes after IV cefazolin. What is the correct first-line treatment per ASCIA?",
+  "o": [
+   "Adrenaline 0.5 mg IM (0.5 mL of 1:1000) into the anterolateral thigh",
+   "Adrenaline 1 mg IV bolus",
+   "Promethazine 25 mg IV",
+   "Hydrocortisone 200 mg IV",
+   "Adrenaline 0.3 mg subcutaneously into the deltoid"
+  ],
+  "a": 0,
+  "w": [
+   null,
+   "A 1 mg IV bolus is a cardiac arrest dose; in a perfusing patient it risks severe hypertension, arrhythmia and myocardial ischaemia.",
+   "Sedating antihistamines are not recommended and can worsen hypotension; antihistamines treat skin symptoms only.",
+   "Corticosteroids are not first-line and have no proven benefit for preventing biphasic reactions.",
+   "Subcutaneous absorption is slow and unreliable; IM into the thigh is preferred."
+  ],
+  "e": "ASCIA: adrenaline 0.01 mg/kg IM (max 0.5 mg) into the anterolateral thigh, repeated every 5 minutes as needed. Lay the patient flat (do not allow standing or walking), give high-flow oxygen and a crystalloid bolus of 20 mL/kg for hypotension. If there is an inadequate response after 2–3 IM doses, start an adrenaline infusion. Observe for at least 4 hours after the last adrenaline dose; overnight observation is recommended after a severe or protracted reaction.",
+  "p": [
+   "Positioning matters: sudden upright posture can cause fatal 'empty ventricle' arrest.",
+   "Perioperative anaphylaxis: think neuromuscular blockers, antibiotics (cefazolin), chlorhexidine."
+  ],
+  "r": [
+   "ASCIA Guidelines – Acute management of anaphylaxis",
+   "ANZCOR Guideline 9.2.7 – First aid management of anaphylaxis",
+   "Rosen's Emergency Medicine (10th ed.) – Allergy, hypersensitivity and anaphylaxis chapter"
+  ]
+ },
+ {
+  "id": "res-05",
+  "s": "resus",
+  "t": "Refractory anaphylaxis",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management",
+   "drug-dosing"
+  ],
+  "q": "A 32-year-old man with peanut anaphylaxis remains hypotensive (BP 78/40) and wheezy after two appropriate IM adrenaline doses 5 minutes apart and 1 L of saline. He takes no regular medications. What is the next most appropriate step?",
+  "o": [
+   "Third IM dose then discharge after 1 hour if improved",
+   "IV glucagon 1 mg",
+   "Start an IV adrenaline infusion (titrated) with further 20 mL/kg crystalloid, and prepare for airway compromise",
+   "Nebulised salbutamol alone",
+   "IV hydrocortisone and promethazine, then reassess in 30 minutes"
+  ],
+  "a": 2,
+  "w": [
+   "He has refractory anaphylaxis; observation for at least 4 hours (or overnight) is required, and further therapy is needed now.",
+   "Glucagon is for anaphylaxis refractory to adrenaline in patients taking beta-blockers.",
+   null,
+   "Bronchodilators help bronchospasm but do not treat shock.",
+   "Steroids and antihistamines are adjuncts that do not treat shock or airway obstruction and must not delay adrenaline."
+  ],
+  "e": "ASCIA: if there is an inadequate response after 2–3 IM doses, start an adrenaline infusion via a dedicated line (ASCIA protocol: 1 mg in 100 mL saline, starting at 0.5–1 mL/kg/hour, about 0.1–0.2 mcg/kg/min, titrated to response). Give large-volume crystalloid (20 mL/kg boluses, repeated), and seek senior and ICU help. Anticipate a difficult airway because of oedema: early intubation by the most experienced operator, with a smaller tube and a surgical airway set ready. Refractory hypotension: add noradrenaline or vasopressin; glucagon if on beta-blockers; consider ECMO.",
+  "p": [
+   "Biphasic reactions are uncommon, but ASCIA recommends overnight observation after severe or refractory reactions.",
+   "Check mast cell tryptase within 1–2 hours of onset (and again later) to support the diagnosis."
+  ],
+  "r": [
+   "ASCIA Guidelines – Acute management of anaphylaxis",
+   "Australasian Society of Clinical Immunology and Allergy – Adrenaline infusion protocol",
+   "Brown SGA. Clinical features and severity grading of anaphylaxis. JACI 2004"
+  ]
+ },
+ {
+  "id": "res-06",
+  "s": "resus",
+  "t": "Hyperkalaemic arrest",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid",
+   "drug-dosing"
+  ],
+  "q": "A dialysis patient who missed two sessions arrests in PEA with a wide-complex bradycardic rhythm. What is the most important immediate drug?",
+  "o": [
+   "Sodium bicarbonate 50 mmol IV",
+   "Calcium chloride 10% 10 mL IV (or calcium gluconate 10% 30 mL)",
+   "Insulin 10 units IV with 50 mL 50% glucose",
+   "Salbutamol 20 mg nebulised",
+   "Amiodarone 300 mg IV"
+  ],
+  "a": 1,
+  "w": [
+   "Bicarbonate has a limited and inconsistent effect on potassium shift and comes after calcium.",
+   null,
+   "Insulin–glucose shifts potassium but takes 15–30 minutes; calcium is needed first to stabilise the myocardium.",
+   "Nebulised salbutamol cannot be given effectively during CPR and acts too slowly.",
+   "Amiodarone has no role in hyperkalaemic PEA."
+  ],
+  "e": "In suspected hyperkalaemic arrest, give IV calcium immediately to antagonise the membrane effects (ANZCOR lists hyperkalaemia among reversible causes). Then shift potassium (insulin–dextrose, plus bicarbonate if severe acidosis) and remove it (emergent dialysis, which can be done during or after prolonged CPR in specialised centres). Continue prolonged resuscitation, since outcomes can be good with correction.",
+  "p": [
+   "Calcium does not lower K+; it buys time. Repeat if ECG changes persist.",
+   "After insulin, watch glucose for up to 6 hours: hypoglycaemia is common in renal failure."
+  ],
+  "r": [
+   "ANZCOR Guideline 11.10 – Resuscitation in special circumstances",
+   "UK Kidney Association – Clinical practice guideline: Treatment of acute hyperkalaemia in adults (2023)"
+  ]
+ },
+ {
+  "id": "res-07",
+  "s": "resus",
+  "t": "Maternal cardiac arrest",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "procedure",
+   "prioritisation"
+  ],
+  "q": "A woman at about 32 weeks' gestation (fundus well above the umbilicus) arrests in ED from suspected amniotic fluid embolism. CPR is in progress. Which statement best reflects current resuscitation practice?",
+  "o": [
+   "Perform resuscitative hysterotomy only after 15 minutes of unsuccessful ALS",
+   "Tilt the whole patient 30° to the left; manual uterine displacement is ineffective",
+   "Provide continuous manual left uterine displacement and aim to start resuscitative hysterotomy around 4 minutes after arrest if there is no ROSC, so delivery occurs by about 5 minutes",
+   "Defibrillation energy must be halved in pregnancy",
+   "Hysterotomy is only indicated if the fetus is considered viable"
+  ],
+  "a": 2,
+  "w": [
+   "Delays beyond 4–5 minutes worsen both maternal and neonatal outcomes; the procedure is primarily for maternal benefit.",
+   "Tilting compromises compression quality; manual left uterine displacement is preferred while the patient is supine.",
+   null,
+   "Standard defibrillation energy is used; transthoracic impedance is not meaningfully changed.",
+   "Hysterotomy is a maternal resuscitative procedure, relieving aortocaval compression. It is indicated when the uterus is at or above the umbilicus (about 20 weeks), regardless of fetal viability."
+  ],
+  "e": "From about 20 weeks (fundus at or above the umbilicus), aortocaval compression greatly reduces venous return. Use manual left uterine displacement during CPR, an early airway by an expert (higher aspiration and desaturation risk), IV access above the diaphragm, and standard drugs and defibrillation. If there is no ROSC by about 4 minutes, perform resuscitative hysterotomy at the site of arrest, aiming for delivery within 5 minutes. Consider pregnancy-specific causes: haemorrhage, PE, amniotic fluid embolism, magnesium toxicity (give calcium), eclampsia, cardiomyopathy, aortic dissection.",
+  "p": [
+   "A scalpel is the only equipment truly needed; don't move the patient to theatre.",
+   "Magnesium toxicity in a pre-eclamptic patient: give calcium gluconate."
+  ],
+  "r": [
+   "ANZCOR Guideline 11.10 – Resuscitation in special circumstances (pregnancy)",
+   "Jeejeebhoy FM et al. Cardiac arrest in pregnancy: AHA scientific statement. Circulation 2015",
+   "RANZCOG – Maternal collapse resources"
+  ]
+ },
+ {
+  "id": "car-01",
+  "s": "cardio",
+  "t": "STEMI equivalents – de Winter",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "ecg",
+   "scenario"
+  ],
+  "q": "A 49-year-old man has 40 minutes of crushing central chest pain. ECG: 1–3 mm upsloping ST depression at the J point in V1–V6, followed by tall, symmetrical, peaked T waves; 1 mm ST elevation in aVR; no ST elevation elsewhere. Initial troponin is minimally raised. What is the best interpretation and action?",
+  "o": [
+   "Hyperacute T waves of hyperkalaemia; give calcium",
+   "Anterior subendocardial ischaemia (NSTEMI); start heparin and arrange angiography within 24 hours",
+   "de Winter pattern indicating acute proximal LAD occlusion; activate the STEMI/emergent reperfusion pathway",
+   "Benign early repolarisation; serial troponins",
+   "Wellens syndrome; avoid stress testing and arrange inpatient angiography"
+  ],
+  "a": 2,
+  "w": [
+   "Hyperkalaemic T waves are narrow-based and peaked but are not preceded by J-point upsloping ST depression; the clinical context and potassium help separate them.",
+   "This pattern is an occlusion MI equivalent; delaying reperfusion to 24 hours risks a large anterior infarct.",
+   null,
+   "Early repolarisation shows J-point elevation with notching, not upsloping ST depression.",
+   "Wellens appears in a pain-free patient with biphasic or deep T inversion in V2–V3, reflecting a reperfused critical LAD lesion."
+  ],
+  "e": "The de Winter pattern (about 2% of anterior MIs) is upsloping ST depression at the J point in the precordial leads with tall, symmetrical T waves, often with slight ST elevation in aVR. It represents acute proximal LAD occlusion and should be managed as a STEMI equivalent with emergent reperfusion (primary PCI). Serial ECGs may evolve into classic anterior STEMI. This sits within the 'occlusion MI' paradigm: some acute coronary occlusions do not meet millimetre STEMI criteria.",
+  "p": [
+   "Other STEMI equivalents: posterior MI (ST depression V1–V3 with tall R; record V7–V9), Sgarbossa-positive LBBB, hyperacute T waves.",
+   "Occlusion MI (OMI) thinking beats rigid mm criteria."
+  ],
+  "r": [
+   "de Winter RJ et al. A new ECG sign of proximal LAD occlusion. NEJM 2008",
+   "National Heart Foundation of Australia & CSANZ – Australian clinical guidelines for the management of acute coronary syndromes 2016",
+   "Rosen's Emergency Medicine (10th ed.) – Acute coronary syndrome chapter"
+  ]
+ },
+ {
+  "id": "car-02",
+  "s": "cardio",
+  "t": "Wellens syndrome",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "ecg"
+  ],
+  "q": "A 56-year-old woman had chest pain yesterday that has now resolved. Today's ECG while pain-free shows deep, symmetrical T-wave inversion in V2–V3 with preserved R waves and no Q waves. Troponin is normal. What is the key management point?",
+  "o": [
+   "Arrange an outpatient exercise stress test",
+   "Discharge with a GP review because her troponin is negative",
+   "Recognise critical proximal LAD stenosis: admit under cardiology for early angiography and avoid stress testing",
+   "Thrombolyse immediately",
+   "Treat as pericarditis with NSAIDs"
+  ],
+  "a": 2,
+  "w": [
+   "Stress testing can precipitate infarction or arrest with a critical proximal LAD lesion.",
+   "Troponin is often normal or only mildly raised; the ECG pattern carries the risk.",
+   null,
+   "There is no acute occlusion while pain-free; thrombolysis is not indicated.",
+   "The T waves are localised and deep with no PR depression, which is not a pericarditis pattern."
+  ],
+  "e": "Wellens syndrome: type A has biphasic T waves in V2–V3, and type B has deep, symmetrical T inversion. It occurs in a pain-free state after an anginal episode, with normal or slightly raised biomarkers, no Q waves and preserved R-wave progression. It reflects transient occlusion then reperfusion of a critical proximal LAD lesion. Without intervention, a large anterior MI often follows within days to weeks. Management: antiplatelets and anticoagulation, admission and early angiography; avoid stress testing.",
+  "p": [
+   "If pain recurs, T waves may 'pseudo-normalise': a normal-looking ECG during pain can mean re-occlusion.",
+   "Differentials for deep precordial T inversion: PE, raised ICP, HCM, Takotsubo."
+  ],
+  "r": [
+   "de Zwaan C et al. Characteristic ECG pattern indicating critical stenosis high in the LAD. Am Heart J 1982",
+   "NHFA & CSANZ – Australian clinical guidelines for ACS 2016"
+  ]
+ },
+ {
+  "id": "car-03",
+  "s": "cardio",
+  "t": "LBBB and acute MI",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "ecg",
+   "rapid"
+  ],
+  "q": "In a patient with known LBBB and ongoing ischaemic chest pain, which ECG finding is most specific for acute coronary occlusion?",
+  "o": [
+   "QRS duration > 140 ms",
+   "Discordant ST elevation of 3 mm in V1 with an S wave of 25 mm",
+   "Concordant ST elevation ≥ 1 mm in a lead with a positive QRS complex",
+   "T-wave inversion in V5–V6",
+   "Left axis deviation"
+  ],
+  "a": 2,
+  "w": [
+   "QRS duration alone does not indicate ischaemia.",
+   "Discordant ST elevation is expected in LBBB; by the Smith-modified Sgarbossa criteria, an ST/S ratio of 3/25 (0.12) is below the 0.25 threshold.",
+   null,
+   "Secondary T-wave changes are expected in LBBB.",
+   "Axis deviation is not an ischaemia marker."
+  ],
+  "e": "Sgarbossa criteria: concordant ST elevation ≥ 1 mm (5 points), concordant ST depression ≥ 1 mm in V1–V3 (3 points), and excessively discordant ST elevation ≥ 5 mm (2 points). Smith's modification replaces the third with a discordant ST-elevation to S-wave ratio ≥ 0.25 (by magnitude), which improves sensitivity while keeping high specificity. New or presumed-new LBBB alone is no longer treated as a STEMI equivalent; use these criteria, haemodynamics and clinical judgement. The same approach applies to ventricular paced rhythms.",
+  "p": [
+   "Concordant ST elevation is the most specific single Sgarbossa feature.",
+   "Smith-modified ratio: ST elevation / S depth ≥ 0.25 in any lead with discordant ST elevation."
+  ],
+  "r": [
+   "Sgarbossa EB et al. NEJM 1996",
+   "Smith SW et al. Diagnosis of STEMI in LBBB with the ST-elevation to S-wave ratio. Ann Emerg Med 2012"
+  ]
+ },
+ {
+  "id": "car-04",
+  "s": "cardio",
+  "t": "Acute aortic dissection",
+  "y": "saq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 63-year-old hypertensive man has sudden tearing interscapular pain. BP is 190/105 in the right arm and 150/90 in the left; HR 96. ECG shows LVH only. Outline your investigation and immediate management (10 marks).",
+  "m": [
+   [
+    "Definitive imaging: CT aortogram (arch to iliacs); bedside echo for pericardial effusion, aortic regurgitation or a flap; CXR is not sufficient to exclude",
+    2,
+    [
+     "ct",
+     "aortogram",
+     "angiogram",
+     "cta",
+     "echo",
+     "pocus"
+    ]
+   ],
+   [
+    "Heart-rate control first: IV beta-blocker (esmolol or labetalol, metoprolol) targeting HR ≤ 60/min",
+    2,
+    [
+     "esmolol",
+     "labetalol",
+     "beta",
+     "metoprolol",
+     "heart rate",
+     "60"
+    ]
+   ],
+   [
+    "BP target: SBP about 100–120 mmHg once HR is controlled; add a vasodilator (GTN or sodium nitroprusside) only after beta-blockade to avoid reflex tachycardia",
+    2,
+    [
+     "120",
+     "sbp",
+     "gtn",
+     "nitroprusside",
+     "vasodilator",
+     "after"
+    ]
+   ],
+   [
+    "Adequate IV opioid analgesia (reduces sympathetic drive); arterial line; crossmatch; avoid anticoagulants and antiplatelets",
+    2,
+    [
+     "analgesia",
+     "opioid",
+     "fentanyl",
+     "morphine",
+     "arterial",
+     "crossmatch",
+     "antiplatelet",
+     "heparin"
+    ]
+   ],
+   [
+    "Disposition: Stanford A → emergent cardiothoracic surgery referral or transfer; Stanford B → medical therapy in ICU unless complicated (malperfusion, rupture, refractory pain or hypertension) → endovascular (TEVAR)",
+    2,
+    [
+     "stanford",
+     "type a",
+     "cardiothoracic",
+     "surgery",
+     "type b",
+     "tevar",
+     "endovascular"
+    ]
+   ]
+  ],
+  "e": "Model answer: high pretest probability (ADD-RS ≥ 2: abrupt tearing pain, pulse or BP differential). Get a CT aortogram urgently. Bedside echo can show tamponade, aortic regurgitation, a dilated root or a flap, but cannot exclude dissection. D-dimer is only useful to help rule out in low-risk patients (ADD-RS ≤ 1). Impulse control: esmolol (titratable) or labetalol to HR ≤ 60, then SBP 100–120 mmHg (lowest that maintains perfusion), adding GTN or nitroprusside if needed. Give opioid analgesia. Hold antithrombotics. If he is hypotensive, suspect tamponade, rupture or aortic regurgitation; pericardiocentesis is generally avoided in favour of emergent surgery. Type A has high mortality (about 1–2% per hour early) and needs surgery; uncomplicated type B is managed medically.",
+  "p": [
+   "Dissection plus inferior STEMI: the flap may involve the RCA ostium, so lysis can kill.",
+   "ADD-RS 0–1 with negative D-dimer (< 500 ng/mL) has a very low miss rate (ADvISED study)."
+  ],
+  "r": [
+   "Erbel R et al. ESC Guidelines on diagnosis and treatment of aortic diseases 2014; Isselbacher EM et al. ACC/AHA Aortic Disease Guideline 2022",
+   "Nazerian P et al. ADvISED study. Circulation 2018",
+   "Rosen's Emergency Medicine (10th ed.) – Aortic dissection chapter"
+  ]
+ },
+ {
+  "id": "car-05",
+  "s": "cardio",
+  "t": "Pre-excited AF",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "ecg",
+   "scenario",
+   "management"
+  ],
+  "q": "A 24-year-old man has palpitations. ECG: irregularly irregular broad-complex tachycardia, rate up to 260/min, with beat-to-beat variation in QRS morphology. BP 112/70, alert. What is the most appropriate management?",
+  "o": [
+   "Adenosine 6 mg rapid IV push",
+   "Verapamil 5 mg IV",
+   "Synchronised DC cardioversion under procedural sedation",
+   "Digoxin loading",
+   "Metoprolol 5 mg IV"
+  ],
+  "a": 2,
+  "w": [
+   "AV nodal blockade in pre-excited AF can increase conduction down the accessory pathway and precipitate VF.",
+   "Verapamil is contraindicated: it blocks the AV node and causes vasodilation, with a risk of VF and cardiovascular collapse.",
+   null,
+   "Digoxin shortens the accessory pathway refractory period and is contraindicated.",
+   "Beta-blockers are AV nodal blockers and are relatively contraindicated in pre-excited AF."
+  ],
+  "e": "An irregular, very fast (> 250/min) broad-complex tachycardia with varying QRS morphology in a young patient means AF with WPW (pre-excited AF) until proven otherwise. Avoid all AV nodal blockers ('ABCD': adenosine, beta-blockers, calcium channel blockers, digoxin). Electrical cardioversion is safest and definitive, even when he is haemodynamically stable. A pharmacological alternative in a stable patient is procainamide (limited availability in Australia) or flecainide; amiodarone is debated because of reported cases of VF. Refer to electrophysiology for accessory pathway ablation.",
+  "p": [
+   "Irregular + broad + very fast + young: think WPW AF.",
+   "Pre-excitation in sinus rhythm: short PR, delta wave, broad QRS."
+  ],
+  "r": [
+   "ANZCOR Guideline 11.9 – Managing acute dysrhythmias",
+   "Brugada J et al. ESC Guidelines for management of SVT 2019"
+  ]
+ },
+ {
+  "id": "car-06",
+  "s": "cardio",
+  "t": "Brugada syndrome",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "ecg",
+   "scenario"
+  ],
+  "q": "A 35-year-old man presents after an unexplained syncope at rest while febrile with influenza. ECG: coved ST elevation of 3 mm in V1–V2 with T-wave inversion. Which management is most appropriate?",
+  "o": [
+   "Discharge with antipyretics once afebrile",
+   "Admit with cardiac monitoring, treat fever aggressively, avoid sodium-channel-blocking drugs, and refer to cardiology for ICD evaluation",
+   "Start flecainide to suppress ectopy",
+   "Start amitriptyline for sleep, as nocturnal events are common",
+   "Arrange an outpatient exercise test"
+  ],
+  "a": 1,
+  "w": [
+   "A spontaneous type 1 pattern with arrhythmic-sounding syncope is high risk; discharge is unsafe.",
+   null,
+   "Flecainide is a sodium channel blocker used to unmask Brugada; it is contraindicated.",
+   "Tricyclics block sodium channels and can provoke VF; avoid them (see brugadadrugs.org).",
+   "Exercise testing is not the risk-stratification tool, and events are not exercise-triggered."
+  ],
+  "e": "A type 1 Brugada pattern (coved ST elevation ≥ 2 mm with T inversion in V1–V2, including high leads in the 2nd–3rd intercostal space) plus arrhythmic syncope carries a high risk of sudden cardiac death. Fever unmasks the pattern and triggers VF. Management: monitored admission, antipyretics, correct electrolytes, avoid triggers (sodium channel blockers, some psychotropics, cocaine, alcohol excess), cardiology referral for ICD, and family screening. For electrical storm, isoproterenol (isoprenaline) or quinidine can be used.",
+  "p": [
+   "Treat fever early in known Brugada.",
+   "Check brugadadrugs.org before prescribing."
+  ],
+  "r": [
+   "Priori SG et al. HRS/EHRA/APHRS expert consensus on inherited primary arrhythmia syndromes 2013",
+   "Zeppenfeld K et al. ESC Guidelines for ventricular arrhythmias and prevention of SCD 2022"
+  ]
+ },
+ {
+  "id": "car-07",
+  "s": "cardio",
+  "t": "Acute pericarditis",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "ecg",
+   "management"
+  ],
+  "q": "An 80 kg 30-year-old with pleuritic chest pain relieved by sitting forward has diffuse concave ST elevation, PR depression and PR elevation in aVR. Troponin is normal and echo shows a trivial effusion. What is the most appropriate treatment?",
+  "o": [
+   "Prednisolone 1 mg/kg daily as first-line",
+   "Ibuprofen 600 mg three times daily (with gastroprotection) plus colchicine 0.5 mg twice daily for 3 months",
+   "Colchicine alone for 1 week",
+   "Enoxaparin 1 mg/kg twice daily",
+   "Urgent pericardiocentesis"
+  ],
+  "a": 1,
+  "w": [
+   "First-line corticosteroids increase recurrence; reserve them for contraindications to NSAIDs or specific causes.",
+   null,
+   "Colchicine should be continued for 3 months for a first episode and combined with an NSAID or aspirin.",
+   "Anticoagulation is not indicated and risks haemopericardium.",
+   "A trivial effusion without tamponade does not need drainage."
+  ],
+  "e": "ESC 2015: high-dose NSAID or aspirin, tapered over 1–2 weeks, plus colchicine (0.5 mg twice daily if ≥ 70 kg, daily if < 70 kg) for 3 months. COPE and ICAP showed this halves recurrence. Restrict exercise until symptoms resolve and CRP normalises (at least 3 months for athletes). High-risk features needing admission: fever > 38 °C, subacute onset, large effusion or tamponade, failure of NSAIDs after a week, myopericarditis, immunosuppression, trauma, oral anticoagulation.",
+  "p": [
+   "Spodick's sign: downsloping TP segment.",
+   "ST elevation in lead III greater than in lead II suggests inferior STEMI rather than pericarditis."
+  ],
+  "r": [
+   "Adler Y et al. ESC Guidelines for diagnosis and management of pericardial diseases 2015",
+   "Imazio M et al. ICAP trial. NEJM 2013"
+  ]
+ },
+ {
+  "id": "car-08",
+  "s": "cardio",
+  "t": "Syncope risk stratification",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "prioritisation",
+   "ddx"
+  ],
+  "q": "List the high-risk features in the history, examination and ECG of an adult presenting to ED with syncope that suggest a cardiac cause and warrant admission or urgent investigation (8 marks).",
+  "m": [
+   [
+    "History: exertional or supine syncope, preceding palpitations, no prodrome, chest pain or dyspnoea",
+    2,
+    [
+     "exertion",
+     "supine",
+     "palpitation",
+     "prodrome",
+     "chest pain",
+     "dyspnoea"
+    ]
+   ],
+   [
+    "Background: structural heart disease or heart failure, reduced LVEF, previous VT, family history of sudden cardiac death under 40, older age",
+    2,
+    [
+     "structural",
+     "heart failure",
+     "lvef",
+     "family history",
+     "sudden",
+     "40"
+    ]
+   ],
+   [
+    "Examination: persistent hypotension (SBP < 90), new murmur (e.g. aortic stenosis or HCM), signs of GI bleed, bradycardia < 40",
+    2,
+    [
+     "hypotension",
+     "murmur",
+     "aortic stenosis",
+     "bleed",
+     "bradycardia"
+    ]
+   ],
+   [
+    "ECG: Mobitz II or complete heart block, bifascicular block, sinus pauses > 3 s, VT, pre-excitation, long or short QT, Brugada pattern, ARVC features (epsilon waves), ischaemia",
+    2,
+    [
+     "mobitz",
+     "block",
+     "bifascicular",
+     "pause",
+     "qt",
+     "brugada",
+     "wpw",
+     "pre-excitation",
+     "epsilon",
+     "ischaem"
+    ]
+   ]
+  ],
+  "e": "Use structured risk stratification (ESC 2018 'high-risk features'; the Canadian Syncope Risk Score is the best-validated ED score). Low-risk reflex syncope with a normal ECG can be discharged. High-risk features suggest arrhythmic or structural syncope with significant short-term risk of serious outcome and death: monitored admission or an urgent syncope unit pathway. Always consider dangerous non-cardiac mimics: PE, aortic dissection, SAH, ectopic pregnancy, GI haemorrhage.",
+  "p": [
+   "Canadian Syncope Risk Score: 9 items; low risk (≤ 0) has < 1% 30-day serious outcome.",
+   "Syncope during exertion is cardiac until proven otherwise."
+  ],
+  "r": [
+   "Brignole M et al. ESC Guidelines for the diagnosis and management of syncope 2018",
+   "Thiruganasambandamoorthy V et al. Canadian Syncope Risk Score. CMAJ 2016"
+  ]
+ },
+ {
+  "id": "car-09",
+  "s": "cardio",
+  "t": "Hyperkalaemia ECG progression",
+  "y": "saq",
+  "d": "intermediate",
+  "g": [
+   "ecg",
+   "rapid"
+  ],
+  "q": "Describe the progression of ECG changes in worsening hyperkalaemia (6 marks).",
+  "m": [
+   [
+    "Peaked, narrow-based, tented T waves (earliest change)",
+    1,
+    [
+     "peaked",
+     "tented",
+     "t wave"
+    ]
+   ],
+   [
+    "P-wave flattening or loss and PR prolongation",
+    1,
+    [
+     "p wave",
+     "pr prolong",
+     "flatten"
+    ]
+   ],
+   [
+    "QRS widening and bizarre morphology, bundle branch block patterns, axis shift",
+    1,
+    [
+     "qrs",
+     "widen",
+     "bundle"
+    ]
+   ],
+   [
+    "Bradyarrhythmias: AV block, slow junctional or idioventricular rhythms",
+    1,
+    [
+     "brady",
+     "av block",
+     "junctional"
+    ]
+   ],
+   [
+    "Sine-wave pattern (QRS merging with T)",
+    1,
+    [
+     "sine"
+    ]
+   ],
+   [
+    "VF, asystole or PEA; ECG changes correlate poorly with the level, and any change mandates immediate calcium",
+    1,
+    [
+     "vf",
+     "asystole",
+     "pea",
+     "correlate",
+     "calcium"
+    ]
+   ]
+  ],
+  "e": "The classic sequence is peaked T waves → P flattening and PR prolongation → QRS widening → sine wave → VF or asystole. The ECG is insensitive (many patients with K+ > 7 have a near-normal ECG), and changes do not always occur in order. Brugada phenocopy patterns can also appear. Any ECG change from hyperkalaemia warrants immediate IV calcium.",
+  "p": [
+   "Chronic dialysis patients tolerate high K+ with fewer ECG changes: don't be reassured."
+  ],
+  "r": [
+   "UK Kidney Association – Treatment of acute hyperkalaemia in adults (2023)",
+   "Rosen's Emergency Medicine (10th ed.) – Electrolyte disturbances chapter"
+  ]
+ },
+ {
+  "id": "rsp-01",
+  "s": "resp",
+  "t": "Massive PE",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management",
+   "drug-dosing"
+  ],
+  "q": "A 61-year-old woman 10 days after a hip replacement is breathless, HR 125, BP 82/50 sustained for 20 minutes despite fluid, SpO2 88% on 15 L. Bedside echo: dilated RV with septal flattening and McConnell's sign. She has no contraindications to thrombolysis. What is the best immediate therapy?",
+  "o": [
+   "Therapeutic enoxaparin and admit to ward",
+   "Alteplase 100 mg IV over 2 hours (with heparin infusion after), with ICU involvement",
+   "IVC filter insertion",
+   "2 L further crystalloid then reassess",
+   "Tenecteplase only if CTPA confirms PE, even if she deteriorates"
+  ],
+  "a": 1,
+  "w": [
+   "High-risk (massive) PE with shock needs reperfusion; anticoagulation alone is insufficient.",
+   null,
+   "IVC filters are for patients who cannot be anticoagulated; they do not treat existing obstruction.",
+   "Excessive fluid worsens RV dilation and septal shift; use a cautious small bolus at most, then vasopressors (noradrenaline).",
+   "When instability prevents CT, a bedside echo showing RV dysfunction justifies reperfusion therapy (ESC 2019)."
+  ],
+  "e": "High-risk PE (persistent hypotension or shock) carries high early mortality. ESC 2019 recommends systemic thrombolysis (alteplase 100 mg over 2 hours, or an accelerated 0.6 mg/kg over 15 minutes (max 50 mg) in peri-arrest) with unfractionated heparin. Surgical embolectomy or catheter-directed therapy is an alternative when thrombolysis is contraindicated or fails. Recent surgery 10 days ago is a relative contraindication to weigh against near-certain death. Supportive care: noradrenaline, cautious fluids, and avoid intubation where possible (induction and positive pressure can precipitate RV collapse); if needed, use haemodynamically neutral agents with a pressor running. ECMO may be a bridge.",
+  "p": [
+   "Intubating a massive PE is a high-risk event: pressor first, minimal induction.",
+   "McConnell's sign: RV free wall akinesis with apical sparing."
+  ],
+  "r": [
+   "Konstantinides SV et al. ESC Guidelines for acute pulmonary embolism 2019",
+   "Rosen's Emergency Medicine (10th ed.) – Pulmonary embolism chapter"
+  ]
+ },
+ {
+  "id": "rsp-02",
+  "s": "resp",
+  "t": "Ventilated asthma – dynamic hyperinflation",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "Ten minutes after intubation for life-threatening asthma, a 28-year-old's BP falls to 65/30, peak pressures are high and SpO2 is 86%. Breath sounds are equal and quiet bilaterally. What is the most appropriate first action?",
+  "o": [
+   "Bilateral needle decompression immediately",
+   "Disconnect the patient from the ventilator to allow full exhalation, then resume with a low rate (e.g. 8–10/min), low tidal volume and long expiratory time",
+   "Increase the respiratory rate to treat hypercapnia",
+   "Increase PEEP to 15 cmH2O",
+   "Give adrenaline 1 mg IV bolus"
+  ],
+  "a": 1,
+  "w": [
+   "Tension pneumothorax must be considered (bilateral quiet breath sounds can occur), but the first step is a simple disconnect trial. If BP rapidly recovers, the cause is breath stacking.",
+   null,
+   "A higher rate shortens expiratory time and worsens auto-PEEP.",
+   "External PEEP in severe bronchospasm can worsen hyperinflation.",
+   "She has a pulse; a 1 mg bolus is inappropriate and does not address the mechanism."
+  ],
+  "e": "Breath stacking (intrinsic PEEP) raises intrathoracic pressure, reducing venous return, causing hypotension and possibly PEA. Disconnect the circuit and compress the chest gently, then use a ventilation strategy that minimises minute ventilation: RR 8–10, VT 6–8 mL/kg PBW, I:E ratio 1:4–1:5, high inspiratory flow, plateau pressure < 30 cmH2O, and permissive hypercapnia (pH > 7.2). Monitor auto-PEEP with an end-expiratory hold and continue bronchodilators. If the disconnect fails, examine and ultrasound for pneumothorax.",
+  "p": [
+   "Ketamine is a good induction agent in asthma (bronchodilatory).",
+   "Watch the flow–time curve: expiratory flow not returning to zero means trapping."
+  ],
+  "r": [
+   "National Asthma Council Australia – Australian Asthma Handbook (acute asthma in adults)",
+   "Rosen's Emergency Medicine (10th ed.) – Asthma chapter"
+  ]
+ },
+ {
+  "id": "rsp-03",
+  "s": "resp",
+  "t": "COPD exacerbation – NIV",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "management"
+  ],
+  "q": "A 72-year-old with COPD has an exacerbation. On controlled oxygen (SpO2 90%) and after bronchodilators and prednisolone, ABG shows pH 7.28, PaCO2 68 mmHg, HCO3 31. GCS 15, cooperative, no vomiting. What is the next best step?",
+  "o": [
+   "Increase FiO2 to target SpO2 > 96%",
+   "Intubate now",
+   "Start non-invasive ventilation (bilevel) with reassessment of the ABG in 1–2 hours",
+   "Give IV aminophylline as first-line",
+   "Give sodium bicarbonate"
+  ],
+  "a": 2,
+  "w": [
+   "Excess oxygen worsens hypercapnia; the target in COPD is 88–92%.",
+   "NIV is first-line in acute hypercapnic respiratory failure with pH 7.25–7.35 and no contraindications; intubation is for NIV failure or contraindications.",
+   null,
+   "Methylxanthines have limited benefit and significant toxicity.",
+   "Bicarbonate is not indicated; this is respiratory acidosis with partial compensation."
+  ],
+  "e": "COPD-X (Lung Foundation Australia) and BTS: NIV reduces mortality and intubation in acute hypercapnic respiratory failure (pH < 7.35, PaCO2 > 45) persisting after initial therapy. Typical starting settings are IPAP 10–12 rising to 20 cmH2O and EPAP 4–5 cmH2O. Reassess the ABG at 1–2 hours; failure to improve, or worsening (pH < 7.25 is a stronger indication), means escalating to intubation if appropriate. Discuss goals of care.",
+  "p": [
+   "Target SpO2 88–92% in known hypercapnic COPD.",
+   "Better ABG at 1–4 hours on NIV is the strongest predictor of NIV success."
+  ],
+  "r": [
+   "Lung Foundation Australia – COPD-X Plan: Australian and NZ guidelines for the management of COPD",
+   "Davidson AC et al. BTS/ICS guideline for ventilatory management of acute hypercapnic respiratory failure. Thorax 2016"
+  ]
+ },
+ {
+  "id": "rsp-04",
+  "s": "resp",
+  "t": "Life-threatening asthma",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management",
+   "drug-dosing"
+  ],
+  "q": "A 25-year-old woman with asthma is drowsy, unable to speak, SpO2 88% on room air, with a silent chest. Outline your ED management (10 marks).",
+  "m": [
+   [
+    "Oxygen titrated to SpO2 93–95%; senior and ICU help; resus bay",
+    1,
+    [
+     "oxygen",
+     "93",
+     "95",
+     "icu"
+    ]
+   ],
+   [
+    "Continuous nebulised salbutamol (via oxygen) or back-to-back doses",
+    2,
+    [
+     "salbutamol",
+     "continuous",
+     "neb"
+    ]
+   ],
+   [
+    "Ipratropium bromide 500 mcg nebulised every 20 minutes for the first hour (or 8 puffs via spacer)",
+    1,
+    [
+     "ipratropium",
+     "500"
+    ]
+   ],
+   [
+    "Systemic corticosteroid: IV hydrocortisone 100 mg (or methylprednisolone) if unable to take oral prednisolone 37.5–50 mg",
+    2,
+    [
+     "hydrocortisone",
+     "methylpred",
+     "prednisolone",
+     "steroid"
+    ]
+   ],
+   [
+    "IV magnesium sulfate 2 g (8 mmol) over 20 minutes",
+    1,
+    [
+     "magnesium"
+    ]
+   ],
+   [
+    "Consider IV adrenaline or salbutamol infusion; cautious NIV trial only in experienced hands",
+    1,
+    [
+     "adrenaline",
+     "infusion",
+     "niv",
+     "iv salbutamol"
+    ]
+   ],
+   [
+    "Intubation by the most experienced operator: ketamine induction, ventilate with low rate, long expiratory time and permissive hypercapnia; watch for dynamic hyperinflation and pneumothorax",
+    2,
+    [
+     "intubat",
+     "ketamine",
+     "permissive",
+     "expiratory",
+     "hyperinflation"
+    ]
+   ]
+  ],
+  "e": "Drowsiness, a silent chest and hypoxia are life-threatening features signalling impending respiratory arrest. Model answer: oxygen to SpO2 93–95% (Australian Asthma Handbook); continuous nebulised salbutamol; ipratropium; IV hydrocortisone; IV magnesium 2 g; consider IV adrenaline (also as bolus IM 0.5 mg if anaphylaxis cannot be excluded) or IV salbutamol infusion. Get an ABG or VBG; a normal or rising PaCO2 is ominous. ICU early. Intubation is high-risk: maximise preoxygenation, ketamine 1–2 mg/kg, a large ETT, then ventilate with RR 8–10, VT 6–8 mL/kg, I:E ≥ 1:4, and permissive hypercapnia.",
+  "p": [
+   "A 'normal' PaCO2 in severe asthma means fatigue.",
+   "Lactic acidosis from high-dose salbutamol can drive tachypnoea; don't misread it as failure."
+  ],
+  "r": [
+   "National Asthma Council Australia – Australian Asthma Handbook",
+   "Global Initiative for Asthma (GINA) report"
+  ]
+ },
+ {
+  "id": "rsp-05",
+  "s": "resp",
+  "t": "Primary spontaneous pneumothorax",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "management",
+   "imaging"
+  ],
+  "q": "A 22-year-old non-smoker has a first primary spontaneous pneumothorax. CXR shows a large (> 2 cm at the hilum) right pneumothorax. He has mild pain only, SpO2 98% on air, RR 16, HR 82 and is ambulant. Which management is best supported by current evidence?",
+  "o": [
+   "Mandatory intercostal catheter with underwater seal and admission",
+   "Conservative management (no intervention) with analgesia, safety-netting and early outpatient review, if he is willing and able to return",
+   "Immediate VATS pleurodesis",
+   "High-flow oxygen for 48 hours as an inpatient",
+   "Needle decompression in the 2nd intercostal space"
+  ],
+  "a": 1,
+  "w": [
+   "Size alone no longer mandates drainage in a minimally symptomatic PSP.",
+   null,
+   "Surgery is for recurrence, persistent air leak or high-risk occupations, not first-line.",
+   "Supplemental oxygen speeds resorption in hospital, but routine admission for a stable patient is not required.",
+   "He has no tension physiology; needle decompression is not indicated."
+  ],
+  "e": "PSP trial (Brown et al., NEJM 2020): conservative management of moderate to large PSP was non-inferior for radiographic resolution at 8 weeks, with fewer complications and recurrences. BTS 2023 now focuses on symptoms rather than size: minimally symptomatic patients can be managed conservatively. Symptomatic patients get needle aspiration or an ambulatory device. Drain if there is failure, instability, bilateral pneumothorax, or significant secondary pneumothorax. Advise no flying until radiological resolution and no diving long-term unless definitive surgery is done.",
+  "p": [
+   "Secondary pneumothorax (underlying lung disease) has a much lower threshold for drainage and admission.",
+   "Never dive after pneumothorax without definitive surgical management."
+  ],
+  "r": [
+   "Brown SGA et al. Conservative versus interventional treatment for spontaneous pneumothorax. NEJM 2020",
+   "Roberts ME et al. BTS Guideline for pleural disease. Thorax 2023"
+  ]
+ },
+ {
+  "id": "rsp-06",
+  "s": "resp",
+  "t": "Massive haemoptysis",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "prioritisation"
+  ],
+  "q": "A 58-year-old with known bronchiectasis coughs up about 300 mL of fresh blood. CXR suggests a left-sided source. What is the most appropriate immediate positioning and airway strategy?",
+  "o": [
+   "Supine flat with head-down tilt",
+   "Left lateral decubitus (bleeding side down); if intubation is required, use a large ETT (≥ 8.0) to allow bronchoscopy, considering selective right mainstem intubation to protect the good lung",
+   "Right lateral decubitus (bleeding side up)",
+   "Prone position",
+   "Sit upright and give nebulised salbutamol"
+  ],
+  "a": 1,
+  "w": [
+   "Head-down tilt worsens soiling of both lungs and can impair ventilation.",
+   null,
+   "Putting the bleeding lung up drains blood into the good lung.",
+   "Prone positioning is impractical and does not isolate the lung.",
+   "Salbutamol does nothing for bleeding; upright posture does not protect the good lung."
+  ],
+  "e": "Massive haemoptysis kills by asphyxiation more than exsanguination. Position the bleeding side down. If intubating, use a large tube to allow therapeutic bronchoscopy. Lung isolation options: advance the ETT into the contralateral (non-bleeding) main bronchus (for a left-sided bleed, right mainstem), a bronchial blocker, or a double-lumen tube (expert only). Reverse coagulopathy and give TXA (IV or nebulised). Get a CT angiogram for planning, then bronchial artery embolisation (first-line definitive), with surgery for refractory cases.",
+  "p": [
+   "Most massive haemoptysis is from the bronchial (systemic) arteries, which is why embolisation works.",
+   "Selective left mainstem intubation is harder (the left bronchus is more acutely angled)."
+  ],
+  "r": [
+   "Davidson K, Shojaee S. Managing massive hemoptysis. Chest 2020",
+   "Rosen's Emergency Medicine (10th ed.) – Hemoptysis section"
+  ]
+ },
+ {
+  "id": "rsp-07",
+  "s": "resp",
+  "t": "Lung-protective ventilation",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "management",
+   "procedure"
+  ],
+  "q": "You have intubated a 70 kg (predicted body weight) man with severe pneumonia and bilateral infiltrates (PaO2/FiO2 120). List your initial ventilator settings and targets (6 marks).",
+  "m": [
+   [
+    "Tidal volume 6 mL/kg PBW (about 420 mL), range 4–8",
+    1,
+    [
+     "6 ml",
+     "6ml",
+     "420",
+     "tidal"
+    ]
+   ],
+   [
+    "Plateau pressure < 30 cmH2O and driving pressure < 15 cmH2O",
+    1,
+    [
+     "plateau",
+     "30",
+     "driving"
+    ]
+   ],
+   [
+    "PEEP titrated using a PEEP/FiO2 table (higher PEEP in moderate to severe ARDS)",
+    1,
+    [
+     "peep"
+    ]
+   ],
+   [
+    "Oxygen targets: SpO2 88–95% / PaO2 55–80 mmHg",
+    1,
+    [
+     "88",
+     "spo2",
+     "pao2"
+    ]
+   ],
+   [
+    "Rate 20–30 to maintain minute ventilation, accepting permissive hypercapnia (pH > 7.25)",
+    1,
+    [
+     "rate",
+     "permissive",
+     "7.25",
+     "hypercap"
+    ]
+   ],
+   [
+    "Adjuncts: deep sedation or early paralysis if dyssynchronous, early prone positioning (P/F < 150), conservative fluids",
+    1,
+    [
+     "prone",
+     "paralys",
+     "sedation",
+     "fluid"
+    ]
+   ]
+  ],
+  "e": "ARDSNet lung-protective ventilation reduces mortality. PBW for men = 50 + 0.91 × (height in cm − 152.4). Start with VC or PC, VT 6 mL/kg PBW, RR about 20–25, and PEEP 10–14 for moderate to severe ARDS (adjusted by FiO2 table), with FiO2 titrated. Check plateau pressure with an inspiratory hold. Prone positioning for ≥ 16 hours per day when P/F < 150 (PROSEVA) reduces mortality. ED boarders deserve the same standard.",
+  "p": [
+   "Driving pressure (plateau − PEEP) is the variable most associated with survival.",
+   "Use PBW, not actual weight; obesity makes this matter."
+  ],
+  "r": [
+   "ARDS Network. Lower tidal volumes for ALI and ARDS. NEJM 2000",
+   "Guérin C et al. PROSEVA. NEJM 2013"
+  ]
+ }
+]

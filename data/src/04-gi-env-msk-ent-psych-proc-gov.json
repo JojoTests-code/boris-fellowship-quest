@@ -1,0 +1,1727 @@
+[
+ {
+  "id": "gas-01",
+  "s": "gi",
+  "t": "Upper GI bleed risk stratification",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "prioritisation",
+   "rapid"
+  ],
+  "q": "A 35-year-old with one episode of coffee-ground vomiting has a Glasgow–Blatchford score of 0 (HR 76, SBP 130, Hb 145, urea normal, no melaena, syncope, or liver or heart disease). What is the most appropriate disposition?",
+  "o": [
+   "Admit for urgent endoscopy within 12 hours",
+   "Discharge with outpatient endoscopy follow-up as appropriate",
+   "IV pantoprazole infusion and ICU admission",
+   "Transfuse 1 unit",
+   "CT angiography"
+  ],
+  "a": 1,
+  "w": [
+   "GBS 0 identifies very low-risk patients who do not need admission.",
+   null,
+   "High-dose PPI infusion is for high-risk lesions after endoscopy.",
+   "Restrictive transfusion (Hb < 70, or < 80 in cardiovascular disease) applies; this patient needs none.",
+   "CTA is for active haemorrhage not localised endoscopically."
+  ],
+  "e": "Glasgow–Blatchford score ≤ 1 (international guidelines; the original validation used 0) identifies patients at very low risk of needing intervention or death, who can be managed as outpatients. High-risk patients need endoscopy within 24 hours (TOPIC/Lau NEJM 2020 showed no benefit of < 6 hours over 6–24 hours after resuscitation). Pre-endoscopy PPI and erythromycin (to improve views) may be used. Use a restrictive transfusion strategy (Villanueva NEJM 2013).",
+  "p": [
+   "GBS is better than pre-endoscopy Rockall for identifying low-risk patients.",
+   "Melaena plus a rising urea suggests an upper source."
+  ],
+  "r": [
+   "Laine L et al. ACG Clinical Guideline: Upper GI and ulcer bleeding. Am J Gastroenterol 2021",
+   "Stanley AJ et al. Comparison of risk scoring systems for upper GI bleeding. BMJ 2017"
+  ]
+ },
+ {
+  "id": "gas-02",
+  "s": "gi",
+  "t": "Variceal haemorrhage",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "management",
+   "drug-dosing"
+  ],
+  "q": "A patient with alcohol-related cirrhosis has a large haematemesis. HR 120, BP 90/60. Which intervention has been shown to reduce mortality and should be started in ED?",
+  "o": [
+   "Liberal transfusion to Hb > 100",
+   "IV antibiotic prophylaxis (e.g. ceftriaxone 1 g daily) plus a vasoactive drug (terlipressin 2 mg IV 4-hourly or octreotide), with urgent endoscopy within 12 hours",
+   "FFP to normalise INR before endoscopy",
+   "Propranolol IV",
+   "Immediate TIPS without endoscopy"
+  ],
+  "a": 1,
+  "w": [
+   "Liberal transfusion increases portal pressure and re-bleeding (Villanueva 2013); the target is Hb 70–80 g/L.",
+   null,
+   "INR does not reflect haemostatic status in cirrhosis; FFP increases volume and portal pressure.",
+   "Non-selective beta-blockers are for secondary prevention, not acute haemorrhage.",
+   "TIPS is rescue or pre-emptive (high-risk Child-Pugh C) after endoscopic therapy."
+  ],
+  "e": "Antibiotic prophylaxis reduces infection, re-bleeding and mortality in cirrhotic GI bleeds. Vasoactive drugs reduce portal pressure. Then endoscopic band ligation within 12 hours, and a Sengstaken or Minnesota tube (or self-expanding stent) as a bridge for uncontrolled haemorrhage. Protect the airway in massive haematemesis or encephalopathy. Pre-emptive TIPS within 72 hours in high-risk patients.",
+  "p": [
+   "Antibiotics in a cirrhotic bleed are a mortality intervention; don't forget them.",
+   "TXA does not help GI bleeding (HALT-IT) and increases VTE."
+  ],
+  "r": [
+   "de Franchis R et al. Baveno VII – Renewing consensus in portal hypertension. J Hepatol 2022",
+   "HALT-IT Trial Collaborators. Lancet 2020"
+  ]
+ },
+ {
+  "id": "gas-03",
+  "s": "gi",
+  "t": "Acute pancreatitis",
+  "y": "saq",
+  "d": "intermediate",
+  "g": [
+   "management",
+   "scenario"
+  ],
+  "q": "A 50-year-old has epigastric pain radiating to the back and lipase 4 times the upper limit of normal. Outline how the diagnosis is made and your ED management (8 marks).",
+  "m": [
+   [
+    "Diagnosis requires 2 of 3: typical pain, lipase (or amylase) > 3 × ULN, characteristic imaging",
+    2,
+    [
+     "2 of 3",
+     "two of three",
+     "3 x",
+     "three times",
+     "lipase"
+    ]
+   ],
+   [
+    "Severity assessment: revised Atlanta (organ failure < or > 48 hours, local complications); markers such as SIRS, BUN, haematocrit",
+    1,
+    [
+     "atlanta",
+     "organ failure",
+     "sirs",
+     "severity"
+    ]
+   ],
+   [
+    "Moderate goal-directed fluid resuscitation (e.g. Ringer's lactate or Hartmann's), avoiding aggressive fluids (WATERFALL trial)",
+    2,
+    [
+     "hartmann",
+     "ringer",
+     "fluid",
+     "waterfall",
+     "moderate"
+    ]
+   ],
+   [
+    "Adequate analgesia (opioids acceptable); early oral feeding as tolerated; no prophylactic antibiotics",
+    2,
+    [
+     "analges",
+     "opioid",
+     "early feeding",
+     "oral",
+     "antibiotic"
+    ]
+   ],
+   [
+    "Find the cause: ultrasound for gallstones (ERCP within 24–72 hours if cholangitis), alcohol, triglycerides, calcium, drugs",
+    1,
+    [
+     "ultrasound",
+     "gallstone",
+     "ercp",
+     "triglyceride",
+     "alcohol",
+     "calcium"
+    ]
+   ]
+  ],
+  "e": "CT is not needed for diagnosis if the clinical and lipase picture is typical; CT within 72 hours underestimates necrosis. WATERFALL (NEJM 2022): aggressive fluid resuscitation increased fluid overload without benefit. Early oral refeeding reduces length of stay. Antibiotics only for proven or suspected infection (cholangitis, infected necrosis). Cholecystectomy during the same admission for mild gallstone pancreatitis.",
+  "p": [
+   "Lipase is more specific and stays raised longer than amylase.",
+   "Hypertriglyceridaemia > 11.3 mmol/L can cause pancreatitis."
+  ],
+  "r": [
+   "de-Madaria E et al. Aggressive or moderate fluid resuscitation in acute pancreatitis (WATERFALL). NEJM 2022",
+   "Banks PA et al. Revised Atlanta classification. Gut 2013"
+  ]
+ },
+ {
+  "id": "gas-04",
+  "s": "gi",
+  "t": "Acute mesenteric ischaemia",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "imaging",
+   "ddx"
+  ],
+  "q": "A 78-year-old with AF (anticoagulation recently ceased) has sudden severe abdominal pain, minimal tenderness on examination and lactate 4.5 mmol/L. What is the investigation of choice?",
+  "o": [
+   "Plain abdominal X-ray",
+   "Biphasic CT angiography of the abdomen",
+   "Abdominal ultrasound",
+   "Gastroscopy",
+   "Wait for lactate to rise further"
+  ],
+  "a": 1,
+  "w": [
+   "AXR is insensitive; signs appear late (pneumatosis, portal venous gas).",
+   null,
+   "Ultrasound is limited by bowel gas and has low sensitivity.",
+   "Not indicated.",
+   "Lactate is non-specific and can be normal early; waiting increases mortality."
+  ],
+  "e": "Pain out of proportion to examination in an elderly patient with an embolic source suggests acute mesenteric ischaemia (embolic SMA occlusion is the commonest). CT angiography (arterial and portal venous phase) has high sensitivity and specificity, and should be done even with renal impairment; the risk of contrast is outweighed. Treatment: resuscitation, heparin, broad-spectrum antibiotics, and urgent revascularisation (endovascular or open) plus resection of non-viable bowel. Mortality is 50–80%.",
+  "p": [
+   "Normal lactate does not exclude mesenteric ischaemia.",
+   "Non-occlusive mesenteric ischaemia occurs in low-flow states (vasopressors, cardiac surgery)."
+  ],
+  "r": [
+   "Bala M et al. WSES guidelines on acute mesenteric ischemia. World J Emerg Surg 2022",
+   "Rosen's Emergency Medicine (10th ed.) – Acute mesenteric ischemia"
+  ]
+ },
+ {
+  "id": "gas-05",
+  "s": "gi",
+  "t": "Spontaneous bacterial peritonitis",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "management"
+  ],
+  "q": "A cirrhotic patient with ascites has fever and abdominal discomfort. Diagnostic paracentesis shows ascitic neutrophils 410 cells/mm³. What is the correct management?",
+  "o": [
+   "Wait for culture results",
+   "Empiric IV ceftriaxone (or cefotaxime) plus IV albumin 1.5 g/kg on day 1 and 1 g/kg on day 3",
+   "Therapeutic large-volume paracentesis only",
+   "Oral norfloxacin only",
+   "Surgical laparotomy"
+  ],
+  "a": 1,
+  "w": [
+   "Culture-negative SBP is common; neutrophils ≥ 250 cells/mm³ is sufficient to treat.",
+   null,
+   "Large-volume paracentesis does not treat infection.",
+   "Oral norfloxacin is for prophylaxis, not treatment.",
+   "Surgery is for secondary peritonitis (perforation), not SBP."
+  ],
+  "e": "SBP diagnosis: ascitic neutrophil count ≥ 250 cells/mm³. Treat with a third-generation cephalosporin (eTG) and IV albumin (reduces hepatorenal syndrome and mortality, especially with creatinine > 88 µmol/L, urea > 10.7 mmol/L or bilirubin > 68 µmol/L). Do a diagnostic tap on every cirrhotic admitted with ascites, GI bleed, encephalopathy or deterioration. Consider secondary peritonitis if multiple organisms, very high neutrophils, low glucose or high protein.",
+  "p": [
+   "Diagnostic paracentesis is safe even with a high INR or low platelets."
+  ],
+  "r": [
+   "EASL Clinical Practice Guidelines for decompensated cirrhosis. J Hepatol 2018",
+   "Therapeutic Guidelines: Antibiotic – Spontaneous bacterial peritonitis"
+  ]
+ },
+ {
+  "id": "gas-06",
+  "s": "gi",
+  "t": "Oesophageal rupture",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "rapid",
+   "ddx",
+   "imaging"
+  ],
+  "q": "After forceful vomiting following a big night out, a 45-year-old has severe chest pain and subcutaneous emphysema in the neck. CXR shows pneumomediastinum. What is the likely diagnosis and best confirmatory test?",
+  "o": [
+   "Mallory–Weiss tear; gastroscopy",
+   "Boerhaave syndrome; CT chest with oral (water-soluble) contrast",
+   "Spontaneous pneumothorax; repeat CXR",
+   "Pericarditis; echo",
+   "Acute MI; troponin"
+  ],
+  "a": 1,
+  "w": [
+   "Mallory–Weiss tears are mucosal, presenting with haematemesis and no mediastinal air.",
+   null,
+   "Pneumomediastinum and emphysema after vomiting point to oesophageal rupture.",
+   "Not consistent.",
+   "An ECG and troponin may be done, but the findings point to rupture."
+  ],
+  "e": "Boerhaave syndrome is a full-thickness rupture, usually of the left posterolateral distal oesophagus. Mackler's triad: vomiting, chest pain and subcutaneous emphysema. Imaging: CT with oral water-soluble contrast (extravasation, mediastinal air or fluid, pleural effusion). Management: nil by mouth, broad-spectrum antibiotics and antifungals, resuscitation, and urgent cardiothoracic or upper GI surgery (or endoscopic stenting in selected patients). Mortality rises sharply with delay beyond 24 hours.",
+  "p": [
+   "Hamman's crunch: mediastinal crackles synchronous with heartbeat."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Esophagus chapter",
+   "Chirica M et al. Management of oesophageal perforations. Lancet Gastroenterol Hepatol 2019"
+  ]
+ },
+ {
+  "id": "env-01",
+  "s": "env",
+  "t": "Brown snake envenomation",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A farmer in NSW is bitten on the ankle by a snake identified as an eastern brown. INR is > 12, fibrinogen undetectable, D-dimer markedly raised. No neurotoxicity. What is the most appropriate antivenom treatment?",
+  "o": [
+   "Polyvalent antivenom, 5 vials",
+   "One vial of brown snake antivenom IV (diluted), with premedication not routinely required; then repeat coagulation studies at 6 and 12 hours",
+   "Wait for a venom detection kit before treatment",
+   "FFP as the primary treatment",
+   "Brown snake antivenom 10 vials"
+  ],
+  "a": 1,
+  "w": [
+   "Polyvalent is only needed when the snake type is unknown and monovalent combinations are unavailable; one vial of brown snake antivenom is sufficient for a known brown snake.",
+   null,
+   "Venom detection kits are unreliable and are not used to decide whether to give antivenom; treat on clinical and lab evidence of envenomation.",
+   "FFP may speed recovery of clotting factors after antivenom, but is not the primary therapy.",
+   "Multiple vials offer no benefit over one (Australian Snakebite Project)."
+  ],
+  "e": "Australian Snakebite Project data: one vial of antivenom binds all circulating venom. Venom-induced consumption coagulopathy (VICC) recovery depends on clotting factor resynthesis (12–24 hours), not more antivenom. Indications for antivenom: neurotoxicity, myotoxicity, coagulopathy (INR > 3), thrombotic microangiopathy, collapse, or cardiac arrest. Keep the pressure immobilisation bandage on until assessment. Admit for at least 12 hours after the bite with serial bloods (on arrival, then 6 and 12 hours). Watch for thrombotic microangiopathy (AKI, haemolysis, thrombocytopenia).",
+  "p": [
+   "Adrenaline premedication is not routinely recommended (ASP), but anaphylaxis to antivenom must be managed promptly.",
+   "Collapse in brown snakebite can be early and may resolve; it's often the first sign."
+  ],
+  "r": [
+   "Isbister GK et al. Australian Snakebite Project: antivenom dose studies. Med J Aust 2013 and related publications",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Snakebite"
+  ]
+ },
+ {
+  "id": "env-02",
+  "s": "env",
+  "t": "Funnel-web spider bite",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A man in Sydney is bitten by a large black spider. He has perioral tingling, piloerection, profuse sweating and hypertension. What is the most appropriate management?",
+  "o": [
+   "Ice pack and analgesia",
+   "Pressure immobilisation bandage; funnel-web antivenom 2 vials IV (4 vials if severe), repeated as needed",
+   "Red-back spider antivenom",
+   "Antihistamines only",
+   "Observe for 24 hours without treatment"
+  ],
+  "a": 1,
+  "w": [
+   "This is inadequate for a potentially lethal envenomation.",
+   null,
+   "It is the wrong antivenom.",
+   "These are ineffective.",
+   "Severe envenomation can kill within hours; antivenom is indicated."
+  ],
+  "e": "Funnel-web spider (Atrax, Hadronyche) venom (delta-atracotoxin) causes autonomic storm: sweating, salivation, lacrimation, piloerection, hypertension, tachycardia, then pulmonary oedema, coma and hypotension. Apply PIB for big black spider bites in funnel-web areas. Antivenom is safe and effective. Initial dose: 2 vials, or 4 if there is pulmonary oedema or decreased consciousness. Repeat until signs resolve.",
+  "p": [
+   "Funnel-web bites are rare but potentially fatal; no deaths have been reported since antivenom (1981).",
+   "The bite is painful with large fangs, often with visible puncture marks."
+  ],
+  "r": [
+   "Isbister GK et al. Funnel-web spider bite: a systematic review. Med J Aust 2005",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Funnel-web spider"
+  ]
+ },
+ {
+  "id": "env-03",
+  "s": "env",
+  "t": "Box jellyfish sting",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid",
+   "management"
+  ],
+  "q": "A swimmer in north Queensland is stung by a box jellyfish (Chironex fleckeri) with extensive tentacle contact. What is the immediate first aid?",
+  "o": [
+   "Fresh water irrigation",
+   "Liberally douse with vinegar for at least 30 seconds to inactivate undischarged nematocysts, then remove tentacles; CPR if required",
+   "Pressure immobilisation bandage",
+   "Rubbing with sand",
+   "Hot water immersion only"
+  ],
+  "a": 1,
+  "w": [
+   "Fresh water can trigger nematocyst discharge.",
+   null,
+   "PIB is not recommended for jellyfish stings.",
+   "Rubbing triggers more nematocyst discharge.",
+   "Hot water is for bluebottle stings in some guidelines, not for Chironex."
+  ],
+  "e": "ANZCOR: for tropical jellyfish stings, use vinegar liberally for at least 30 seconds, remove tentacles, and give CPR if needed. Chironex can cause cardiac arrest within minutes. Box jellyfish antivenom exists, but its efficacy is debated; it may be considered for cardiovascular collapse or severe pain per local guidance. Irukandji syndrome (Carukia barnesi) causes catecholamine excess (pain, hypertension, sweating, vomiting, cardiomyopathy), treated with opioids, magnesium in some protocols, and supportive care.",
+  "p": [
+   "Bluebottle (Physalia): hot water immersion (45 °C for 20 minutes) relieves pain."
+  ],
+  "r": [
+   "ANZCOR Guideline 9.4.5 – Envenomation: jellyfish stings",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Jellyfish"
+  ]
+ },
+ {
+  "id": "env-04",
+  "s": "env",
+  "t": "Exertional heat stroke",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 22-year-old collapses at the end of a fun run on a hot day. Core temperature is 41.8 °C and he is agitated and confused. Outline your management (8 marks).",
+  "m": [
+   [
+    "Diagnosis: core temperature > 40 °C plus CNS dysfunction; measure core (rectal) temperature",
+    1,
+    [
+     "core",
+     "rectal",
+     "cns",
+     "40"
+    ]
+   ],
+   [
+    "Immediate rapid cooling: cold or ice water immersion is the gold standard for exertional heat stroke ('cool first, transport second'); alternatively evaporative cooling with ice packs",
+    3,
+    [
+     "immersion",
+     "ice water",
+     "cold water",
+     "evaporative",
+     "cool first"
+    ]
+   ],
+   [
+    "Stop active cooling at about 38.5–39 °C to avoid overshoot hypothermia",
+    1,
+    [
+     "38.5",
+     "39",
+     "overshoot",
+     "stop"
+    ]
+   ],
+   [
+    "No antipyretics (ineffective); benzodiazepines for agitation, shivering or seizures; avoid anticholinergics",
+    1,
+    [
+     "antipyretic",
+     "benzodiazepine",
+     "shiver",
+     "seizure"
+    ]
+   ],
+   [
+    "Monitor for complications: rhabdomyolysis, AKI, hyperkalaemia, hypoglycaemia, DIC, hepatic injury, hyponatraemia (exercise-associated) and multi-organ failure",
+    2,
+    [
+     "rhabdo",
+     "aki",
+     "dic",
+     "liver",
+     "hepatic",
+     "hypoglyc",
+     "hyponat"
+    ]
+   ]
+  ],
+  "e": "Exertional heat stroke mortality is directly related to duration of hyperthermia: cool within 30 minutes. Cold water immersion has a cooling rate of about 0.15–0.35 °C/minute. Check glucose and sodium (exercise-associated hyponatraemia can coexist). Consider drug causes (stimulants, MDMA, serotonin toxicity, NMS) and sepsis.",
+  "p": [
+   "Cool first, transport second.",
+   "Exertional heat stroke patients may still be sweating."
+  ],
+  "r": [
+   "Roberts WO et al. ACSM Expert Consensus Statement on exertional heat illness. Curr Sports Med Rep 2021",
+   "Rosen's Emergency Medicine (10th ed.) – Heat illness"
+  ]
+ },
+ {
+  "id": "env-05",
+  "s": "env",
+  "t": "Hypothermic cardiac arrest",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "prioritisation"
+  ],
+  "q": "A 30-year-old is found in cardiac arrest after an avalanche-like snow burial in the alpine region of Victoria. Core temperature is 24 °C. Which laboratory finding most strongly suggests that ECLS rewarming would be futile?",
+  "o": [
+   "pH 7.10",
+   "Serum potassium 13 mmol/L",
+   "Lactate 8 mmol/L",
+   "Hb 160 g/L",
+   "Glucose 9 mmol/L"
+  ],
+  "a": 1,
+  "w": [
+   "Acidosis is common and is not a futility marker on its own.",
+   null,
+   "Lactate is not used as a single cut-off.",
+   "Haemoconcentration is common in cold diuresis.",
+   "Mild hyperglycaemia is not a futility marker."
+  ],
+  "e": "Hypothermia protects the brain. 'No one is dead until warm and dead' applies, but a serum K+ > 12 mmol/L (ERC; adults) indicates likely asphyxia before cooling and very poor prognosis. The HOPE score (age, sex, mechanism (asphyxia), CPR duration, K+, temperature) estimates survival with ECLS rewarming. With temperature < 30 °C, up to 3 defibrillation attempts are reasonable and adrenaline is withheld (ERC) until > 30 °C, then given at double intervals until > 35 °C. Transfer to an ECLS centre with mechanical CPR.",
+  "p": [
+   "Swiss staging of hypothermia aids prehospital triage.",
+   "Handle gently: rough movement can trigger VF in severe hypothermia."
+  ],
+  "r": [
+   "Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances. Resuscitation 2021",
+   "Pasquier M et al. HOPE survival probability score. Resuscitation 2018"
+  ]
+ },
+ {
+  "id": "env-06",
+  "s": "env",
+  "t": "Decompression illness",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "management",
+   "scenario"
+  ],
+  "q": "A recreational diver develops joint pain, patchy paraesthesia and fatigue 2 hours after a deep dive off Queensland. What is the most appropriate management?",
+  "o": [
+   "Analgesia and discharge",
+   "High-flow 100% oxygen, oral or IV fluids, lie flat (not head-down), urgent discussion with the hyperbaric unit (DAN), and aeromedical transfer at low altitude or sea-level cabin pressure for recompression",
+   "Bed rest only",
+   "Commercial flight home tomorrow",
+   "NSAIDs alone"
+  ],
+  "a": 1,
+  "w": [
+   "Neurological symptoms after diving need recompression assessment.",
+   null,
+   "Definitive treatment is recompression.",
+   "Flying worsens bubble expansion and is contraindicated.",
+   "NSAIDs are an adjunct at most."
+  ],
+  "e": "DCI (decompression sickness plus arterial gas embolism) presentations range from joint pain and skin changes to neurological, spinal and pulmonary ('chokes') involvement. 100% oxygen washes out nitrogen and improves symptoms. The definitive treatment is hyperbaric recompression (e.g. USN Treatment Table 6). Transport aircraft must stay low or be pressurised to sea level. The Divers Alert Network (DAN) emergency hotline provides 24/7 advice. Trendelenburg positioning is no longer recommended.",
+  "p": [
+   "AGE: neurological symptoms within minutes of surfacing (stroke-like) means immediate recompression."
+  ],
+  "r": [
+   "Mitchell SJ et al. Pre-hospital management of decompression illness: expert review. Diving Hyperb Med 2018",
+   "Vann RD et al. Decompression illness. Lancet 2011"
+  ]
+ },
+ {
+  "id": "env-07",
+  "s": "env",
+  "t": "Red-back spider bite",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid",
+   "management"
+  ],
+  "q": "A 40-year-old has severe local pain, sweating and regional lymph node pain 3 hours after a red-back spider bite. Which is correct about management?",
+  "o": [
+   "Pressure immobilisation bandage is essential",
+   "Antivenom has not shown benefit over placebo in randomised trials (RAVE-II); management centres on oral or parenteral analgesia, and antivenom may be considered case by case",
+   "Red-back bites are commonly fatal without antivenom",
+   "Calcium gluconate is first-line",
+   "Admit to ICU"
+  ],
+  "a": 1,
+  "w": [
+   "PIB increases pain and is not recommended for red-back bites.",
+   null,
+   "Deaths are extremely rare, with none since 1956.",
+   "Calcium gluconate has no proven benefit.",
+   "Most patients can be managed in ED."
+  ],
+  "e": "Latrodectism causes local pain, sweating and regional pain spreading proximally, plus systemic features (nausea, headache, hypertension, malaise). RAVE-II (Isbister, 2014) found intravenous antivenom no better than placebo for pain or systemic effects. Many centres no longer use it routinely; some still offer it for severe, persistent cases after discussion. Analgesia (opioids) is the mainstay.",
+  "p": [
+   "Localised diaphoresis around the bite site is classic."
+  ],
+  "r": [
+   "Isbister GK et al. Antivenom for latrodectism (RAVE-II). Ann Emerg Med 2014",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Red-back spider"
+  ]
+ },
+ {
+  "id": "msk-01",
+  "s": "msk",
+  "t": "Cauda equina syndrome",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "imaging",
+   "prioritisation"
+  ],
+  "q": "A 42-year-old with acute low back pain and bilateral sciatica reports new difficulty passing urine and reduced perineal sensation. What is the most appropriate next step?",
+  "o": [
+   "Analgesia and GP review",
+   "Emergency MRI of the lumbosacral spine with urgent spinal surgical referral",
+   "Plain lumbar X-ray",
+   "Outpatient MRI within 6 weeks",
+   "CT abdomen"
+  ],
+  "a": 1,
+  "w": [
+   "New red flags need same-day evaluation.",
+   null,
+   "X-ray does not show neural compression.",
+   "Delay risks permanent sphincter dysfunction.",
+   "Not relevant."
+  ],
+  "e": "Cauda equina syndrome is a surgical emergency. Red flags: bilateral sciatica, saddle anaesthesia, sphincter disturbance, sexual dysfunction. Outcome is better with decompression before CES-R (retention) develops. A post-void bladder scan (residual > 200 mL suggests retention) helps but cannot exclude CES. Get an emergency MRI.",
+  "p": [
+   "CES-I (incomplete: altered sensation, preserved control) has much better outcomes than CES-R if decompressed early."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Back pain chapter",
+   "Society of British Neurological Surgeons / BASS – Standards of care for suspected cauda equina syndrome 2018"
+  ]
+ },
+ {
+  "id": "msk-02",
+  "s": "msk",
+  "t": "Acute compartment syndrome",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "scenario",
+   "ddx"
+  ],
+  "q": "Six hours after closed tibial shaft fracture fixation, a patient has escalating pain unrelieved by opioids and pain on passive toe flexion. Pedal pulses are present. Diastolic BP 70 mmHg; anterior compartment pressure 48 mmHg. What is the interpretation?",
+  "o": [
+   "Compartment syndrome is excluded because pulses are present",
+   "Compartment syndrome: delta pressure (diastolic − compartment) = 22 mmHg (< 30), indicating the need for urgent fasciotomy",
+   "Normal postoperative pain",
+   "DVT",
+   "Fat embolism"
+  ],
+  "a": 1,
+  "w": [
+   "Pulses are often preserved until late; their presence does not exclude compartment syndrome.",
+   null,
+   "Escalating pain out of proportion and pain on passive stretch are the earliest signs.",
+   "Not consistent with the clinical picture.",
+   "Fat embolism presents with respiratory, neurological and petechial features."
+  ],
+  "e": "A delta pressure (diastolic BP minus compartment pressure) < 30 mmHg is widely used to support the diagnosis. The diagnosis is primarily clinical: pain out of proportion, pain on passive stretch, tense compartment, then paraesthesia; pulselessness and paralysis are late. Management: remove circumferential dressings or casts, keep the limb at heart level (not elevated), maintain BP, and urgent fasciotomy. Tibial fractures are the commonest cause; other causes include crush, burns, reperfusion, IV extravasation and prolonged immobility.",
+  "p": [
+   "Elevating the limb above heart level reduces perfusion pressure; keep it at heart level."
+  ],
+  "r": [
+   "McQueen MM, Duckworth AD. The diagnosis of acute compartment syndrome. Bone Joint J 2014",
+   "Rosen's Emergency Medicine (10th ed.) – Compartment syndrome"
+  ]
+ },
+ {
+  "id": "msk-03",
+  "s": "msk",
+  "t": "Ottawa ankle rules",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "imaging",
+   "rapid"
+  ],
+  "q": "Which patient requires an ankle X-ray according to the Ottawa ankle rules?",
+  "o": [
+   "Swelling over the lateral malleolus, able to walk 4 steps, no bony tenderness",
+   "Tenderness at the posterior edge of the distal 6 cm of the lateral malleolus",
+   "Tenderness over the anterior talofibular ligament only",
+   "Bruising of the foot, weight bearing normally",
+   "Pain on ankle inversion only"
+  ],
+  "a": 1,
+  "w": [
+   "Swelling alone is not a criterion.",
+   null,
+   "Ligamentous tenderness is not bony tenderness.",
+   "Bruising is not a criterion.",
+   "Pain on movement is not a criterion."
+  ],
+  "e": "Ankle X-ray series is required if there is pain in the malleolar zone plus any of: bone tenderness at the posterior edge or tip of the distal 6 cm of the lateral malleolus, the same for the medial malleolus, or inability to weight bear (4 steps) both immediately and in ED. Foot X-ray: midfoot pain plus tenderness at the base of the 5th metatarsal or the navicular, or inability to weight bear. Sensitivity is close to 100%. Not validated in intoxicated patients, those with altered sensation, or those under 5 (although used in children ≥ 5).",
+  "p": [
+   "Don't miss Maisonneuve: palpate the proximal fibula.",
+   "Lisfranc injury: plantar bruising, check weight-bearing views."
+  ],
+  "r": [
+   "Stiell IG et al. Ottawa ankle rules. JAMA 1993",
+   "Bachmann LM et al. Accuracy of Ottawa ankle rules: systematic review. BMJ 2003"
+  ]
+ },
+ {
+  "id": "msk-04",
+  "s": "msk",
+  "t": "Hot swollen joint",
+  "y": "saq",
+  "d": "intermediate",
+  "g": [
+   "scenario",
+   "management",
+   "ddx"
+  ],
+  "q": "A 68-year-old has an acutely hot, swollen, painful knee and a temperature of 38.2 °C. Outline your investigations and management (8 marks).",
+  "m": [
+   [
+    "Joint aspiration before antibiotics (if not delaying in sepsis): cell count, Gram stain, culture, crystal microscopy",
+    2,
+    [
+     "aspirat",
+     "arthrocentesis",
+     "gram",
+     "culture",
+     "crystal"
+    ]
+   ],
+   [
+    "Synovial WCC > 50,000/µL raises suspicion of septic arthritis; crystals do not exclude co-existing infection",
+    1,
+    [
+     "50,000",
+     "50000",
+     "crystals do not",
+     "coexist",
+     "co-exist"
+    ]
+   ],
+   [
+    "Blood cultures, FBC, CRP, U&E, urate; X-ray (baseline, chondrocalcinosis, osteomyelitis)",
+    1,
+    [
+     "blood culture",
+     "crp",
+     "fbc",
+     "x-ray",
+     "xray"
+    ]
+   ],
+   [
+    "Empiric IV antibiotics: flucloxacillin 2 g IV 6-hourly (eTG); add vancomycin if MRSA risk; ceftriaxone if gonococcal risk",
+    2,
+    [
+     "flucloxacillin",
+     "vancomycin",
+     "ceftriaxone",
+     "cefazolin"
+    ]
+   ],
+   [
+    "Orthopaedic referral for washout; prosthetic joint means orthopaedics before antibiotics where possible; analgesia",
+    2,
+    [
+     "orthopaed",
+     "washout",
+     "prosthe",
+     "analges"
+    ]
+   ]
+  ],
+  "e": "Septic arthritis destroys cartilage within days and carries significant mortality in elderly patients. Staph aureus is the commonest organism. Model answer: arthrocentesis (fluid sent for cell count, Gram stain, culture, crystals), bloods, then empirical antibiotics, followed by orthopaedic washout. Gout and pseudogout can coexist with sepsis. Kocher criteria are used in children for hip effusion.",
+  "p": [
+   "A normal CRP or WCC does not exclude septic arthritis."
+  ],
+  "r": [
+   "Therapeutic Guidelines: Antibiotic – Septic arthritis",
+   "Margaretten ME et al. Does this adult patient have septic arthritis? JAMA 2007"
+  ]
+ },
+ {
+  "id": "msk-05",
+  "s": "msk",
+  "t": "Occult scaphoid fracture",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "imaging",
+   "rapid"
+  ],
+  "q": "A 25-year-old fell on an outstretched hand. There is anatomical snuffbox tenderness, and scaphoid series X-rays are normal. What is the most appropriate management?",
+  "o": [
+   "Discharge without immobilisation",
+   "Immobilise in a splint and arrange repeat clinical review and X-ray at 10–14 days, or early MRI or CT per local pathway",
+   "Immediate surgical fixation",
+   "Bone scan in ED",
+   "Broad arm sling only, no follow-up"
+  ],
+  "a": 1,
+  "w": [
+   "Occult scaphoid fractures risk non-union and avascular necrosis.",
+   null,
+   "Not indicated without a confirmed fracture.",
+   "Bone scan is not a first-line ED investigation.",
+   "Inadequate."
+  ],
+  "e": "Up to 20% of scaphoid fractures are not seen on initial X-ray. The proximal pole has a retrograde blood supply, which means a risk of AVN. Early MRI is the most accurate and cost-effective approach in many systems, allowing early return to work if negative. Clinical tests: snuffbox tenderness, scaphoid tubercle tenderness, and pain on axial compression of the thumb (combined they improve specificity).",
+  "p": [
+   "Proximal pole fractures: highest risk of AVN."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Wrist and forearm injuries",
+   "NICE NG38 Fractures (non-complex): assessment and management"
+  ]
+ },
+ {
+  "id": "msk-06",
+  "s": "msk",
+  "t": "Posterior hip dislocation",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "After a head-on MVA, a 30-year-old has a shortened, flexed, adducted and internally rotated right leg. X-ray confirms a posterior hip dislocation without fracture. What is the key management consideration?",
+  "o": [
+   "Elective reduction within 24 hours",
+   "Urgent reduction (ideally within 6 hours) under procedural sedation or GA, with sciatic nerve assessment before and after, then CT to check for occult fractures",
+   "Traction splint and observe",
+   "Open reduction mandatory",
+   "Weight bear as tolerated immediately"
+  ],
+  "a": 1,
+  "w": [
+   "Delayed reduction increases the risk of avascular necrosis of the femoral head.",
+   null,
+   "Not appropriate for a dislocated hip.",
+   "Closed reduction is first-line if there is no associated fracture requiring fixation.",
+   "Not appropriate before reduction."
+  ],
+  "e": "Posterior dislocation (about 90% of hip dislocations) is a dashboard injury. AVN risk rises with time to reduction (> 6 hours). Assess and document sciatic nerve function (peroneal division: dorsiflexion, first web space sensation). Reduction techniques: Allis, Captain Morgan, East Baltimore lift. Post-reduction CT for acetabular or femoral head fractures and joint congruity.",
+  "p": [
+   "Look for associated injuries: knee (patellar fracture, PCL), acetabulum, femoral shaft."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Hip and femur injuries",
+   "ATLS Student Course Manual, 10th ed."
+  ]
+ },
+ {
+  "id": "eye-01",
+  "s": "entoph",
+  "t": "Central retinal artery occlusion",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 70-year-old has sudden painless loss of vision in the right eye 90 minutes ago. Fundoscopy: pale retina with a cherry-red spot. There is a right RAPD. What is the most appropriate approach?",
+  "o": [
+   "Ocular massage and observation at home",
+   "Treat as a stroke equivalent: urgent stroke team and ophthalmology involvement (consider thrombolysis within 4.5 hours in centres offering it), ESR and CRP for GCA, and vascular work-up",
+   "Topical steroid drops",
+   "Outpatient ophthalmology review next week",
+   "Acetazolamide alone and discharge"
+  ],
+  "a": 1,
+  "w": [
+   "Conservative manoeuvres lack evidence and should not delay definitive assessment.",
+   null,
+   "Not relevant.",
+   "CRAO carries a high risk of stroke in the following days and weeks.",
+   "Acetazolamide has no proven benefit and does not address the embolic source."
+  ],
+  "e": "CRAO is an ocular stroke. Current guidelines (AHA 2021 scientific statement) support immediate referral to a stroke centre, with IV thrombolysis considered within 4.5 hours (evidence evolving, with trials in progress). Exclude GCA (urgent ESR/CRP, steroids if suspected). Work-up as for TIA or stroke: carotid imaging, ECG/monitoring for AF, echo. The stroke risk is highest in the first 1–2 weeks.",
+  "p": [
+   "Painless sudden monocular visual loss: CRAO, CRVO, vitreous haemorrhage, retinal detachment, GCA (AAION)."
+  ],
+  "r": [
+   "Mac Grory B et al. Management of central retinal artery occlusion: AHA scientific statement. Stroke 2021",
+   "Rosen's Emergency Medicine (10th ed.) – Ophthalmology"
+  ]
+ },
+ {
+  "id": "eye-02",
+  "s": "entoph",
+  "t": "Acute angle-closure glaucoma",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "drug-dosing",
+   "management"
+  ],
+  "q": "A 65-year-old has a painful red right eye, halos around lights, vomiting, a mid-dilated fixed pupil and a rock-hard globe. IOP is 58 mmHg. Which is the most appropriate initial systemic therapy?",
+  "o": [
+   "Atropine eye drops",
+   "Acetazolamide 500 mg IV (then orally), with topical timolol 0.5%, apraclonidine or brimonidine, pilocarpine once IOP begins to fall, analgesia and antiemetics; urgent ophthalmology for laser iridotomy",
+   "Topical steroid only",
+   "Oral prednisolone",
+   "Hot compresses"
+  ],
+  "a": 1,
+  "w": [
+   "Mydriatics worsen angle closure.",
+   null,
+   "Topical steroid may reduce inflammation but does not lower IOP acutely.",
+   "Not indicated.",
+   "Not indicated."
+  ],
+  "e": "Acute angle-closure crisis: pupillary block raises IOP and causes ischaemic optic nerve damage. Lower IOP quickly: acetazolamide (carbonic anhydrase inhibitor; caution with sulfa allergy and renal impairment), a topical beta-blocker, an alpha-agonist, and pilocarpine (works better once IOP < 40–50, as the ischaemic iris sphincter otherwise doesn't respond). Hyperosmotic agents (mannitol) for refractory cases. Definitive: laser peripheral iridotomy, including prophylactic iridotomy in the fellow eye.",
+  "p": [
+   "Precipitants: dim light, anticholinergics, sympathomimetics, topiramate (bilateral)."
+  ],
+  "r": [
+   "Royal Victorian Eye and Ear Hospital – Ophthalmology clinical guidelines: Acute angle closure",
+   "Therapeutic Guidelines: Ophthalmology – Angle-closure glaucoma"
+  ]
+ },
+ {
+  "id": "eye-03",
+  "s": "entoph",
+  "t": "Alkali eye injury",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid",
+   "procedure"
+  ],
+  "q": "A worker sustains an alkaline chemical splash to both eyes. What is the first priority in ED?",
+  "o": [
+   "Visual acuity and slit-lamp exam first",
+   "Immediate copious irrigation (after topical anaesthetic) with saline or Hartmann's until conjunctival pH is 7.0–7.5, sweeping the fornices, before detailed assessment",
+   "Fluorescein staining first",
+   "Topical antibiotics",
+   "Patch the eye"
+  ],
+  "a": 1,
+  "w": [
+   "Assessment delays irrigation; irrigation comes first (visual acuity is the exception that comes after irrigation).",
+   null,
+   "Staining is after irrigation.",
+   "Not the priority.",
+   "Not the priority."
+  ],
+  "e": "Alkali burns cause liquefactive necrosis and penetrate deeply, while acids cause coagulation necrosis that limits depth. Irrigate immediately and continuously (litres; use a Morgan lens if available), evert the lids and remove particulate matter. Check pH 5–10 minutes after stopping. Grade the injury (Roper-Hall or Dua): limbal ischaemia and corneal opacity indicate severity. Urgent ophthalmology.",
+  "p": [
+   "Irrigation first, history and acuity after.",
+   "Limbal blanching signals stem cell damage and a poor prognosis."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Ophthalmology",
+   "Royal Victorian Eye and Ear Hospital clinical guidelines – Chemical injury"
+  ]
+ },
+ {
+  "id": "eye-04",
+  "s": "entoph",
+  "t": "Orbital compartment syndrome",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "procedure",
+   "scenario"
+  ],
+  "q": "After facial trauma, a patient has a tense proptosed left eye, an RAPD, decreasing visual acuity and IOP 52 mmHg. What is the most appropriate immediate intervention?",
+  "o": [
+   "CT orbit then wait for ophthalmology",
+   "Lateral canthotomy and inferior cantholysis in ED, without delaying for imaging",
+   "IV acetazolamide alone",
+   "Eye patch and analgesia",
+   "Topical pilocarpine"
+  ],
+  "a": 1,
+  "w": [
+   "Irreversible ischaemic optic nerve injury can occur within 60–120 minutes; don't delay for CT.",
+   null,
+   "Medical therapy is an adjunct but insufficient.",
+   "Inappropriate.",
+   "Inappropriate."
+  ],
+  "e": "Orbital compartment syndrome (retrobulbar haemorrhage): proptosis, a tense orbit, reduced visual acuity, RAPD, raised IOP (> 40 mmHg), and restricted eye movements. Lateral canthotomy and cantholysis is an emergency physician skill. Under local anaesthetic, clamp the lateral canthus, incise it, then cut the inferior crus of the lateral canthal tendon until the lower lid is freely mobile. Then reassess IOP and vision, and refer to ophthalmology.",
+  "p": [
+   "A soft orbit after cantholysis with falling IOP means success.",
+   "In unconscious patients, look for a tense proptotic eye and RAPD."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Ophthalmology",
+   "McInnes G, Howes DW. Lateral canthotomy and cantholysis: a simple, vision-saving procedure. CJEM 2002"
+  ]
+ },
+ {
+  "id": "ent-01",
+  "s": "entoph",
+  "t": "Refractory epistaxis",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "management",
+   "procedure"
+  ],
+  "q": "A 74-year-old on apixaban has brisk epistaxis that continues despite 20 minutes of correct compression, topical vasoconstrictor and an anterior nasal tampon. Blood is flowing down the posterior pharynx. What is the most appropriate next step?",
+  "o": [
+   "Remove the pack and discharge on reduced apixaban",
+   "Posterior packing or a dual-balloon device (or Foley catheter), admission, ENT referral for possible endoscopic sphenopalatine artery ligation or embolisation, and anticoagulation review",
+   "Silver nitrate cautery of the posterior septum blindly",
+   "Oral TXA only",
+   "Ice pack to the forehead"
+  ],
+  "a": 1,
+  "w": [
+   "Uncontrolled bleeding is unsafe for discharge.",
+   null,
+   "Cautery is for visible anterior bleeding points and is not bilateral.",
+   "TXA is an adjunct (topical TXA has evidence), not definitive here.",
+   "Ineffective."
+  ],
+  "e": "About 90% of epistaxis is anterior (Little's area). Posterior bleeding is more common in older, hypertensive or anticoagulated patients. Escalation: first aid compression, then topical vasoconstrictor and anaesthetic, then cautery, then anterior pack, then posterior or dual-balloon pack, then ENT for sphenopalatine artery ligation or IR embolisation. Posterior packs carry risks of airway obstruction, hypoxia and the nasopulmonary reflex, so admit with monitoring. Anticoagulation reversal depends on severity.",
+  "p": [
+   "Topical TXA (e.g. 500 mg on a pledget) can help stop anterior bleeding (Zahed et al.).",
+   "NoPAC trial (Reuben et al., 2021) found topical TXA was not superior to placebo for avoiding anterior packing; evidence is mixed."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Otolaryngology",
+   "Tunkel DE et al. AAO-HNS Clinical practice guideline: Nosebleed (Epistaxis). 2020"
+  ]
+ },
+ {
+  "id": "ent-02",
+  "s": "entoph",
+  "t": "Post-tonsillectomy haemorrhage",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management",
+   "prioritisation"
+  ],
+  "q": "A 20-year-old 7 days post-tonsillectomy presents spitting fresh blood with clots. HR 115. Outline your ED management (8 marks).",
+  "m": [
+   [
+    "Sit upright, leaning forward; Yankauer suction; prepare for a difficult airway (two suctions, experienced operator); call ENT and anaesthetics early",
+    2,
+    [
+     "upright",
+     "suction",
+     "ent",
+     "anaesthe",
+     "airway"
+    ]
+   ],
+   [
+    "IV access, FBC, group and hold or crossmatch, coagulation; resuscitation with blood as needed",
+    2,
+    [
+     "iv access",
+     "crossmatch",
+     "group",
+     "coag",
+     "blood"
+    ]
+   ],
+   [
+    "Tranexamic acid (IV 1 g, or topical or nebulised); topical adrenaline (1:10,000) on a swab or hydrogen peroxide gargles per local protocol",
+    2,
+    [
+     "tranexamic",
+     "txa",
+     "adrenaline",
+     "hydrogen peroxide"
+    ]
+   ],
+   [
+    "Direct pressure to the tonsillar fossa with an adrenaline-soaked gauze on a Magill forceps if tolerated; theatre for definitive control if ongoing bleeding",
+    1,
+    [
+     "pressure",
+     "gauze",
+     "magill",
+     "theatre"
+    ]
+   ],
+   [
+    "If intubation is needed: RSI with large-bore suction, a smaller ETT, and a surgical airway plan; blood obscures the view",
+    1,
+    [
+     "rsi",
+     "intubat",
+     "surgical airway",
+     "smaller"
+    ]
+   ]
+  ],
+  "e": "Secondary post-tonsillectomy haemorrhage (5–10 days) is often heralded by small 'sentinel' bleeds. Blood loss is underestimated because patients swallow it. Treat any bleed seriously: admit even if it has stopped. Airway management is the main danger.",
+  "p": [
+   "Sentinel bleeds often precede major haemorrhage: admit."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Otolaryngology",
+   "ENT UK / local health service guidelines on post-tonsillectomy haemorrhage"
+  ]
+ },
+ {
+  "id": "ent-03",
+  "s": "entoph",
+  "t": "Ludwig's angina",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "prioritisation"
+  ],
+  "q": "A 40-year-old with a dental abscess has bilateral submandibular swelling, an elevated tongue, drooling, muffled voice and stridor. SpO2 is 96%. What is the most appropriate airway strategy?",
+  "o": [
+   "RSI in ED by the most junior doctor",
+   "Keep the patient upright and calm; call senior anaesthetics and ENT; secure the airway in a controlled environment (awake fibreoptic intubation or awake tracheostomy under local anaesthetic), with a front-of-neck access plan; IV antibiotics and dexamethasone",
+   "Lie supine for CT neck first",
+   "Nebulised salbutamol",
+   "Discharge on oral antibiotics"
+  ],
+  "a": 1,
+  "w": [
+   "Standard RSI may convert a partially obstructed airway into a CICO situation.",
+   null,
+   "Lying supine can precipitate obstruction; CT is only if the airway is stable and the patient is accompanied by an airway-capable team.",
+   "Not indicated.",
+   "Dangerous."
+  ],
+  "e": "Ludwig's angina is a bilateral cellulitis of the submandibular, sublingual and submental spaces, usually odontogenic (2nd/3rd molar). Airway compromise is the main cause of death. Management: airway in a controlled setting, IV antibiotics (eTG: e.g. benzylpenicillin plus metronidazole, or amoxicillin–clavulanate; broaden in severe cases), dexamethasone to reduce oedema, and surgical drainage.",
+  "p": [
+   "A 'hot potato' voice, drooling, trismus and neck swelling are airway red flags."
+  ],
+  "r": [
+   "Therapeutic Guidelines: Antibiotic – Severe odontogenic infections",
+   "Rosen's Emergency Medicine (10th ed.) – Oral medicine"
+  ]
+ },
+ {
+  "id": "psy-01",
+  "s": "psych",
+  "t": "Acute behavioural disturbance",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "drug-dosing",
+   "scenario"
+  ],
+  "q": "A 30-year-old man with methamphetamine intoxication is violent and has failed verbal de-escalation, posing an imminent risk to himself and staff. Which parenteral sedation is best supported by Australian ED evidence?",
+  "o": [
+   "Haloperidol 20 mg IV",
+   "Droperidol 10 mg IM (repeat 10 mg after 15 minutes if needed), with monitoring",
+   "Ketamine 10 mg/kg IM",
+   "Promethazine 50 mg IV only",
+   "Diazepam 40 mg IM"
+  ],
+  "a": 1,
+  "w": [
+   "High-dose IV haloperidol risks dystonia and QT prolongation, and is not first-line.",
+   null,
+   "Ketamine 4–5 mg/kg IM is used for severe or refractory cases; 10 mg/kg is excessive.",
+   "Promethazine alone is less effective.",
+   "IM diazepam is erratically absorbed."
+  ],
+  "e": "Australian studies (Isbister et al., DORM, DORM II) support IM droperidol 10 mg (plus a second 10 mg if needed) as effective and safe for acute behavioural disturbance, with a low incidence of QT-related arrhythmias. Midazolam IM is an alternative (more respiratory depression). Ketamine (4–5 mg/kg IM) for extreme agitation. Monitor in a resuscitation-capable area, then search for organic causes (hypoglycaemia, hypoxia, head injury, sepsis, toxins). Follow state mental health legislation and duty-of-care frameworks.",
+  "p": [
+   "Once sedated: check glucose, temperature, CK and ECG; look for injuries."
+  ],
+  "r": [
+   "Isbister GK et al. Randomized controlled trial of IM droperidol versus midazolam (DORM). Ann Emerg Med 2010",
+   "Calver L et al. Droperidol v. haloperidol for sedation (DORM II). Br J Psychiatry 2015",
+   "State health guidelines on acute severe behavioural disturbance in the ED (e.g. NSW Health, Queensland Health)"
+  ]
+ },
+ {
+  "id": "psy-02",
+  "s": "psych",
+  "t": "Assessment of decision-making capacity",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid"
+  ],
+  "q": "Which set of elements best describes the functional test of decision-making capacity?",
+  "o": [
+   "Orientation to time, place and person",
+   "Ability to understand relevant information, retain it, use or weigh it to make a decision, and communicate the decision",
+   "Mini-Mental State Examination score above 24",
+   "Agreeing with the treating doctor's recommendation",
+   "Absence of any psychiatric diagnosis"
+  ],
+  "a": 1,
+  "w": [
+   "Orientation alone does not establish capacity.",
+   null,
+   "Cognitive screening scores do not determine capacity for a specific decision.",
+   "Patients can make unwise decisions and still have capacity.",
+   "Psychiatric illness does not automatically remove capacity."
+  ],
+  "e": "Capacity is decision-specific and time-specific, and presumed unless shown otherwise. The functional test: understand, retain, use or weigh, and communicate. In emergencies where capacity is lacking, treat under the common law doctrine of necessity or the relevant state or territory guardianship or mental health legislation, in the patient's best interests, and consult substitute decision-makers or advance care directives. Document the assessment specifically.",
+  "p": [
+   "The more serious the consequence of the decision, the more rigorous the assessment should be."
+  ],
+  "r": [
+   "NSW Health / state guardianship legislation – Capacity toolkit",
+   "Appelbaum PS. Assessment of patients' competence to consent to treatment. NEJM 2007"
+  ]
+ },
+ {
+  "id": "psy-03",
+  "s": "psych",
+  "t": "Suicide risk assessment in ED",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 35-year-old presents after an overdose of 10 paracetamol tablets taken with suicidal intent; she is now medically cleared. Outline your psychosocial assessment and management in ED (8 marks).",
+  "m": [
+   [
+    "Current suicidality: ideation, intent, plan, lethality, preparatory acts, hopelessness, feelings about surviving",
+    2,
+    [
+     "ideation",
+     "intent",
+     "plan",
+     "lethal",
+     "hopeless"
+    ]
+   ],
+   [
+    "Risk factors: previous attempts, mental illness, substance use, recent loss, social isolation, chronic pain; protective factors (children, supports, future plans)",
+    2,
+    [
+     "previous",
+     "substance",
+     "alcohol",
+     "protective",
+     "support",
+     "loss"
+    ]
+   ],
+   [
+    "Collateral history (family, GP, mental health team); access to means (medications, firearms) with means restriction",
+    1,
+    [
+     "collateral",
+     "means",
+     "firearm",
+     "family"
+    ]
+   ],
+   [
+    "Avoid relying on risk-prediction scales or stratification alone; formulate needs-based management (NICE 2022)",
+    1,
+    [
+     "scale",
+     "prediction",
+     "stratification",
+     "formulat"
+    ]
+   ],
+   [
+    "Collaborative safety planning; mental health team review; disposition (admission, including under the Mental Health Act if indicated, or discharge with follow-up within 24–72 hours)",
+    2,
+    [
+     "safety plan",
+     "mental health",
+     "admission",
+     "mental health act",
+     "follow-up",
+     "follow up"
+    ]
+   ]
+  ],
+  "e": "Risk scales have poor predictive value and should not determine management alone (NICE NG225, 2022). Use a therapeutic, non-judgemental approach. Look for intoxication, which may need re-evaluation when sober. Caring contacts and follow-up after ED discharge reduce repeat attempts.",
+  "p": [
+   "The period after discharge is high risk: arrange early follow-up.",
+   "Ask directly about suicide; it doesn't increase risk."
+  ],
+  "r": [
+   "NICE NG225: Self-harm: assessment, management and preventing recurrence (2022)",
+   "RANZCP Clinical Practice Guidelines for the management of deliberate self-harm (2016)"
+  ]
+ },
+ {
+  "id": "psy-04",
+  "s": "psych",
+  "t": "Delirium vs primary psychosis",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "ddx"
+  ],
+  "q": "An 80-year-old is newly 'psychotic' with visual hallucinations. Which feature most strongly favours delirium over a primary psychiatric disorder?",
+  "o": [
+   "Auditory hallucinations",
+   "Acute onset with fluctuating course and inattention",
+   "Long history of schizophrenia",
+   "Normal level of consciousness throughout",
+   "Systematised delusions"
+  ],
+  "a": 1,
+  "w": [
+   "Auditory hallucinations are more typical of primary psychosis; delirium more often has visual ones.",
+   null,
+   "A pre-existing disorder doesn't exclude delirium.",
+   "Altered consciousness supports delirium.",
+   "Systematised delusions favour primary psychosis."
+  ],
+  "e": "Confusion Assessment Method (CAM): acute onset and fluctuating course AND inattention, PLUS either disorganised thinking or altered level of consciousness. The 4AT is a rapid validated ED tool. New 'psychosis' in an older patient is delirium until proven otherwise: search for infection, drugs (anticholinergics, opioids, benzodiazepines), urinary retention, constipation, hypoxia, metabolic causes, stroke and alcohol withdrawal.",
+  "p": [
+   "Hypoactive delirium is common and often missed."
+  ],
+  "r": [
+   "Inouye SK et al. Clarifying confusion: the CAM. Ann Intern Med 1990",
+   "Bellelli G et al. Validation of the 4AT. Age Ageing 2014"
+  ]
+ },
+ {
+  "id": "pro-01",
+  "s": "proc",
+  "t": "CICO – front of neck access",
+  "y": "saq",
+  "d": "fellowship",
+  "g": [
+   "procedure",
+   "prioritisation"
+  ],
+  "q": "During RSI you cannot intubate, cannot ventilate with a facemask, and cannot oxygenate with a supraglottic airway. SpO2 is falling. Describe the steps of scalpel–bougie–tube cricothyroidotomy (10 marks).",
+  "m": [
+   [
+    "Declare CICO aloud, call for help and the FONA kit, and continue attempts at upper airway oxygenation; ensure full neuromuscular blockade",
+    2,
+    [
+     "declare",
+     "cico",
+     "help",
+     "oxygenat",
+     "paralys",
+     "neuromuscular"
+    ]
+   ],
+   [
+    "Extend the neck; identify the cricothyroid membrane by 'laryngeal handshake' palpation (vertical midline incision if not palpable)",
+    2,
+    [
+     "extend",
+     "laryngeal handshake",
+     "cricothyroid",
+     "palpat",
+     "vertical"
+    ]
+   ],
+   [
+    "Transverse stab incision through skin and membrane with a size-10 scalpel, blade facing caudally; rotate the blade 90° (sharp edge caudal)",
+    2,
+    [
+     "transverse",
+     "scalpel",
+     "rotate",
+     "90",
+     "stab"
+    ]
+   ],
+   [
+    "Slide the bougie along the blade into the trachea (feel for tracheal rings or hold-up), then railroad a 6.0 cuffed ETT over the bougie",
+    2,
+    [
+     "bougie",
+     "6.0",
+     "railroad",
+     "cuffed"
+    ]
+   ],
+   [
+    "Inflate the cuff, ventilate, confirm with waveform capnography, secure the tube, and arrange definitive surgical review",
+    2,
+    [
+     "capnograph",
+     "etco2",
+     "confirm",
+     "secure",
+     "inflate"
+    ]
+   ]
+  ],
+  "e": "Model answer per the Difficult Airway Society 2015 guidelines and the Vortex approach: when each lifeline (facemask, SGA, ETT) has had a best attempt without restoring oxygenation, declare CICO and move immediately to front-of-neck access. The scalpel–bougie–tube technique is fast and reliable. Scenario-based simulation training is essential. Needle cricothyroidotomy (cannula) has high failure rates in adults.",
+  "p": [
+   "The biggest error in CICO is delay in declaring it.",
+   "Rehearse the 'laryngeal handshake' on every intubation."
+  ],
+  "r": [
+   "Frerk C et al. Difficult Airway Society 2015 guidelines. Br J Anaesth 2015",
+   "Chrimes N. The Vortex: a universal high-acuity implementation tool for emergency airway management. Br J Anaesth 2016",
+   "ANZCA PG56 Guideline on equipment to manage difficult airways"
+  ]
+ },
+ {
+  "id": "pro-02",
+  "s": "proc",
+  "t": "Laryngospasm during procedural sedation",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "procedure",
+   "management"
+  ],
+  "q": "During ketamine sedation for a forearm reduction, a 10-year-old develops stridor, then silent chest movement with falling SpO2. What is the correct initial management?",
+  "o": [
+   "Give more ketamine",
+   "Jaw thrust with Larson's manoeuvre (pressure in the laryngospasm notch) and CPAP with 100% oxygen via bag-valve-mask; if refractory, deepen sedation (e.g. propofol) and give suxamethonium if needed",
+   "Immediate cricothyroidotomy",
+   "Nebulised salbutamol",
+   "Naloxone"
+  ],
+  "a": 1,
+  "w": [
+   "Further ketamine doesn't treat laryngospasm and may worsen secretions.",
+   null,
+   "Surgical airway is a last resort; laryngospasm usually responds to the first-line steps.",
+   "Bronchospasm treatment does not address glottic closure.",
+   "Ketamine is not an opioid."
+  ],
+  "e": "Ketamine-associated laryngospasm occurs in about 0.3% of sedations. Risk factors: URTI, oropharyngeal procedures, high doses, and age < 3 months. Escalation: suction, airway manoeuvres, CPAP; then propofol to deepen; then suxamethonium (low dose 0.1–0.5 mg/kg, or full intubating dose 1–2 mg/kg) with BVM ventilation or intubation. Atropine for bradycardia in children. Prepare a full sedation set-up and a dedicated sedationist.",
+  "p": [
+   "Laryngospasm notch: behind the earlobe, between the mastoid and the condyle of the mandible."
+  ],
+  "r": [
+   "Green SM et al. Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update. Ann Emerg Med 2011",
+   "ANZCA PG09(G) Guideline on procedural sedation (endorsed by ACEM)"
+  ]
+ },
+ {
+  "id": "pro-03",
+  "s": "proc",
+  "t": "Chest decompression site",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "procedure",
+   "rapid"
+  ],
+  "q": "According to ATLS 10th edition, what is the recommended needle decompression site for tension pneumothorax in adults?",
+  "o": [
+   "2nd intercostal space, midclavicular line",
+   "4th or 5th intercostal space, just anterior to the midaxillary line",
+   "7th intercostal space, posterior axillary line",
+   "Subxiphoid",
+   "Suprasternal notch"
+  ],
+  "a": 1,
+  "w": [
+   "This was the historic site; chest wall thickness often exceeds standard needle length in adults, especially in larger patients.",
+   null,
+   "Too low and posterior; risk of injury to the diaphragm, liver or spleen.",
+   "Not appropriate.",
+   "Not appropriate."
+  ],
+  "e": "ATLS 10 changed the adult site to the 4th/5th ICS anterior to the midaxillary line (the 2nd ICS MCL remains for children). In a ventilated patient, finger thoracostomy (blunt dissection in the safe triangle) is more reliable. The safe triangle is bordered by the lateral edge of pectoralis major, the lateral edge of latissimus dorsi, a line along the 5th intercostal space, with the apex below the axilla. Follow with an intercostal catheter.",
+  "p": [
+   "Needle decompression failure rates are high; be ready to do a finger thoracostomy."
+  ],
+  "r": [
+   "ATLS Student Course Manual, 10th ed. (American College of Surgeons, 2018)"
+  ]
+ },
+ {
+  "id": "pro-04",
+  "s": "proc",
+  "t": "Local anaesthetic systemic toxicity",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "drug-dosing",
+   "procedure"
+  ],
+  "q": "Shortly after a fascia iliaca block with 40 mL of 0.5% ropivacaine in a frail 50 kg woman, she becomes agitated, then seizes and develops a broad-complex bradycardia. What is the specific treatment?",
+  "o": [
+   "Sodium bicarbonate",
+   "20% lipid emulsion: 1.5 mL/kg IV bolus over about 1 minute, then infusion 15 mL/kg/hour, repeating boluses (max 3) and doubling the infusion if unstable; plus seizure control and ALS (smaller adrenaline doses ≤ 1 mcg/kg)",
+   "Vasopressin",
+   "Lignocaine for arrhythmia",
+   "Phenytoin for seizures"
+  ],
+  "a": 1,
+  "w": [
+   "Bicarbonate is not the specific treatment for LAST (unlike TCA toxicity).",
+   null,
+   "Vasopressin is not recommended in LAST.",
+   "Lignocaine is itself a local anaesthetic and worsens toxicity.",
+   "Benzodiazepines are first-line; propofol can be used if haemodynamically stable."
+  ],
+  "e": "Ropivacaine maximum dose is about 3 mg/kg; here 200 mg = 4 mg/kg in a frail patient, an overdose. LAST presents with CNS (perioral tingling, agitation, seizures) then cardiovascular toxicity (bradycardia, broad QRS, VF, asystole). Treatment (ANZCA/AAGBI): stop injecting, call for help, airway and oxygen, benzodiazepine for seizures, lipid emulsion, ALS with prolonged CPR (possibly > 1 hour), and ECMO. Prevention: ultrasound guidance, aspiration, incremental injection, and dose calculation by ideal weight.",
+  "p": [
+   "Max doses: lignocaine 3 mg/kg (7 mg/kg with adrenaline); ropivacaine 3 mg/kg; bupivacaine 2 mg/kg."
+  ],
+  "r": [
+   "ANZCA – Management of Severe Local Anaesthetic Toxicity (guideline/card)",
+   "Association of Anaesthetists – Management of severe local anaesthetic toxicity (2010)"
+  ]
+ },
+ {
+  "id": "pro-05",
+  "s": "proc",
+  "t": "Failed intubation – Vortex",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "procedure",
+   "prioritisation"
+  ],
+  "q": "Your first 'best attempt' at intubation fails and SpO2 is 92% and falling. Per the Vortex approach, what should happen next?",
+  "o": [
+   "Repeated attempts at intubation until success",
+   "Move to another lifeline (SGA or facemask) and make a best attempt at that; if best attempts at all three lifelines fail, declare CICO and perform front-of-neck access",
+   "Wake the patient up by waiting for suxamethonium to wear off, regardless of saturation",
+   "Give more paralytic only",
+   "Blind nasal intubation"
+  ],
+  "a": 1,
+  "w": [
+   "Multiple intubation attempts cause trauma, oedema and desaturation.",
+   null,
+   "Waking the patient can be an option when oxygenation is maintained, but is not reliable in emergencies.",
+   "Paralysis is required, but on its own it is not a plan.",
+   "Not recommended in this scenario."
+  ],
+  "e": "Vortex: three non-surgical lifelines (facemask, SGA, ETT), each with up to three attempts, at least one being a 'best effort' with optimisations (positioning, adjuncts, a different operator or device, muscle relaxation). Restored alveolar oxygenation (confirmed by ETCO2) means the 'green zone': pause and plan. Failure of best efforts at all three means CICO: declare it and perform FONA.",
+  "p": [
+   "Capnography confirms ventilation; any lifeline that gives ETCO2 is a win."
+  ],
+  "r": [
+   "Chrimes N. The Vortex approach (vortexapproach.org). Br J Anaesth 2016",
+   "ANZCA PG56 Guideline on equipment to manage difficult airways"
+  ]
+ },
+ {
+  "id": "gov-01",
+  "s": "gov",
+  "t": "Open disclosure",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid"
+  ],
+  "q": "Under the Australian Open Disclosure Framework, which statement is correct?",
+  "o": [
+   "An apology is an admission of legal liability and should be avoided",
+   "An expression of regret (including the word 'sorry') is a key element and is protected by apology provisions in Australian state and territory legislation; disclosure should be timely, factual and supported",
+   "Open disclosure is optional for serious incidents",
+   "Only the hospital lawyer may speak to the family",
+   "Disclosure should wait until a root cause analysis is complete"
+  ],
+  "a": 1,
+  "w": [
+   "Apology laws in all states and territories protect expressions of regret from being admissions of liability (detail varies).",
+   null,
+   "It is an expected standard (NSQHS Standards).",
+   "Clinicians are central to disclosure, with support.",
+   "Initial disclosure should occur promptly (ideally within 24 hours), with ongoing communication."
+  ],
+  "e": "Australian Open Disclosure Framework (ACSQHC, 2013) elements: acknowledgement, apology or expression of regret, a factual explanation, an opportunity for the patient and family to relate their experience, and an explanation of the steps being taken to manage the event and prevent recurrence. It is part of NSQHS Standard 1 (Clinical Governance). Document all discussions.",
+  "p": [
+   "Saying 'I'm sorry this happened' is not admitting fault."
+  ],
+  "r": [
+   "Australian Commission on Safety and Quality in Health Care – Australian Open Disclosure Framework (2013)",
+   "NSQHS Standards (2nd ed.) – Clinical Governance Standard"
+  ]
+ },
+ {
+  "id": "gov-02",
+  "s": "gov",
+  "t": "Access block",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid"
+  ],
+  "q": "How does ACEM define access block?",
+  "o": [
+   "Any patient waiting more than 1 hour to see a doctor",
+   "The situation where patients who require admission have a total ED length of stay exceeding 8 hours, because of lack of inpatient bed access",
+   "Patients who leave without being seen",
+   "Ambulance ramping exceeding 30 minutes",
+   "ED occupancy over 100%"
+  ],
+  "a": 1,
+  "w": [
+   "This is a waiting-time metric, not access block.",
+   null,
+   "This is a different performance indicator.",
+   "Ramping is a consequence of access block but not its definition.",
+   "Overcrowding is related, but this is not the definition."
+  ],
+  "e": "ACEM: access block is the situation where patients who require inpatient care are unable to gain access to appropriate hospital beds within a reasonable time frame; the measured standard is ED LOS > 8 hours for admitted patients. Access block is associated with increased mortality (e.g. Sprivulis et al., MJA 2006), longer inpatient stays and patient harm. It is primarily a whole-of-hospital capacity problem.",
+  "p": [
+   "ED overcrowding is mostly an output problem, not an input problem."
+  ],
+  "r": [
+   "ACEM – Statement on Access Block and Policy on Standard Terminology",
+   "Sprivulis PC et al. The association between hospital overcrowding and mortality. Med J Aust 2006"
+  ]
+ },
+ {
+  "id": "gov-03",
+  "s": "gov",
+  "t": "Impaired colleague",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "prioritisation"
+  ],
+  "q": "During a night shift you notice a registrar colleague smells of alcohol, has slurred speech and is about to perform a procedure. Outline your management (8 marks).",
+  "m": [
+   [
+    "Immediate patient safety: stop the procedure and remove the colleague from clinical duties; arrange handover of their patients",
+    2,
+    [
+     "stop",
+     "remove",
+     "patient safety",
+     "handover"
+    ]
+   ],
+   [
+    "Private, compassionate conversation; ensure the colleague's own safety (e.g. not driving home, not left alone if at risk)",
+    2,
+    [
+     "private",
+     "compassion",
+     "safety",
+     "driving",
+     "welfare"
+    ]
+   ],
+   [
+    "Escalate to the senior on call or director (clinical governance); document objectively",
+    1,
+    [
+     "escalat",
+     "director",
+     "senior",
+     "document"
+    ]
+   ],
+   [
+    "Mandatory notification obligations to Ahpra (practising while impaired, placing the public at substantial risk of harm); know jurisdictional differences",
+    2,
+    [
+     "ahpra",
+     "mandatory",
+     "notif"
+    ]
+   ],
+   [
+    "Support: Doctors' Health Advisory Service, Employee Assistance Program, return-to-work planning",
+    1,
+    [
+     "doctors health",
+     "eap",
+     "employee assistance",
+     "support"
+    ]
+   ]
+  ],
+  "e": "Model answer: patient safety comes first, while treating the colleague with compassion. Under the Health Practitioner Regulation National Law, practitioners must notify Ahpra of 'notifiable conduct', including practising while intoxicated by alcohol or drugs. Amendments clarify thresholds for treating practitioners (WA differs). Support resources include Doctors' Health Advisory Services and the Drs4Drs network.",
+  "p": [
+   "Mandatory notification for intoxication at work applies to any practitioner colleague, not only a treating doctor."
+  ],
+  "r": [
+   "Ahpra – Guidelines: Mandatory notifications about registered health practitioners (2020)",
+   "Medical Board of Australia – Good Medical Practice: A code of conduct for doctors in Australia"
+  ]
+ },
+ {
+  "id": "gov-04",
+  "s": "gov",
+  "t": "Clinical handover",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid"
+  ],
+  "q": "Which structured tool is widely recommended in Australian health services for clinical handover?",
+  "o": [
+   "SOAP",
+   "ISBAR (Identify, Situation, Background, Assessment, Recommendation)",
+   "APGAR",
+   "SAMPLE",
+   "DRSABCD"
+  ],
+  "a": 1,
+  "w": [
+   "SOAP is a note-writing format.",
+   null,
+   "APGAR is a neonatal score.",
+   "SAMPLE is a history mnemonic.",
+   "DRSABCD is the basic life support sequence."
+  ],
+  "e": "ISBAR is promoted by the ACSQHC (NSQHS Standard 6: Communicating for Safety) to improve the quality and safety of clinical handover. Other structures include IMIST-AMBO for ambulance-to-ED handover. Good handover includes closed-loop communication, read-back, and patient involvement where possible.",
+  "p": [
+   "IMIST-AMBO is used for ambulance-to-ED handover in several states."
+  ],
+  "r": [
+   "Australian Commission on Safety and Quality in Health Care – NSQHS Standard 6: Communicating for Safety"
+  ]
+ },
+ {
+  "id": "gov-05",
+  "s": "gov",
+  "t": "Predictive values",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "rapid"
+  ],
+  "q": "A test has 90% sensitivity and 80% specificity. In a population with 10% disease prevalence, what is the positive predictive value?",
+  "o": [
+   "90%",
+   "About 33%",
+   "About 50%",
+   "About 80%",
+   "About 99%"
+  ],
+  "a": 1,
+  "w": [
+   "This is sensitivity.",
+   null,
+   "Miscalculation.",
+   "This is specificity.",
+   "This is close to the NPV (about 98.6%), not the PPV."
+  ],
+  "e": "Per 1000 people: 100 diseased, 900 healthy. True positives = 90; false negatives = 10; true negatives = 720; false positives = 180. PPV = 90/(90+180) = 33%. NPV = 720/(720+10) = 98.6%. Predictive values depend on prevalence; sensitivity and specificity do not. LR+ = 0.9/0.2 = 4.5; LR− = 0.1/0.8 = 0.125.",
+  "p": [
+   "Low pretest probability plus a moderately specific test means many false positives (e.g. D-dimer in low-risk populations)."
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Evidence-based medicine principles"
+  ]
+ },
+ {
+  "id": "gov-06",
+  "s": "gov",
+  "t": "Number needed to treat",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid"
+  ],
+  "q": "In an RCT, mortality was 10% in the control group and 6% in the treatment group. What is the NNT?",
+  "o": [
+   "4",
+   "25",
+   "40",
+   "10",
+   "6"
+  ],
+  "a": 1,
+  "w": [
+   "This is the absolute risk reduction (in %), not the NNT.",
+   null,
+   "Miscalculation.",
+   "Miscalculation.",
+   "Miscalculation."
+  ],
+  "e": "Absolute risk reduction = 10% − 6% = 4% (0.04). NNT = 1/ARR = 25. Relative risk = 0.6; relative risk reduction = 40%. RRR is often reported to make results look impressive; ARR and NNT are more clinically meaningful.",
+  "p": [
+   "Always ask: what is the baseline risk?"
+  ],
+  "r": [
+   "Rosen's Emergency Medicine (10th ed.) – Evidence-based medicine principles"
+  ]
+ }
+]

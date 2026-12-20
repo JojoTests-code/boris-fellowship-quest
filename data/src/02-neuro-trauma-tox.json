@@ -1,0 +1,1200 @@
+[
+ {
+  "id": "neu-01",
+  "s": "neuro",
+  "t": "Stroke thrombolysis eligibility",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 78-year-old presents 2 hours after sudden right hemiparesis and aphasia (NIHSS 12). Non-contrast CT shows no haemorrhage. Which statement about IV thrombolysis is correct?",
+  "o": [
+   "Age over 80 is an absolute contraindication",
+   "BP must be lowered to < 185/110 mmHg before lysis and kept < 180/105 mmHg for 24 hours afterwards",
+   "A dose of apixaban 6 hours ago does not matter",
+   "CT perfusion is mandatory before lysis within 4.5 hours",
+   "A capillary glucose of 2.4 mmol/L can be ignored if the deficit is typical"
+  ],
+  "a": 1,
+  "w": [
+   "Age alone is not a contraindication; benefit is seen in older patients.",
+   null,
+   "DOAC use within 48 hours is generally a contraindication unless specific drug levels are normal (or after idarucizumab reversal for dabigatran).",
+   "Non-contrast CT is sufficient within 4.5 hours; perfusion imaging is used for later or wake-up presentations and for thrombectomy selection.",
+   "Hypoglycaemia is a classic stroke mimic and must be corrected and the patient reassessed before thrombolysis."
+  ],
+  "e": "The Australian and NZ Living Stroke Guidelines recommend IV thrombolysis within 4.5 hours of onset for eligible patients. Tenecteplase 0.25 mg/kg (max 25 mg) single bolus is now recommended in Australia as an alternative to (and is widely replacing) alteplase 0.9 mg/kg. BP must be < 185/110 before and < 180/105 for 24 hours after. Check glucose. With NIHSS 12 and aphasia, also get a CT angiogram for large vessel occlusion; this must not delay lysis.",
+  "p": [
+   "Door-to-needle target is under 60 minutes; lysis is not delayed for CTA or bloods unless coagulopathy is suspected.",
+   "Watch for orolingual angioedema after lysis, especially with ACE inhibitors."
+  ],
+  "r": [
+   "Stroke Foundation – Australian and New Zealand Living Clinical Guidelines for Stroke Management",
+   "Campbell BCV et al. Tenecteplase versus alteplase before thrombectomy (EXTEND-IA TNK). NEJM 2018"
+  ]
+ },
+ {
+  "id": "neu-02",
+  "s": "neuro",
+  "t": "Endovascular thrombectomy window",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "imaging",
+   "management"
+  ],
+  "q": "A 66-year-old was last seen well 14 hours ago and now has a left MCA syndrome (NIHSS 16). CT shows no established large infarct; CTA shows an M1 occlusion; CT perfusion shows a small core with a large penumbra. What is the best management?",
+  "o": [
+   "Supportive care only, as he is outside all treatment windows",
+   "IV thrombolysis now",
+   "Urgent endovascular thrombectomy",
+   "Aspirin 300 mg and admit to the stroke unit, with thrombectomy only if he deteriorates",
+   "MRI first to confirm the diagnosis before any decision"
+  ],
+  "a": 2,
+  "w": [
+   "DAWN and DEFUSE-3 extended thrombectomy to 24 hours in patients selected by imaging.",
+   "Lysis beyond 4.5 hours is only used in selected perfusion-imaging protocols (e.g., EXTEND) and must not delay thrombectomy; the key intervention here is thrombectomy.",
+   null,
+   "Antiplatelets should be withheld when reperfusion therapy is planned; delaying EVT loses brain.",
+   "Perfusion CT has already selected him; further imaging delays treatment."
+  ],
+  "e": "Endovascular thrombectomy for anterior circulation large vessel occlusion is strongly recommended within 6 hours, and up to 24 hours in patients with a perfusion or clinical–core mismatch (DAWN, DEFUSE-3). Recent trials (SELECT2, ANGEL-ASPECT) support EVT even in some large-core strokes. Basilar artery occlusion has its own evidence (ATTENTION, BAOCHE) for EVT up to 24 hours. Rapid transfer to a thrombectomy-capable centre is key (\"time is brain\").",
+  "p": [
+   "NNT for EVT in LVO is about 3 for reduced disability, one of the most effective treatments in medicine.",
+   "Wake-up stroke: perfusion or DWI–FLAIR mismatch imaging can still enable treatment."
+  ],
+  "r": [
+   "Nogueira RG et al. DAWN. NEJM 2018",
+   "Albers GW et al. DEFUSE-3. NEJM 2018",
+   "Stroke Foundation – Living Clinical Guidelines for Stroke Management"
+  ]
+ },
+ {
+  "id": "neu-03",
+  "s": "neuro",
+  "t": "Subarachnoid haemorrhage",
+  "y": "saq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management",
+   "imaging"
+  ],
+  "q": "A 45-year-old woman had a sudden severe headache peaking within one minute, 4 hours ago. GCS 15, no focal deficit. Outline your diagnostic approach and management if the diagnosis is confirmed (10 marks).",
+  "m": [
+   [
+    "Non-contrast CT brain: within 6 hours of onset on a modern scanner reported by an experienced radiologist, sensitivity is close to 100%",
+    2,
+    [
+     "ct",
+     "6 hours",
+     "six hours",
+     "sensitivity"
+    ]
+   ],
+   [
+    "If CT is negative but presentation is after 6 hours or there is concern: LP (≥ 12 hours from onset) for xanthochromia, or CT angiography",
+    2,
+    [
+     "lumbar",
+     "lp",
+     "xanthochromia",
+     "12",
+     "cta",
+     "angiograph"
+    ]
+   ],
+   [
+    "Ottawa SAH rule / clinical decision tool to select patients for investigation",
+    1,
+    [
+     "ottawa"
+    ]
+   ],
+   [
+    "Confirmed aneurysmal SAH: nimodipine 60 mg orally every 4 hours to reduce delayed cerebral ischaemia",
+    2,
+    [
+     "nimodipine",
+     "60"
+    ]
+   ],
+   [
+    "BP control (e.g. SBP < 160 mmHg) until the aneurysm is secured; analgesia and antiemetics; reverse anticoagulation",
+    2,
+    [
+     "sbp",
+     "160",
+     "bp",
+     "analges",
+     "antiemetic",
+     "reverse"
+    ]
+   ],
+   [
+    "Urgent neurosurgical or neurointerventional referral (coiling or clipping); monitor for hydrocephalus (EVD), seizures, re-bleeding and hyponatraemia",
+    1,
+    [
+     "neurosurg",
+     "coil",
+     "clip",
+     "hydroceph",
+     "evd",
+     "rebleed"
+    ]
+   ]
+  ],
+  "e": "Model answer: thunderclap headache warrants a SAH work-up. Apply the Ottawa SAH rule (≥ 1 of: age ≥ 40, neck pain or stiffness, witnessed LOC, onset during exertion, thunderclap onset, limited neck flexion). CT within 6 hours: sensitivity about 100% (Perry BMJ 2011) when read by experts. After 6 hours: LP ≥ 12 hours from onset (xanthochromia) or CTA, accepting that CTA finds incidental aneurysms. Management: ABC, GCS monitoring, nimodipine, BP control, reverse anticoagulants, treat seizures, normothermia and normoglycaemia, early neurosurgery and endovascular treatment, EVD for hydrocephalus. The re-bleed risk is highest in the first 24 hours.",
+  "p": [
+   "The 6-hour CT rule applies only to neurologically intact patients with thunderclap headache.",
+   "Hunt–Hess and WFNS grades predict outcome; know them."
+  ],
+  "r": [
+   "Perry JJ et al. Sensitivity of CT performed within six hours of onset of headache for diagnosis of SAH. BMJ 2011",
+   "Perry JJ et al. Ottawa SAH rule. JAMA 2013",
+   "Hoh BL et al. AHA/ASA Guideline for aneurysmal SAH 2023"
+  ]
+ },
+ {
+  "id": "neu-04",
+  "s": "neuro",
+  "t": "Status epilepticus – second-line",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "drug-dosing",
+   "management",
+   "rapid"
+  ],
+  "q": "A 70 kg man continues to seize after two appropriately dosed benzodiazepines. Which second-line agent and dose is appropriate?",
+  "o": [
+   "Levetiracetam 60 mg/kg IV (max 4500 mg) over about 10 minutes",
+   "Phenytoin 5 mg/kg IV over 5 minutes",
+   "Levetiracetam 500 mg IV",
+   "Sodium valproate 10 mg/kg IV",
+   "Third dose of midazolam then wait 20 minutes"
+  ],
+  "a": 0,
+  "w": [
+   null,
+   "The phenytoin loading dose is 20 mg/kg, infused no faster than 50 mg/min (cardiac monitoring needed).",
+   "500 mg is a maintenance-range dose and insufficient for status epilepticus.",
+   "The valproate loading dose is 40 mg/kg (max 3000 mg); avoid it in pregnancy and liver disease.",
+   "Benzodiazepine-refractory status needs a second-line agent now; delays increase refractoriness."
+  ],
+  "e": "ESETT (NEJM 2019) found levetiracetam (60 mg/kg, max 4500 mg), fosphenytoin (20 mg PE/kg) and valproate (40 mg/kg, max 3000 mg) similarly effective (about 45–47% cessation) for benzodiazepine-refractory convulsive status. Choose based on comorbidities: levetiracetam is easy and safe. If seizures continue (refractory status), proceed to anaesthetic agents (midazolam, propofol or thiopentone infusion) with intubation and EEG monitoring. Always check glucose and consider eclampsia, toxins (isoniazid → pyridoxine), hyponatraemia and infection.",
+  "p": [
+   "First-line benzodiazepine: midazolam 10 mg IM (≥ 40 kg) is as good as or better than IV lorazepam if access is delayed (RAMPART).",
+   "Non-convulsive status: suspect it if consciousness doesn't recover; get an EEG."
+  ],
+  "r": [
+   "Kapur J et al. ESETT. NEJM 2019",
+   "Silbergleit R et al. RAMPART. NEJM 2012",
+   "Therapeutic Guidelines: Neurology – Status epilepticus"
+  ]
+ },
+ {
+  "id": "neu-05",
+  "s": "neuro",
+  "t": "Guillain–Barré syndrome",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "prioritisation"
+  ],
+  "q": "A 40-year-old with 5 days of ascending weakness and areflexia after gastroenteritis now has a weak cough. Which finding most strongly indicates the need for ICU admission and elective intubation planning?",
+  "o": [
+   "SpO2 95% on room air",
+   "Forced vital capacity < 20 mL/kg",
+   "Absent ankle reflexes",
+   "Distal paraesthesia",
+   "CSF protein 1.2 g/L with normal cell count"
+  ],
+  "a": 1,
+  "w": [
+   "Oxygen saturation is a late marker of respiratory failure in neuromuscular disease; desaturation means imminent collapse.",
+   null,
+   "Areflexia is diagnostic, not prognostic for respiratory failure.",
+   "Sensory symptoms are common and do not predict ventilatory failure.",
+   "Albuminocytological dissociation supports the diagnosis but does not guide ventilatory decisions."
+  ],
+  "e": "'20/30/40 rule': FVC < 20 mL/kg, maximal inspiratory pressure weaker than −30 cmH2O, or maximal expiratory pressure < 40 cmH2O predicts respiratory failure. Other high-risk features: rapid progression, bulbar dysfunction, bilateral facial weakness, and autonomic instability (arrhythmias, labile BP; suxamethonium can cause hyperkalaemia, so avoid it). Treatment: IVIG 2 g/kg over 5 days or plasma exchange; steroids are not effective. EGRIS can predict ventilation need.",
+  "p": [
+   "Serial FVC (bedside spirometry) every few hours beats SpO2 and blood gases.",
+   "Avoid suxamethonium in GBS (denervation hyperkalaemia)."
+  ],
+  "r": [
+   "Leonhard SE et al. Diagnosis and management of GBS in ten steps. Nat Rev Neurol 2019",
+   "Rosen's Emergency Medicine (10th ed.) – Peripheral nerve disorders"
+  ]
+ },
+ {
+  "id": "neu-06",
+  "s": "neuro",
+  "t": "Giant cell arteritis",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 74-year-old woman has new temporal headache, jaw claudication, ESR 92 and 30 minutes of transient monocular visual loss this morning. What is the most appropriate management?",
+  "o": [
+   "Wait for temporal artery biopsy before starting steroids",
+   "Commence high-dose glucocorticoids immediately (e.g. IV methylprednisolone 500 mg–1 g daily for 3 days given the visual symptoms, or prednisolone 1 mg/kg), with urgent ophthalmology and rheumatology referral and biopsy or ultrasound within 1–2 weeks",
+   "Aspirin alone and outpatient review",
+   "Prednisolone 10 mg daily",
+   "Carotid duplex and anticoagulation"
+  ],
+  "a": 1,
+  "w": [
+   "Steroids should never wait for biopsy; histology stays positive for 1–2 weeks after starting treatment.",
+   null,
+   "Aspirin is not a substitute for steroids.",
+   "Low-dose prednisolone is inadequate for GCA.",
+   "Transient monocular blindness here is due to arteritis, not embolism."
+  ],
+  "e": "GCA with visual symptoms (amaurosis fugax, diplopia) is a medical emergency: permanent visual loss can occur in up to 20%. Start glucocorticoids immediately on clinical suspicion. Use IV pulse methylprednisolone for visual involvement, then prednisolone 40–60 mg (about 1 mg/kg) tapered over 12–18 months. Confirm with temporal artery ultrasound (halo sign) or biopsy. Tocilizumab reduces relapse and steroid exposure (GiACTA).",
+  "p": [
+   "Jaw claudication has the highest positive likelihood ratio among GCA symptoms.",
+   "Normal ESR/CRP makes GCA very unlikely but doesn't exclude it."
+  ],
+  "r": [
+   "Mackie SL et al. BSR guideline on diagnosis and treatment of GCA. Rheumatology 2020",
+   "Therapeutic Guidelines: Rheumatology – Giant cell arteritis"
+  ]
+ },
+ {
+  "id": "neu-07",
+  "s": "neuro",
+  "t": "Acute vestibular syndrome – HINTS",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "ddx",
+   "scenario"
+  ],
+  "q": "A 62-year-old has 12 hours of continuous vertigo, nausea and gait unsteadiness with spontaneous nystagmus. Which HINTS finding is most concerning for a posterior circulation stroke?",
+  "o": [
+   "Abnormal head impulse test with a corrective saccade",
+   "Unidirectional horizontal nystagmus beating away from the affected side",
+   "A normal head impulse test (no corrective saccade)",
+   "No skew deviation on alternate cover",
+   "Nystagmus suppressed by visual fixation"
+  ],
+  "a": 2,
+  "w": [
+   "An abnormal head impulse (corrective saccade) suggests a peripheral vestibular lesion (vestibular neuritis).",
+   "Unidirectional horizontal nystagmus is consistent with a peripheral cause.",
+   null,
+   "Absence of skew is reassuring.",
+   "Fixation suppression of nystagmus is typical of peripheral lesions."
+  ],
+  "e": "In acute vestibular syndrome, the dangerous ('INFARCT') findings are an Impulse Normal, Fast-phase Alternating (direction-changing nystagmus) and Refixation on Cover Test (skew). Any one suggests a central cause. HINTS performed by trained clinicians is more sensitive than early MRI for posterior circulation stroke, but it is only valid in continuous vertigo with nystagmus, not in episodic or positional vertigo. Add hearing testing (HINTS-plus): new hearing loss can indicate AICA infarction. Also assess gait (truncal ataxia means central).",
+  "p": [
+   "Early DWI MRI misses up to 15–20% of posterior circulation strokes in the first 24–48 hours.",
+   "Do not apply HINTS to a patient without spontaneous nystagmus."
+  ],
+  "r": [
+   "Kattah JC et al. HINTS to diagnose stroke in the acute vestibular syndrome. Stroke 2009",
+   "Edlow JA et al. Guidelines for reasonable and appropriate care in the ED (GRACE-3): Acute dizziness and vertigo. Acad Emerg Med 2023"
+  ]
+ },
+ {
+  "id": "neu-08",
+  "s": "neuro",
+  "t": "Stroke mimics",
+  "y": "saq",
+  "d": "intermediate",
+  "g": [
+   "ddx",
+   "rapid"
+  ],
+  "q": "List six stroke mimics you would consider in a patient with an acute focal neurological deficit (6 marks).",
+  "m": [
+   [
+    "Hypoglycaemia (or hyperglycaemia)",
+    1,
+    [
+     "hypoglyc",
+     "glucose"
+    ]
+   ],
+   [
+    "Seizure with post-ictal (Todd's) paresis",
+    1,
+    [
+     "seizure",
+     "todd",
+     "post-ictal"
+    ]
+   ],
+   [
+    "Migraine with aura (hemiplegic migraine)",
+    1,
+    [
+     "migraine"
+    ]
+   ],
+   [
+    "Functional neurological disorder",
+    1,
+    [
+     "functional",
+     "conversion"
+    ]
+   ],
+   [
+    "Sepsis or encephalopathy unmasking an old deficit; toxic or metabolic causes (hyponatraemia, drugs)",
+    1,
+    [
+     "sepsis",
+     "infection",
+     "encephalopathy",
+     "toxic",
+     "hyponat",
+     "drug"
+    ]
+   ],
+   [
+    "Space-occupying lesion (tumour, subdural haematoma, abscess), Bell's palsy, peripheral neuropathy, syncope",
+    1,
+    [
+     "tumour",
+     "subdural",
+     "abscess",
+     "bell",
+     "space-occupying",
+     "syncope"
+    ]
+   ]
+  ],
+  "e": "Stroke mimics make up about 20–30% of code-stroke activations. Their thrombolysis complication rate is very low (sICH about 0.5%), so withholding lysis when there is genuine diagnostic doubt in a likely stroke is not justified. Always check glucose before lysis. Clues to a mimic: seizure at onset, a history of similar episodes, a non-vascular pattern of deficit, positive phenomena (spreading paraesthesia, visual scintillations).",
+  "p": [
+   "Glucose first, every single code stroke."
+  ],
+  "r": [
+   "Stroke Foundation – Living Clinical Guidelines for Stroke Management",
+   "Rosen's Emergency Medicine (10th ed.) – Stroke chapter"
+  ]
+ },
+ {
+  "id": "tra-01",
+  "s": "trauma",
+  "t": "Tranexamic acid in trauma",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "drug-dosing",
+   "rapid"
+  ],
+  "q": "A 30-year-old with a high-speed MVA has a pelvic fracture and SBP 85 mmHg, injured 90 minutes ago. What is the correct tranexamic acid regimen?",
+  "o": [
+   "2 g IV only if more than 3 hours have passed since injury",
+   "1 g IV over 10 minutes, then 1 g over 8 hours (given within 3 hours of injury)",
+   "1 g orally",
+   "TXA is contraindicated in pelvic fracture",
+   "10 mg/kg IV after the massive transfusion protocol is complete"
+  ],
+  "a": 1,
+  "w": [
+   "Giving TXA after 3 hours is associated with increased mortality from bleeding.",
+   null,
+   "The oral route is not appropriate in haemorrhagic shock.",
+   "No such contraindication exists.",
+   "TXA should be given early, not after transfusion; 1 g is the standard adult loading dose."
+  ],
+  "e": "CRASH-2: TXA within 3 hours of injury reduced all-cause and bleeding deaths, with the greatest benefit when given within 1 hour. Each 15-minute delay reduces benefit by about 10%. Regimen: 1 g IV over 10 minutes, then 1 g over 8 hours (prehospital 2 g bolus regimens are also used in some services). CRASH-3 showed benefit in mild to moderate TBI if given within 3 hours. PATCH-Trauma (2023) found that prehospital TXA did not improve favourable functional outcome at 6 months; fewer deaths at 28 days was a secondary finding.",
+  "p": [
+   "After 3 hours, don't start TXA for trauma.",
+   "TXA is part of a damage-control bundle, not a substitute for haemorrhage control."
+  ],
+  "r": [
+   "CRASH-2 Collaborators. Lancet 2010 and 2011",
+   "PATCH-Trauma Investigators. Prehospital tranexamic acid for severe trauma. NEJM 2023",
+   "National Blood Authority – Patient Blood Management Guidelines: Module 1 Critical Bleeding/Massive Transfusion"
+  ]
+ },
+ {
+  "id": "tra-02",
+  "s": "trauma",
+  "t": "Canadian CT Head Rule",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "imaging",
+   "rapid"
+  ],
+  "q": "Each of these patients had a minor head injury with witnessed LOC and GCS 15 on arrival. None is anticoagulated. According to the Canadian CT Head Rule, which one requires CT?",
+  "o": [
+   "A 42-year-old who vomited once",
+   "A 68-year-old who fell from standing height",
+   "A 30-year-old with 10 minutes of retrograde amnesia",
+   "A 25-year-old with a frontal haematoma",
+   "A 50-year-old with a headache"
+  ],
+  "a": 1,
+  "w": [
+   "The rule specifies vomiting ≥ 2 episodes.",
+   null,
+   "The medium-risk criterion is amnesia before impact of ≥ 30 minutes.",
+   "A scalp haematoma alone is not a criterion (unlike signs of basal skull fracture or suspected open or depressed fracture).",
+   "Headache alone is not a criterion."
+  ],
+  "e": "Canadian CT Head Rule. High-risk (neurosurgical intervention): GCS < 15 at 2 hours post-injury, suspected open or depressed skull fracture, any sign of basal skull fracture, vomiting ≥ 2 episodes, age ≥ 65. Medium-risk (brain injury on CT): retrograde amnesia ≥ 30 minutes, dangerous mechanism (pedestrian struck, ejection, fall > 3 feet or 5 stairs). It applies only to GCS 13–15 with LOC, amnesia or disorientation. It excludes patients on anticoagulants, those with seizures, children and pregnant patients, which is where local guidelines (e.g. NSW Health adult minor head injury) fill the gaps.",
+  "p": [
+   "Anticoagulated older adults: low threshold for CT; consider repeat or observation as per local pathway.",
+   "Sensitivity for neurosurgical lesions is close to 100% in the derivation and validation studies."
+  ],
+  "r": [
+   "Stiell IG et al. The Canadian CT Head Rule for patients with minor head injury. Lancet 2001",
+   "NSW Health – Initial management of closed head injury in adults (guideline)"
+  ]
+ },
+ {
+  "id": "tra-03",
+  "s": "trauma",
+  "t": "Unstable pelvic fracture",
+  "y": "saq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "management",
+   "prioritisation"
+  ],
+  "q": "A 45-year-old motorcyclist has an open-book pelvic fracture on X-ray. HR 135, BP 75/40, GCS 14. eFAST is negative in the abdomen. Outline your immediate management (10 marks).",
+  "m": [
+   [
+    "Pelvic binder at the level of the greater trochanters (not iliac crests); internal rotation and strapping of the legs; avoid repeated pelvic springing",
+    2,
+    [
+     "binder",
+     "trochanter",
+     "sling",
+     "internal rotation"
+    ]
+   ],
+   [
+    "Activate the massive transfusion protocol: balanced ratio (e.g. 1:1:1 RBC:FFP:platelets), warmed products, limit crystalloid",
+    2,
+    [
+     "massive transfusion",
+     "mtp",
+     "1:1",
+     "ffp",
+     "platelet",
+     "blood"
+    ]
+   ],
+   [
+    "Permissive hypotension (SBP about 80–90 mmHg, or MAP 50–60) in the absence of TBI; TXA 1 g within 3 hours",
+    2,
+    [
+     "permissive",
+     "80",
+     "90",
+     "txa",
+     "tranexamic"
+    ]
+   ],
+   [
+    "Correct the lethal triad: hypothermia, acidosis, coagulopathy (calcium, viscoelastic testing such as ROTEM/TEG)",
+    2,
+    [
+     "hypotherm",
+     "calcium",
+     "rotem",
+     "teg",
+     "coagulopathy",
+     "acidosis"
+    ]
+   ],
+   [
+    "Definitive haemorrhage control with no CT if unstable: angioembolisation (arterial) and/or preperitoneal packing ± external fixation; consider REBOA zone III in experienced centres; early trauma surgeon and IR",
+    2,
+    [
+     "angio",
+     "embolis",
+     "packing",
+     "external fix",
+     "reboa",
+     "interventional",
+     "surgeon"
+    ]
+   ]
+  ],
+  "e": "Pelvic fractures with instability bleed mainly from the venous plexus and bone (about 85%), with arterial bleeding in about 15%. Close the pelvic volume with a binder over the greater trochanters. Damage-control resuscitation: MTP, permissive hypotension (not in TBI), TXA, calcium, and warming. Look for other sources: chest, abdomen (eFAST), long bones, floor (external). A negative FAST makes the pelvis the likely source, so go to angioembolisation or preperitoneal packing. If she responds transiently or remains unstable, she should not go to CT. Check urethral injury (blood at meatus) before catheterisation, and examine the perineum and rectum for open fracture.",
+  "p": [
+   "Binder on the iliac crests does nothing; it belongs at the trochanters.",
+   "Hypocalcaemia from citrate is common in MTP: give calcium early."
+  ],
+  "r": [
+   "ATLS Student Course Manual, 10th ed. (American College of Surgeons)",
+   "National Blood Authority – PBM Guidelines Module 1: Critical bleeding/massive transfusion",
+   "Coccolini F et al. WSES classification and guidelines for pelvic trauma. World J Emerg Surg 2017"
+  ]
+ },
+ {
+  "id": "tra-04",
+  "s": "trauma",
+  "t": "Traumatic cardiac arrest",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "prioritisation",
+   "procedure"
+  ],
+  "q": "A 22-year-old with blunt chest trauma loses output in the resus bay (PEA). Ultrasound shows no pericardial effusion. Which approach best reflects traumatic cardiac arrest management?",
+  "o": [
+   "Standard ALS with adrenaline every 3–5 minutes and chest compressions as the priority",
+   "Simultaneously address reversible causes: airway and oxygenation, bilateral finger thoracostomies, rapid blood product volume replacement, and haemorrhage control; compressions and adrenaline are lower priorities",
+   "Cease resuscitation immediately, as blunt traumatic arrest is always futile",
+   "Resuscitative thoracotomy is first-line in all blunt arrests",
+   "Needle decompression on one side only, then reassess for 10 minutes"
+  ],
+  "a": 1,
+  "w": [
+   "In hypovolaemic arrest, compressions on an empty heart are ineffective; addressing the cause is the priority.",
+   null,
+   "Survival is low but not zero, especially with a correctable cause (tension, hypoxia, hypovolaemia).",
+   "Thoracotomy in blunt trauma has very poor outcomes and is reserved for specific circumstances (e.g., arrest within minutes with tamponade, or in specialised centres).",
+   "Bilateral decompression (finger thoracostomy preferred in ventilated patients) is recommended; needles often fail."
+  ],
+  "e": "The ANZCOR and ERC traumatic cardiac arrest algorithms prioritise the reversible 'HOTT' causes: Hypovolaemia (blood products, haemorrhage control including pelvic binder, REBOA or aortic compression), Oxygenation (airway, ventilation), Tension pneumothorax (bilateral thoracostomy), Tamponade (thoracotomy or pericardiotomy in penetrating trauma). Chest compressions and adrenaline should not delay these. POCUS helps identify cardiac activity and tamponade.",
+  "p": [
+   "Finger thoracostomy beats needle decompression in a ventilated patient.",
+   "Penetrating trauma with tamponade: resuscitative thoracotomy within the time window has the best salvage rates."
+  ],
+  "r": [
+   "ANZCOR Guideline 11.10 – Resuscitation in special circumstances (trauma)",
+   "Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances. Resuscitation 2021"
+  ]
+ },
+ {
+  "id": "tra-05",
+  "s": "trauma",
+  "t": "Severe TBI targets",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "management"
+  ],
+  "q": "A 35-year-old is intubated after a severe TBI (GCS 6 pre-intubation, no signs of herniation). Which physiological target is most appropriate in the ED?",
+  "o": [
+   "PaCO2 25–30 mmHg routinely",
+   "SBP ≥ 110 mmHg (age 15–49 years), SpO2 > 94%, PaCO2 35–40 mmHg, head up 30° and neutral neck",
+   "Hypotonic fluids to reduce sodium",
+   "Target temperature 33 °C",
+   "Glucose 3–5 mmol/L"
+  ],
+  "a": 1,
+  "w": [
+   "Prophylactic hyperventilation causes cerebral vasoconstriction and ischaemia; reserve brief hyperventilation as a bridge in active herniation.",
+   null,
+   "Hypotonic fluids worsen cerebral oedema; isotonic or hypertonic fluids are preferred.",
+   "Prophylactic hypothermia did not improve outcomes (POLAR) and is not routine.",
+   "Hypoglycaemia is harmful; avoid both hypo- and hyperglycaemia."
+  ],
+  "e": "Secondary brain injury from hypotension, hypoxia, hypo- or hypercapnia, hyperthermia and hypo- or hyperglycaemia must be prevented. A single episode of hypotension or hypoxia substantially increases mortality. Brain Trauma Foundation: SBP ≥ 100 mmHg for ages 50–69, ≥ 110 mmHg for ages 15–49 or > 70. Other measures: PaO2 > 60–80 mmHg, normocapnia, head up 30°, ETT ties not compressing jugular veins, adequate sedation, seizure prophylaxis (levetiracetam or phenytoin for 7 days, per local practice), and hyperosmolar therapy for signs of raised ICP (3% saline or mannitol). TXA within 3 hours for mild to moderate TBI (CRASH-3).",
+  "p": [
+   "One hypotensive episode roughly doubles TBI mortality.",
+   "Herniation signs: blown pupil, extensor posturing, Cushing's triad → hyperosmolar therapy plus brief hyperventilation to PaCO2 about 30–35 as a bridge to theatre."
+  ],
+  "r": [
+   "Carney N et al. Brain Trauma Foundation Guidelines for the Management of Severe TBI, 4th ed. 2016",
+   "Cooper DJ et al. POLAR randomized trial. JAMA 2018"
+  ]
+ },
+ {
+  "id": "tra-06",
+  "s": "trauma",
+  "t": "Burns fluid resuscitation",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "drug-dosing",
+   "rapid"
+  ],
+  "q": "An 80 kg man has 30% TBSA partial- and full-thickness burns. He arrives 2 hours after the burn and has received no fluid. Using the ANZBA EMSB formula (3 mL/kg/%TBSA), what rate of Hartmann's should you start?",
+  "o": [
+   "300 mL/hour",
+   "450 mL/hour",
+   "600 mL/hour",
+   "900 mL/hour",
+   "1200 mL/hour"
+  ],
+  "a": 2,
+  "w": [
+   "Too low: this does not account for time already elapsed.",
+   "This is half the first-8-hour volume spread over 8 hours, ignoring that 2 hours have already passed.",
+   null,
+   "Too high; this risks fluid creep (abdominal compartment syndrome, oedema).",
+   "Too high; it uses an incorrect calculation."
+  ],
+  "e": "Total = 3 × 80 × 30 = 7200 mL in 24 hours (from time of burn). Half (3600 mL) is given in the first 8 hours from the time of burn; with 2 hours elapsed, 3600 mL over 6 hours = 600 mL/hour. The remaining 3600 mL is given over the next 16 hours. Then titrate to urine output 0.5 mL/kg/hour in adults (1 mL/kg/hour in children), not to the formula. Only partial- and full-thickness burns count in TBSA (erythema excluded). Children also receive maintenance fluid.",
+  "p": [
+   "Fluid creep is a real harm; titrate to urine output.",
+   "Rule of nines or Lund–Browder (children); palm including fingers ≈ 1% TBSA."
+  ],
+  "r": [
+   "ANZBA – Emergency Management of Severe Burns (EMSB) Course Manual",
+   "Rosen's Emergency Medicine (10th ed.) – Thermal burns chapter"
+  ]
+ },
+ {
+  "id": "tra-07",
+  "s": "trauma",
+  "t": "Neurogenic shock",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "ddx",
+   "scenario"
+  ],
+  "q": "After a diving accident into shallow water, a 19-year-old has C5 quadriplegia, BP 80/45, HR 48, and warm, well-perfused peripheries. eFAST and pelvic X-ray are normal. What is the most likely cause of his hypotension and the appropriate management?",
+  "o": [
+   "Haemorrhagic shock; activate the MTP",
+   "Neurogenic shock from loss of sympathetic tone; judicious fluids then vasopressor (e.g. noradrenaline) and atropine for symptomatic bradycardia, while continuing to search for haemorrhage",
+   "Spinal shock; no treatment needed",
+   "Cardiac tamponade; pericardiocentesis",
+   "Septic shock; antibiotics"
+  ],
+  "a": 1,
+  "w": [
+   "Haemorrhage must always be excluded, but bradycardia with warm peripheries in a cervical cord injury points to neurogenic shock.",
+   null,
+   "'Spinal shock' means loss of reflexes below the injury, not haemodynamic shock.",
+   "eFAST shows no effusion.",
+   "There is no infective source; the context is acute trauma."
+  ],
+  "e": "Neurogenic shock follows cord injury above T6 with loss of sympathetic outflow: vasodilation (warm skin) and unopposed vagal tone (bradycardia). Management: exclude haemorrhage, then give fluids and a vasopressor with alpha and beta activity (noradrenaline), atropine or pacing for bradycardia, and avoid hypotension (MAP 85–90 mmHg for 7 days is a traditional target, with limited evidence). Also: spinal precautions, early MRI and spinal surgery, high-cervical injuries may need ventilatory support, and watch for diaphragmatic fatigue.",
+  "p": [
+   "Bradycardia plus hypotension after trauma: think neurogenic (or beta-blockers or hypothermia), but rule out bleeding.",
+   "Suctioning and intubation can cause severe bradycardia or asystole in high cord injury; give atropine first."
+  ],
+  "r": [
+   "ATLS Student Course Manual, 10th ed.",
+   "Rosen's Emergency Medicine (10th ed.) – Spinal injuries chapter"
+  ]
+ },
+ {
+  "id": "tra-08",
+  "s": "trauma",
+  "t": "eFAST",
+  "y": "saq",
+  "d": "intermediate",
+  "g": [
+   "imaging",
+   "procedure"
+  ],
+  "q": "List the views of an eFAST examination and what each is looking for (6 marks).",
+  "m": [
+   [
+    "Right upper quadrant: Morison's pouch (hepatorenal) and right subphrenic space, including the inferior liver tip, for free fluid; right haemothorax above the diaphragm",
+    1,
+    [
+     "ruq",
+     "morison",
+     "hepatorenal"
+    ]
+   ],
+   [
+    "Left upper quadrant: splenorenal recess and left subphrenic space; left haemothorax",
+    1,
+    [
+     "luq",
+     "splenorenal",
+     "spleen"
+    ]
+   ],
+   [
+    "Pelvic (suprapubic) view: rectovesical or rectouterine (pouch of Douglas) free fluid",
+    1,
+    [
+     "pelvi",
+     "suprapubic",
+     "douglas",
+     "rectovesical"
+    ]
+   ],
+   [
+    "Subxiphoid or parasternal cardiac view: pericardial effusion or tamponade",
+    1,
+    [
+     "subxiphoid",
+     "pericardial",
+     "cardiac",
+     "tamponade"
+    ]
+   ],
+   [
+    "Bilateral anterior chest views for pneumothorax: absent lung sliding, barcode sign, lung point",
+    1,
+    [
+     "lung sliding",
+     "pneumothorax",
+     "barcode",
+     "lung point",
+     "anterior chest"
+    ]
+   ],
+   [
+    "Limitations: does not exclude retroperitoneal or hollow viscus injury; repeat if the clinical picture changes",
+    1,
+    [
+     "retroperitoneal",
+     "repeat",
+     "limitation",
+     "hollow"
+    ]
+   ]
+  ],
+  "e": "eFAST is a rapid bedside adjunct to the primary survey. A positive FAST in an unstable patient means theatre or a laparotomy decision; a negative FAST does not exclude injury (sensitivity about 75–90% for haemoperitoneum, less for small volumes). Ultrasound is more sensitive than supine CXR for pneumothorax. Pericardial views can be falsely negative with a concurrent haemothorax decompressing into the pleura.",
+  "p": [
+   "The inferior tip of the liver (the caudal edge) is the most sensitive RUQ spot for small volumes of fluid."
+  ],
+  "r": [
+   "ATLS Student Course Manual, 10th ed.",
+   "ACEM / ASUM – Emergency ultrasound resources"
+  ]
+ },
+ {
+  "id": "tox-01",
+  "s": "tox",
+  "t": "Paracetamol – high-risk ingestion",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "drug-dosing",
+   "management"
+  ],
+  "q": "A 60 kg woman ingested 40 g of immediate-release paracetamol 3 hours ago. Her 4-hour paracetamol level is 380 mg/L. According to the 2020 ANZ paracetamol guideline, which management is correct?",
+  "o": [
+   "Standard two-bag acetylcysteine (200 mg/kg over 4 h, then 100 mg/kg over 16 h)",
+   "Start acetylcysteine and increase the second bag to 200 mg/kg over 16 hours because the level is above double the nomogram line; give activated charcoal (massive ingestion within 4 hours); discuss with a toxicologist",
+   "No treatment until a 6-hour level",
+   "Haemodialysis immediately in all patients",
+   "Oral methionine"
+  ],
+  "a": 1,
+  "w": [
+   "Standard dosing is suboptimal for high-risk ingestions above double the nomogram line.",
+   null,
+   "With a level above the line, treatment must start immediately.",
+   "Haemodialysis is reserved for very high levels with metabolic acidosis and altered consciousness (mitochondrial toxicity), not every case.",
+   "Methionine is not used in ANZ practice."
+  ],
+  "e": "2020 ANZ guideline (Chiew et al., MJA): use the two-bag regimen (200 mg/kg over 4 hours, then 100 mg/kg over 16 hours). If the paracetamol level is ≥ double the nomogram line (≥ 300 mg/L at 4 hours), increase the second bag to 200 mg/kg over 16 hours. Activated charcoal is recommended within 4 hours for ingestions ≥ 30 g (it can be considered for ingestions ≥ 10 g or 200 mg/kg within 2 hours). Contact a toxicologist for massive ingestion (e.g. ≥ 3 times the nomogram line); fomepizole and haemodialysis are considered in extreme cases. Nomogram line: 150 mg/L at 4 hours. At the end of the infusion, check ALT and the paracetamol level to decide on continuation.",
+  "p": [
+   "Massive ingestion (> 50 g or > 1 g/kg) can cause early metabolic acidosis and coma from mitochondrial toxicity.",
+   "Modified-release paracetamol needs two levels 4 hours apart (per guideline)."
+  ],
+  "r": [
+   "Chiew AL et al. Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand. Med J Aust 2020",
+   "Murray L et al. Toxicology Handbook (4th ed.)"
+  ]
+ },
+ {
+  "id": "tox-02",
+  "s": "tox",
+  "t": "Tricyclic antidepressant poisoning",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "ecg",
+   "drug-dosing",
+   "scenario"
+  ],
+  "q": "A 30-year-old intubated after an amitriptyline overdose develops a QRS of 160 ms, an R wave in aVR of 4 mm, and runs of broad-complex tachycardia with BP 80/50. What is the most important immediate therapy?",
+  "o": [
+   "Amiodarone 300 mg IV",
+   "Sodium bicarbonate 8.4% 100 mmol (1–2 mmol/kg) IV bolus, repeated to a target pH of 7.50–7.55, with hyperventilation",
+   "Phenytoin 20 mg/kg IV",
+   "Flecainide",
+   "Physostigmine for the anticholinergic toxidrome"
+  ],
+  "a": 1,
+  "w": [
+   "Class III antiarrhythmics can worsen cardiotoxicity; sodium loading and alkalinisation are first-line.",
+   null,
+   "Phenytoin is not effective for TCA dysrhythmias or seizures.",
+   "Flecainide is a sodium channel blocker and is contraindicated.",
+   "Physostigmine is contraindicated in TCA poisoning (asystole risk with conduction abnormality)."
+  ],
+  "e": "TCA cardiotoxicity is due to fast sodium channel blockade (QRS widening and R in aVR > 3 mm predicting seizures and arrhythmia). Hypertonic sodium bicarbonate 1–2 mmol/kg boluses (overcomes blockade and alkalinisation reduces drug binding) titrated to QRS narrowing and pH 7.50–7.55. In intubated patients, hyperventilate to maintain alkalaemia (avoid hypoventilation, which causes acidosis). Treat seizures with benzodiazepines. For refractory cases, consider lignocaine and intravenous lipid emulsion, and ECMO.",
+  "p": [
+   "Intubate early in TCA overdose with a decreased GCS and hyperventilate post-intubation.",
+   "QRS > 100 ms predicts seizures; > 160 ms predicts arrhythmia."
+  ],
+  "r": [
+   "Murray L et al. Toxicology Handbook (4th ed.) – Tricyclic antidepressants",
+   "Boehnert MT, Lovejoy FH. NEJM 1985"
+  ]
+ },
+ {
+  "id": "tox-03",
+  "s": "tox",
+  "t": "Calcium channel blocker overdose",
+  "y": "saq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "management",
+   "drug-dosing"
+  ],
+  "q": "A 55-year-old has ingested 4.8 g of sustained-release verapamil 2 hours ago. HR 50, BP 85/50, GCS 15, glucose 14 mmol/L. Outline your management (10 marks).",
+  "m": [
+   [
+    "Risk assessment: potentially lethal (> 1 g SR verapamil); expect delayed onset or deterioration; ICU and toxicologist early",
+    1,
+    [
+     "lethal",
+     "risk",
+     "delayed",
+     "icu",
+     "toxicolog"
+    ]
+   ],
+   [
+    "Decontamination: activated charcoal 50 g and whole bowel irrigation (polyethylene glycol) for SR preparation if the airway is protected and the patient is cooperative",
+    2,
+    [
+     "charcoal",
+     "whole bowel",
+     "wbi",
+     "polyethylene"
+    ]
+   ],
+   [
+    "IV calcium: calcium chloride 10% 10–20 mL (or gluconate) bolus, repeat or infusion; monitor ionised calcium",
+    2,
+    [
+     "calcium chloride",
+     "calcium gluconate",
+     "calcium"
+    ]
+   ],
+   [
+    "High-dose insulin euglycaemic therapy: 1 U/kg bolus then 1 U/kg/hour infusion titrated up to 10 U/kg/hour, with dextrose and potassium monitoring",
+    3,
+    [
+     "insulin",
+     "high-dose",
+     "hiet",
+     "dextrose",
+     "1 u/kg",
+     "euglyc"
+    ]
+   ],
+   [
+    "Catecholamines (adrenaline or noradrenaline) titrated; pacing has limited effect; rescue therapies: lipid emulsion, VA-ECMO",
+    2,
+    [
+     "adrenaline",
+     "noradrenaline",
+     "catechol",
+     "ecmo",
+     "pacing",
+     "lipid",
+     "vasopressor"
+    ]
+   ]
+  ],
+  "e": "Model answer: verapamil and diltiazem cause bradycardia, AV block, vasodilation and myocardial depression, plus hyperglycaemia (insulin release blocked, which also signals severity). SR formulations cause delayed, prolonged toxicity, so decontaminate aggressively (WBI) and admit to ICU even if initially well. Resuscitation: fluids, calcium, early high-dose insulin (it improves myocardial carbohydrate use and inotropy, with onset 15–60 minutes, so start it early), catecholamine infusions, atropine (often ineffective), pacing. Refractory: ECMO. Monitor glucose every 15–30 minutes initially, and potassium.",
+  "p": [
+   "Hyperglycaemia in CCB overdose is a marker of severity.",
+   "Start HIET early; it's slow to work."
+  ],
+  "r": [
+   "Murray L et al. Toxicology Handbook (4th ed.) – Calcium channel blockers",
+   "St-Onge M et al. Experts consensus recommendations for the management of CCB poisoning. Crit Care Med 2017"
+  ]
+ },
+ {
+  "id": "tox-04",
+  "s": "tox",
+  "t": "Severe serotonin toxicity",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 25-year-old took MDMA and is on an SSRI. Temperature 40.8 °C, HR 145, agitated, with marked truncal rigidity, ocular and lower-limb clonus. What is the most important intervention?",
+  "o": [
+   "Paracetamol and ice packs",
+   "Dantrolene",
+   "Benzodiazepines; if hyperthermia and rigidity persist, RSI with non-depolarising paralysis, mechanical ventilation and active cooling",
+   "Cyproheptadine 12 mg orally as sole treatment",
+   "Haloperidol for agitation"
+  ],
+  "a": 2,
+  "w": [
+   "Antipyretics are ineffective because the hyperthermia is muscle-generated.",
+   "Dantrolene has no proven benefit in serotonin toxicity.",
+   null,
+   "Cyproheptadine (oral only) is an adjunct for moderate toxicity and is insufficient for life-threatening hyperthermia.",
+   "Haloperidol is anticholinergic and lowers the seizure threshold; it may worsen hyperthermia."
+  ],
+  "e": "Hunter criteria: in the context of a serotonergic agent, spontaneous clonus, or inducible or ocular clonus plus agitation or diaphoresis, or tremor plus hyperreflexia, or hypertonia with temperature > 38 °C and ocular or inducible clonus. Severe toxicity (temperature > 38.5 °C and rising, rigidity) is life-threatening: sedation, then paralysis with a non-depolarising agent (avoid suxamethonium given the rhabdomyolysis and hyperkalaemia risk), ventilation and active cooling. Chlorpromazine has been used in moderate cases with adequate fluids. Watch for rhabdomyolysis, DIC and hyponatraemia (MDMA).",
+  "p": [
+   "Serotonin toxicity: rapid onset (hours), clonus, hyperreflexia (lower limbs > upper). NMS: slower (days), bradyreflexia, lead-pipe rigidity.",
+   "MDMA also causes SIADH and hyponatraemia, which causes seizures."
+  ],
+  "r": [
+   "Dunkley EJC et al. The Hunter Serotonin Toxicity Criteria. QJM 2003",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Serotonin toxicity"
+  ]
+ },
+ {
+  "id": "tox-05",
+  "s": "tox",
+  "t": "Chronic lithium toxicity",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 68-year-old on long-term lithium has 3 days of diarrhoea, new coarse tremor, ataxia and confusion. Lithium is 3.2 mmol/L, creatinine 210 µmol/L (baseline 90). What is the best management?",
+  "o": [
+   "Activated charcoal",
+   "IV fluids only, as the level is below 4.0",
+   "Haemodialysis (EXTRIP recommends it given decreased consciousness), plus IV fluids and stopping lithium",
+   "Furosemide-forced diuresis",
+   "Sodium polystyrene sulfonate only"
+  ],
+  "a": 2,
+  "w": [
+   "Charcoal does not bind lithium.",
+   "EXTRIP recommends extracorporeal treatment regardless of level when there is decreased consciousness, seizures or life-threatening dysrhythmias.",
+   null,
+   "Loop diuretics worsen lithium retention and volume depletion.",
+   "SPS is not routine and has GI complications; it does not replace dialysis in severe toxicity."
+  ],
+  "e": "Chronic toxicity is more neurotoxic at lower levels than acute ingestion because lithium accumulates in the CNS. EXTRIP recommends extracorporeal treatment if kidney function is impaired and Li > 4.0 mmol/L, or with decreased consciousness, seizures or life-threatening dysrhythmias regardless of level. It is suggested if Li > 5.0 mmol/L, with significant confusion, or if the expected time to reach < 1.0 mmol/L exceeds 36 hours. Also give fluids, stop interacting drugs (ACE inhibitors, thiazides, NSAIDs) and look for nephrogenic diabetes insipidus. Beware a rebound in level post-dialysis. SILENT (syndrome of irreversible lithium-effectuated neurotoxicity) can persist.",
+  "p": [
+   "Whole bowel irrigation can be considered for large acute SR lithium ingestions; charcoal is useless.",
+   "Precipitants: dehydration, intercurrent illness, ACE inhibitors/ARBs, thiazides, NSAIDs."
+  ],
+  "r": [
+   "Decker BS et al. EXTRIP recommendations for lithium poisoning. Clin J Am Soc Nephrol 2015",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Lithium"
+  ]
+ },
+ {
+  "id": "tox-06",
+  "s": "tox",
+  "t": "Digoxin toxicity",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "ecg",
+   "drug-dosing"
+  ],
+  "q": "An 84-year-old on digoxin with AKI has nausea, xanthopsia and an ECG showing slow AF with frequent ventricular ectopics and runs of bidirectional VT. K+ 5.9 mmol/L. Digoxin level 4.1 nmol/L. What is the most appropriate treatment?",
+  "o": [
+   "IV calcium chloride for hyperkalaemia, then observe",
+   "Digoxin-specific antibody fragments (Fab): 1–2 vials (40 mg each), titrated to response, repeated as needed",
+   "Amiodarone infusion",
+   "Synchronised cardioversion at 200 J",
+   "Haemodialysis to clear digoxin"
+  ],
+  "a": 1,
+  "w": [
+   "The historic warning against calcium in digoxin toxicity ('stone heart') is likely unfounded, but calcium does not treat the dysrhythmia; Fab is definitive.",
+   null,
+   "Amiodarone may worsen conduction and does not reverse toxicity.",
+   "Cardioversion in digoxin toxicity risks refractory VF; use the lowest energy only if essential.",
+   "Digoxin has a large volume of distribution; dialysis is ineffective."
+  ],
+  "e": "Bidirectional VT is almost pathognomonic of digoxin (or aconite) toxicity. Toxicology Handbook (ANZ) recommends titrated Fab dosing in chronic toxicity: 1–2 vials (40 mg each), repeated every 60 minutes as required, rather than full neutralising doses. Indications include life-threatening dysrhythmias, K+ > 6 mmol/L (acute), and end-organ dysfunction. Avoid hypokalaemia and hypomagnesaemia. After Fab, total digoxin levels are not interpretable.",
+  "p": [
+   "In acute overdose, K+ reflects severity; in chronic toxicity it often reflects renal function.",
+   "Fab works within 30–60 minutes."
+  ],
+  "r": [
+   "Murray L et al. Toxicology Handbook (4th ed.) – Digoxin",
+   "Chan BS, Buckley NA. Digoxin-specific antibody fragments in the treatment of digoxin toxicity. Clin Toxicol 2014"
+  ]
+ },
+ {
+  "id": "tox-07",
+  "s": "tox",
+  "t": "Toxic alcohol",
+  "y": "scq",
+  "d": "fellowship",
+  "g": [
+   "scenario",
+   "ddx"
+  ],
+  "q": "A 40-year-old with visual blurring 18 hours after drinking homemade spirits has pH 7.05, HCO3 6 mmol/L, anion gap 32, measured osmolality 330 mOsm/kg and calculated osmolality 290 mOsm/kg. Lactate 2.1. What is the most appropriate treatment?",
+  "o": [
+   "Sodium bicarbonate alone",
+   "Fomepizole (or IV ethanol) plus urgent haemodialysis, folinic or folic acid, and correction of acidaemia",
+   "Activated charcoal",
+   "N-acetylcysteine",
+   "Thiamine and observe"
+  ],
+  "a": 1,
+  "w": [
+   "Bicarbonate is an adjunct to reduce formic acid entry into tissues, but it does not remove the toxin or block metabolism.",
+   null,
+   "Alcohols are not adsorbed by charcoal.",
+   "NAC treats paracetamol toxicity.",
+   "Thiamine is an adjunct for ethylene glycol and alcoholics, but it does not treat methanol."
+  ],
+  "e": "Methanol is metabolised by alcohol dehydrogenase to formaldehyde and then formic acid, which causes a high anion gap metabolic acidosis, an osmolar gap, retinal toxicity ('snowfield vision') and basal ganglia necrosis. Treatment: ADH blockade (fomepizole 15 mg/kg loading, or ethanol to a blood concentration of 0.1%), haemodialysis for severe acidosis, visual changes or high levels, folinic acid or folate to enhance formate metabolism, and bicarbonate to maintain pH. The osmolar gap narrows as the parent alcohol is metabolised, so a late presentation can have a high anion gap with a normal osmolar gap.",
+  "p": [
+   "Osmolar gap = measured − (2Na + glucose + urea [+ ethanol/4.6 in mmol]); normal < 10.",
+   "Ethylene glycol: calcium oxalate crystals, hypocalcaemia, AKI; adjuncts are thiamine and pyridoxine."
+  ],
+  "r": [
+   "Murray L et al. Toxicology Handbook (4th ed.) – Toxic alcohols",
+   "Roberts DM et al. EXTRIP recommendations for methanol poisoning. Crit Care Med 2015"
+  ]
+ },
+ {
+  "id": "tox-08",
+  "s": "tox",
+  "t": "Organophosphate poisoning",
+  "y": "scq",
+  "d": "intermediate",
+  "g": [
+   "rapid",
+   "drug-dosing"
+  ],
+  "q": "In severe organophosphate poisoning with bronchorrhoea, how should atropine be titrated?",
+  "o": [
+   "To pupil dilation",
+   "To a heart rate > 120/min",
+   "Doubling doses (e.g. 1.2 mg, then 2.4, 4.8 mg…) every 5 minutes until the chest is clear of secretions with adequate SBP and HR > 80, then infusion",
+   "A single 0.6 mg dose",
+   "Until fasciculations stop"
+  ],
+  "a": 2,
+  "w": [
+   "Miosis may persist despite adequate atropinisation; pupils are an unreliable endpoint.",
+   "Tachycardia may be due to hypoxia or nicotinic effects and is not a target.",
+   null,
+   "Severe cases need large, escalating doses, often tens of milligrams.",
+   "Atropine does not affect nicotinic effects (fasciculations, weakness)."
+  ],
+  "e": "Muscarinic toxicity (DUMBELS: diarrhoea, urination, miosis, bronchorrhoea/bronchospasm/bradycardia, emesis, lacrimation, salivation) kills via respiratory failure. Atropinise rapidly with doubling doses targeting a clear chest on auscultation, SBP > 80 mmHg, HR > 80 and dry axillae, then infuse about 10–20% of the loading dose per hour. Nicotinic effects (weakness, fasciculations) need supportive ventilation. Pralidoxime has unproven benefit. Decontaminate with PPE. Avoid suxamethonium (prolonged paralysis).",
+  "p": [
+   "Intermediate syndrome: proximal weakness and respiratory failure at 24–96 hours; monitor FVC."
+  ],
+  "r": [
+   "Eddleston M et al. Management of acute organophosphorus pesticide poisoning. Lancet 2008",
+   "Murray L et al. Toxicology Handbook (4th ed.) – Organophosphates"
+  ]
+ },
+ {
+  "id": "tox-09",
+  "s": "tox",
+  "t": "Anticholinergic delirium",
+  "y": "scq",
+  "d": "advanced",
+  "g": [
+   "scenario",
+   "management"
+  ],
+  "q": "A 19-year-old is agitated and picking at the air after an unknown ingestion. Findings: HR 130, temperature 38.2 °C, dilated pupils, dry flushed skin, urinary retention, absent bowel sounds. ECG: sinus tachycardia, QRS 88 ms. What is the most specific treatment?",
+  "o": [
+   "Haloperidol",
+   "Physostigmine, given cautiously in consultation with a toxicologist, with ECG monitoring and atropine available",
+   "Sodium bicarbonate",
+   "Flumazenil",
+   "Cyproheptadine"
+  ],
+  "a": 1,
+  "w": [
+   "Haloperidol has anticholinergic properties and lowers the seizure threshold; avoid it.",
+   null,
+   "Bicarbonate is for sodium channel blockade (QRS widening), which is absent here.",
+   "Flumazenil precipitates seizures and has no role.",
+   "Cyproheptadine is an antiserotonergic and is itself anticholinergic."
+  ],
+  "e": "Central anticholinergic syndrome ('mad as a hatter, red as a beet, dry as a bone, blind as a bat, hot as a hare, full as a flask') responds to physostigmine, a central-acting cholinesterase inhibitor. It reverses delirium better than benzodiazepines, which remain first-line for agitation control. Contraindications include QRS widening or TCA ingestion (bradyasystole risk). Give it slowly (e.g. 0.5–1 mg IV over 5 minutes, repeat). Rivastigmine has been used where physostigmine is unavailable. Catheterise for retention, and cool.",
+  "p": [
+   "Anticholinergic vs sympathomimetic: dry skin vs sweaty skin.",
+   "Retained urine can drive agitation: bladder scan."
+  ],
+  "r": [
+   "Murray L et al. Toxicology Handbook (4th ed.) – Anticholinergic syndrome",
+   "Arens AM et al. Safety and effectiveness of physostigmine. Clin Toxicol 2018"
+  ]
+ },
+ {
+  "id": "tox-10",
+  "s": "tox",
+  "t": "Activated charcoal",
+  "y": "saq",
+  "d": "intermediate",
+  "g": [
+   "management",
+   "rapid"
+  ],
+  "q": "List the indications for and contraindications to single-dose activated charcoal in poisoning, and name two toxins it does not bind (6 marks).",
+  "m": [
+   [
+    "Indication: potentially toxic ingestion of a charcoal-adsorbed substance, usually within 1–2 hours (longer for SR or massive ingestions)",
+    2,
+    [
+     "1 hour",
+     "2 hour",
+     "within",
+     "toxic",
+     "sustained"
+    ]
+   ],
+   [
+    "Contraindication: unprotected airway or decreased consciousness (unless intubated); risk of aspiration",
+    1,
+    [
+     "airway",
+     "aspiration",
+     "conscious",
+     "intubated"
+    ]
+   ],
+   [
+    "Contraindication: bowel obstruction or perforation; corrosive ingestion (obscures endoscopy); hydrocarbons",
+    1,
+    [
+     "obstruction",
+     "perforation",
+     "corrosive",
+     "hydrocarbon"
+    ]
+   ],
+   [
+    "Not adsorbed: metals (iron, lithium, lead), alcohols (ethanol, methanol, ethylene glycol), corrosives, potassium, hydrocarbons",
+    2,
+    [
+     "iron",
+     "lithium",
+     "alcohol",
+     "ethanol",
+     "methanol",
+     "potassium",
+     "lead",
+     "metal"
+    ]
+   ]
+  ],
+  "e": "Activated charcoal is not routine; it is used when the expected benefit (large ingestion, early presentation, toxic dose, no specific antidote) outweighs the risk. Dose 50 g adult (1 g/kg child). Multi-dose charcoal is used for carbamazepine, phenobarbital, dapsone, quinine and theophylline (enterohepatic or enteroenteric recirculation).",
+  "p": [
+   "'PHAILS' doesn't bind: Pesticides (some), Hydrocarbons, Acids/Alkalis/Alcohols, Iron, Lithium, Solvents."
+  ],
+  "r": [
+   "Murray L et al. Toxicology Handbook (4th ed.) – Decontamination",
+   "AACT/EAPCCT Position Paper: Single-dose activated charcoal. Clin Toxicol 2005"
+  ]
+ }
+]

@@ -26,19 +26,23 @@ export const CHICK = {
 // Reaction stickers, shown only beside answer feedback (dashboard and home keep the original chick).
 const R = n => `img/react-${n}.webp`;
 export const REACT = {
-  correct: [R('angel'), R('heart'), R('cat-hug'), R('devil-tick')],
-  improved: [R('cat-hug'), R('angel'), R('heart')],
-  partial: [R('sleepy-tea'), R('tired-tea'), R('cat-halo')],
-  wrong: [R('cross'), R('devil-fail'), R('cross'), R('devil-fail'), R('boba-rage')],
-  rewrong: [R('boba-rage'), R('cross'), R('devil-fail')],
+  correct: [R('angel'), R('heart'), R('cat-hug'), R('devil-tick'), R('halo-tick'), R('book-party'), R('party-cat'), R('cat-tick')],
+  improved: [R('cat-hug'), R('angel'), R('heart'), R('cat-tick'), R('book-party')],
+  partial: [R('sleepy-tea'), R('tired-tea'), R('cat-halo'), R('fire-flower')],
+  wrong: [R('cross'), R('devil-fail'), R('devil-paper'), R('fire-sulk'), R('boba-rage')],
+  rewrong: [R('boba-rage'), R('rage-aura'), R('fire-sulk'), R('cross'), R('devil-fail')],
 };
 // Lines that have their own sticker.
 const LINE_REACT = [
-  [/pole/i, 'pole'], [/orange cat/i, 'cat-halo'], [/sharpening the knife/i, 'cross'],
+  [/pole/i, 'pole'], [/orange cat/i, 'cat-halo'], [/sharpening the knife/i, 'cross'], [/7,000 USD/, 'fuji-cross'],
   [/lowers the knife|closer to Japan|redemption arc/i, 'angel'], [/put the knife down/i, 'cat-hug'],
-  [/^Hot\./, 'heart'], [/^Fine\. That one/, 'devil-tick'],
+  [/^Hot\./, 'heart'], [/^Fine\. That one/, 'devil-tick'], [/go to your head/, 'halo-tick'],
+  [/frontal lobe|Getting things right/, 'book-party'], [/almost impressed/, 'party-cat'],
+  [/Rude\.|not amused/, 'rage-aura'], [/here all day/, 'fire-sulk'],
 ];
-export function reaction(kind, line) {
+// A missed paediatrics question always gets the crying toddler.
+export function reaction(kind, line, q) {
+  if (q?.specialty === 'paeds' && kind !== 'correct' && kind !== 'improved') return R('toddler');
   const hit = LINE_REACT.find(([re]) => re.test(line));
   return hit ? R(hit[1]) : pick(REACT[kind]);
 }

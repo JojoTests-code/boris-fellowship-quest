@@ -1,0 +1,1596 @@
+[
+{
+"id": "rsp-08",
+"s": "resp",
+"t": "Magnesium in acute asthma",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"asthma"
+],
+"q": "A 26-year-old with severe acute asthma has not improved after 1 hour of continuous salbutamol, ipratropium and oral prednisolone. What is the next add-on therapy with the best evidence?",
+"o": [
+"IV aminophylline loading dose",
+"IV magnesium sulfate 2 g (about 8 mmol) over 20 minutes",
+"Nebulised magnesium as first choice",
+"IV antibiotics"
+],
+"a": 1,
+"w": [
+"Aminophylline adds toxicity (arrhythmias, seizures) with little benefit over inhaled bronchodilators.",
+null,
+"Nebulised magnesium has weaker evidence (3Mg trial) than IV.",
+"Antibiotics have no role unless there's evidence of bacterial infection."
+],
+"e": "IV magnesium sulfate (adults 2 g over 20 minutes; children 50 mg/kg, max 2 g) is recommended for severe or life-threatening asthma not responding to initial treatment. It reduces admissions in severe exacerbations. The Australian Asthma Handbook lists it as an add-on for severe and life-threatening asthma. Rosen's includes it for severe exacerbations. Watch for hypotension and flushing.",
+"p": [
+"Rosen's notes adrenaline is used cautiously in patients over 40 or with heart disease; reserve it for when inhaled therapy isn't feasible."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, pp 949–953",
+"National Asthma Council Australia. Australian Asthma Handbook – Managing acute asthma in adults"
+]
+},
+{
+"id": "rsp-09",
+"s": "resp",
+"t": "Severity markers in asthma",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"asthma"
+],
+"q": "Which finding indicates life-threatening acute asthma?",
+"o": [
+"Wheeze on auscultation",
+"Respiratory rate 24/min",
+"Silent chest, drowsiness, or SpO2 under 90%",
+"PaCO2 of 32 mmHg"
+],
+"a": 2,
+"w": [
+"Wheeze shows airflow; its absence (silent chest) is more ominous.",
+"Tachypnoea of 24 is mild.",
+null,
+"Low PaCO2 is expected early (hyperventilation); a normal or rising PaCO2 signals fatigue."
+],
+"e": "Life-threatening features: drowsiness or confusion, exhaustion, cyanosis, SpO2 under 90%, silent chest, poor respiratory effort, hypotension or arrhythmia, and a normal or rising PaCO2. Rosen's notes pulsus paradoxus and a respiratory rate over 40 indicate severe obstruction. These patients need continuous nebulised salbutamol, IV magnesium, consideration of IV salbutamol or adrenaline, and early critical care involvement.",
+"p": [
+"A 'normal' PaCO2 in severe asthma is a warning sign, not a reassurance."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, p 947",
+"National Asthma Council Australia. Australian Asthma Handbook – severity assessment"
+]
+},
+{
+"id": "rsp-10",
+"s": "resp",
+"t": "Intubating the asthmatic",
+"y": "scq",
+"d": "advanced",
+"g": [
+"asthma",
+"ventilation"
+],
+"q": "A 30-year-old with life-threatening asthma is tiring and needs intubation. Which induction agent is preferred and why?",
+"o": [
+"Thiopentone, because it causes histamine release",
+"Ketamine, because it causes bronchodilation and preserves BP",
+"Morphine, for its sedative effect",
+"Midazolam, for its bronchodilator effect"
+],
+"a": 1,
+"w": [
+"Thiopentone can cause histamine release and bronchospasm: a reason to avoid it.",
+null,
+"Morphine releases histamine and is not an induction agent.",
+"Midazolam has no meaningful bronchodilator effect and can cause hypotension."
+],
+"e": "Ketamine (1–2 mg/kg) is preferred for asthma induction: it releases catecholamines, relaxes bronchial smooth muscle and maintains BP. Rosen's discusses ketamine as a potent bronchodilator option. After intubation, use a low rate (e.g. 6–10 breaths/min), small tidal volumes and a short inspiratory time to allow full exhalation, and accept hypercapnia. Disconnect and decompress the chest for sudden hypotension (breath stacking).",
+"p": [
+"Use the largest ETT possible (8.0 or more) to reduce resistance and allow later bronchoscopy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, pp 953–954"
+]
+},
+{
+"id": "rsp-11",
+"s": "resp",
+"t": "Asthma discharge criteria",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"asthma",
+"disposition"
+],
+"q": "Which is most appropriate before discharging an adult after an asthma exacerbation?",
+"o": [
+"Discharge once wheeze resolves, without steroids",
+"Ensure sustained improvement (FEV1 or PEF over 60–70% predicted or best), a short course of oral prednisolone (e.g. 37.5–50 mg daily for 5–10 days), inhaler technique check, a written asthma action plan, and GP review within a week",
+"Antibiotics for all",
+"Stop all preventer medication"
+],
+"a": 1,
+"w": [
+"Oral steroids reduce relapse after discharge.",
+null,
+"Most exacerbations are viral; antibiotics don't help.",
+"An inhaled corticosteroid preventer should be started or continued."
+],
+"e": "Discharge criteria: symptom-free on reducing bronchodilators, stable for an hour or more after the last salbutamol, PEF or FEV1 over 60–70% predicted, and adequate support. Rosen's discusses discharge criteria. Australian guidance: oral prednisolone 37.5–50 mg for 5–10 days, an ICS-containing preventer, inhaler technique review, a written action plan and follow-up within days.",
+"p": [
+"Every ED asthma visit is an opportunity to fix preventer use and inhaler technique."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, pp 946, 954",
+"National Asthma Council Australia. Australian Asthma Handbook"
+]
+},
+{
+"id": "rsp-12",
+"s": "resp",
+"t": "Oxygen in COPD",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"copd",
+"oxygen"
+],
+"q": "A 72-year-old with an infective exacerbation of COPD has SpO2 82% on room air. What SpO2 target is appropriate?",
+"o": [
+"98–100%",
+"88–92%",
+"94–98%",
+"Under 85%"
+],
+"a": 1,
+"w": [
+"Hyperoxia in hypercapnic COPD worsens hypercapnia (V/Q mismatch, Haldane effect).",
+null,
+"94–98% is for most acutely ill patients without hypercapnic risk.",
+"Hypoxaemia is dangerous; don't withhold oxygen."
+],
+"e": "In COPD and other patients at risk of hypercapnic respiratory failure, target 88–92% (TSANZ). Rosen's suggests titrating to saturation near 90%. Use controlled oxygen (Venturi mask or titrated nasal prongs) and check a blood gas: rising PaCO2 and acidosis indicate the need for NIV. Never withhold oxygen from a hypoxaemic patient.",
+"p": [
+"Over-oxygenation during ambulance transfer is a common cause of hypercapnic deterioration."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 74 Chronic Obstructive Pulmonary Disease, p 961",
+"Beasley R et al. TSANZ oxygen guidelines for acute oxygen use in adults. Respirology 2015"
+]
+},
+{
+"id": "rsp-13",
+"s": "resp",
+"t": "COPD exacerbation treatment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"copd"
+],
+"q": "Which combination is evidence-based for a moderate COPD exacerbation with increased sputum purulence?",
+"o": [
+"Short-acting bronchodilators, oral prednisolone 30–50 mg for 5 days, and an oral antibiotic (e.g. amoxicillin or doxycycline)",
+"IV aminophylline and IV antibiotics",
+"Nebulised steroids alone",
+"Diuretics"
+],
+"a": 0,
+"w": [
+null,
+"Aminophylline has little benefit and more toxicity; oral antibiotics are adequate for most.",
+"Nebulised steroids are not a substitute for systemic steroids.",
+"Diuretics only if there's coexisting heart failure."
+],
+"e": "COPD-X (Lung Foundation Australia) recommends inhaled short-acting bronchodilators, systemic corticosteroids (prednisolone 30–50 mg for 5 days), antibiotics when sputum is purulent or the exacerbation is severe, and controlled oxygen. NIV for hypercapnic acidosis. Rosen's notes the liberal use of corticosteroids and antibiotics for moderate to severe disease.",
+"p": [
+"Increased sputum purulence is the best clinical predictor of bacterial infection."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 74 Chronic Obstructive Pulmonary Disease, pp 956, 961",
+"Lung Foundation Australia. COPD-X Plan: Australian and New Zealand Guidelines for the management of COPD"
+]
+},
+{
+"id": "rsp-14",
+"s": "resp",
+"t": "NIV contraindications",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ventilation",
+"copd"
+],
+"q": "Which patient is least suitable for a trial of bilevel NIV?",
+"o": [
+"COPD with pH 7.28, PaCO2 70 mmHg, alert",
+"Acute cardiogenic pulmonary oedema",
+"COPD with pH 7.25 who is vomiting and has a GCS of 8",
+"Hypercapnic respiratory failure from obesity hypoventilation"
+],
+"a": 2,
+"w": [
+"This is the ideal NIV candidate: acidotic hypercapnic COPD with preserved consciousness.",
+"CPAP or NIV is effective for APO.",
+null,
+"NIV is used for obesity hypoventilation exacerbations."
+],
+"e": "NIV contraindications: inability to protect the airway (low GCS, vomiting), respiratory arrest, haemodynamic instability, facial trauma or burns, undrained pneumothorax, copious secretions and uncooperative patients. A GCS of 8 with vomiting needs intubation (unless NIV is the agreed ceiling of care). Reassess the gas 1–2 hours after starting NIV; failure to improve means escalate.",
+"p": [
+"Hypercapnic drowsiness may improve on NIV: that is different from a GCS of 8 with vomiting."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 2 Mechanical Ventilation and Noninvasive Ventilatory Support, pp 24–26; Ch 74 COPD, p 959"
+]
+},
+{
+"id": "rsp-15",
+"s": "resp",
+"t": "Community-acquired pneumonia severity",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pneumonia",
+"risk-stratification"
+],
+"q": "A 68-year-old with pneumonia has confusion, urea 9 mmol/L, RR 32 and BP 95/55. What is his CURB-65 score?",
+"o": [
+"2",
+"3",
+"5",
+"4"
+],
+"a": 2,
+"w": [
+"Count each: confusion, urea over 7, RR 30 or more, BP (SBP under 90 or DBP 60 or less), age 65 or over.",
+"Undercounts.",
+null,
+"Undercounts by one: the DBP of 55 counts."
+],
+"e": "CURB-65: Confusion; Urea over 7 mmol/L; RR 30 or more; BP SBP under 90 or DBP 60 or less; age 65 or over. He scores 5 (DBP 55 counts). Score 3 or more: severe, consider ICU. Australian Therapeutic Guidelines use SMART-COP or CORB to guide ICU and antibiotic choice in severe pneumonia. SMART-COP was derived in Australia to predict need for intensive respiratory or vasopressor support.",
+"p": [
+"Scores guide but don't replace judgement: hypoxaemia and social factors matter too."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 76 Pneumonia, pp 980–985",
+"Therapeutic Guidelines: Antibiotic – Community-acquired pneumonia in adults",
+"Charles PG et al. SMART-COP. Clin Infect Dis 2008"
+]
+},
+{
+"id": "rsp-16",
+"s": "resp",
+"t": "Severe CAP – empirical antibiotics",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pneumonia",
+"antibiotics"
+],
+"q": "A 55-year-old in Brisbane with severe community-acquired pneumonia (SMART-COP 5) needs ICU. What empirical antibiotic regimen is recommended by Therapeutic Guidelines?",
+"o": [
+"Oral amoxicillin alone",
+"IV ceftriaxone plus IV azithromycin (covering pneumococcus and atypicals including Legionella)",
+"IV vancomycin alone",
+"Oral doxycycline alone"
+],
+"a": 1,
+"w": [
+"Oral monotherapy is for mild CAP.",
+null,
+"Vancomycin doesn't cover atypicals or Gram-negatives.",
+"Inadequate for severe CAP."
+],
+"e": "Severe CAP needs cover for S. pneumoniae and atypical organisms including Legionella. Rosen's notes atypicals account for many cases. Australian Therapeutic Guidelines: IV ceftriaxone plus IV azithromycin. In tropical northern Australia during the wet season, add cover for Burkholderia pseudomallei (melioidosis) with meropenem, and for Acinetobacter in some regions. Add MRSA cover if there are risk factors or a post-influenza necrotising pneumonia.",
+"p": [
+"Legionella clues: hyponatraemia, diarrhoea, confusion, raised LFTs, exposure to potting mix (L. longbeachae in Australia)."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 76 Pneumonia, p 978",
+"Therapeutic Guidelines: Antibiotic – Community-acquired pneumonia in adults"
+]
+},
+{
+"id": "rsp-17",
+"s": "resp",
+"t": "Aspiration pneumonia vs pneumonitis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pneumonia"
+],
+"q": "A patient vomits and aspirates during a seizure, then develops hypoxia and infiltrates within 2 hours. What is the best initial management?",
+"o": [
+"Immediate broad-spectrum antibiotics for everyone",
+"Supportive care (oxygen, suction, positioning); antibiotics only if symptoms persist beyond 48 hours or there are risk factors for bacterial infection",
+"High-dose IV steroids",
+"Bronchial lavage with saline"
+],
+"a": 1,
+"w": [
+"Early chemical pneumonitis is inflammatory; routine antibiotics don't improve outcome and drive resistance.",
+null,
+"Steroids don't help aspiration pneumonitis.",
+"Lavage spreads acid further and isn't recommended."
+],
+"e": "Aspiration pneumonitis (chemical injury from gastric acid) develops within hours, often after a witnessed aspiration in someone with reduced consciousness. Many improve within 24–48 hours with supportive care. Aspiration pneumonia (bacterial infection of oropharyngeal flora) develops more slowly in those with dysphagia or poor dentition. Rosen's notes aspiration of oropharyngeal contents is common. Treat pneumonia with antibiotics.",
+"p": [
+"Right lower lobe is the commonest site when upright; posterior upper lobe segments when supine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 76 Pneumonia, pp 978–979"
+]
+},
+{
+"id": "rsp-18",
+"s": "resp",
+"t": "Secondary spontaneous pneumothorax",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pleural"
+],
+"q": "A 68-year-old with COPD has moderate dyspnoea and a 2-cm apical pneumothorax. What is the best management?",
+"o": [
+"Discharge with outpatient chest X-ray in 2 weeks",
+"Admit; insert a small-bore intercostal catheter (or aspirate if very small and minimally symptomatic) and refer to respiratory medicine",
+"Observe at home",
+"High-flow oxygen and discharge"
+],
+"a": 1,
+"w": [
+"Secondary pneumothorax in someone with poor lung reserve can be life-threatening.",
+null,
+"Observation at home is only for small primary pneumothoraces in selected young patients.",
+"Discharge is not safe."
+],
+"e": "Secondary spontaneous pneumothorax (underlying lung disease, typically COPD) has higher mortality and recurrence (Rosen's: 39–47%) than primary. Most need admission and a small-bore drain; very small (under 1 cm) asymptomatic cases may be observed in hospital with oxygen. Early respiratory or thoracic surgical referral is recommended for persistent leak and to prevent recurrence.",
+"p": [
+"Bullae can mimic a pneumothorax in COPD: CT helps if in doubt."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, pp 988–992",
+"MacDuff A et al. BTS pleural disease guideline 2010 (updated 2023)"
+]
+},
+{
+"id": "rsp-19",
+"s": "resp",
+"t": "Primary pneumothorax – conservative management",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pleural",
+"evidence"
+],
+"q": "A 22-year-old has a large primary spontaneous pneumothorax but is haemodynamically stable with minimal symptoms. What did the PSP trial (Brown et al., 2020) show?",
+"o": [
+"Conservative management was non-inferior to intervention for lung re-expansion at 8 weeks, with fewer complications and recurrences",
+"Chest drain is mandatory for all large pneumothoraces",
+"Surgery should be first-line",
+"Aspiration is harmful"
+],
+"a": 0,
+"w": [
+null,
+"The trial supports conservative management in selected stable patients.",
+"Surgery is for recurrence or persistent air leak.",
+"Aspiration remains a reasonable intervention for symptomatic patients."
+],
+"e": "The Australian and New Zealand-led PSP trial (NEJM 2020) randomised stable patients with moderate-to-large PSP to conservative management or a drain. Conservative management was non-inferior for re-expansion at 8 weeks and had fewer adverse events and recurrences. Selected patients (minimal symptoms, stable, reliable follow-up) can be observed without intervention. Symptomatic patients still need aspiration or a drain.",
+"p": [
+"Advise no flying until resolution confirmed, and no scuba diving permanently unless surgically treated."
+],
+"r": [
+"Brown SGA et al. Conservative versus interventional treatment for spontaneous pneumothorax. NEJM 2020",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, pp 989–991"
+]
+},
+{
+"id": "rsp-20",
+"s": "resp",
+"t": "Pleural fluid – Light's criteria",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pleural",
+"diagnostics"
+],
+"q": "Pleural fluid protein is 38 g/L (serum 60), pleural LDH 260 U/L (serum 300; upper limit of normal 250). How is the effusion classified?",
+"o": [
+"Transudate",
+"Exudate, because the pleural/serum protein ratio is over 0.5 (and the pleural LDH ratio is over 0.6)",
+"Cannot classify without pH",
+"Chylothorax"
+],
+"a": 1,
+"w": [
+"Meeting any one criterion makes it an exudate.",
+null,
+"pH isn't part of Light's criteria (it helps with parapneumonic effusions).",
+"Chylothorax needs triglycerides."
+],
+"e": "Light's criteria (any one = exudate): pleural/serum protein over 0.5; pleural/serum LDH over 0.6; pleural LDH over two-thirds of the upper limit of normal serum LDH. Here protein ratio 0.63, LDH ratio 0.87, and LDH 260 is over 167. Exudates: infection, malignancy, PE, inflammation. Transudates: heart failure, cirrhosis, nephrotic syndrome. Diuretic-treated heart failure can mimic an exudate.",
+"p": [
+"Complicated parapneumonic effusion: pH under 7.2, glucose under 3.3 mmol/L, or frank pus: drain it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, p 993"
+]
+},
+{
+"id": "rsp-21",
+"s": "resp",
+"t": "Empyema",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pleural",
+"infection"
+],
+"q": "A patient with pneumonia has persistent fever on day 5 of antibiotics. Ultrasound shows a septated effusion; tap yields turbid fluid with pH 6.9. What is needed?",
+"o": [
+"Continue the same antibiotics alone",
+"Intercostal drain insertion plus antibiotics with anaerobic cover; consider intrapleural tPA/DNase or surgery if drainage fails",
+"Diuretics",
+"Steroids"
+],
+"a": 1,
+"w": [
+"Infected pleural collections don't resolve with antibiotics alone.",
+null,
+"Diuretics don't treat infection.",
+"Steroids don't help empyema."
+],
+"e": "Empyema (Rosen's: pus in the pleural space) or a complicated parapneumonic effusion (pH under 7.2) needs drainage. Septations may need intrapleural fibrinolytics (tPA plus DNase, from MIST2) or VATS. Antibiotics should cover community or hospital organisms and anaerobes (e.g. amoxicillin-clavulanate or ceftriaxone plus metronidazole), usually for several weeks.",
+"p": [
+"Persistent fever on antibiotics for pneumonia: look for an effusion with ultrasound."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, p 992",
+"Rahman NM et al. Intrapleural tPA and DNase in pleural infection (MIST2). NEJM 2011"
+]
+},
+{
+"id": "rsp-22",
+"s": "resp",
+"t": "Massive haemoptysis – positioning",
+"y": "scq",
+"d": "advanced",
+"g": [
+"haemoptysis"
+],
+"q": "A patient with known right upper lobe cavitating TB coughs up 300 mL of blood and is desaturating. What position is best while preparing definitive management?",
+"o": [
+"Left lateral decubitus (left side down)",
+"Right lateral decubitus (bleeding side down)",
+"Supine flat",
+"Prone"
+],
+"a": 1,
+"w": [
+"Putting the healthy lung down lets blood spill into it.",
+null,
+"Supine positioning allows blood to spread to both lungs.",
+"Prone makes airway management difficult."
+],
+"e": "In massive haemoptysis, the main risk is asphyxiation, not exsanguination. Place the bleeding side down to protect the good lung. If intubation is needed, use a large ETT (8.0 or more) to allow bronchoscopy; consider selectively intubating the non-bleeding mainstem bronchus. Definitive management is bronchial artery embolisation (the bronchial arteries are the source in most cases) or surgery. Give TXA, and correct coagulopathy.",
+"p": [
+"Volume definitions vary (100–600 mL/24 h); any amount causing hypoxia is life-threatening."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 24 Hemoptysis, pp 203–205"
+]
+},
+{
+"id": "rsp-23",
+"s": "resp",
+"t": "Epiglottitis in adults",
+"y": "scq",
+"d": "advanced",
+"g": [
+"airway",
+"infection"
+],
+"q": "A 45-year-old has severe sore throat, drooling, a muffled voice and pain out of proportion to a normal-looking oropharynx. Which action is most appropriate?",
+"o": [
+"Examine with a tongue depressor and send home on penicillin",
+"Keep upright and calm, nasendoscopy in a controlled setting with airway expertise available, IV ceftriaxone, and prepare for a difficult airway (double setup)",
+"Lateral neck X-ray then discharge",
+"Lie the patient flat for CT immediately"
+],
+"a": 1,
+"w": [
+"Odynophagia out of proportion to a normal oropharynx suggests supraglottitis.",
+null,
+"X-ray can miss it and delays definitive management.",
+"Lying flat can precipitate complete obstruction."
+],
+"e": "Adult epiglottitis (supraglottitis) is now more common than paediatric (since Hib vaccination). Rosen's lists it in the differential of sore throat. Red flags: drooling, stridor, tripod posture, muffled voice. Nasendoscopy confirms. Management: IV ceftriaxone, steroids (often used), admission to a monitored area, and a planned airway with ENT and anaesthesia present (awake fibreoptic or inhalational induction, with a front-of-neck backup).",
+"p": [
+"'Thumb sign' on lateral X-ray is specific but not sensitive."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 75 Upper Respiratory Tract Infections, pp 967–970"
+]
+},
+{
+"id": "rsp-24",
+"s": "resp",
+"t": "Peritonsillar abscess",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ent",
+"infection"
+],
+"q": "A 22-year-old has trismus, a 'hot potato' voice and uvular deviation to the left with a bulging right soft palate. What is the best treatment?",
+"o": [
+"Oral amoxicillin alone",
+"Needle aspiration or incision and drainage, plus antibiotics (e.g. benzylpenicillin, or with metronidazole), analgesia and a single dose of steroid",
+"CT for all before any intervention",
+"Tonsillectomy the same day"
+],
+"a": 1,
+"w": [
+"Antibiotics alone fail for a formed abscess.",
+null,
+"CT is for uncertainty or suspected deep space extension.",
+"Immediate (quinsy) tonsillectomy is uncommon."
+],
+"e": "Peritonsillar abscess (quinsy) is a common suppurative complication of tonsillitis (Rosen's). Drainage plus antibiotics treats most patients as outpatients if they can swallow. Intraoral ultrasound helps confirm a collection and avoid the carotid, which lies posterolateral. Admit if there's airway compromise, inability to take fluids, or extension.",
+"p": [
+"Aspirate superior pole first, staying medial to avoid the carotid."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 75 Upper Respiratory Tract Infections, p 968",
+"Therapeutic Guidelines: Antibiotic – Peritonsillar abscess"
+]
+},
+{
+"id": "rsp-25",
+"s": "resp",
+"t": "Pertussis in adults",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"infection",
+"public-health"
+],
+"q": "A 35-year-old has a 3-week paroxysmal cough with post-tussive vomiting. Her sister has a 4-week-old baby. What is the most important public health action?",
+"o": [
+"Reassure; it's a viral cough",
+"Test (PCR), treat with azithromycin, notify, and offer prophylaxis to household contacts including the infant (and advise exclusion)",
+"Chest X-ray only",
+"Prescribe codeine"
+],
+"a": 1,
+"w": [
+"The pattern suggests pertussis, which is dangerous to unvaccinated infants.",
+null,
+"X-ray doesn't diagnose pertussis.",
+"Codeine doesn't help and is contraindicated in breastfeeding mothers."
+],
+"e": "Pertussis presents with paroxysms, whoop and post-tussive vomiting; adults often have only prolonged cough. Treatment within 3 weeks of onset reduces transmission. Pertussis is notifiable in Australia. Prophylaxis is recommended for household contacts, especially infants under 6 months and pregnant women in late pregnancy. Maternal vaccination in pregnancy protects newborns.",
+"p": [
+"Infant pertussis can present with apnoea and cyanosis without cough."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 75 Upper Respiratory Tract Infections, p 970",
+"Australian Immunisation Handbook – Pertussis",
+"CDNA Series of National Guidelines – Pertussis"
+]
+},
+{
+"id": "rsp-26",
+"s": "resp",
+"t": "Tuberculosis in the ED",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"infection",
+"infection-control"
+],
+"q": "A 40-year-old recently arrived from a high-prevalence country has 2 months of cough, night sweats, weight loss and right upper lobe cavitation. What should happen first?",
+"o": [
+"Admit to a general ward bay",
+"Place in a negative-pressure (airborne isolation) room, staff wear P2/N95 respirators, and send three sputum samples for AFB microscopy, culture and PCR",
+"Start four-drug therapy and discharge before samples",
+"Give a surgical mask to staff only"
+],
+"a": 1,
+"w": [
+"Open-bay admission risks transmission.",
+null,
+"Samples should be taken before treatment, and contact tracing and follow-up arranged.",
+"Staff need P2/N95 respirators; the patient wears a surgical mask during transport."
+],
+"e": "Suspected pulmonary TB needs airborne precautions: a negative-pressure room and P2/N95 respirators. Rosen's notes early recognition and isolation are key. Collect three sputum samples (or induced sputum) for smear, culture and nucleic acid amplification. Treatment is directed by a TB service. TB is notifiable.",
+"p": [
+"HIV test everyone with TB."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 135 Tuberculosis, pp 1811–1827",
+"Australian Government. National Tuberculosis Guidelines (CDNA)"
+]
+},
+{
+"id": "rsp-27",
+"s": "resp",
+"t": "BNP in undifferentiated dyspnoea",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diagnostics",
+"heart-failure"
+],
+"q": "A 75-year-old with COPD presents with dyspnoea. Which statement about natriuretic peptides is correct?",
+"o": [
+"A low BNP or NT-proBNP has a high negative predictive value for acute heart failure",
+"A high BNP confirms heart failure regardless of renal function",
+"BNP is unaffected by age",
+"BNP is diagnostic of PE"
+],
+"a": 0,
+"w": [
+null,
+"BNP rises with renal impairment, age, AF, PE and sepsis, reducing specificity.",
+"BNP thresholds rise with age.",
+"BNP can be raised in PE (RV strain) but doesn't diagnose it."
+],
+"e": "Natriuretic peptides are most useful to rule out acute heart failure (low values have high NPV). Rosen's notes NT-proBNP adds diagnostic and prognostic value. Age-specific NT-proBNP cut-offs improve specificity. Combine with lung ultrasound (B-lines), clinical assessment and echo.",
+"p": [
+"Obesity lowers BNP: a 'normal' result in a very obese patient is less reassuring."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 25 Dyspnea, p 207"
+]
+},
+{
+"id": "rsp-28",
+"s": "resp",
+"t": "Lung ultrasound in dyspnoea",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ultrasound"
+],
+"q": "Bedside lung ultrasound in a dyspnoeic patient shows bilateral, diffuse, multiple B-lines in all zones with smooth pleural lines. What is the most likely cause?",
+"o": [
+"Pneumothorax",
+"Cardiogenic pulmonary oedema",
+"COPD exacerbation",
+"Pulmonary embolism"
+],
+"a": 1,
+"w": [
+"Pneumothorax shows absent sliding and absent B-lines (A-lines only), with a lung point.",
+null,
+"COPD and asthma show A-line profiles.",
+"PE usually shows A-lines (sometimes small subpleural infarcts)."
+],
+"e": "B-lines are vertical artefacts from thickened interlobular septa (fluid). Bilateral diffuse B-lines with a smooth pleural line suggest cardiogenic oedema; patchy B-lines with an irregular, thickened pleural line suggest ARDS or pneumonia. The BLUE protocol uses these patterns to diagnose acute respiratory failure with high accuracy.",
+"p": [
+"B-lines clear as oedema resolves: you can track treatment."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 196 Emergency Ultrasound, p 2498",
+"Lichtenstein DA, Mezière GA. Relevance of lung ultrasound in acute respiratory failure: the BLUE protocol. Chest 2008"
+]
+},
+{
+"id": "rsp-29",
+"s": "resp",
+"t": "Influenza antivirals",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"infection"
+],
+"q": "Which patient with influenza most clearly benefits from oseltamivir?",
+"o": [
+"Healthy 25-year-old with 4 days of mild symptoms",
+"Pregnant woman at 30 weeks with influenza-like illness for 3 days",
+"Healthy 40-year-old with symptoms for 1 day who declines",
+"All patients regardless of risk"
+],
+"a": 1,
+"w": [
+"Healthy adults beyond 48 hours with mild illness get little benefit.",
+null,
+"Antivirals aren't mandatory for low-risk patients.",
+"Not all benefit; target high-risk and severe cases."
+],
+"e": "Antivirals are recommended for those hospitalised with influenza, severe or progressive illness, or high risk of complications (pregnancy and up to 2 weeks postpartum, age 65 or over, immunosuppression, chronic cardiac, respiratory, renal or metabolic disease, Aboriginal and Torres Strait Islander people, morbid obesity, residential aged care). Treat high-risk patients even after 48 hours.",
+"p": [
+"Pregnancy increases influenza mortality: vaccinate in any trimester."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 130 Viral Illnesses",
+"Therapeutic Guidelines: Antibiotic – Influenza",
+"Australian Immunisation Handbook – Influenza"
+]
+},
+{
+"id": "rsp-30",
+"s": "resp",
+"t": "Heliox",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"airway",
+"asthma"
+],
+"q": "What is the physiological basis for using heliox in upper airway obstruction?",
+"o": [
+"Helium is a bronchodilator",
+"The low density of helium reduces turbulent flow and airway resistance, so work of breathing falls",
+"Helium increases oxygen-carrying capacity",
+"Helium reduces airway oedema"
+],
+"a": 1,
+"w": [
+"Helium has no pharmacological bronchodilator effect.",
+null,
+"Oxygen carriage is unchanged (and FiO2 is limited to 20–40%).",
+"Helium doesn't reduce oedema."
+],
+"e": "Heliox (helium and oxygen, typically 70–80% helium) has about a third of the density of air (Rosen's). It converts turbulent flow towards laminar flow through narrowed airways, reducing resistance. It can buy time in upper airway obstruction (post-extubation stridor, croup, tumour) and has been used in asthma. Limitation: it can only be given with up to 30–40% oxygen.",
+"p": [
+"Heliox is a bridge, not a fix: it doesn't treat the cause."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, p 953"
+]
+},
+{
+"id": "rsp-31",
+"s": "resp",
+"t": "Asthma vs pulmonary oedema",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diagnostics"
+],
+"q": "A 78-year-old with wheeze ('cardiac asthma') has no history of lung disease. Which feature most supports heart failure?",
+"o": [
+"Response to salbutamol",
+"Orthopnoea, raised JVP, bilateral B-lines, and S3",
+"Prolonged expiration",
+"Cough"
+],
+"a": 1,
+"w": [
+"Partial response to bronchodilators doesn't exclude heart failure.",
+null,
+"Prolonged expiration occurs in both.",
+"Cough is non-specific."
+],
+"e": "Pulmonary oedema can cause wheeze through bronchial wall oedema and reflex bronchoconstriction. New wheeze in an older patient without prior lung disease should prompt evaluation for heart failure: orthopnoea, PND, raised JVP, S3, oedema, B-lines on ultrasound, cardiomegaly, BNP. Treat the cause.",
+"p": [
+"Late-onset 'asthma' is cardiac until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 25 Dyspnea, pp 206–213; Ch 81 Heart Failure"
+]
+},
+{
+"id": "rsp-32",
+"s": "resp",
+"t": "ARDS – Berlin definition",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ventilation",
+"critical-care"
+],
+"q": "Which is part of the Berlin definition of ARDS?",
+"o": [
+"Onset within 1 month",
+"Bilateral opacities not fully explained by effusions, collapse or nodules; respiratory failure not fully explained by heart failure or fluid overload; PaO2/FiO2 of 300 or less on PEEP of 5 or more; onset within 1 week of a known insult",
+"PaO2/FiO2 under 100 only",
+"Unilateral infiltrates"
+],
+"a": 1,
+"w": [
+"Onset is within 1 week of a known clinical insult.",
+null,
+"Under 100 is severe ARDS; mild ARDS is 200–300.",
+"Bilateral opacities are required."
+],
+"e": "Berlin definition (2012): onset within 1 week; bilateral opacities; not fully explained by cardiac failure or fluid overload; PaO2/FiO2 of 300 or less on PEEP or CPAP of 5 cmH2O or more. Severity: mild 200–300, moderate 100–200, severe under 100. Management: lung-protective ventilation (6 mL/kg IBW, plateau under 30), PEEP, conservative fluids, and prone positioning for moderate–severe (PROSEVA).",
+"p": [
+"Prone positioning reduced mortality in severe ARDS (PROSEVA, 2013)."
+],
+"r": [
+"ARDS Definition Task Force. Acute respiratory distress syndrome: the Berlin Definition. JAMA 2012",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 2 Mechanical Ventilation, p 30"
+]
+},
+{
+"id": "rsp-33",
+"s": "resp",
+"t": "High-flow nasal oxygen",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"oxygen",
+"ventilation"
+],
+"q": "Which is a recognised benefit of high-flow nasal oxygen (HFNO) in hypoxaemic respiratory failure?",
+"o": [
+"It provides a guaranteed tidal volume",
+"It delivers a reliable FiO2 with humidification, washes out nasopharyngeal dead space, and gives a small PEEP effect",
+"It's a substitute for intubation in apnoea",
+"It works only for hypercapnia"
+],
+"a": 1,
+"w": [
+"HFNO doesn't deliver a tidal volume.",
+null,
+"It can extend apnoeic oxygenation, but doesn't ventilate an apnoeic patient adequately long term.",
+"It's mainly used for hypoxaemic failure."
+],
+"e": "HFNO delivers heated, humidified gas at 30–60 L/min with FiO2 up to 1.0. It meets peak inspiratory flow, washes out dead space, provides a small flow-dependent PEEP, and is comfortable. In FLORALI (2015), HFNO reduced 90-day mortality compared with standard oxygen or NIV in non-hypercapnic hypoxaemic failure. Monitor for failure (ROX index) to avoid delayed intubation.",
+"p": [
+"ROX index = (SpO2/FiO2)/RR; under 3.85 at 12 hours predicts failure."
+],
+"r": [
+"Frat JP et al. High-flow oxygen through nasal cannula in acute hypoxemic respiratory failure (FLORALI). NEJM 2015",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 2 Mechanical Ventilation and Noninvasive Ventilatory Support, pp 23–26"
+]
+},
+{
+"id": "rsp-34",
+"s": "resp",
+"t": "Pneumonia in tropical Australia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pneumonia",
+"australian"
+],
+"q": "A 50-year-old with diabetes and heavy alcohol use from Darwin presents in February with severe pneumonia and septic shock. What must the empirical regimen cover?",
+"o": [
+"Only pneumococcus",
+"Burkholderia pseudomallei (melioidosis): meropenem plus azithromycin (and consider gentamicin per local guidance)",
+"Mycobacterium tuberculosis only",
+"Pneumocystis jirovecii"
+],
+"a": 1,
+"w": [
+"Insufficient in tropical northern Australia in the wet season.",
+null,
+"TB is subacute, not usually septic shock.",
+"PJP needs immunosuppression (e.g. HIV)."
+],
+"e": "Melioidosis is endemic in tropical northern Australia, peaking in the wet season (December–April). Risk factors: diabetes, hazardous alcohol use, chronic kidney or lung disease, immunosuppression. It causes severe pneumonia, sepsis and abscesses (prostate, spleen, liver). Therapeutic Guidelines recommend meropenem for severe CAP in these settings. Burkholderia is intrinsically resistant to many antibiotics including gentamicin; Acinetobacter cover is also considered in severe tropical CAP.",
+"p": [
+"Ask where your patient lives and has travelled: geography changes the antibiotics."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Community-acquired pneumonia in tropical Australia; Melioidosis",
+"Currie BJ et al. Darwin Prospective Melioidosis Study",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 76 Pneumonia, p 978"
+]
+},
+{
+"id": "rsp-35",
+"s": "resp",
+"t": "Haemoptysis – causes",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"haemoptysis"
+],
+"q": "A 60-year-old ex-smoker has 3 weeks of small-volume haemoptysis and weight loss. The chest X-ray is normal. What is the next step?",
+"o": [
+"Reassure; the X-ray is normal",
+"CT chest (with contrast) and respiratory referral for bronchoscopy",
+"Antibiotics only",
+"Repeat X-ray in 6 months"
+],
+"a": 1,
+"w": [
+"A normal X-ray doesn't exclude lung cancer.",
+null,
+"Antibiotics may be appropriate for infection but don't replace investigation.",
+"Delay risks missing cancer."
+],
+"e": "Common causes of haemoptysis: bronchitis, bronchiectasis, malignancy, TB, PE, pneumonia, coagulopathy. Rosen's covers the differential. Risk factors for malignancy: age over 40, smoking, weight loss, persistent haemoptysis. CT is more sensitive than X-ray; bronchoscopy helps central lesions. Australian lung cancer pathways recommend CT for haemoptysis in people over 40 with risk factors.",
+"p": [
+"Pseudohaemoptysis: consider nasal or GI sources."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 24 Hemoptysis, pp 203–205",
+"Cancer Australia. Optimal care pathway for people with lung cancer"
+]
+},
+{
+"id": "rsp-36",
+"s": "resp",
+"t": "Ventilated COPD – auto-PEEP",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ventilation",
+"copd"
+],
+"q": "A ventilated COPD patient becomes hypotensive. An expiratory hold shows intrinsic PEEP of 15 cmH2O. What is the immediate action?",
+"o": [
+"Increase respiratory rate",
+"Disconnect the ventilator briefly to allow full exhalation, then reduce the rate and tidal volume and lengthen expiratory time",
+"Give a fluid bolus and increase PEEP to 20",
+"Increase the inspiratory time"
+],
+"a": 1,
+"w": [
+"A higher rate reduces expiratory time and worsens air trapping.",
+null,
+"Raising applied PEEP to above intrinsic PEEP worsens hyperinflation.",
+"A longer inspiratory time reduces expiratory time."
+],
+"e": "Dynamic hyperinflation (breath stacking) raises intrathoracic pressure, reducing venous return and causing hypotension or PEA. Disconnect and allow passive exhalation (with gentle chest compression if needed), then use a lower rate, smaller tidal volume, higher inspiratory flow and shorter I:E ratio (1:4 to 1:5). Exclude pneumothorax. Accept hypercapnia.",
+"p": [
+"Hypotension after intubating asthma or COPD: disconnect first, then think."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 2 Mechanical Ventilation, p 25; Ch 73 Asthma, p 954"
+]
+},
+{
+"id": "rsp-37",
+"s": "resp",
+"t": "Pneumocystis pneumonia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"infection",
+"immunocompromised"
+],
+"q": "A man with newly diagnosed HIV (CD4 90) has subacute dyspnoea, dry cough, desaturation on exertion and bilateral interstitial infiltrates. PaO2 is 62 mmHg on room air. What treatment is indicated?",
+"o": [
+"Ceftriaxone alone",
+"Trimethoprim–sulfamethoxazole (high dose) plus prednisolone (because PaO2 is under 70 mmHg)",
+"Oral fluconazole",
+"Steroids alone"
+],
+"a": 1,
+"w": [
+"Doesn't treat Pneumocystis.",
+null,
+"Fluconazole is inactive against Pneumocystis.",
+"Steroids without antimicrobial therapy are harmful."
+],
+"e": "PJP occurs with CD4 under 200. Exertional desaturation is a sensitive sign. Treatment: high-dose trimethoprim–sulfamethoxazole for 21 days. Adjunctive prednisolone reduces mortality when PaO2 is under 70 mmHg (or the A–a gradient is 35 mmHg or more), started within 72 hours. Watch for pneumothorax.",
+"p": [
+"Steroids can unmask other infections; check for TB and fungi."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 132 HIV Infection and AIDS, p 1751",
+"Therapeutic Guidelines: Antibiotic – Pneumocystis pneumonia"
+]
+},
+{
+"id": "rsp-38",
+"s": "resp",
+"t": "Acute chest X-ray signs",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"imaging"
+],
+"q": "A supine trauma chest X-ray shows a deep, lucent costophrenic angle on the left. What does this suggest?",
+"o": [
+"Pleural effusion",
+"Anterior pneumothorax (deep sulcus sign)",
+"Normal finding",
+"Diaphragmatic rupture"
+],
+"a": 1,
+"w": [
+"Effusions layer posteriorly on a supine film, causing hazy opacity, not lucency.",
+null,
+"An abnormally deep, lucent costophrenic sulcus is pathological.",
+"Rupture shows bowel in the chest or an elevated hemidiaphragm."
+],
+"e": "In supine patients, pleural air rises anteriorly and to the bases, producing the deep sulcus sign rather than an apical pleural line. Supine X-ray misses up to half of pneumothoraces; ultrasound (absent sliding, lung point) and CT are more sensitive.",
+"p": [
+"Occult pneumothoraces seen only on CT may still need a drain before positive-pressure ventilation."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, p 989; Ch 45 Thoracic Trauma"
+]
+},
+{
+"id": "rsp-39",
+"s": "resp",
+"t": "Asthma action plan for SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"asthma"
+],
+"q": "A 19-year-old woman presents with severe acute asthma: unable to complete sentences, RR 32, HR 125, SpO2 91%. (a) Outline your initial treatment in the first hour. (b) List three indications for intubation.",
+"m": [
+[
+"Oxygen titrated to SpO2 93–95%",
+1,
+[
+"oxygen",
+"93",
+"95"
+]
+],
+[
+"Salbutamol: continuous nebulised (or 12 puffs via spacer every 20 min initially)",
+1,
+[
+"salbutamol",
+"continuous",
+"nebul"
+]
+],
+[
+"Ipratropium every 20 min for the first hour",
+1,
+[
+"ipratropium"
+]
+],
+[
+"Systemic corticosteroid (prednisolone 37.5–50 mg oral or IV hydrocortisone/methylpred)",
+1,
+[
+"prednisolone",
+"hydrocortisone",
+"steroid"
+]
+],
+[
+"IV magnesium 2 g over 20 min if poor response",
+1,
+[
+"magnesium"
+]
+],
+[
+"Consider IV salbutamol or adrenaline; senior/ICU involvement",
+1,
+[
+"iv salbutamol",
+"adrenaline",
+"icu"
+]
+],
+[
+"Intubation indications: respiratory arrest or exhaustion, deteriorating consciousness, refractory hypoxaemia, rising PaCO2 with acidosis despite treatment",
+2,
+[
+"exhaust",
+"arrest",
+"consciousness",
+"drowsy",
+"pco2",
+"hypox"
+]
+]
+],
+"e": "The Australian Asthma Handbook recommends: oxygen to 93–95%, salbutamol continuously for severe or life-threatening asthma, ipratropium in the first hour, systemic steroids within the first hour, and IV magnesium for poor response. NIV has limited evidence. Intubation is a clinical decision based on exhaustion, altered consciousness, worsening hypoxia or hypercapnia despite maximal therapy. Rosen's also discusses ketamine and heliox.",
+"p": [
+"Use a spacer for salbutamol when possible: it's as effective as a nebuliser."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, pp 947–954",
+"National Asthma Council Australia. Australian Asthma Handbook"
+]
+},
+{
+"id": "rsp-40",
+"s": "resp",
+"t": "Pneumothorax management SAQ",
+"y": "saq",
+"d": "intermediate",
+"g": [
+"pleural"
+],
+"q": "A 24-year-old tall smoker presents with 6 hours of pleuritic pain. Chest X-ray shows a 3-cm apical rim of pneumothorax. He is comfortable on room air with SpO2 97%. (a) What are the management options? (b) What advice would you give on discharge?",
+"m": [
+[
+"Primary spontaneous pneumothorax, haemodynamically stable with minimal symptoms",
+1,
+[
+"primary",
+"stable"
+]
+],
+[
+"Option of conservative management (observation, analgesia) supported by the PSP trial",
+2,
+[
+"conservative",
+"observ",
+"psp"
+]
+],
+[
+"Alternatives: needle aspiration or ambulatory/small-bore drain if symptomatic or patient preference",
+1,
+[
+"aspirat",
+"drain",
+"ambulatory"
+]
+],
+[
+"Follow-up chest X-ray/clinic in 1–2 weeks; return immediately if breathless or worse",
+1,
+[
+"follow",
+"return",
+"x-ray"
+]
+],
+[
+"Stop smoking (reduces recurrence)",
+1,
+[
+"smok"
+]
+],
+[
+"No flying until resolved; avoid diving permanently unless definitive surgery",
+2,
+[
+"fly",
+"diving",
+"scuba"
+]
+]
+],
+"e": "For minimally symptomatic, stable PSP, conservative management is now a reasonable first option (Brown et al. NEJM 2020). Symptomatic patients warrant aspiration or a drain. Smoking cessation reduces recurrence. Air travel is safe once radiological resolution is confirmed (BTS suggests about a week after). Diving is contraindicated unless bilateral surgical pleurectomy.",
+"p": [
+"Recurrence risk is about 30% within 5 years."
+],
+"r": [
+"Brown SGA et al. Conservative versus interventional treatment for spontaneous pneumothorax. NEJM 2020",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, pp 988–992"
+]
+},
+{
+"id": "rsp-41",
+"s": "resp",
+"t": "Pneumonia SAQ – sepsis and SMART-COP",
+"y": "saq",
+"d": "advanced",
+"g": [
+"pneumonia",
+"sepsis"
+],
+"q": "A 62-year-old has fever, cough and right lower lobe consolidation. RR 30, BP 88/50, SpO2 89% on room air, confused, albumin 30 g/L, pH 7.33. (a) Calculate a severity assessment and state its implication. (b) Outline the first-hour management.",
+"m": [
+[
+"SMART-COP elements identified (SBP <90 = 2, multilobar, albumin <35, RR high, tachycardia, confusion, oxygen low = 2, pH <7.35 = 2) giving a high score (5 or more)",
+2,
+[
+"smart",
+"score",
+"high"
+]
+],
+[
+"Implication: high risk of needing intensive respiratory or vasopressor support; ICU review",
+1,
+[
+"icu",
+"intensive",
+"vasopressor"
+]
+],
+[
+"Oxygen to SpO2 94–98% (or HFNO/NIV as needed)",
+1,
+[
+"oxygen",
+"94"
+]
+],
+[
+"Blood cultures, then antibiotics within 1 hour: IV ceftriaxone + azithromycin (plus local/tropical modifications)",
+2,
+[
+"ceftriaxone",
+"azithromycin",
+"culture",
+"1 hour"
+]
+],
+[
+"Fluid resuscitation (e.g. 500 mL boluses, reassess) and noradrenaline if persistent hypotension; lactate",
+2,
+[
+"fluid",
+"noradrenaline",
+"lactate"
+]
+]
+],
+"e": "SMART-COP (developed in Australia) points: SBP under 90 (2), multilobar CXR involvement (1), albumin under 35 (1), RR high for age (1), tachycardia 125 or more (1), confusion (1), low oxygen (2), arterial pH under 7.35 (2). A score of 5 or more predicts high risk of needing IRVS. Combine with sepsis care: early antibiotics, cultures, fluids, vasopressors, oxygen.",
+"p": [
+"Antibiotics within an hour in septic shock reduce mortality."
+],
+"r": [
+"Charles PG et al. SMART-COP: a tool for predicting the need for intensive respiratory or vasopressor support in CAP. Clin Infect Dis 2008",
+"Therapeutic Guidelines: Antibiotic – Community-acquired pneumonia in adults",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 76 Pneumonia, pp 980–985"
+]
+},
+{
+"id": "rsp-42",
+"s": "resp",
+"t": "Haemoptysis SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"haemoptysis",
+"airway"
+],
+"q": "A 45-year-old with bronchiectasis has had 400 mL of haemoptysis in 2 hours and is now hypoxic (SpO2 88% on 15 L). Outline your management priorities.",
+"m": [
+[
+"Airway protection: position bleeding side down; prepare for intubation with large ETT (8.0+) to allow bronchoscopy",
+2,
+[
+"side down",
+"ett",
+"8",
+"intubat"
+]
+],
+[
+"Consider selective intubation of the non-bleeding mainstem or bronchial blocker",
+1,
+[
+"selective",
+"mainstem",
+"blocker"
+]
+],
+[
+"Resuscitation: IV access, crossmatch, correct coagulopathy, TXA",
+2,
+[
+"txa",
+"tranexamic",
+"coagul",
+"crossmatch"
+]
+],
+[
+"Localise bleeding: CT angiography (if stable) or bronchoscopy",
+1,
+[
+"ct",
+"bronchoscop",
+"angiograph"
+]
+],
+[
+"Definitive: bronchial artery embolisation (first-line) or surgery; early respiratory, IR and thoracic surgery involvement",
+2,
+[
+"embolis",
+"interventional",
+"surgery"
+]
+]
+],
+"e": "Asphyxiation is the main cause of death in massive haemoptysis. Priorities: protect the non-bleeding lung, maintain oxygenation, resuscitate, localise and stop bleeding. Bronchial arteries are the source in about 90%, so bronchial artery embolisation is first-line. Rosen's covers the approach. Nebulised or IV TXA may reduce bleeding.",
+"p": [
+"Know which side is bleeding before intubating, if at all possible."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 24 Hemoptysis, pp 203–205"
+]
+},
+{
+"id": "rsp-43",
+"s": "resp",
+"t": "Inhaled foreign body in adults",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"airway"
+],
+"q": "An elderly man with dementia has a sudden cough while eating, now with persistent right-sided wheeze and recurrent right lower lobe pneumonia. What is the most likely cause?",
+"o": [
+"Asthma",
+"Aspirated foreign body in the right main or lower lobe bronchus",
+"Pulmonary embolism",
+"Left heart failure"
+],
+"a": 1,
+"w": [
+"Unilateral fixed wheeze isn't typical of asthma.",
+null,
+"PE doesn't cause focal wheeze and recurrent pneumonia.",
+"Heart failure causes bilateral signs."
+],
+"e": "Foreign bodies favour the right main bronchus (wider, more vertical). Clues: choking episode, unilateral wheeze, recurrent pneumonia in the same lobe, and hyperinflation on an expiratory film. Many are radiolucent (food). Bronchoscopy confirms and removes it.",
+"p": [
+"Recurrent pneumonia in the same lobe: think obstruction (foreign body or tumour)."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 60 Foreign Bodies, p 772"
+]
+},
+{
+"id": "rsp-44",
+"s": "resp",
+"t": "Hypercapnic respiratory failure – ABG",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"acid-base"
+],
+"q": "A COPD patient's gas shows pH 7.24, PaCO2 80 mmHg, HCO3 33 mmol/L. How is this best interpreted?",
+"o": [
+"Acute respiratory acidosis alone",
+"Acute-on-chronic respiratory acidosis (bicarbonate partially compensated from a chronic baseline)",
+"Metabolic alkalosis",
+"Chronic respiratory acidosis fully compensated"
+],
+"a": 1,
+"w": [
+"Purely acute: HCO3 would rise only about 1 mmol/L per 10 mmHg (expect about 28).",
+null,
+"The primary disturbance is respiratory acidosis.",
+"pH 7.24 is not compensated."
+],
+"e": "Expected HCO3 in acute respiratory acidosis rises 1 mmol/L per 10 mmHg PaCO2 rise above 40 (expected about 28 here); in chronic, 4 mmol/L per 10 (expected about 40). A HCO3 of 33 lies between, suggesting acute-on-chronic hypercapnia. The acidaemia indicates decompensation: NIV is indicated.",
+"p": [
+"pH under 7.35 with PaCO2 over 45 in COPD: start NIV."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 124 Acid-Base Disorders, pp 1631–1635"
+]
+},
+{
+"id": "rsp-45",
+"s": "resp",
+"t": "Sore throat antibiotics",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ent",
+"antibiotics",
+"australian"
+],
+"q": "In Australia, which patient with sore throat should receive antibiotics for presumed streptococcal pharyngitis?",
+"o": [
+"A healthy 30-year-old with cough and coryza",
+"An 8-year-old Aboriginal child in a remote community with high rheumatic fever risk",
+"All adults with sore throat",
+"Anyone with a fever"
+],
+"a": 1,
+"w": [
+"Cough and coryza suggest viral pharyngitis.",
+null,
+"Most adult sore throats are viral and self-limiting.",
+"Fever alone doesn't distinguish bacterial from viral."
+],
+"e": "Most sore throats are viral. Australian guidelines recommend antibiotics (phenoxymethylpenicillin for 10 days, or single IM benzathine benzylpenicillin) for people at high risk of acute rheumatic fever (Aboriginal and Torres Strait Islander people in high-risk settings, Māori and Pacific Islander people, those with existing rheumatic heart disease), for scarlet fever, and for severe cases. The Centor or FeverPAIN scores help others.",
+"p": [
+"Preventing rheumatic heart disease is the main reason to treat strep throat in Australia."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 75 Upper Respiratory Tract Infections, pp 965–967",
+"Therapeutic Guidelines: Antibiotic – Acute pharyngitis",
+"RHDAustralia. The 2020 Australian guideline for prevention, diagnosis and management of ARF and RHD"
+]
+},
+{
+"id": "rsp-46",
+"s": "resp",
+"t": "Spirometry in asthma",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"asthma"
+],
+"q": "In acute asthma, a PEF of 35% of predicted indicates what severity?",
+"o": [
+"Mild",
+"Moderate",
+"Severe (and if under 33%, life-threatening)",
+"Normal"
+],
+"a": 2,
+"w": [
+"Mild exacerbation is about over 75%.",
+"Moderate is roughly 50–75%.",
+null,
+"Far from normal."
+],
+"e": "Australian and BTS severity markers: moderate (PEF 50–75%), severe (PEF 33–50%), life-threatening (PEF under 33%). Many in severe distress can't perform PEF, and you shouldn't delay treatment to get it. Serial PEF helps monitor response. Rosen's notes perimenstrual drops in PEF in some women.",
+"p": [
+"Don't make a severe asthmatic blow into a peak flow meter before treating."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 73 Asthma, pp 945–947",
+"National Asthma Council Australia. Australian Asthma Handbook"
+]
+},
+{
+"id": "rsp-47",
+"s": "resp",
+"t": "COPD and NIV settings",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ventilation",
+"copd"
+],
+"q": "A COPD patient starts bilevel NIV with IPAP 10 cmH2O and EPAP 5 cmH2O. After 1 hour, pH has fallen from 7.28 to 7.25 and PaCO2 has risen. Mask fit is good. What is the best adjustment?",
+"o": [
+"Reduce IPAP",
+"Increase IPAP (e.g. in 2–3 cmH2O steps towards 15–20) to increase tidal volume and CO2 clearance",
+"Increase FiO2 to 1.0",
+"Stop NIV"
+],
+"a": 1,
+"w": [
+"Lower IPAP reduces pressure support and ventilation.",
+null,
+"Extra oxygen won't fix hypercapnia and may worsen it.",
+"Optimise settings and reassess first; prepare to intubate if no improvement (unless that's the ceiling)."
+],
+"e": "The difference between IPAP and EPAP (pressure support) determines tidal volume and CO2 clearance; EPAP helps with intrinsic PEEP and upper airway patency. Titrate IPAP upward to effect (commonly 15–20 cmH2O). Check for leak, synchrony and secretions. Failure of pH and PaCO2 to improve within 1–4 hours predicts NIV failure.",
+"p": [
+"Higher EPAP improves oxygenation; higher pressure support improves CO2."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 2 Mechanical Ventilation and Noninvasive Ventilatory Support, pp 24–26",
+"Davidson AC et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure. Thorax 2016"
+]
+},
+{
+"id": "rsp-48",
+"s": "resp",
+"t": "Pleural effusion drainage",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pleural",
+"procedure"
+],
+"q": "When draining a large pleural effusion, what reduces the risk of re-expansion pulmonary oedema?",
+"o": [
+"Drain as fast as possible",
+"Limit drainage to about 1–1.5 L at a time, and stop if chest discomfort or coughing develops",
+"Clamp the drain permanently",
+"Apply −40 cmH2O suction"
+],
+"a": 1,
+"w": [
+"Rapid evacuation increases the risk.",
+null,
+"Permanent clamping isn't the answer; staged drainage is.",
+"High suction increases the risk."
+],
+"e": "Re-expansion pulmonary oedema is rare but can be fatal. Risk factors include large volume, long-standing collapse and rapid drainage. Limit to about 1–1.5 L per session, and stop or clamp temporarily if the patient develops chest tightness, cough or desaturation. Ultrasound guidance reduces complications.",
+"p": [
+"Use ultrasound for every pleural tap."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, p 992",
+"BTS Pleural Guideline 2023"
+]
+},
+{
+"id": "rsp-49",
+"s": "resp",
+"t": "Bronchiectasis exacerbation",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"infection"
+],
+"q": "A 40-year-old Aboriginal man with known bronchiectasis has increased purulent sputum and fever. Which organism is most important to cover if he has prior positive cultures?",
+"o": [
+"Pseudomonas aeruginosa",
+"Mycoplasma",
+"Legionella",
+"Candida"
+],
+"a": 0,
+"w": [
+null,
+"Mycoplasma is an atypical cause of CAP, not usually bronchiectasis exacerbations.",
+"Legionella isn't a typical colonising organism.",
+"Candida in sputum is usually colonisation."
+],
+"e": "Bronchiectasis is common in Aboriginal and Torres Strait Islander people. Colonising organisms include H. influenzae and Pseudomonas aeruginosa. Choose antibiotics guided by previous sputum culture: anti-pseudomonal (e.g. ciprofloxacin oral, or piperacillin–tazobactam IV) if Pseudomonas has grown. Send sputum. Airway clearance physiotherapy is essential.",
+"p": [
+"Always check old sputum results in a bronchiectasis exacerbation."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Bronchiectasis",
+"Chang AB et al. Thoracic Society of Australia and New Zealand position statement: bronchiectasis in children, adolescents and adults. Respirology 2023"
+]
+},
+{
+"id": "rsp-50",
+"s": "resp",
+"t": "COPD exacerbation SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"copd",
+"ventilation"
+],
+"q": "A 70-year-old with COPD has worsening dyspnoea and purulent sputum. VBG: pH 7.27, PCO2 72 mmHg. SpO2 94% on 8 L via Hudson mask. (a) What is your interpretation? (b) Outline management. (c) What is the significance of the oxygen delivery?",
+"m": [
+[
+"Acute (or acute-on-chronic) hypercapnic respiratory acidosis",
+1,
+[
+"hypercapn",
+"respiratory acidosis"
+]
+],
+[
+"Bronchodilators (salbutamol, ipratropium), systemic steroid, antibiotic for purulent sputum",
+2,
+[
+"salbutamol",
+"ipratropium",
+"prednisolone",
+"steroid",
+"antibiotic"
+]
+],
+[
+"Start bilevel NIV (pH 7.25–7.35 with PaCO2 >45), recheck gas in 1–2 h",
+2,
+[
+"niv",
+"bipap",
+"bilevel"
+]
+],
+[
+"Discuss goals of care/ceiling of treatment early",
+1,
+[
+"goals",
+"ceiling",
+"advance"
+]
+],
+[
+"Oxygen is excessive: reduce to target SpO2 88–92% via Venturi or nasal prongs, as hyperoxia worsens hypercapnia",
+2,
+[
+"88",
+"92",
+"venturi",
+"excess",
+"reduce"
+]
+]
+],
+"e": "Hypercapnic acidosis in COPD: NIV reduces intubation and mortality. Excess oxygen worsens hypercapnia through V/Q mismatch, loss of hypoxic vasoconstriction and the Haldane effect, so titrate to 88–92% (TSANZ, COPD-X). Discuss the ceiling of care (NIV only or intubation) early with the patient and family.",
+"p": [
+"A Hudson mask at 8 L delivers an unpredictable, often high FiO2."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 74 Chronic Obstructive Pulmonary Disease, pp 959–961",
+"Lung Foundation Australia. COPD-X Plan",
+"Beasley R et al. TSANZ oxygen guidelines. Respirology 2015"
+]
+}
+]

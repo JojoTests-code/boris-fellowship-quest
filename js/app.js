@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -294,9 +294,9 @@ function feedback(q, it, s) {
   const r = it.result, cls = { correct: 'ok', wrong: 'bad', partial: 'mid' }[r];
   const prevBad = it.prev && it.prev.wrong > 0;
   const kind = r === 'correct' ? (prevBad ? 'improved' : 'correct') : r === 'partial' ? 'partial' : (prevBad ? 'rewrong' : 'wrong');
-  let line = pick(Q[kind]);
-  if (!it.quip) it.quip = line; else line = it.quip;
-  if (!it.react) it.react = reaction(kind, line, q);
+  if (!it.quip) { const f = feedbackPick(kind, Q[kind], q); it.quip = f.line; it.react = f.react; }
+  if (!/toddler|nightcap/.test(it.react || '')) it.react = reaction(kind, it.quip);
+  const line = it.quip;
   const head = { correct: 'Correct', wrong: it.choice == null && q.type === 'scq' ? 'No answer (time ran out)' : 'Incorrect', partial: 'Partially correct' }[r];
   const ans = q.type === 'scq' ? `<p><b>Correct answer:</b> ${LETTERS[(it.order || []).indexOf(q.answer)] || ''}. ${esc(q.options[q.answer])}</p>` : `<p><b>Score:</b> ${Math.round(it.score * q.maxMarks * 10) / 10} / ${q.maxMarks} (${pct(it.score)})</p>`;
   const src = q.source === 'past-exam-verified' ? 'Verified past examination question' : q.source === 'imported' ? 'Imported question' : 'Original practice question';

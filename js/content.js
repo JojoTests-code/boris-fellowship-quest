@@ -25,29 +25,60 @@ export const CHICK = {
 
 // Reaction stickers, shown only beside answer feedback (dashboard and home keep the original chick).
 const R = n => `img/react-${n}.webp`;
-export const REACT = {
-  correct: [R('angel'), R('heart'), R('cat-hug'), R('devil-tick'), R('halo-tick'), R('book-party'), R('party-cat'), R('cat-tick'), R('wave-heart')],
-  improved: [R('cat-hug'), R('angel'), R('heart'), R('cat-tick'), R('book-party'), R('wave-heart'), R('sunrise')],
-  partial: [R('sleepy-tea'), R('tired-tea'), R('cat-halo'), R('fire-flower'), R('book-nap')],
-  wrong: [R('cross'), R('devil-fail'), R('devil-paper'), R('fire-sulk'), R('boba-rage'), R('zap')],
-  rewrong: [R('boba-rage'), R('rage-aura'), R('fire-sulk'), R('cross'), R('devil-fail'), R('zap')],
+// Every feedback line has its own sticker, chosen to match what the line says.
+// Lines marked `true` are generic, so the paeds toddler or the late-night nightcap may stand in for their sticker.
+const LINE_REACT = {
+  "Correct. Don't let it go to your head.": ['halo-tick'],
+  'Fine. That one was right.': ['devil-tick'],
+  'Look at that. A functioning frontal lobe.': ['book-party'],
+  'Correct. The chick lowers the knife. Slightly.': ['cat-tick'],
+  'Yes. One step closer to Japan.': ['sunrise'],
+  'Hot. Next.': ['heart'],
+  'Look at you, mister. Getting things right.': ['book-party'],
+  "Not bad. I'm almost impressed.": ['party-cat'],
+  "Right answer. I'm clapping from across the ocean, well done.": ['wave-heart'],
+  'Wrong. Read the explanation. All of it 🔪.': ['devil-paper', true],
+  "No. That's 7,000 USD down the drain in the real exam.": ['fuji-cross'],
+  'Wrong. Mister, what are we doing here? 🔪': ['boba-rage', true],
+  'Nope. The chick is sharpening the knife.': ['zap'],
+  'Too much pole, not enough pharmacology?': ['pole'],
+  'Boooo. Try again.': ['devil-fail', true],
+  'Mister. Please.': ['cross', true],
+  "Wrong. That's embarrassing. For both of us.": ['fire-sulk', true],
+  'Incorrect. The chick is disappointed.': ['fire-sulk', true],
+  'Half marks. Half a FACEM is not a thing.': ['fire-flower', true],
+  'Partially right. The examiners are not partially impressed.': ['sleepy-tea', true],
+  'Some points. Not enough points. Look at what you missed.': ['book-nap', true],
+  "Almost. And almost doesn't get you a fellowship, mister.": ['tired-tea', true],
+  'A little more effort, please. 🔪': ['cat-halo', true],
+  'Still wrong. We are going to be here all day, mister.': ['fire-sulk', true],
+  'You got this wrong before. And now. Impressive consistency.': ['rage-aura', true],
+  'Same question. Same mistake. Rude.': ['boba-rage', true],
+  "Mister, we've discussed this.": ['devil-paper', true],
+  'Do I need to get an orange cat to explain it to you?': ['cat-halo'],
+  'Same question. Same mistake. The chick is not amused.': ['rage-aura', true],
+  'There we go. See? Not a lost cause.': ['hatch'],
+  'Got it this time. Look at you!': ['wave-heart'],
+  'Correct now. Your past self is embarrassed, as they should be.': ['devil-tick'],
+  'Finally! The chick can put the knife down.': ['cat-hug'],
+  'Hot. We love a redemption arc.': ['angel'],
 };
-// Lines that have their own sticker.
-const LINE_REACT = [
-  [/pole/i, 'pole'], [/orange cat/i, 'cat-halo'], [/sharpening the knife/i, 'cross'], [/7,000 USD/, 'fuji-cross'],
-  [/lowers the knife|closer to Japan/i, 'angel'], [/put the knife down/i, 'cat-hug'],
-  [/^Hot\./, 'heart'], [/^Fine\. That one/, 'devil-tick'], [/go to your head/, 'halo-tick'],
-  [/frontal lobe|Getting things right/, 'book-party'], [/almost impressed/, 'party-cat'],
-  [/Rude\.|not amused/, 'rage-aura'], [/here all day/, 'fire-sulk'], [/^Mister\. Please\./, 'zap'], [/redemption arc/, 'sunrise'],
-];
-// A missed paediatrics question always gets the crying toddler.
-export function reaction(kind, line, q) {
-  if (q?.specialty === 'paeds' && kind !== 'correct' && kind !== 'improved') return R('toddler');
-  const h = new Date().getHours();
-  if (h < 5 && kind !== 'correct' && kind !== 'improved' && Math.random() < .5) return R('nightcap'); // 12–5am: go to bed
-  const hit = LINE_REACT.find(([re]) => re.test(line));
-  return hit ? R(hit[1]) : pick(REACT[kind]);
+const stickerFor = line => R((LINE_REACT[line] || ['heart'])[0]);
+// Pick a feedback line and its matching sticker. A missed paeds question gets the crying toddler,
+// and 12–5am misses may get the nightcap, but only with a generic line so the picture never contradicts the words.
+export function feedbackPick(kind, lines, q) {
+  const good = kind === 'correct' || kind === 'improved';
+  let special = null;
+  if (!good && q?.specialty === 'paeds') special = 'toddler';
+  else if (!good && new Date().getHours() < 5 && Math.random() < .5) special = 'nightcap';
+  if (special) {
+    const generic = lines.filter(l => LINE_REACT[l]?.[1]);
+    if (generic.length) return { line: pick(generic), react: R(special) };
+  }
+  const line = pick(lines);
+  return { line, react: stickerFor(line) };
 }
+export const reaction = (kind, line) => stickerFor(line);
 
 export const pick = a => a[Math.floor(Math.random() * a.length)];
 

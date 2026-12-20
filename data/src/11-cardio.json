@@ -1,0 +1,1471 @@
+[
+{
+"id": "car-10",
+"s": "cardio",
+"t": "Posterior STEMI",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ecg",
+"acs"
+],
+"q": "A 59-year-old has 40 minutes of crushing chest pain. The ECG shows horizontal ST depression of 2 mm in V1–V3 with tall R waves in V2 and upright T waves, and no ST elevation elsewhere. What is the best next step?",
+"o": [
+"Treat as NSTEMI and repeat troponin at 3 hours",
+"Record posterior leads V7–V9; ST elevation of 0.5 mm or more confirms posterior STEMI, so activate the reperfusion pathway",
+"Give GTN and discharge if pain settles",
+"Arrange CT pulmonary angiography"
+],
+"a": 1,
+"w": [
+"ST depression maximal in V1–V3 with ongoing pain is a posterior STEMI equivalent until proven otherwise; delaying reperfusion loses myocardium.",
+null,
+"Ongoing ischaemic pain with these changes needs urgent reperfusion assessment, not discharge.",
+"The ECG pattern points to an occluded circumflex or right coronary artery, not PE."
+],
+"e": "Anterior leads see the posterior wall 'in a mirror': ST depression in V1–V3 with tall, broad R waves and upright T waves reflects posterior ST elevation and Q waves. Rosen's describes this mirror-image pattern. Posterior leads (V7–V9) with ST elevation of 0.5 mm or more (1 mm in men under 40) confirm it. Treat as STEMI with emergency PCI or lysis.",
+"p": [
+"Posterior MI often occurs with inferior or lateral STEMI; isolated posterior MI is easily missed."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1005",
+"Chew DP et al. NHFA/CSANZ Australian clinical guidelines for the management of ACS 2016. Heart Lung Circ 2016"
+]
+},
+{
+"id": "car-11",
+"s": "cardio",
+"t": "Right ventricular infarction",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"acs"
+],
+"q": "A man with inferior STEMI becomes hypotensive (BP 80/50) after sublingual GTN. His lungs are clear and the JVP is raised. ST elevation is greater in lead III than II, and V4R shows 1 mm ST elevation. What is the best immediate management?",
+"o": [
+"IV furosemide",
+"IV fluid bolus (e.g. 250–500 mL), stop nitrates and arrange urgent reperfusion",
+"IV morphine and further GTN",
+"IV metoprolol"
+],
+"a": 1,
+"w": [
+"Diuretics reduce preload and worsen hypotension in RV infarction.",
+null,
+"Nitrates and opioids reduce preload and caused the hypotension.",
+"Beta-blockers worsen hypotension and bradycardia."
+],
+"e": "RV infarction complicates up to about 40% of inferior STEMIs (usually proximal RCA occlusion). The RV is preload-dependent, so nitrates, opioids and diuretics can cause profound hypotension. Rosen's notes that ST elevation greater in III than II suggests RV involvement; V4R elevation of 1 mm or more is the most useful sign. Give cautious fluid boluses, keep AV synchrony (pace if high-grade block), use inotropes if needed, and reperfuse urgently.",
+"p": [
+"Triad: hypotension, clear lungs, raised JVP in inferior STEMI."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1007"
+]
+},
+{
+"id": "car-12",
+"s": "cardio",
+"t": "Sgarbossa criteria",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ecg",
+"acs"
+],
+"q": "A patient with known LBBB has chest pain. Which ECG finding is the most specific for acute MI using Sgarbossa criteria?",
+"o": [
+"Discordant ST elevation of 3 mm in V2",
+"Concordant ST elevation of 1 mm or more in a lead with a positive QRS",
+"Discordant T-wave inversion in V5–V6",
+"QRS duration of 160 ms"
+],
+"a": 1,
+"w": [
+"Discordant ST elevation is expected in LBBB; only excessive discordance (the Smith-modified ratio, ST/S of −0.25 or more negative) suggests MI.",
+null,
+"Discordant T-wave inversion in lateral leads is the normal LBBB repolarisation pattern.",
+"QRS duration doesn't indicate infarction."
+],
+"e": "Sgarbossa criteria: concordant ST elevation of 1 mm or more (5 points), concordant ST depression of 1 mm or more in V1–V3 (3 points), and excessively discordant ST elevation of 5 mm or more (2 points). A score of 3 or more is highly specific but insensitive. Smith's modification replaces the 5-mm rule with a ratio and improves sensitivity. Rosen's covers the Sgarbossa approach. With a high clinical suspicion and haemodynamic compromise, discuss with cardiology for angiography.",
+"p": [
+"Compare with an old ECG: a new LBBB alone is no longer treated as a STEMI equivalent."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1009",
+"Smith SW et al. Diagnosis of STEMI in the presence of LBBB with the ST-elevation to S-wave ratio. Ann Emerg Med 2012"
+]
+},
+{
+"id": "car-13",
+"s": "cardio",
+"t": "Fibrinolysis contraindications",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"acs",
+"drug-safety"
+],
+"q": "In a rural ED with no PCI available for 3 hours, which history is an absolute contraindication to thrombolysis for STEMI?",
+"o": [
+"Ischaemic stroke 9 months ago",
+"Prior intracranial haemorrhage at any time",
+"Current warfarin with INR 1.8",
+"BP 175/105 on arrival that settles with treatment"
+],
+"a": 1,
+"w": [
+"Ischaemic stroke within 3 months is the absolute contraindication; beyond that it is relative.",
+null,
+"Anticoagulant use is a relative contraindication.",
+"Severe uncontrolled hypertension (SBP over 180 or DBP over 110) is a relative contraindication; it can be treated first."
+],
+"e": "Absolute contraindications include any prior intracranial haemorrhage, a known cerebral vascular lesion or malignancy, ischaemic stroke within 3 months, suspected aortic dissection, active bleeding (excluding menses), and significant closed head or facial trauma within 3 months. Relative contraindications include anticoagulation, uncontrolled hypertension, recent major surgery, traumatic or prolonged CPR, pregnancy and non-compressible punctures. Australian guidance recommends lysis when the expected first-medical-contact-to-device time is over 120 minutes (ideally within 30 minutes of arrival).",
+"p": [
+"After lysis, transfer for angiography within 24 hours, or urgently for rescue PCI if ST resolution is under 50% at 60–90 minutes."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, pp 1022–1024",
+"Chew DP et al. NHFA/CSANZ Australian clinical guidelines for the management of ACS 2016"
+]
+},
+{
+"id": "car-14",
+"s": "cardio",
+"t": "High-sensitivity troponin pathways",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"acs",
+"diagnostics"
+],
+"q": "A 48-year-old has had atypical chest pain for 6 hours. hs-troponin at presentation is below the assay's limit of detection, and the ECG is normal. Using an accelerated Australian pathway, what is the most appropriate disposition?",
+"o": [
+"Admit for stress testing",
+"Very low risk of MI: a single undetectable hs-troponin over 3 hours after symptom onset, with a normal ECG, allows discharge with outpatient follow-up",
+"Repeat troponin at 12 hours",
+"CT coronary angiography in ED for everyone"
+],
+"a": 1,
+"w": [
+"Routine admission for stress testing isn't needed for very-low-risk patients.",
+null,
+"A 12-hour repeat is from the older conventional-assay era.",
+"CTCA is an option for selected patients, not mandatory."
+],
+"e": "With high-sensitivity assays, a single troponin below the limit of detection, taken 3 hours or more after symptom onset, with a non-ischaemic ECG, identifies very low risk (miss rate under 1%). Otherwise use 0/1-hour or 0/2-hour algorithms. The ADAPT/EDACS-type pathways developed in Australia and New Zealand are widely used. Troponin rise above the 99th centile with a rise or fall defines acute myocardial injury; MI needs ischaemic features.",
+"p": [
+"Early presenters (under 3 hours) need a second troponin even if the first is undetectable."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, pp 999, 1019",
+"Than M et al. A 2-hour diagnostic protocol to assess patients with chest pain (ADAPT). Lancet 2011",
+"Chew DP et al. NHFA/CSANZ ACS guidelines 2016"
+]
+},
+{
+"id": "car-15",
+"s": "cardio",
+"t": "Cocaine chest pain",
+"y": "scq",
+"d": "advanced",
+"g": [
+"acs",
+"toxicology"
+],
+"q": "A 30-year-old has chest pain after cocaine use. He is agitated, HR 130, BP 190/110, temperature 38.2 °C. The ECG shows sinus tachycardia without ST elevation. What is the first-line drug treatment?",
+"o": [
+"IV metoprolol",
+"IV benzodiazepine (e.g. diazepam 5–10 mg, titrated), with aspirin and nitrates",
+"IV haloperidol",
+"Thrombolysis"
+],
+"a": 1,
+"w": [
+"Beta-blockers are traditionally avoided acutely because of theoretical unopposed alpha stimulation; benzodiazepines treat the cause.",
+null,
+"Haloperidol lowers seizure threshold, impairs heat loss and can prolong QT.",
+"There is no STEMI; and cocaine-related ST changes often reflect vasospasm."
+],
+"e": "Cocaine causes sympathomimetic toxicity, coronary vasospasm, accelerated thrombosis and sometimes dissection. Benzodiazepines reduce central sympathetic outflow, heart rate, BP and temperature. Rosen's prefers them as first-line. Add aspirin and nitrates for chest pain; phentolamine or a calcium channel blocker for refractory hypertension. Actively cool if hyperthermic. Treat STEMI with PCI.",
+"p": [
+"Hyperthermia is the strongest predictor of death in sympathomimetic toxicity."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 154 Cocaine and Other Sympathomimetics, p 2002",
+"Ch 78 Acute Coronary Syndrome"
+]
+},
+{
+"id": "car-16",
+"s": "cardio",
+"t": "Takotsubo cardiomyopathy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"acs",
+"ecg"
+],
+"q": "A 68-year-old woman develops chest pain and anterior ST elevation a few hours after her husband's funeral. Coronary angiography shows unobstructed arteries and the LV shows apical ballooning with basal hyperkinesis. What is the diagnosis?",
+"o": [
+"Takotsubo (stress) cardiomyopathy",
+"Myocarditis",
+"Acute pericarditis",
+"Hypertrophic cardiomyopathy"
+],
+"a": 0,
+"w": [
+null,
+"Myocarditis can mimic ACS but doesn't typically give apical ballooning with a clear emotional trigger.",
+"Pericarditis causes diffuse ST elevation with PR depression, not regional wall motion abnormality.",
+"HCM is a chronic structural disease."
+],
+"e": "Takotsubo is transient LV dysfunction, usually apical ballooning, often triggered by emotional or physical stress, mainly in post-menopausal women. It mimics STEMI (ST elevation, troponin rise), so emergency angiography is still needed. Complications include LV outflow obstruction, cardiogenic shock, arrhythmia and LV thrombus. Rosen's describes it as 'left apical ballooning'. Most recover within weeks.",
+"p": [
+"Avoid inotropes if there is dynamic LVOT obstruction: they worsen it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1011"
+]
+},
+{
+"id": "car-17",
+"s": "cardio",
+"t": "Mechanical complications of MI",
+"y": "scq",
+"d": "advanced",
+"g": [
+"acs"
+],
+"q": "Four days after an inferior MI, a man develops sudden pulmonary oedema and hypotension. There is a new soft apical pansystolic murmur radiating to the axilla. What is the most likely cause?",
+"o": [
+"Ventricular septal rupture",
+"Papillary muscle rupture causing acute mitral regurgitation",
+"Dressler syndrome",
+"LV aneurysm"
+],
+"a": 1,
+"w": [
+"VSD gives a harsh left sternal edge murmur, often with a thrill; it's possible, but the axillary radiation points to the mitral valve.",
+null,
+"Dressler syndrome is pericarditis weeks after MI, not acute pulmonary oedema with a murmur.",
+"Aneurysm causes persistent ST elevation and heart failure more gradually."
+],
+"e": "Mechanical complications occur 2–7 days after MI. Papillary muscle rupture (often posteromedial, from RCA territory in inferior MI) causes acute severe MR and flash pulmonary oedema; the murmur may be soft or absent. Get urgent echo. Rosen's advises urgent cardiothoracic consultation for repair, with afterload reduction and vasopressor or mechanical support as a bridge.",
+"p": [
+"New murmur plus shock after MI: echo now, call the surgeons now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1002"
+]
+},
+{
+"id": "car-18",
+"s": "cardio",
+"t": "SVT – adenosine",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"arrhythmia"
+],
+"q": "A 25-year-old with a regular narrow-complex tachycardia at 190/min is haemodynamically stable. Vagal manoeuvres (including a modified Valsalva) fail. What is the next step?",
+"o": [
+"Adenosine 6 mg rapid IV push into a large proximal vein with a saline flush; 12 mg if ineffective",
+"Adenosine 6 mg slowly over 2 minutes",
+"Amiodarone 300 mg IV",
+"Immediate synchronised cardioversion"
+],
+"a": 0,
+"w": [
+null,
+"Adenosine's half-life is seconds: given slowly it's metabolised before reaching the heart.",
+"Amiodarone isn't first-line for AVNRT and has slower onset.",
+"Cardioversion is for unstable patients."
+],
+"e": "AVNRT and AVRT usually terminate with adenosine, which transiently blocks the AV node. Give 6 mg as a rapid push followed by a flush, then 12 mg (further 12–18 mg doses per local guidance). Rosen's gives the same first-line approach. Warn the patient about transient chest discomfort and a sense of doom. Use lower doses with central lines, dipyridamole or heart transplant; avoid in severe asthma. Verapamil is an alternative. The modified Valsalva (strain then legs raised) succeeds in about 40%.",
+"p": [
+"Record a rhythm strip during adenosine: it may reveal flutter waves."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1052",
+"Appelboam A et al. Postural modification to the standard Valsalva manoeuvre (REVERT). Lancet 2015"
+]
+},
+{
+"id": "car-19",
+"s": "cardio",
+"t": "Torsades de pointes",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"arrhythmia",
+"electrolytes"
+],
+"q": "A patient on methadone and erythromycin has recurrent self-terminating polymorphic VT with a QTc of 620 ms. What is the first-line drug treatment?",
+"o": [
+"Amiodarone 300 mg IV",
+"Magnesium sulfate 2 g IV (about 8 mmol) over 2–5 minutes",
+"Procainamide",
+"Sotalol"
+],
+"a": 1,
+"w": [
+"Amiodarone prolongs QT and can worsen torsades.",
+null,
+"Procainamide (and its metabolite) prolongs QT.",
+"Sotalol prolongs QT."
+],
+"e": "Torsades de pointes is polymorphic VT with long QT. Give magnesium sulfate 2 g IV (Rosen's: 1–2 g), and repeat if needed even when serum magnesium is normal. Correct potassium to 4.5–5.0, stop QT-prolonging drugs, and increase the heart rate (isoprenaline or overdrive pacing) to shorten the QT in pause-dependent torsades. Defibrillate if pulseless or sustained.",
+"p": [
+"Common QT-prolongers: methadone, macrolides, ondansetron, haloperidol, antiarrhythmics, citalopram."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1040"
+]
+},
+{
+"id": "car-20",
+"s": "cardio",
+"t": "Symptomatic bradycardia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"arrhythmia"
+],
+"q": "A 75-year-old has complete heart block with a broad escape rhythm at 32/min, BP 78/40 and confusion. Atropine has had no effect. What is the most appropriate next step?",
+"o": [
+"Repeat atropine every 3–5 minutes to 10 mg",
+"Transcutaneous pacing (with analgesia and sedation), or an adrenaline or isoprenaline infusion as a bridge to transvenous pacing",
+"Oral salbutamol",
+"Amiodarone"
+],
+"a": 1,
+"w": [
+"The maximum atropine dose is about 3 mg; and infranodal block with broad escape rarely responds to it.",
+null,
+"Oral agents are too slow for unstable bradycardia.",
+"Amiodarone suppresses the escape rhythm and could cause asystole."
+],
+"e": "Atropine (0.5–0.6 mg IV, repeated to 3 mg) works on the AV node but is often ineffective in infranodal blocks (Mobitz II, complete heart block with broad escape). Rosen's notes this. Use transcutaneous pacing (confirm mechanical capture by a femoral pulse) or a chronotrope infusion, and arrange transvenous pacing. Look for reversible causes: hyperkalaemia, drugs (beta-blockers, calcium channel blockers, digoxin) and inferior MI.",
+"p": [
+"Electrical capture on the monitor isn't enough; check for a pulse."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, pp 1042–1044",
+"ANZCOR Guideline 11.9 – Managing Acute Dysrhythmias"
+]
+},
+{
+"id": "car-21",
+"s": "cardio",
+"t": "Mobitz I vs Mobitz II",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ecg",
+"arrhythmia"
+],
+"q": "Which statement about second-degree AV block is correct?",
+"o": [
+"Mobitz I (Wenckebach) usually reflects disease below the AV node and needs a pacemaker",
+"Mobitz II has a constant PR interval before a dropped beat, usually reflects infranodal disease and carries a risk of sudden complete heart block",
+"Mobitz II responds reliably to atropine",
+"Mobitz I has a constant PR interval"
+],
+"a": 1,
+"w": [
+"Mobitz I is usually at the AV node level, often vagal or after inferior MI, and generally benign.",
+null,
+"Atropine may worsen Mobitz II by increasing atrial rate and conducted beats through diseased tissue.",
+"Mobitz I shows progressive PR prolongation before the dropped beat."
+],
+"e": "Mobitz I: progressive PR prolongation then a dropped QRS; the block is in the AV node and rarely progresses. Mobitz II: constant PR with intermittent non-conducted P waves; the block is in the His–Purkinje system, often with a wide QRS, and can progress suddenly to complete heart block. Mobitz II needs monitoring with pacing pads and admission for a permanent pacemaker. Rosen's describes the anatomical difference.",
+"p": [
+"2:1 block can't be classified from the strip alone: a wide QRS suggests infranodal."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, pp 1043–1044"
+]
+},
+{
+"id": "car-22",
+"s": "cardio",
+"t": "Wide-complex tachycardia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"arrhythmia",
+"ecg"
+],
+"q": "A 66-year-old with prior MI has a regular broad-complex tachycardia at 170/min, BP 118/70 and no chest pain. What is the safest working diagnosis and treatment?",
+"o": [
+"SVT with aberrancy: give verapamil",
+"VT until proven otherwise: amiodarone (or procainamide where available) or elective synchronised cardioversion under sedation",
+"Sinus tachycardia: give fluids",
+"Atrial flutter: give digoxin"
+],
+"a": 1,
+"w": [
+"Verapamil in VT can cause cardiovascular collapse.",
+null,
+"A regular broad rhythm at 170 in a man with ischaemic heart disease isn't sinus tachycardia.",
+"Digoxin is slow and inappropriate for an undifferentiated broad-complex tachycardia."
+],
+"e": "In patients with structural heart disease, over 80% of regular broad-complex tachycardias are VT. Haemodynamic stability doesn't exclude VT. Features favouring VT: AV dissociation, fusion or capture beats, extreme axis, concordance across the precordial leads, and a QRS over 160 ms. Treat stable VT with amiodarone (300 mg over 20–60 minutes) or procainamide, or with synchronised cardioversion; treat unstable VT with immediate cardioversion.",
+"p": [
+"Treat a regular broad tachycardia as VT: you'll rarely be wrong and never kill anyone that way."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, pp 1036–1040",
+"ANZCOR Guideline 11.9 – Managing Acute Dysrhythmias"
+]
+},
+{
+"id": "car-23",
+"s": "cardio",
+"t": "AF – rate vs rhythm",
+"y": "saq",
+"d": "advanced",
+"g": [
+"arrhythmia",
+"anticoagulation"
+],
+"q": "A 64-year-old man with hypertension presents with palpitations. ECG shows AF at 140/min. He is haemodynamically stable and symptoms started about 10 hours ago. (a) Outline the options for rhythm and rate management in ED. (b) How would you decide on anticoagulation at discharge?",
+"m": [
+[
+"Onset under 48 h (with low stroke risk) allows ED cardioversion: electrical (synchronised DC) or pharmacological (e.g. flecainide if no structural heart disease, amiodarone)",
+2,
+[
+"48",
+"cardiover",
+"flecainide",
+"electrical"
+]
+],
+[
+"Rate control option: beta-blocker (e.g. metoprolol) or non-dihydropyridine calcium channel blocker (diltiazem/verapamil), digoxin if heart failure",
+2,
+[
+"metoprolol",
+"beta",
+"diltiazem",
+"verapamil",
+"rate"
+]
+],
+[
+"Treat precipitants: sepsis, alcohol, thyrotoxicosis, PE, electrolytes",
+1,
+[
+"precipitant",
+"thyroid",
+"alcohol",
+"sepsis"
+]
+],
+[
+"Anticoagulation decision from CHA2DS2-VA score (Australian guideline): score ≥2 recommend, 1 consider; DOAC preferred",
+2,
+[
+"cha2ds2",
+"score",
+"doac",
+"anticoag"
+]
+],
+[
+"Assess bleeding risk and modifiable bleeding factors; ensure follow-up",
+1,
+[
+"bleeding",
+"has-bled",
+"follow"
+]
+]
+],
+"e": "For recent-onset AF (under 48 hours), cardioversion in the ED is safe and effective for most patients, especially at low stroke risk; Australian guidance (NHFA/CSANZ 2018) supports ED cardioversion and recommends anticoagulation decisions based on CHA2DS2-VA (sex is not counted). Anticoagulation is needed long-term according to stroke risk, regardless of whether sinus rhythm is restored. Rate control targets a resting rate under 110 initially. Avoid AV nodal blockers in pre-excited AF.",
+"p": [
+"CHA2DS2-VA: CHF, hypertension, age ≥75 (2), diabetes, stroke/TIA (2), vascular disease, age 65–74."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, pp 1050–1051",
+"Brieger D et al. NHFA/CSANZ Australian clinical guidelines for the diagnosis and management of atrial fibrillation 2018. Heart Lung Circ 2018"
+]
+},
+{
+"id": "car-24",
+"s": "cardio",
+"t": "Atrial flutter",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"arrhythmia",
+"ecg"
+],
+"q": "A regular narrow-complex tachycardia runs at exactly 150/min. Adenosine briefly reveals sawtooth waves in II, III and aVF. What is the diagnosis?",
+"o": [
+"AVNRT",
+"Atrial flutter with 2:1 block",
+"Sinus tachycardia",
+"Multifocal atrial tachycardia"
+],
+"a": 1,
+"w": [
+"AVNRT would usually terminate with adenosine, not reveal flutter waves.",
+null,
+"Sinus tachycardia would reveal normal P waves slowing.",
+"MAT is irregular with three or more P-wave morphologies."
+],
+"e": "Typical flutter has an atrial rate of about 300/min with negative sawtooth waves in the inferior leads; with 2:1 conduction the ventricular rate is about 150. Adenosine transiently increases block, revealing flutter waves but not terminating it. Flutter responds very well to synchronised cardioversion (often at low energy). Anticoagulation principles are the same as for AF.",
+"p": [
+"Any regular narrow tachycardia at about 150/min: think flutter first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1039"
+]
+},
+{
+"id": "car-25",
+"s": "cardio",
+"t": "Long QT and drugs",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ecg",
+"drug-safety"
+],
+"q": "A patient's baseline QTc is 510 ms. Which antiemetic is safest?",
+"o": [
+"Ondansetron 8 mg IV",
+"Droperidol",
+"Metoclopramide 10 mg IV",
+"Haloperidol"
+],
+"a": 2,
+"w": [
+"Ondansetron prolongs QT in a dose-dependent way.",
+null,
+"Droperidol carries a QT warning, though risk at low dose is debated.",
+"Haloperidol prolongs QT."
+],
+"e": "A QTc over 500 ms raises torsades risk. Metoclopramide has minimal QT effect at standard doses and is a reasonable choice; watch for akathisia and dystonia. Correct potassium and magnesium, and avoid stacking QT-prolonging drugs (antiemetics, antipsychotics, macrolides, fluoroquinolones, methadone, some antidepressants).",
+"p": [
+"Check the CredibleMeds list when in doubt about a drug's QT risk."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1035",
+"Australian Medicines Handbook: metoclopramide; ondansetron"
+]
+},
+{
+"id": "car-26",
+"s": "cardio",
+"t": "Pacemaker magnet",
+"y": "scq",
+"d": "advanced",
+"g": [
+"devices"
+],
+"q": "What happens when a magnet is placed over a modern permanent pacemaker (not an ICD)?",
+"o": [
+"It switches the pacemaker off",
+"It switches the device to asynchronous pacing at a fixed magnet rate (e.g. VOO/DOO), ignoring sensed activity",
+"It delivers a shock",
+"It increases the rate response sensor"
+],
+"a": 1,
+"w": [
+"The pacemaker keeps pacing; it doesn't stop.",
+null,
+"Pacemakers don't shock.",
+"Magnets disable sensing, not increase rate response."
+],
+"e": "A magnet over a pacemaker usually triggers asynchronous pacing at a manufacturer-specific rate. This is useful when oversensing inhibits pacing, for pacemaker-mediated tachycardia, or during diathermy. Over an ICD, a magnet usually suspends tachyarrhythmia detection and shock delivery (it doesn't affect pacing), which helps with inappropriate shocks. Remove the magnet to restore programming. Interrogate the device afterwards.",
+"p": [
+"Pacemaker-mediated tachycardia (endless loop) terminates with a magnet."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 80 Implantable Cardiac Devices, pp 1065–1073"
+]
+},
+{
+"id": "car-27",
+"s": "cardio",
+"t": "ICD electrical storm",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"devices",
+"arrhythmia"
+],
+"q": "A man with an ICD has had five shocks in an hour. The monitor shows recurrent monomorphic VT, with each episode terminated by a shock. He is conscious, distressed, BP 110/70. Which management is most appropriate?",
+"o": [
+"Place a magnet to stop all therapies",
+"Treat electrical storm: sedation and analgesia, correct electrolytes, IV amiodarone, consider beta-blockade (e.g. propranolol or esmolol), and urgent cardiology review for device interrogation and possible ablation",
+"Discharge after interrogation, as the device is working",
+"Give IV adrenaline"
+],
+"a": 1,
+"w": [
+"The shocks are appropriate (real VT); disabling the ICD with ongoing VT is dangerous unless you can monitor and externally defibrillate.",
+null,
+"Electrical storm (three or more episodes in 24 hours) has high mortality and needs admission.",
+"Adrenaline increases sympathetic drive and worsens VT."
+],
+"e": "Electrical storm is three or more separate VT/VF episodes in 24 hours. Catecholamine surge from shocks perpetuates it, so sedate (benzodiazepine, propofol), and use beta-blockade and amiodarone. Look for triggers: ischaemia, hypokalaemia, hypomagnesaemia, heart failure, drugs, thyrotoxicosis. Refractory cases need deep sedation, intubation, stellate ganglion block or catheter ablation. Inappropriate shocks (for AF or lead fracture) are managed differently, with a magnet.",
+"p": [
+"Rosen's: interrogation is essential for multiple shocks."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 80 Implantable Cardiac Devices, p 1073"
+]
+},
+{
+"id": "car-28",
+"s": "cardio",
+"t": "Acute pulmonary oedema – SCAPE",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"heart-failure"
+],
+"q": "A 70-year-old woman has severe dyspnoea, SpO2 84%, BP 210/120, and frothy sputum. What is the most effective initial combination?",
+"o": [
+"IV furosemide 40 mg alone",
+"CPAP/NIV plus high-dose nitrates (sublingual then IV GTN titrated rapidly)",
+"IV morphine 10 mg",
+"IV fluids and dobutamine"
+],
+"a": 1,
+"w": [
+"Many patients with hypertensive pulmonary oedema are not volume-overloaded; diuretics are slow and secondary.",
+null,
+"Morphine is associated with worse outcomes in observational data and causes respiratory depression.",
+"Fluids worsen pulmonary oedema; inotropes are for low-output states."
+],
+"e": "Sympathetic crashing acute pulmonary oedema (SCAPE) is driven by afterload. NIV reduces work of breathing and preload, and lowers intubation rates. High-dose GTN reduces preload and, at high doses, afterload. Rosen's starts IV GTN at 5–10 microgram/min and titrates rapidly; many EDs use higher boluses or rapid escalation to 100 microgram/min or more. Add loop diuretics once BP and oxygenation improve, if there is volume overload.",
+"p": [
+"Avoid nitrates with PDE-5 inhibitors (within 24–48 h), severe aortic stenosis or RV infarction."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1082–1084"
+]
+},
+{
+"id": "car-29",
+"s": "cardio",
+"t": "Hypertensive emergency – BP targets",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"hypertension"
+],
+"q": "A 55-year-old has BP 230/135 with papilloedema, confusion and AKI. What is the appropriate initial BP target?",
+"o": [
+"Normalise BP to 120/80 within 1 hour",
+"Reduce MAP by no more than 20–25% in the first hour with a titratable IV agent, then towards 160/100 over 2–6 hours",
+"No treatment; only treat symptoms",
+"Oral amlodipine and discharge"
+],
+"a": 1,
+"w": [
+"Rapid normalisation can cause cerebral, renal or myocardial ischaemia because autoregulation has shifted.",
+null,
+"End-organ damage defines an emergency: it needs controlled lowering.",
+"Oral agents and discharge are appropriate for asymptomatic severe hypertension, not emergencies."
+],
+"e": "Hypertensive emergency means severe hypertension with acute end-organ damage (encephalopathy, retinopathy, AKI, pulmonary oedema, ACS, dissection, eclampsia). Rosen's recommends reducing MAP by 20–25% within the first hour, and to about 160/100 by 2–6 hours, using titratable IV agents (GTN, labetalol, clevidipine, nitroprusside). Exceptions: aortic dissection (rapid target SBP 100–120 within minutes), and ischaemic stroke (permissive unless lysis is planned).",
+"p": [
+"Most severe hypertension in ED without end-organ damage doesn't need IV treatment."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1115–1118"
+]
+},
+{
+"id": "car-30",
+"s": "cardio",
+"t": "Aortic dissection – haemodynamic targets",
+"y": "scq",
+"d": "advanced",
+"g": [
+"aorta"
+],
+"q": "A 62-year-old has CT-confirmed Stanford type A dissection, HR 105, BP 180/100. What is the correct order of drug therapy?",
+"o": [
+"GTN infusion first, then a beta-blocker",
+"Beta-blocker first (e.g. esmolol or labetalol) to HR under 60, then add a vasodilator if SBP stays above 100–120 mmHg; analgesia; urgent cardiothoracic surgery",
+"Hydralazine first",
+"Fluids to maintain MAP above 90"
+],
+"a": 1,
+"w": [
+"Vasodilator first causes reflex tachycardia, increasing shear stress (dP/dt) on the aortic wall.",
+null,
+"Hydralazine causes reflex tachycardia.",
+"Raising BP worsens propagation."
+],
+"e": "Reduce shear forces: heart rate first, then BP. Rosen's targets SBP 100–120 mmHg and HR under 60/min, with beta-blockers as the cornerstone (esmolol bolus 500 microgram/kg then infusion, or labetalol). Add a vasodilator only after beta-blockade. Use opioids for pain. Type A dissection needs emergency surgery; uncomplicated type B is usually managed medically or endovascularly.",
+"p": [
+"If hypotensive, think tamponade, aortic rupture or severe AR: echo now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, p 1128"
+]
+},
+{
+"id": "car-31",
+"s": "cardio",
+"t": "Ruptured AAA",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"aorta",
+"shock"
+],
+"q": "A 74-year-old smoker has sudden back pain, BP 85/50 and a pulsatile abdominal mass. Bedside ultrasound shows a 7-cm infrarenal aorta. What is the best management?",
+"o": [
+"CT angiography before calling the surgeon",
+"Immediate vascular surgical referral for theatre or EVAR, permissive hypotension (alert, SBP around 70–90), blood via MTP, avoiding large volumes of crystalloid",
+"Fluid bolus to SBP 120 then CT",
+"Admit to the ward for observation"
+],
+"a": 1,
+"w": [
+"An unstable patient with known AAA and the classic presentation should go straight to the vascular team; CT only if stable enough and EVAR planning is needed.",
+null,
+"Normalising BP worsens bleeding.",
+"Ruptured AAA is fatal without repair."
+],
+"e": "The classic triad (pain, hypotension, pulsatile mass) is present in only about half; Rosen's notes that rupture can mimic renal colic. Bedside ultrasound reliably shows an aneurysm (aorta over 3 cm) but not rupture, since leaks are often retroperitoneal. Unstable patients with a known AAA need immediate surgery. Use hypotensive resuscitation with blood products. Haemodynamically stable patients may have CT angiography to plan EVAR.",
+"p": [
+"Over-60s with 'renal colic' and no prior stones: scan the aorta."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1129–1130"
+]
+},
+{
+"id": "car-32",
+"s": "cardio",
+"t": "Acute limb ischaemia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"vascular"
+],
+"q": "A 78-year-old in AF has a cold, pale, pulseless right leg with sensory loss in the foot and mild weakness of toe dorsiflexion, for 4 hours. What is the immediate management?",
+"o": [
+"Elevate the leg and review in the morning",
+"IV unfractionated heparin bolus and infusion, analgesia, and emergency vascular surgery referral for revascularisation",
+"Oral aspirin and an outpatient duplex",
+"Cool the limb with ice packs"
+],
+"a": 1,
+"w": [
+"Delay risks limb loss: muscle tolerates only about 6 hours of complete ischaemia.",
+null,
+"Neurological deficit means an immediately threatened limb.",
+"Cooling worsens ischaemia; keep the limb dependent and at room temperature."
+],
+"e": "Acute limb ischaemia from embolism (typically AF) presents with the 6 Ps: pain, pallor, pulselessness, perishing cold, paraesthesia, paralysis. Sensory loss and weakness mean the limb is immediately threatened (Rutherford IIb), needing urgent revascularisation (embolectomy or catheter-directed therapy). Give heparin immediately to prevent clot propagation, unless contraindicated. Rosen's describes immediate heparinisation as initial management. Watch for reperfusion injury: compartment syndrome and hyperkalaemia.",
+"p": [
+"Paralysis and sensory loss mean urgency; fixed mottling or a rigid limb means it may be too late."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1139–1140"
+]
+},
+{
+"id": "car-33",
+"s": "cardio",
+"t": "PE rule-out",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pe",
+"diagnostics"
+],
+"q": "A 32-year-old woman with pleuritic chest pain has low clinical probability. She is 32, HR 88, SpO2 98%, with no haemoptysis, oestrogen use, prior VTE, recent surgery or trauma, or unilateral leg swelling. What is the most appropriate next step?",
+"o": [
+"CTPA",
+"D-dimer for everyone",
+"No further PE testing: she is PERC-negative with low pre-test probability",
+"V/Q scan"
+],
+"a": 2,
+"w": [
+"Imaging a PERC-negative, low-risk patient exposes her to radiation and incidental findings without benefit.",
+null,
+"D-dimer in PERC-negative low-risk patients leads to false positives and unnecessary imaging.",
+"V/Q is for patients needing imaging who can't have CTPA."
+],
+"e": "The PERC rule (age under 50, HR under 100, SpO2 95% or more, no haemoptysis, no oestrogen, no prior VTE, no unilateral leg swelling, no surgery or trauma in the past 4 weeks) applies only to patients with low gestalt probability (under about 15%). If all criteria are met, the risk is low enough to stop testing. Otherwise, use Wells with D-dimer (age-adjusted over 50: age × 10 microgram/L FEU), then CTPA if positive.",
+"p": [
+"PERC doesn't apply to intermediate or high-risk patients."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 88 Pulmonary Embolism and Deep Vein Thrombosis, p 1157",
+"Kline JA et al. Prospective multicenter evaluation of the PERC rule. J Thromb Haemost 2008",
+"Righini M et al. Age-adjusted D-dimer cutoff (ADJUST-PE). JAMA 2014"
+]
+},
+{
+"id": "car-34",
+"s": "cardio",
+"t": "Submassive PE",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pe"
+],
+"q": "A 60-year-old with PE is normotensive (BP 118/76) but has RV dilatation on CT and an elevated troponin. What is the recommended initial treatment?",
+"o": [
+"Systemic full-dose thrombolysis now",
+"Anticoagulation with close monitoring in a high-dependency setting, with rescue reperfusion (thrombolysis or catheter therapy) if he deteriorates",
+"IVC filter",
+"Outpatient DOAC"
+],
+"a": 1,
+"w": [
+"In the PEITHO trial, routine lysis in intermediate–high-risk PE prevented haemodynamic collapse but increased major and intracranial bleeding without improving mortality.",
+null,
+"Filters are only for patients who can't be anticoagulated.",
+"Intermediate–high-risk PE needs admission and monitoring."
+],
+"e": "PE risk tiers: high risk (massive: hypotension or shock) needs systemic thrombolysis unless contraindicated. Intermediate–high risk (RV dysfunction and raised troponin, normotensive) needs anticoagulation (often UFH, which allows rapid reversal or lysis) and monitoring, with rescue reperfusion on deterioration. Low risk (sPESI 0) may suit outpatient treatment.",
+"p": [
+"sPESI: age over 80, cancer, chronic cardiopulmonary disease, HR 110 or more, SBP under 100, SpO2 under 90%."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 88 Pulmonary Embolism and Deep Vein Thrombosis, pp 1157, 1166–1167",
+"Meyer G et al. Fibrinolysis for intermediate-risk PE (PEITHO). NEJM 2014",
+"Konstantinides SV et al. 2019 ESC Guidelines for acute PE"
+]
+},
+{
+"id": "car-35",
+"s": "cardio",
+"t": "Phlegmasia cerulea dolens",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vascular",
+"vte"
+],
+"q": "A woman with metastatic cancer has a massively swollen, painful, cyanotic left leg with blistering and weak foot pulses. What is the diagnosis and priority?",
+"o": [
+"Cellulitis: IV antibiotics",
+"Phlegmasia cerulea dolens: massive iliofemoral DVT causing venous gangrene risk; anticoagulate, elevate, and urgent vascular review for catheter-directed thrombolysis or thrombectomy",
+"Acute arterial embolism",
+"Lymphoedema"
+],
+"a": 1,
+"w": [
+"Cellulitis doesn't usually cause cyanosis and reduced pulses.",
+null,
+"Arterial embolism causes a pale, cold, flat limb, not massive swelling.",
+"Lymphoedema develops gradually without cyanosis."
+],
+"e": "Phlegmasia alba dolens (white) and cerulea dolens (blue) represent massive iliofemoral venous occlusion. Venous outflow obstruction raises compartment pressure and can compromise arterial inflow, leading to venous gangrene, shock and death. Rosen's describes it as a limb-threatening emergency. Treat with heparin, elevation, fluids and urgent catheter-directed therapy or surgical thrombectomy. It is often associated with malignancy.",
+"p": [
+"Swollen, blue, painful leg plus cancer: think phlegmasia."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 88 Pulmonary Embolism and Deep Vein Thrombosis, p 1159"
+]
+},
+{
+"id": "car-36",
+"s": "cardio",
+"t": "Pericarditis treatment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pericardial"
+],
+"q": "A 30-year-old with a viral prodrome has typical acute pericarditis with no high-risk features. What is the recommended first-line treatment?",
+"o": [
+"Prednisolone 1 mg/kg",
+"High-dose NSAID (e.g. ibuprofen 600 mg three times daily) plus colchicine for 3 months, with gastric protection",
+"Antibiotics",
+"Warfarin"
+],
+"a": 1,
+"w": [
+"Steroids increase recurrence; they are reserved for specific causes or contraindications to NSAIDs.",
+null,
+"Antibiotics only for purulent bacterial pericarditis.",
+"Anticoagulation risks haemopericardium."
+],
+"e": "Colchicine plus an NSAID (or aspirin) reduces recurrence by about half (COPE, ICAP trials). Rosen's notes colchicine is effective for recurrence. High-risk features needing admission: fever over 38 °C, subacute onset, large effusion or tamponade, failure of NSAIDs at 1 week, myopericarditis, immunosuppression, trauma, or oral anticoagulation.",
+"p": [
+"ECG staging: diffuse concave ST elevation and PR depression, PR elevation in aVR."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 82 Pericardial and Myocardial Disease, p 1093",
+"Imazio M et al. A randomized trial of colchicine for acute pericarditis (ICAP). NEJM 2013"
+]
+},
+{
+"id": "car-37",
+"s": "cardio",
+"t": "Myocarditis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"myocardial"
+],
+"q": "A 22-year-old has chest pain, palpitations and dyspnoea a week after a flu-like illness. Troponin is markedly raised, there are frequent ventricular ectopics, and echo shows global hypokinesis with no regional pattern. What is the most likely diagnosis?",
+"o": [
+"Viral myocarditis",
+"Acute pericarditis alone",
+"Pulmonary embolism",
+"Panic attack"
+],
+"a": 0,
+"w": [
+null,
+"Pericarditis rarely causes significant troponin elevation, LV dysfunction or ventricular arrhythmias; Rosen's notes that arrhythmias suggest myocardial involvement.",
+"PE causes RV, not global LV, dysfunction.",
+"Raised troponin and LV dysfunction are organic findings."
+],
+"e": "Myocarditis, often viral, presents with chest pain, heart failure, arrhythmias or sudden death. Troponin is raised, the ECG is variable, and echo shows global or patchy dysfunction. Cardiac MRI confirms it. Admit to a monitored bed: patients can deteriorate rapidly to fulminant heart failure or VT. Avoid NSAIDs in confirmed myocarditis (in animal models they worsen it) and exercise for 3–6 months.",
+"p": [
+"Young patient, viral illness, raised troponin, normal coronaries: think myocarditis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 82 Pericardial and Myocardial Disease, pp 1093–1094"
+]
+},
+{
+"id": "car-38",
+"s": "cardio",
+"t": "Infective endocarditis in injecting drug use",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"infection",
+"valve"
+],
+"q": "A 28-year-old who injects drugs has fever, cough and multiple cavitating lung nodules on CT. Which valve and organism are most likely?",
+"o": [
+"Mitral valve, viridans streptococci",
+"Tricuspid valve, Staphylococcus aureus",
+"Aortic valve, enterococcus",
+"Pulmonary valve, HACEK organisms"
+],
+"a": 1,
+"w": [
+"Viridans streptococci typically affect abnormal left-sided native valves after dental procedures.",
+null,
+"Enterococcal IE is more common in older patients after GU procedures.",
+"HACEK organisms are rare causes of culture-negative left-sided IE."
+],
+"e": "Right-sided IE (usually tricuspid) is characteristic of injecting drug use, and S. aureus is the dominant organism. Septic pulmonary emboli cause cavitating nodules. Rosen's notes the high IE incidence with injection drug use. Take three sets of blood cultures before antibiotics; start empirical cover for S. aureus including MRSA (vancomycin plus flucloxacillin, or per Therapeutic Guidelines), and get an echo. Modified Duke criteria guide diagnosis.",
+"p": [
+"Murmurs are often absent early in tricuspid IE."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 83 Infective Endocarditis and Valvular Heart Disease, p 1106",
+"Therapeutic Guidelines: Antibiotic – Infective endocarditis"
+]
+},
+{
+"id": "car-39",
+"s": "cardio",
+"t": "Aortic stenosis in the ED",
+"y": "scq",
+"d": "advanced",
+"g": [
+"valve"
+],
+"q": "An 80-year-old with severe aortic stenosis has chest pain and BP 100/60. Which drug carries the greatest risk of precipitating collapse?",
+"o": [
+"Aspirin",
+"Sublingual GTN",
+"Paracetamol",
+"Oxygen"
+],
+"a": 1,
+"w": [
+"Aspirin doesn't affect preload.",
+null,
+"Paracetamol is haemodynamically neutral.",
+"Oxygen doesn't reduce preload."
+],
+"e": "Severe AS has a fixed outflow obstruction: cardiac output depends on preload. Vasodilators (nitrates, high-dose opioids, induction agents) can cause abrupt hypotension, coronary hypoperfusion and arrest. Classic symptoms are angina, exertional syncope (Rosen's notes the fixed cardiac output) and heart failure; median survival after symptom onset is short without valve replacement. Use phenylephrine or noradrenaline for hypotension.",
+"p": [
+"Slow-rising pulse, soft or absent S2, ejection systolic murmur radiating to the carotids."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 83 Infective Endocarditis and Valvular Heart Disease, p 1111"
+]
+},
+{
+"id": "car-40",
+"s": "cardio",
+"t": "Hypertrophic cardiomyopathy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"myocardial",
+"syncope"
+],
+"q": "A 19-year-old athlete faints during a game. He has a systolic murmur that gets louder on standing and during Valsalva and softer on squatting. What is the most likely diagnosis?",
+"o": [
+"Aortic stenosis",
+"Hypertrophic cardiomyopathy with LVOT obstruction",
+"Mitral valve prolapse",
+"Innocent flow murmur"
+],
+"a": 1,
+"w": [
+"AS murmur softens with Valsalva because flow decreases.",
+null,
+"MVP gives a mid-systolic click and late systolic murmur; it doesn't typically cause exertional syncope in an athlete.",
+"Innocent murmurs don't cause exertional syncope."
+],
+"e": "In HCM, reducing preload (standing, Valsalva) shrinks the LV cavity and increases outflow obstruction, so the murmur gets louder; squatting and handgrip do the opposite. HCM is a leading cause of sudden cardiac death in young athletes. Exertional syncope is a red flag. Manage with beta-blockers, avoid dehydration and vasodilators, and refer for echo and assessment for an ICD.",
+"p": [
+"Exertional syncope in a young person is cardiac until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 82 Pericardial and Myocardial Disease, p 1102",
+"Ch 15 Syncope, p 136"
+]
+},
+{
+"id": "car-41",
+"s": "cardio",
+"t": "Prosthetic valve thrombosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"valve",
+"anticoagulation"
+],
+"q": "A woman with a mechanical mitral valve has missed warfarin doses (INR 1.3). She now has dyspnoea and the valve clicks are muffled. What is the most likely diagnosis and key investigation?",
+"o": [
+"Infective endocarditis: blood cultures only",
+"Prosthetic valve thrombosis: urgent echo (transthoracic then transoesophageal) or fluoroscopy to assess leaflet motion",
+"Heart failure from diet: diuretics only",
+"Pericarditis"
+],
+"a": 1,
+"w": [
+"IE is possible but subtherapeutic anticoagulation and muffled clicks point to thrombosis.",
+null,
+"Muffled valve clicks suggest impaired leaflet motion, not simple volume overload.",
+"Pericarditis doesn't change valve sounds."
+],
+"e": "Prosthetic valve thrombosis complicates about 2% of mechanical valves per year (Rosen's), especially mitral valves with subtherapeutic anticoagulation. It presents with heart failure, embolism, new murmurs or loss of crisp valve clicks. Treat with heparin, then surgery or thrombolysis depending on clot size, valve position and haemodynamics, in consultation with cardiothoracic surgery.",
+"p": [
+"Mechanical valve plus low INR plus new symptoms: assume thrombosis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 83 Infective Endocarditis and Valvular Heart Disease, p 1112"
+]
+},
+{
+"id": "car-42",
+"s": "cardio",
+"t": "Hyperkalaemia ECG – sine wave",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ecg",
+"electrolytes"
+],
+"q": "Which ECG sequence is typical as potassium rises progressively?",
+"o": [
+"Peaked T waves, then PR prolongation and P-wave flattening, then QRS widening, then sine-wave pattern, VF or asystole",
+"QT prolongation then U waves",
+"ST depression then T-wave inversion",
+"Delta waves then a short PR"
+],
+"a": 0,
+"w": [
+null,
+"U waves and QT changes are features of hypokalaemia.",
+"These are non-specific ischaemic changes.",
+"Delta waves are pre-excitation (WPW)."
+],
+"e": "Hyperkalaemia ECG progression is roughly dose-related, but the correlation with serum level is poor, and arrest can occur without warning. Treat significant ECG changes with IV calcium immediately. Bradycardia, junctional rhythm and bizarre wide-complex rhythms are also common.",
+"p": [
+"A 'normal' ECG doesn't exclude dangerous hyperkalaemia."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, p 1636"
+]
+},
+{
+"id": "car-43",
+"s": "cardio",
+"t": "Pre-excitation and AF",
+"y": "scq",
+"d": "advanced",
+"g": [
+"arrhythmia",
+"ecg"
+],
+"q": "A 24-year-old has an irregular, very fast (up to 280/min) broad-complex tachycardia with varying QRS morphology. BP is 110/70. Which treatment is contraindicated?",
+"o": [
+"Procainamide",
+"Verapamil",
+"Synchronised DC cardioversion",
+"Ibutilide"
+],
+"a": 1,
+"w": [
+"Procainamide slows conduction via the accessory pathway and is an appropriate choice.",
+null,
+"Cardioversion is safe and often the preferred treatment.",
+"Ibutilide is an option for pre-excited AF in some guidelines."
+],
+"e": "Pre-excited AF (AF with WPW) shows an irregular, broad, varying QRS at very high rates. AV nodal blockers (adenosine, calcium channel blockers, beta-blockers, digoxin) increase conduction down the accessory pathway and can trigger VF. Cardioversion is the safest treatment; procainamide is the preferred drug where available. Amiodarone is no longer recommended because of reports of VF.",
+"p": [
+"Irregular, broad, bizarre and fast: think WPW with AF and reach for the defibrillator, not the AV nodal blocker."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1051"
+]
+},
+{
+"id": "car-44",
+"s": "cardio",
+"t": "STEMI reperfusion strategy",
+"y": "saq",
+"d": "advanced",
+"g": [
+"acs"
+],
+"q": "A 56-year-old presents to a regional ED 90 minutes after onset of chest pain with anterior STEMI. The nearest PCI centre is 3 hours away by road. (a) Outline your reperfusion decision. (b) List the adjunctive medications you would give. (c) What happens after reperfusion?",
+"m": [
+[
+"Fibrinolysis indicated: expected first medical contact-to-device time over 120 minutes; give within 30 minutes of arrival if no contraindications (e.g. tenecteplase weight-based)",
+2,
+[
+"lysis",
+"thromboly",
+"tenecteplase",
+"120"
+]
+],
+[
+"Check contraindications before lysis",
+1,
+[
+"contraindicat"
+]
+],
+[
+"Aspirin 300 mg loading",
+1,
+[
+"aspirin",
+"300"
+]
+],
+[
+"P2Y12 inhibitor (clopidogrel with lysis; loading dose per age)",
+1,
+[
+"clopidogrel",
+"p2y12"
+]
+],
+[
+"Anticoagulant: enoxaparin (age-adjusted) or unfractionated heparin",
+1,
+[
+"enoxaparin",
+"heparin"
+]
+],
+[
+"Assess ST resolution at 60–90 min; rescue PCI if under 50% resolution or ongoing pain/instability; transfer for angiography within 24 h after successful lysis",
+2,
+[
+"rescue",
+"resolution",
+"transfer",
+"24"
+]
+]
+],
+"e": "NHFA/CSANZ guidance: primary PCI is preferred when FMC-to-device is 90 minutes or less (120 at most); otherwise fibrinolysis within 30 minutes of arrival. With lysis, give aspirin, clopidogrel (not ticagrelor or prasugrel) and enoxaparin or UFH. Assess ST resolution at 60–90 minutes; failure prompts rescue PCI. Successful lysis is followed by routine angiography within 2–24 hours (pharmaco-invasive strategy). Many Australian rural services use prehospital lysis.",
+"p": [
+"In over-75s, reduce enoxaparin dose and omit the IV bolus."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, pp 1019–1026",
+"Chew DP et al. NHFA/CSANZ Australian clinical guidelines for the management of ACS 2016"
+]
+},
+{
+"id": "car-45",
+"s": "cardio",
+"t": "Low-risk chest pain pathway",
+"y": "saq",
+"d": "intermediate",
+"g": [
+"acs",
+"risk-stratification"
+],
+"q": "Describe how you would risk-stratify a 52-year-old man with chest pain in the ED using an accelerated diagnostic pathway, and what criteria would allow early discharge.",
+"m": [
+[
+"Initial ECG within 10 minutes to identify STEMI or ischaemia",
+1,
+[
+"ecg",
+"10 minutes"
+]
+],
+[
+"High-sensitivity troponin at presentation and at a defined interval (e.g. 0 and 1–2 h, or 0 and 3 h depending on assay/pathway)",
+2,
+[
+"troponin",
+"0",
+"2 hour",
+"1 hour"
+]
+],
+[
+"Clinical risk score (e.g. EDACS, HEART, TIMI)",
+2,
+[
+"edacs",
+"heart",
+"timi",
+"score"
+]
+],
+[
+"Early discharge if: low-risk score, non-ischaemic ECG, troponins below thresholds without significant rise, pain-free, alternative cause considered",
+2,
+[
+"discharge",
+"low risk",
+"no rise",
+"normal"
+]
+],
+[
+"Arrange follow-up/outpatient testing as appropriate and safety-net advice",
+1,
+[
+"follow",
+"gp",
+"return"
+]
+]
+],
+"e": "ADPs combine an early ECG, serial hs-troponin and a clinical risk score. EDACS-ADP and ADAPT were derived in Australasia. They identify about 30–40% of chest pain patients as low risk, with a 30-day MACE rate under 1%, allowing safe early discharge. Patients not low-risk need further assessment (repeat troponins, cardiology review, CTCA or functional testing).",
+"p": [
+"Don't anchor: consider dissection, PE, pneumothorax and oesophageal rupture."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 26 Chest Pain, pp 214–222",
+"Than M et al. Development and validation of the EDACS. Emerg Med Australas 2014",
+"Chew DP et al. NHFA/CSANZ ACS guidelines 2016"
+]
+},
+{
+"id": "car-46",
+"s": "cardio",
+"t": "Pulmonary embolism – thrombolysis",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"pe",
+"shock"
+],
+"q": "A 45-year-old woman, 10 days after knee surgery, collapses. HR 130, BP 75/40, SpO2 86%. Bedside echo shows a dilated RV with septal flattening. (a) What is your management? (b) What if she arrests?",
+"m": [
+[
+"High-risk (massive) PE: systemic thrombolysis (e.g. alteplase 100 mg over 2 h, or accelerated regimen) unless absolute contraindication",
+2,
+[
+"lysis",
+"thromboly",
+"alteplase"
+]
+],
+[
+"Anticoagulation with unfractionated heparin (hold during alteplase infusion, resume after)",
+1,
+[
+"heparin"
+]
+],
+[
+"Cautious fluids only (avoid RV overload); noradrenaline for hypotension; avoid intubation if possible (risk of collapse) or use haemodynamically neutral approach",
+2,
+[
+"noradrenaline",
+"cautious",
+"avoid intub",
+"fluid"
+]
+],
+[
+"Alternatives if contraindicated: catheter-directed therapy or surgical embolectomy; ECMO where available",
+1,
+[
+"catheter",
+"embolectomy",
+"ecmo"
+]
+],
+[
+"Arrest: give thrombolysis during CPR and continue CPR for 60–90 min after",
+2,
+[
+"arrest",
+"cpr",
+"60",
+"90"
+]
+]
+],
+"e": "Massive PE (shock or hypotension) has high early mortality; systemic thrombolysis is recommended unless contraindicated. Small fluid boluses only, as the dilated RV fails with volume loading; use noradrenaline. Intubation can precipitate arrest (loss of sympathetic tone, positive pressure). In arrest from suspected PE, give thrombolysis and continue CPR for 60–90 minutes. Recent surgery (10 days) is a relative contraindication: weigh the risk against the high mortality.",
+"p": [
+"Recent surgery is relative, not absolute: involve surgeons and consider catheter-directed therapy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 88 Pulmonary Embolism and Deep Vein Thrombosis, pp 1166–1167",
+"Konstantinides SV et al. 2019 ESC Guidelines for acute PE",
+"ANZCOR Guideline 11.10 – Resuscitation in Special Circumstances"
+]
+},
+{
+"id": "car-47",
+"s": "cardio",
+"t": "Syncope – high-risk features",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"syncope"
+],
+"q": "Which feature is the strongest indicator of a cardiac cause of syncope?",
+"o": [
+"Prodrome of nausea and warmth after prolonged standing",
+"Syncope during exertion or while supine",
+"Syncope after micturition",
+"Brief jerking movements during the episode"
+],
+"a": 1,
+"w": [
+"This suggests vasovagal syncope.",
+null,
+"Situational syncope is benign.",
+"Brief myoclonic jerks are common in vasovagal syncope and don't indicate seizure or cardiac cause."
+],
+"e": "High-risk features (ESC, Canadian Syncope Risk Score): exertional or supine syncope, palpitations before the event, structural heart disease or heart failure, family history of sudden death, abnormal ECG (conduction disease, pre-excitation, Brugada, long QT, ischaemia), low BP, or anaemia. These patients need monitoring and admission or rapid investigation. Rosen's emphasises history and ECG as the most useful tools.",
+"p": [
+"Syncope without prodrome in an older patient with heart disease: arrhythmia until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 15 Syncope, p 136",
+"Brignole M et al. 2018 ESC Guidelines for the diagnosis and management of syncope"
+]
+},
+{
+"id": "car-48",
+"s": "cardio",
+"t": "Inferior STEMI with bradycardia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"acs",
+"arrhythmia"
+],
+"q": "A patient with inferior STEMI has sinus bradycardia at 42/min, BP 85/55 and dizziness. What is the most appropriate immediate treatment?",
+"o": [
+"Atropine 0.6 mg IV (repeat to 3 mg), then urgent reperfusion",
+"Metoprolol",
+"Adenosine",
+"Defer treatment until after angiography"
+],
+"a": 0,
+"w": [
+null,
+"Beta-blockers worsen bradycardia and hypotension.",
+"Adenosine causes transient AV block; it's dangerous here.",
+"Symptomatic bradycardia with hypotension needs treatment now."
+],
+"e": "Inferior MI often causes increased vagal tone (Bezold–Jarisch reflex) and AV nodal ischaemia (RCA supplies the AV node in most people), so sinus bradycardia and AV nodal block respond well to atropine. Rosen's gives atropine 0.5 mg repeated to 3 mg. Reperfusion usually resolves it. If refractory, use pacing. Check for RV involvement, as these patients are also preload-dependent.",
+"p": [
+"Bradycardia in anterior MI is more ominous: infranodal block and a large infarct."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1042; Ch 78 Acute Coronary Syndrome"
+]
+},
+{
+"id": "car-49",
+"s": "cardio",
+"t": "Wellens vs de Winter – significance",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ecg",
+"acs"
+],
+"q": "A pain-free patient has deep symmetrical T-wave inversion in V2–V3 after an episode of chest pain yesterday. Troponin is mildly raised. What is the main risk?",
+"o": [
+"None: T inversion is benign",
+"Critical proximal LAD stenosis with a high risk of anterior MI; avoid stress testing and arrange early angiography",
+"Left ventricular hypertrophy",
+"Pulmonary embolism is likely"
+],
+"a": 1,
+"w": [
+"Wellens pattern after chest pain indicates high-risk LAD disease.",
+null,
+"LVH gives strain pattern with high voltages, not this.",
+"PE can cause anterior T inversion, but with this history the LAD is the concern."
+],
+"e": "Wellens syndrome (Rosen's describes deep symmetric or biphasic T waves in V2–V3) indicates a reperfused, critically stenosed proximal LAD. It's seen in the pain-free state. Stress testing can precipitate infarction. Treat as high-risk NSTEACS: antithrombotics and early angiography.",
+"p": [
+"Type A: biphasic T waves; type B: deep symmetrical inversion."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1006"
+]
+},
+{
+"id": "car-50",
+"s": "cardio",
+"t": "Hypertension in the asymptomatic patient",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"hypertension"
+],
+"q": "A 50-year-old presents with an ankle sprain and BP 186/108. He has no symptoms of end-organ damage. What is appropriate?",
+"o": [
+"IV labetalol to normalise BP before discharge",
+"Recheck after analgesia; if persistent, arrange GP follow-up within days, and consider starting oral therapy; no ED IV treatment",
+"Admit for investigation",
+"Sublingual nifedipine"
+],
+"a": 1,
+"w": [
+"Rapid lowering of asymptomatic hypertension has no benefit and can cause harm.",
+null,
+"Admission isn't needed without end-organ damage.",
+"Short-acting nifedipine causes unpredictable hypotension and is contraindicated."
+],
+"e": "Asymptomatic severe hypertension (sometimes called hypertensive urgency) in ED rarely needs immediate treatment. Pain and anxiety raise BP. Rosen's distinguishes it from hypertensive emergency, which requires end-organ damage. Ensure follow-up; oral therapy can be started for markedly raised BP with poor access to care.",
+"p": [
+"Document the BP and arrange follow-up: ED is a valuable screening opportunity."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1115–1118"
+]
+}
+]

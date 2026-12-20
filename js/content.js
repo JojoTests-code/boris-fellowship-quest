@@ -26,23 +26,25 @@ export const CHICK = {
 // Reaction stickers, shown only beside answer feedback (dashboard and home keep the original chick).
 const R = n => `img/react-${n}.webp`;
 export const REACT = {
-  correct: [R('angel'), R('heart'), R('cat-hug'), R('devil-tick'), R('halo-tick'), R('book-party'), R('party-cat'), R('cat-tick')],
-  improved: [R('cat-hug'), R('angel'), R('heart'), R('cat-tick'), R('book-party')],
-  partial: [R('sleepy-tea'), R('tired-tea'), R('cat-halo'), R('fire-flower')],
-  wrong: [R('cross'), R('devil-fail'), R('devil-paper'), R('fire-sulk'), R('boba-rage')],
-  rewrong: [R('boba-rage'), R('rage-aura'), R('fire-sulk'), R('cross'), R('devil-fail')],
+  correct: [R('angel'), R('heart'), R('cat-hug'), R('devil-tick'), R('halo-tick'), R('book-party'), R('party-cat'), R('cat-tick'), R('wave-heart')],
+  improved: [R('cat-hug'), R('angel'), R('heart'), R('cat-tick'), R('book-party'), R('wave-heart'), R('sunrise')],
+  partial: [R('sleepy-tea'), R('tired-tea'), R('cat-halo'), R('fire-flower'), R('book-nap')],
+  wrong: [R('cross'), R('devil-fail'), R('devil-paper'), R('fire-sulk'), R('boba-rage'), R('zap')],
+  rewrong: [R('boba-rage'), R('rage-aura'), R('fire-sulk'), R('cross'), R('devil-fail'), R('zap')],
 };
 // Lines that have their own sticker.
 const LINE_REACT = [
   [/pole/i, 'pole'], [/orange cat/i, 'cat-halo'], [/sharpening the knife/i, 'cross'], [/7,000 USD/, 'fuji-cross'],
-  [/lowers the knife|closer to Japan|redemption arc/i, 'angel'], [/put the knife down/i, 'cat-hug'],
+  [/lowers the knife|closer to Japan/i, 'angel'], [/put the knife down/i, 'cat-hug'],
   [/^Hot\./, 'heart'], [/^Fine\. That one/, 'devil-tick'], [/go to your head/, 'halo-tick'],
   [/frontal lobe|Getting things right/, 'book-party'], [/almost impressed/, 'party-cat'],
-  [/Rude\.|not amused/, 'rage-aura'], [/here all day/, 'fire-sulk'],
+  [/Rude\.|not amused/, 'rage-aura'], [/here all day/, 'fire-sulk'], [/^Mister\. Please\./, 'zap'], [/redemption arc/, 'sunrise'],
 ];
 // A missed paediatrics question always gets the crying toddler.
 export function reaction(kind, line, q) {
   if (q?.specialty === 'paeds' && kind !== 'correct' && kind !== 'improved') return R('toddler');
+  const h = new Date().getHours();
+  if (h < 5 && kind !== 'correct' && kind !== 'improved' && Math.random() < .5) return R('nightcap'); // 12–5am: go to bed
   const hit = LINE_REACT.find(([re]) => re.test(line));
   return hit ? R(hit[1]) : pick(REACT[kind]);
 }

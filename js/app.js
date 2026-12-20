@@ -346,7 +346,7 @@ function checkMilestones() {
   if (!hit) return;
   p.milestones = [...(p.milestones || []), hit.key]; store.touch('profile');
   confetti();
-  modal(`${sticker('book-party')}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
+  modal(`${sticker(pick(['book-party', 'sunrise', 'wave-heart']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
 }
 function finish() {
   const s = sess();
@@ -390,7 +390,7 @@ function vResults() {
   const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
   if (!view.line) view.line = line;
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
-  if (!view.sticker) view.sticker = perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo'] : ['fire-sulk', 'rage-aura', 'devil-fail']);
+  if (!view.sticker) view.sticker = /go to bed/.test(view.line) ? 'nightcap' : perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel', 'wave-heart', 'sunrise'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail', 'zap']);
   const perfect = sm.total > 0 && sm.correct === sm.total;
   if (view.fresh) { if (perfect) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
@@ -428,14 +428,14 @@ function vMistakes() {
   const q = E.mistakeQueue(bank, S().stats), due = q.filter(x => x.due), bm = q.filter(x => x.s.bookmarked);
   const n = view.n || 10;
   if (!q.length) {
-    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${sticker('cat-halo')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
+    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${sticker('hatch')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
     return;
   }
   const rows = q.slice(0, 8).map(x => { const qq = bank.get(x.id); return `<li><span>${esc(qq.topic)}<br><span class="small muted">${esc(SPEC[qq.specialty])} · wrong ${x.s.wrong}×${x.s.partial ? `, partial ${x.s.partial}×` : ''}${x.s.bookmarked ? ' · bookmarked' : ''}</span></span><span class="pill ${x.due ? 'bad' : ''}">${x.due ? (x.overdue > 0 ? `${x.overdue}d overdue` : 'due today') : `in ${-x.overdue}d`}</span></li>`; }).join('');
   app.innerHTML = `${topbar('Test me on my mistakes')}
   <div class="stack enter">
     <section class="card hero"><div class="say"><h2>Your personal hall of shame.</h2>
-      <div class="bubble"><span class="who">The chick says</span>${esc(due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${sticker(due.length ? 'devil-paper' : 'halo-tick')}</div></section>
+      <div class="bubble"><span class="who">The chick says</span>${esc(due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${sticker(due.length ? pick(['devil-paper', 'zap']) : pick(['halo-tick', 'sunrise']))}</div></section>
     <section class="stats"><div class="stat"><div class="n">${due.length}</div><div class="l">due now</div></div><div class="stat"><div class="n">${q.length}</div><div class="l">in revision queue</div></div><div class="stat"><div class="n">${bm.length}</div><div class="l">bookmarked</div></div><div class="stat"><div class="n">${Object.values(S().stats).filter(s => (s.wrong + s.partial) > 0 && s.box >= E.INTERVALS.length).length}</div><div class="l">mastered</div></div></section>
     <section class="card stack"><h3>How many?</h3><div class="seg">${[5, 10, 15, 20].map(v => `<button class="chip" data-act="mn" data-v="${v}" aria-pressed="${n === v}">${v}</button>`).join('')}</div>
       <button class="btn block" data-act="startMistakes">${I.redo}Start revision</button>
@@ -454,14 +454,16 @@ function vDaily() {
   if (E.ensureDaily(S(), bank)) store.touch('profile');
   const d = S().profile.daily, s = d.sid ? S().sessions[d.sid] : null;
   const answered = s ? s.items.filter(E.isDone).length : 0;
+  const dline = d.done ? `${pick(Q.dailyDone)} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started, mister.` : pick(Q.dailyStart);
+  const dimg = d.done ? (/bubble tea/.test(dline) ? 'boba-rage' : 'cat-hug') : answered ? 'zap' : /pole/.test(dline) ? 'pole' : 'sunrise';
   const nextMidnight = new Date(); nextMidnight.setHours(24, 0, 0, 0);
   const hrs = Math.ceil((nextMidnight - Date.now()) / 36e5);
   const list = d.ids.map((id, k) => { const q = bank.get(id); const it = s?.items[k]; const r = it?.result; return `<li><span>${k + 1}. ${esc(SPEC[q?.specialty] || '')}<br><span class="small muted">${q?.type === 'saq' ? 'Short answer' : 'Single correct answer'} · ${esc(DIFF[q?.difficulty] || '')}</span></span>${r ? `<span class="pill ${{ correct: 'ok', wrong: 'bad', partial: 'mid' }[r]}">${RLABEL[r]}</span>` : '<span class="pill">to do</span>'}</li>`; }).join('');
   app.innerHTML = `${topbar('Today\'s challenge')}
   <div class="stack enter">
     <section class="card hero"><div class="say"><p class="small muted">${new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h2>Five questions. No excuses.</h2>
-      <div class="bubble"><span class="who">The chick says</span>${d.done ? `${esc(pick(Q.dailyDone))} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started, mister.` : esc(pick(Q.dailyStart))}</div></div>
-      <div>${sticker(d.done ? 'cat-hug' : answered ? 'boba-rage' : 'pole')}</div></section>
+      <div class="bubble"><span class="who">The chick says</span>${esc(dline)}</div></div>
+      <div>${sticker(dimg)}</div></section>
     <section class="card stack"><div class="row"><h3 class="grow">Progress</h3><b>${d.done ? 5 : answered}/5</b></div>
       <div class="progress"><div style="width:${(d.done ? 5 : answered) * 20}%"></div></div><ul class="list">${list}</ul>
       ${d.done ? `<p class="small muted">A new challenge appears in about ${hrs} hour${hrs > 1 ? 's' : ''} (local midnight).</p><button class="btn soft block" data-act="results" data-sid="${d.sid}">Review today's answers</button>`

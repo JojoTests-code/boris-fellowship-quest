@@ -2,6 +2,7 @@ import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS,
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
+import { play } from './sound.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app');
@@ -23,6 +24,7 @@ const I = {
   redo: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
   star: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.6 2.3 7.1L12 16.3 5.7 20.6 8 13.5 2 8.9h7.6z"/></svg>',
   book: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+  sound: on => `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/>${on ? '<path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18.2 6.5a7.5 7.5 0 0 1 0 11"/>' : '<path d="M16 9.5l5 5M21 9.5l-5 5"/>'}</svg>`,
   mark: f => `<svg class="icon" viewBox="0 0 24 24" fill="${f ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>`,
   moon: '<svg viewBox="0 0 64 64" fill="currentColor"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6z"/></svg>',
 };
@@ -96,6 +98,20 @@ function confetti() {
   c.innerHTML = Array.from({ length: 36 }, (_, i) => `<i style="left:${Math.random() * 100}%;color:${cols[i % 5]};font-size:${12 + Math.random() * 16}px;animation-delay:${Math.random() * .8}s">${i % 2 ? '✦' : '★'}</i>`).join('');
   document.body.append(c); setTimeout(() => c.remove(), 3600);
 }
+
+// Pink and lilac petal shower for a perfect session.
+function petals() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cols = [['#FBDDE9', '#E8A8C4'], ['#E8DEF7', '#C9B9E8'], ['#FFF1F6', '#E8A8C4'], ['#DCCFF2', '#B8A3DE'], ['#F6C9DC', '#D98FB2']];
+  const c = document.createElement('div'); c.className = 'petals'; c.setAttribute('aria-hidden', 'true');
+  c.innerHTML = Array.from({ length: 48 }, (_, i) => {
+    const [a, b] = cols[i % cols.length], sz = 10 + Math.random() * 12;
+    return `<i style="left:${Math.random() * 100}%;--s:${sz.toFixed(1)}px;--dur:${(3.6 + Math.random() * 2.4).toFixed(2)}s;--del:${(Math.random() * 1.6).toFixed(2)}s;--dx:${Math.round(Math.random() * 160 - 80)}px"><b style="background:linear-gradient(135deg,${a},${b});animation-duration:${(1.1 + Math.random() * .9).toFixed(2)}s"></b></i>`;
+  }).join('');
+  document.body.append(c); setTimeout(() => c.remove(), 8500);
+}
+const soundOn = () => !!S().profile.prefs?.sound;
+const sfx = k => { if (soundOn()) play(k); };
 
 // ---------- welcome -------------------------------------------------------------------------
 function vWelcome() {
@@ -216,7 +232,7 @@ function vQuiz() {
   const title = { practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Today\'s challenge', repeat: 'Repeat incorrect' }[s.mode] || 'Practice';
   const showTimer = s.timer > 0 && !it.submitted && s.status === 'active';
   if (showTimer && !it.deadline) { it.deadline = Date.now() + s.timer * 1000; store.touch('sessions', s.id); }
-  const right = `${showTimer ? '<span id="timer" class="timer" aria-live="off"></span>' : ''}<button class="bm" data-act="bookmark" aria-pressed="${!!st?.bookmarked}" aria-label="Bookmark for revision">${I.mark(st?.bookmarked)}<span class="small">${st?.bookmarked ? 'Saved' : 'Save'}</span></button>`;
+  const right = `${showTimer ? '<span id="timer" class="timer" aria-live="off"></span>' : ''}<button class="bm snd" data-act="sound" aria-pressed="${soundOn()}" aria-label="Sound effects">${I.sound(soundOn())}</button><button class="bm" data-act="bookmark" aria-pressed="${!!st?.bookmarked}" aria-label="Bookmark for revision">${I.mark(st?.bookmarked)}<span class="small">${st?.bookmarked ? 'Saved' : 'Save'}</span></button>`;
   const dot = (i, k) => { const cls = k === s.cursor ? 'cur ' : ''; const r = i.result ? { correct: 'ok', wrong: 'bad', partial: 'mid' }[i.result] : i.submitted ? 'pend' : ''; return `<button class="dot ${cls}${r}" data-act="jump" data-i="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`; };
   if (!q) { app.innerHTML = `${topbar(title, 'dash')}<div class="card empty">${chickImg('suspicious')}<p>This question no longer exists in the bank.</p><button class="btn" data-act="next">Skip</button></div>`; return; }
   const remember = !it.submitted && st && (st.wrong + st.partial) > 0 ? `<div class="remember"><img src="${CHICK.suspicious}" alt="">${esc(pick(Q.remember))} <span class="muted">(${st.wrong + st.partial} miss${st.wrong + st.partial > 1 ? 'es' : ''} on record)</span></div>` : '';
@@ -314,6 +330,7 @@ function confirmMarks() {
   afterRecord(s, q);
 }
 function afterRecord(s, q) {
+  sfx(s.items[s.cursor].result);
   store.touch('stats', q.id); store.touch('sessions', s.id); store.touch('profile');
   render();
   const fb = $('#fb'); if (fb) fb.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
@@ -369,7 +386,8 @@ function vResults() {
   const mood = sm.pct >= .75 ? 'love' : sm.pct >= .5 ? 'suspicious' : 'angry';
   const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
   if (!view.line) view.line = line;
-  if (view.fresh && (s.mode === 'daily' || sm.pct >= .8)) { confetti(); view.fresh = false; }
+  const perfect = sm.total > 0 && sm.correct === sm.total;
+  if (view.fresh) { if (perfect) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
   const time = mins >= 60 ? `${Math.floor(mins / 60)} min ${mins % 60} s` : `${mins} s`;
   const R = 62, C = 2 * Math.PI * R;
@@ -473,6 +491,8 @@ function vBank() {
       <p class="small muted">Specialty codes: ${SPECIALTIES.map(s => s[0]).join(', ')}. Type: scq or saq. Difficulty: intermediate, advanced or fellowship.</p>
       <label class="btn soft" style="position:relative;overflow:hidden">Choose file<input type="file" id="imp" accept=".json,.csv,application/json,text/csv" style="position:absolute;inset:0;opacity:0;cursor:pointer"></label>
       ${custom.length ? `<button class="btn ghost" data-act="clearImported">Remove ${custom.length} imported question${custom.length > 1 ? 's' : ''}</button>` : ''}</section>
+    <section class="card stack"><h3>Sound</h3><p class="small">A soft ding for a correct answer and a knife "shhk" for a wrong one. Off unless you turn it on. On iPhone, the silent switch mutes it.</p>
+      <button class="bm" style="align-self:flex-start" data-act="sound" aria-pressed="${soundOn()}">${I.sound(soundOn())}<span>${soundOn() ? 'Sound is on' : 'Sound is off'}</span></button></section>
     <section class="card stack"><h3>Your data</h3><p class="row"><span id="sync" class="sync"></span></p><p class="small">${esc(st)}</p>
       <button class="btn soft" data-act="copyBackup">Copy progress backup</button>
       <button class="btn soft" data-act="restore">Restore from a backup</button>
@@ -508,6 +528,7 @@ document.addEventListener('click', e => {
     case 'next': next(); break;
     case 'jump': moveTo(+el.dataset.i); break;
     case 'finish': finish(); break;
+    case 'sound': { const p = S().profile; p.prefs = { ...(p.prefs || {}), sound: !soundOn() }; store.touch('profile'); if (soundOn()) play('correct'); toast(soundOn() ? 'Sound on.' : 'Sound off.'); render(); break; }
     case 'bookmark': { const it = s.items[s.cursor]; const on = E.toggleBookmark(S(), it.qid); store.touch('stats', it.qid); toast(on ? 'Saved for revision. It will haunt you.' : 'Fine. Your loss.'); render(); break; }
     case 'exit': {
       const left = s.items.filter(i => !E.isDone(i)).length;

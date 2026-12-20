@@ -186,3 +186,10 @@ select{min-height:44px;border-radius:12px;border:1.5px solid var(--line);backgro
 
 .ringwrap .chick{width:88px;flex:none;animation:bob 3.4s ease-in-out infinite}
 .btnrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+
+.bm.snd{padding:8px 12px}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:55;overflow:hidden}
+.petals i{position:absolute;top:-30px;animation:pfall var(--dur) linear var(--del) both}
+.petals b{display:block;width:var(--s);height:calc(var(--s)*.78);border-radius:150% 0 150% 0;opacity:.95;box-shadow:0 1px 3px rgba(89,68,94,.12);animation:flutter 1.4s ease-in-out infinite alternate}
+@keyframes pfall{0%{transform:translate(0,0)}100%{transform:translate(var(--dx),112vh)}}
+@keyframes flutter{0%{transform:rotate(-25deg) rotateX(0) scaleX(1)}50%{transform:rotate(15deg) rotateX(50deg) scaleX(.85) translateX(12px)}100%{transform:rotate(55deg) rotateX(0) scaleX(1) translateX(-10px)}}

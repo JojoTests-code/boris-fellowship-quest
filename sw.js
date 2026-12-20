@@ -1,6 +1,6 @@
 // Offline support for the standalone PWA build: app shell + question bank cached.
-const CACHE = 'bfq-v4';
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/content.js', 'js/engine.js', 'js/store.js', 'js/importer.js',
+const CACHE = 'bfq-v5';
+const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/content.js', 'js/engine.js', 'js/store.js', 'js/importer.js', 'js/sound.js',
   'data/questions.json', 'manifest.webmanifest', 'img/chick-neutral.webp', 'img/chick-angry.webp', 'img/chick-suspicious.webp',
   'img/chick-love.webp', 'img/icon-192.png', 'img/icon-512.png', 'img/apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));

@@ -276,6 +276,8 @@ export const ACHIEVEMENTS = [
   spec('psych', 'Head Case', 'Let\'s share how our parents traumatised us! You first.'),
   spec('proc', 'Steady Hands', 'Steady hands, mister. The chick is choosing to trust you.'),
   spec('gov', 'Paperwork', 'Nobody likes paperwork. You did it anyway. Character development.'),
+  spec('haemonc', 'Blood Bank', 'Clots, cancers and cryo. The chick would let you near her platelets.', false),
+  spec('derm', 'Thick Skin', 'Rashes sorted. You\'ll need the thick skin for the exam anyway, mister.', false),
   { key: 'flawless', name: 'Flawless', group: 'rare', how: 'Score 100% on a session of 20 or more questions.', test: c => c.fin && c.fin.total >= 20 && c.fin.correct === c.fin.total,
     line: 'Fine. FINE. That\'s actually impressive. Don\'t get smug, mister.' },
   { key: 'on-fire', name: 'On Fire', group: 'rare', how: 'Get 15 questions right in a row.', test: c => c.sb.best >= 15, prog: c => [Math.min(c.sb.best, 15), 15],

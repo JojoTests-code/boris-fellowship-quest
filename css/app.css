@@ -226,5 +226,16 @@ img.eye{display:block;width:64px;margin:4px 0 0 auto}
 /* exam date link, challenge modes, reports */
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--plum);font-weight:650;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .a4{background:linear-gradient(135deg,#FBE3D3,#F4C7B8)}
-.mode .chick{width:clamp(110px,26vw,160px)}
 .reported{background:#FBF1DA;border-radius:12px;padding:8px 12px}
+
+/* challenge modes: one compact card per mode, side by side on wide screens */
+.modes{display:grid;gap:14px;max-width:880px;margin:0 auto}
+@media(min-width:720px){.modes{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+.mode{display:flex;flex-direction:column;gap:12px;background:linear-gradient(160deg,#FFFFFF 0%,#FCE7F1 60%,#ECE5FA 100%)}
+.mode-img{width:clamp(120px,34vw,170px);align-self:center;margin-top:-4px;filter:drop-shadow(0 10px 14px rgba(89,68,94,.18));animation:bob 3.6s ease-in-out infinite}
+.mode-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.mode .bubble{margin-top:0}
+.mode .bubble::after{display:none}
+.mode p{margin:0}
+.mode .btn{margin-top:auto}
+.modes-note{max-width:880px;margin:14px auto 0;text-align:center}

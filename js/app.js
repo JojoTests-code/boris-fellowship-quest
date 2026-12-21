@@ -574,17 +574,19 @@ function startDaily() {
 // ---------- challenge modes ---------------------------------------------------------------------------
 function vModes() {
   const sb = E.sbOf(S().profile), scq = bank.list.filter(q => q.type === 'scq').length;
-  const card = (key, title, line, rules, best, act) => `<section class="card hero mode"><div class="say"><h2>${title}</h2>
+  const card = (key, title, line, rules, best, act) => `<section class="card mode">
+      <img src="img/react-${key}.webp" alt="" class="mode-img" draggable="false">
+      <div class="mode-head"><h2>${title}</h2><span class="pill">Best: ${best}</span></div>
       <div class="bubble"><span class="who">The chick says</span>${esc(line)}</div>
-      <p class="small muted" style="margin-top:10px">${rules}</p>
-      <div class="row" style="margin-top:12px"><button class="btn" data-act="${act}">${I.bolt}Start</button><span class="pill">Best: ${best}</span></div></div>
-    <div>${sticker(key)}</div></section>`;
+      <p class="small muted">${rules}</p>
+      <button class="btn block" data-act="${act}">${I.bolt}Start</button>
+    </section>`;
   app.innerHTML = `${topbar('Challenge modes')}
-  <div class="stack enter">
+  <div class="modes enter">
     ${card('boxing', 'Sudden death', 'One wrong answer and it\'s over. Like a real resus, but with less paperwork.', `Single-answer questions from every specialty, one after another, until your first wrong answer. Your score is how many you got right in a row.`, `${sb.sdBest} in a row`, 'startSudden')}
     ${card('alarm', 'Beat the clock', 'Three minutes. As many right answers as you can. Tap an answer and it\'s locked in. No dawdling, mister.', `Three minutes of single-answer questions. Tapping an option answers it straight away, and the next question follows. Wrong answers cost you only time. Explanations are waiting in the results.`, `${sb.clockBest} in 3 min`, 'startClock')}
-    <p class="small muted">Both modes count towards your stats, mistakes queue and achievements. ${scq} single-answer questions in the bank.</p>
-  </div>`;
+  </div>
+  <p class="small muted modes-note">Both modes count towards your stats, mistakes queue and achievements. ${scq} single-answer questions in the bank.</p>`;
 }
 function startSpeed(mode) {
   const ids = E.selectPractice(bank, S().stats, { ...defaultSetup(), format: 'scq', count: 250 }).ids;

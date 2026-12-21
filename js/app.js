@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick, art, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick, art, moodArt, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -29,7 +29,7 @@ const I = {
   moon: '<svg viewBox="0 0 64 64" fill="currentColor"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6z"/></svg>',
 };
 const chickImg = (mood, alt = 'The chick, holding a knife') => `<img src="${CHICK[mood] || CHICK.neutral}" alt="${esc(alt)}" class="chick" draggable="false">`;
-// Reaction stickers: used everywhere except the welcome screen and the dashboard, which keep the original chick.
+// Reaction stickers: used everywhere except the welcome screen, which keeps the original plush chick.
 const sticker = (n, alt = 'The chick, holding a knife') => `<img src="img/react-${n}.webp" alt="${esc(alt)}" class="chick sticker" draggable="false">`;
 
 // ---------- boot -------------------------------------------------------------------
@@ -143,7 +143,7 @@ function vDash() {
       <section class="card hero">
         <div class="say"><p class="small muted">${esc(date)}</p><h1>Welcome back, Boris.</h1>
           <div class="bubble"><span class="who">The chick says</span>${esc(m.text)}</div></div>
-        <div>${art(m.text) ? `<img src="${art(m.text)}" alt="The chick, holding a knife" class="chick sticker" draggable="false">` : chickImg('love')}</div>
+        <div><img src="${art(m.text) || moodArt(m.mood)}" alt="The chick, holding a knife" class="chick sticker" draggable="false"></div>
       </section>
       ${d.active ? `<section class="card resume"><div><b>Unfinished session</b><div class="small muted">${d.unanswered} of ${d.active.items.length} questions still unanswered.</div></div>
         <div class="row"><button class="btn" data-act="resume" data-sid="${d.active.id}">${I.play}Resume</button><button class="btn ghost" data-act="end" data-sid="${d.active.id}">End it</button></div></section>` : ''}
@@ -170,7 +170,7 @@ function vDash() {
       </section>
       <section class="card stack"><h3>Recent sessions</h3>
         ${recent.length ? `<ul class="list">${recent.map(s => { const sm = E.summarise(s, bank); return `<li><span><b>${modeName(s)}</b><br><span class="small muted">${new Date(s.finishedAt || s.createdAt).toLocaleDateString('en-AU', { day: 'numeric', month: 'short' })} · ${sm.attempted} questions</span></span><button class="btn ghost" data-act="results" data-sid="${s.id}">${scorePill(sm.pct)}</button></li>`; }).join('')}</ul>`
-          : `<div class="empty">${chickImg('suspicious')}<p class="muted small">No sessions yet. The chick is waiting. The knife is waiting.</p></div>`}
+          : `<div class="empty">${sticker('sharpen')}<p class="muted small">No sessions yet. The chick is waiting. The knife is waiting.</p></div>`}
       </section>
     </div>
   </div>

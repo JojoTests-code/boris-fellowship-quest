@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick, art, moodArt, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, forDaily, chickMessage, reaction, feedbackPick, art, moodArt, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -15,6 +15,8 @@ let view = { name: 'welcome' };
 let builtIn = [];
 let ticker = null, lastTick = 0;
 const LETTERS = 'ABCDEFGH';
+const MODE_NAME = { practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Today\'s challenge', repeat: 'Repeat incorrect', sudden: 'Sudden death', clock: 'Beat the clock' };
+const speed = s => E.SPEED.includes(s?.mode);
 const RLABEL = { correct: 'correct', partial: 'partial', wrong: 'incorrect' };
 
 // ---------- icons -------------------------------------------------------------
@@ -26,6 +28,7 @@ const I = {
   book: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
   sound: on => `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/>${on ? '<path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18.2 6.5a7.5 7.5 0 0 1 0 11"/>' : '<path d="M16 9.5l5 5M21 9.5l-5 5"/>'}</svg>`,
   mark: f => `<svg class="icon" viewBox="0 0 24 24" fill="${f ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>`,
+  bolt: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>',
   moon: '<svg viewBox="0 0 64 64" fill="currentColor"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6z"/></svg>',
 };
 const chickImg = (mood, alt = 'The chick, holding a knife') => `<img src="${CHICK[mood] || CHICK.neutral}" alt="${esc(alt)}" class="chick" draggable="false">`;
@@ -78,7 +81,7 @@ function go(name, extra = {}) {
 }
 function render() {
   stopTicker();
-  const fn = { welcome: vWelcome, dash: vDash, setup: vSetup, quiz: vQuiz, results: vResults, mistakes: vMistakes, daily: vDaily, bank: vBank, achievements: vAch }[view.name] || vDash;
+  const fn = { welcome: vWelcome, dash: vDash, setup: vSetup, quiz: vQuiz, results: vResults, mistakes: vMistakes, daily: vDaily, bank: vBank, achievements: vAch, modes: vModes }[view.name] || vDash;
   fn();
   syncPill();
 }
@@ -136,12 +139,12 @@ function vDash() {
   const got = ACHIEVEMENTS.filter(a => has(a.key)).length;
   const date = new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' });
   const recent = d.sessions.filter(s => s.status === 'done').slice(0, 5);
-  const modeName = s => ({ practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Daily challenge', repeat: 'Repeat incorrect' })[s.mode] || 'Session';
+  const modeName = s => MODE_NAME[s.mode] || 'Session';
   app.innerHTML = `${topbar('Fellowship Quest', '', `<span id="sync" class="sync"></span><button class="btn ghost" data-act="go" data-to="bank" aria-label="Question bank">${I.book}</button>`)}
   <div class="dash enter">
     <div class="col">
       <section class="card hero">
-        <div class="say"><p class="small muted">${esc(date)}</p><h1>Welcome back, Boris.</h1>
+        <div class="say"><p class="small muted">${esc(date)} · <button class="linkbtn" data-act="exam">${d.exam == null ? 'Set your exam date' : d.exam > 1 ? `${d.exam} days to the exam` : d.exam === 1 ? 'Exam tomorrow' : d.exam === 0 ? 'Exam day' : 'Exam done · set the next one'}</button></p><h1>Welcome back, Boris.</h1>
           <div class="bubble"><span class="who">The chick says</span>${esc(m.text)}</div></div>
         <div><img src="${art(m.text) || moodArt(m.mood)}" alt="The chick, holding a knife" class="chick sticker" draggable="false"></div>
       </section>
@@ -150,7 +153,8 @@ function vDash() {
       <section class="actions" aria-label="Main actions">
         <button class="action a1" data-act="go" data-to="setup"><span class="ic">${I.play}</span><span><div class="t">START PRACTISING</div><div class="d">Pick specialties, format and difficulty. Go.</div></span><span></span></button>
         <button class="action a2" data-act="go" data-to="mistakes"><span class="ic">${I.redo}</span><span><div class="t">TEST ME ON MY MISTAKES</div><div class="d">${d.queue ? `${d.queue} on file, ${d.due} due today.` : 'Nothing on file yet. Suspicious.'}</div></span>${d.due ? `<span class="badge">${d.due}</span>` : '<span></span>'}</button>
-        <button class="action a3" data-act="go" data-to="daily"><span class="ic">${I.star}</span><span><div class="t">TODAY'S CHALLENGE</div><div class="d">${d.dailyDone ? `Done. Score ${pct(S().profile.daily.score)}. Back tomorrow.` : 'Five fresh questions, picked from your weak spots.'}</div></span><span class="badge">${d.dailyDone ? '✓' : '5'}</span></button>
+        <button class="action a3" data-act="go" data-to="daily"><span class="ic">${I.star}</span><span><div class="t">TODAY'S CHALLENGE</div><div class="d">${d.dailyDone ? `Done. Score ${pct(S().profile.daily.score)}. Back tomorrow.` : `${d.dailyN === 10 ? 'Ten' : 'Five'} fresh questions, picked from your weak spots.`}</div></span><span class="badge">${d.dailyDone ? '✓' : d.dailyN}</span></button>
+        <button class="action a4" data-act="go" data-to="modes"><span class="ic">${I.bolt}</span><span><div class="t">CHALLENGE MODES</div><div class="d">Sudden death and Beat the clock.${E.sbOf(S().profile).sdBest || E.sbOf(S().profile).clockBest ? ` Bests: ${E.sbOf(S().profile).sdBest} in a row · ${E.sbOf(S().profile).clockBest} in 3 min.` : ''}</div></span><span></span></button>
       </section>
     </div>
     <div class="col">
@@ -209,6 +213,7 @@ function closeActive(exceptId) {
     if (s.status !== 'active' || s.id === exceptId) continue;
     if (s.mode === 'daily') continue; // daily stays resumable all day
     if (!s.items.some(i => i.submitted)) { store.remove('sessions', s.id); continue; }
+    if (E.SPEED.includes(s.mode)) s.items = s.items.filter(E.isDone);
     s.status = 'done'; s.finishedAt = Date.now(); store.touch('sessions', s.id);
   }
 }
@@ -238,9 +243,10 @@ function vQuiz() {
   const it = s.items[s.cursor], q = bank.get(it.qid);
   const n = s.items.length, done = s.items.filter(E.isDone).length;
   const st = S().stats[it.qid];
-  const title = { practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Today\'s challenge', repeat: 'Repeat incorrect' }[s.mode] || 'Practice';
-  const showTimer = s.timer > 0 && !it.submitted && s.status === 'active';
-  if (showTimer && !it.deadline) { it.deadline = Date.now() + s.timer * 1000; store.touch('sessions', s.id); }
+  const title = MODE_NAME[s.mode] || 'Practice';
+  if (s.mode === 'clock' && s.status === 'active' && s.endsAt && Date.now() >= s.endsAt) return finish();
+  const showTimer = (s.timer > 0 && !it.submitted || s.mode === 'clock') && s.status === 'active';
+  if (showTimer && !it.deadline && s.mode !== 'clock') { it.deadline = Date.now() + s.timer * 1000; store.touch('sessions', s.id); }
   const right = `${showTimer ? '<span id="timer" class="timer" aria-live="off"></span>' : ''}<button class="bm snd" data-act="sound" aria-pressed="${soundOn()}" aria-label="Sound effects">${I.sound(soundOn())}</button><button class="bm" data-act="bookmark" aria-pressed="${!!st?.bookmarked}" aria-label="Bookmark for revision">${I.mark(st?.bookmarked)}<span class="small">${st?.bookmarked ? 'Saved' : 'Save'}</span></button>`;
   const dot = (i, k) => { const cls = k === s.cursor ? 'cur ' : ''; const r = i.result ? { correct: 'ok', wrong: 'bad', partial: 'mid' }[i.result] : i.submitted ? 'pend' : ''; return `<button class="dot ${cls}${r}" data-act="jump" data-i="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`; };
   if (!q) { app.innerHTML = `${topbar(title, 'dash')}<div class="card empty">${sticker('cat-halo')}<p>This question no longer exists in the bank.</p><button class="btn" data-act="next">Skip</button></div>`; return; }
@@ -248,9 +254,10 @@ function vQuiz() {
   const remember = !it.submitted && st && (st.wrong + st.partial) > 0 ? `<div class="remember"><img src="${art(said.rem) || 'img/react-devil-paper.webp'}" alt="">${esc(said.rem)} <span class="muted">(${st.wrong + st.partial} miss${st.wrong + st.partial > 1 ? 'es' : ''} on record)</span></div>` : '';
   const paeds = q.specialty === 'paeds' && !it.submitted ? `<div class="remember paeds"><img src="${art(said.paeds) || 'img/react-toddler.webp'}" alt="">${esc(said.paeds)}</div>` : '';
   app.innerHTML = `${topbar(title, '', right)}
-  <div class="qhead"><button class="btn ghost" data-act="exit" aria-label="Exit to dashboard">${I.back}<span class="small">Exit</span></button><b class="grow">Question ${s.cursor + 1} of ${n}</b><span class="small muted">${done}/${n} answered</span></div>
+  <div class="qhead"><button class="btn ghost" data-act="exit" aria-label="Exit to dashboard">${I.back}<span class="small">Exit</span></button>${speed(s) ? `<b class="grow">${s.mode === 'sudden' ? `Streak: ${s.items.filter(i => i.result === 'correct').length}` : `${s.items.filter(i => i.result === 'correct').length} correct`}</b><span class="small muted">Best: ${E.sbOf(S().profile)[s.mode === 'sudden' ? 'sdBest' : 'clockBest']}</span></div>`
+    : `<b class="grow">Question ${s.cursor + 1} of ${n}</b><span class="small muted">${done}/${n} answered</span></div>
   <div class="progress" aria-hidden="true"><div style="width:${Math.round(done / n * 100)}%"></div></div>
-  <div class="dots">${s.items.map(dot).join('')}</div>
+  <div class="dots">${s.items.map(dot).join('')}</div>`}
   <article class="card stack" style="margin-top:12px">
     ${remember}
     <div class="meta"><span class="pill">${esc(SPEC[q.specialty] || q.specialty)}</span><span class="pill">${esc(q.topic)}</span><span class="pill">${esc(DIFF[q.difficulty] || q.difficulty)}</span><span class="pill">${q.type === 'scq' ? 'SCQ' : 'SAQ' + (q.maxMarks ? ' · ' + q.maxMarks + ' marks' : '')}</span></div>
@@ -260,8 +267,8 @@ function vQuiz() {
   </article>
   ${it.submitted && (q.type === 'scq' || it.confirmed) ? feedback(q, it, s) : ''}
   <div class="navrow">
-    <button class="btn soft" data-act="prev" ${s.cursor === 0 ? 'disabled' : ''}>Previous</button>
-    ${primaryBtn(s, it, q)}
+    ${speed(s) ? '' : `<button class="btn soft" data-act="prev" ${s.cursor === 0 ? 'disabled' : ''}>Previous</button>`}
+    ${s.mode === 'clock' && s.status === 'active' ? '' : primaryBtn(s, it, q)}
   </div>`;
   if (showTimer) startTicker();
   else if (s.status === 'active') startTicker(true);
@@ -272,6 +279,7 @@ function primaryBtn(s, it, q) {
     return `<button class="btn" data-act="submit" id="saqSubmit" ${(it.text || '').trim() ? '' : 'disabled'}>Submit answer</button>`;
   }
   if (q.type === 'saq' && !it.confirmed) return `<button class="btn" data-act="confirm">Confirm my marks</button>`;
+  if (s.mode === 'sudden' && s.status === 'active') return it.result === 'correct' ? `<button class="btn" data-act="next">Next</button>` : `<button class="btn rose" data-act="finish">See results</button>`;
   const last = s.cursor === s.items.length - 1;
   if (s.status !== 'active') return last ? `<button class="btn" data-act="results" data-sid="${s.id}">Back to results</button>` : `<button class="btn" data-act="next">Next</button>`;
   if (last || s.items.every(E.isDone)) return s.items.every(E.isDone) ? `<button class="btn rose" data-act="finish">See results</button>` : `<button class="btn" data-act="next">Next unanswered</button>`;
@@ -286,7 +294,7 @@ function scqBlock(q, it) {
       why = q.whyWrong?.[oi] ? `<div class="why">${esc(q.whyWrong[oi])}</div>` : (oi === q.answer ? '<div class="why"><b>Correct answer.</b></div>' : '');
     }
     return `<button class="opt ${cls}" role="radio" aria-checked="${it.choice === oi}" data-act="choose" data-o="${oi}" ${it.submitted ? 'disabled' : ''}><span class="k">${LETTERS[k]}</span><span>${esc(q.options[oi])}</span>${why}</button>`;
-  }).join('')}</div>${it.submitted ? '' : `<div class="conf" role="group" aria-label="How sure are you?"><span class="small muted">How sure are you?</span>${[['guess', 'Guess'], ['think', 'Think so'], ['certain', 'Certain']].map(([v, l]) => `<button class="chip small" data-act="conf" data-v="${v}" aria-pressed="${it.conf === v}">${l}</button>`).join('')}</div>`}`;
+  }).join('')}</div>${it.submitted || sess()?.mode === 'clock' ? '' : `<div class="conf" role="group" aria-label="How sure are you?"><span class="small muted">How sure are you?</span>${[['guess', 'Guess'], ['think', 'Think so'], ['certain', 'Certain']].map(([v, l]) => `<button class="chip small" data-act="conf" data-v="${v}" aria-pressed="${it.conf === v}">${l}</button>`).join('')}</div>`}`;
 }
 function saqBlock(q, it) {
   if (!it.submitted) return `<label class="vh" for="saq">Your answer</label><textarea id="saq" placeholder="Write your answer as you would in the exam. Bullet points are fine.">${esc(it.text)}</textarea>
@@ -308,6 +316,8 @@ function feedback(q, it, s) {
   const head = { correct: 'Correct', wrong: it.choice == null && q.type === 'scq' ? 'No answer (time ran out)' : 'Incorrect', partial: 'Partially correct' }[r];
   const ans = q.type === 'scq' ? `<p><b>Correct answer:</b> ${LETTERS[(it.order || []).indexOf(q.answer)] || ''}. ${esc(q.options[q.answer])}</p>` : `<p><b>Score:</b> ${Math.round(it.score * q.maxMarks * 10) / 10} / ${q.maxMarks} (${pct(it.score)})</p>`;
   const src = q.source === 'past-exam-verified' ? 'Verified past examination question' : q.source === 'imported' ? 'Imported question' : 'Original practice question';
+  if (s.mode === 'clock' && s.status === 'active') return `<section style="margin-top:14px" id="fb"><div class="verdict ${cls}" role="status"><img src="${esc(it.react)}" alt=""><div><h3>${head}</h3><p>${esc(line)}</p></div></div></section>`;
+  const rep = S().stats[q.id]?.report;
   return `<section class="stack" style="margin-top:14px" id="fb">
     <div class="verdict ${cls}" role="status"><img src="${esc(it.react)}" alt=""><div><h3>${head}</h3><p>${esc(line)}</p></div></div>
     <div class="card stack">
@@ -317,6 +327,8 @@ function feedback(q, it, s) {
       ${q.pearls?.length ? `<div class="sect"><h4>CLINICAL PEARLS</h4><ul>${q.pearls.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
       ${q.references?.length ? `<div class="sect"><h4>REFERENCES</h4><ul class="small">${q.references.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
       <p class="prov">${src}. ${q.source === 'original' ? 'Written for this app and referenced to the guidelines listed; not an ACEM or Rosen\'s question. Not yet peer-reviewed by a FACEM. ' : ''}${q.verified ? 'Content checked ' + esc(new Date(q.verified).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })) + '. ' : ''}Always verify doses against current local guidelines.</p>
+      ${rep ? `<p class="small reported"><b>Your report:</b> ${esc(rep.text)}</p>` : ''}
+      <button class="btn ghost small" style="align-self:flex-start" data-act="report">${rep ? 'Edit your report' : 'Report a problem with this question'}</button>
     </div></section>`;
 }
 
@@ -351,6 +363,7 @@ function afterRecord(s, q) {
   store.touch('stats', q.id); store.touch('sessions', s.id); store.touch('profile');
   render();
   const fb = $('#fb'); if (fb) fb.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  if (s.mode === 'clock') setTimeout(() => { const x = sess(); if (x === s && view.name === 'quiz' && x.status === 'active') next(); }, 650);
   checkMilestones();
   checkAchievements({ ses: { wrong: s.items.filter(i => i.result === 'wrong').length } });
 }
@@ -407,17 +420,27 @@ function vAch() {
 }
 function finish() {
   const s = sess();
-  s.status = 'done'; s.finishedAt = Date.now(); store.touch('sessions', s.id);
+  if (!s || s.status !== 'active') return;
+  s.status = 'done'; s.finishedAt = Date.now();
   const p = S().profile;
+  let best = null;
+  if (speed(s)) {
+    s.items = s.items.filter(E.isDone); s.cursor = 0;
+    const n = s.items.filter(i => i.result === 'correct').length, k = s.mode === 'sudden' ? 'sdBest' : 'clockBest', sb = E.sbOf(p);
+    best = { n, prev: sb[k], record: n > sb[k] };
+    if (n > sb[k]) { sb[k] = n; p.sb = sb; }
+  }
+  store.touch('sessions', s.id);
   if (p.currentSid === s.id) p.currentSid = null;
   if (s.mode === 'daily' && p.daily && p.daily.sid === s.id) { p.daily.done = true; p.daily.score = E.summarise(s, bank).pct; }
   store.touch('profile');
-  go('results', { sid: s.id, fresh: true });
+  go('results', { sid: s.id, fresh: true, best });
 }
 function moveTo(i) { const s = sess(); s.cursor = i; store.touch('sessions', s.id); render(); scrollTo(0, 0); }
 function next() {
   const s = sess();
   if (s.cursor < s.items.length - 1) return moveTo(s.cursor + 1);
+  if (speed(s)) return finish(); // ran out of questions
   const k = s.items.findIndex(i => !E.isDone(i));
   if (k >= 0) return moveTo(k);
 }
@@ -432,6 +455,12 @@ function startTicker(timeOnly = false) {
     lastTick = now;
     if (timeOnly) return;
     const it = s.items[s.cursor], el = $('#timer');
+    if (s.mode === 'clock' && s.endsAt) {
+      const left = Math.max(0, Math.ceil((s.endsAt - now) / 1000));
+      if (el) { el.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`; el.classList.toggle('low', left <= 15); }
+      if (left <= 0) { stopTicker(); toast('Time\'s up. The chick does not negotiate.'); finish(); }
+      return;
+    }
     if (!it.deadline || it.submitted) return;
     const left = Math.max(0, Math.ceil((it.deadline - now) / 1000));
     if (el) { el.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`; el.classList.toggle('low', left <= 10); }
@@ -444,17 +473,19 @@ function stopTicker() { if (ticker) { clearInterval(ticker); ticker = null; cons
 function vResults() {
   const s = S().sessions[view.sid]; if (!s) return go('dash');
   const sm = E.summarise(s, bank), d = E.dashboardStats(S(), bank);
-  const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
+  const line = s.mode === 'daily' ? pick(forDaily(Q.daily, s.items.length)) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
+  if (!view.line && view.best && s.mode === 'sudden') view.line = view.best.record && view.best.n ? `New record: ${view.best.n} in a row. The chick is shaken. Pleasantly.` : !view.best.n ? 'First question. FIRST. Mister.' : `${view.best.n} in a row, then death. Your best is ${view.best.prev}. Again?`;
+  if (!view.line && view.best && s.mode === 'clock') view.line = view.best.record && view.best.n ? `${view.best.n} correct in three minutes. New record. Fast AND right. Who knew.` : !view.best.n ? 'Three minutes. Zero correct. The clock won, mister.' : `${view.best.n} correct in three minutes. Your best is ${view.best.prev}. The clock is laughing.`;
   if (!view.line) view.line = line;
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
   if (!view.sticker) view.sticker = (art(view.line) || '').replace(/^img\/react-|\.webp$/g, '') || (perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail']));
   const perfect = sm.total > 0 && sm.correct === sm.total;
   const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct } : null;
-  if (view.fresh) { if (perfect) { petals(); sfx('perfect'); } view.fresh = false; }
+  if (view.fresh) { if (perfect || view.best?.record && view.best.n) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
   const time = mins >= 60 ? `${Math.floor(mins / 60)} min ${mins % 60} s` : `${mins} s`;
   const R = 62, C = 2 * Math.PI * R;
-  const title = { practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Today\'s challenge', repeat: 'Repeat incorrect' }[s.mode] || 'Session';
+  const title = MODE_NAME[s.mode] || 'Session';
   const compare = sm.compared ? `<section class="card stack"><h3>Compared with your history</h3>
      <div class="compare"><span>Before<br><span class="big">${pct(sm.before)}</span></span><span aria-hidden="true">→</span><span>Today<br><span class="big">${pct(sm.after)}</span></span>
      <span class="grow small">${sm.after > sm.before ? esc(pick(Q.improved)) : sm.after === sm.before ? `<img class="inline-sticker" src="img/react-two-papers.webp" alt="">No change. Consistency is not always a compliment.` : esc(pick(Q.rewrong))}</span></div>
@@ -477,7 +508,7 @@ function vResults() {
     <section class="card stack"><h3>Question by question</h3>
       ${s.items.map((it, k) => { const q = bank.get(it.qid); if (!q) return ''; const p = it.result ? `<span class="pill ${{ correct: 'ok', wrong: 'bad', partial: 'mid' }[it.result]}">${RLABEL[it.result]}</span>` : '<span class="pill">unanswered</span>'; return `<div class="qrow"><span>${k + 1}. ${esc(q.topic)} <span class="muted small">· ${esc(SPEC[q.specialty])}</span></span><span class="row">${p}<button class="btn ghost small" data-act="review" data-i="${k}">Review</button></span></div>`; }).join('')}
     </section>
-    <div class="btnrow">${sm.wrongIds.length ? `<button class="btn rose" data-act="repeat">${I.redo}Repeat incorrect (${sm.wrongIds.length})</button>` : ''}<button class="btn soft" data-act="go" data-to="dash">Back to dashboard</button></div>
+    <div class="btnrow">${speed(s) ? `<button class="btn rose" data-act="${s.mode === 'sudden' ? 'startSudden' : 'startClock'}">${I.bolt}Play again</button>` : ''}${sm.wrongIds.length ? `<button class="btn rose" data-act="repeat">${I.redo}Repeat incorrect (${sm.wrongIds.length})</button>` : ''}<button class="btn soft" data-act="go" data-to="dash">Back to dashboard</button></div>
   </div>`;
   if (fin) checkAchievements({ fin });
 }
@@ -513,18 +544,19 @@ function vDaily() {
   if (E.ensureDaily(S(), bank)) store.touch('profile');
   const d = S().profile.daily, s = d.sid ? S().sessions[d.sid] : null;
   const answered = s ? s.items.filter(E.isDone).length : 0;
-  const dline = d.done ? `${pick(Q.dailyDone)} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started, mister.` : pick(Q.dailyStart);
+  const N = d.ids.length;
+  const dline = view.dline ||= d.done ? `${pick(forDaily(Q.dailyDone, N))} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/${N} in. Finish what you started, mister.` : pick(N === 10 ? Q.dailyStart10 : Q.dailyStart);
   const dimg = d.done ? (/bubble tea/.test(dline) ? 'boba-rage' : 'cat-hug') : answered ? 'watch' : /pole/.test(dline) ? 'pole' : 'cards';
   const nextMidnight = new Date(); nextMidnight.setHours(24, 0, 0, 0);
   const hrs = Math.ceil((nextMidnight - Date.now()) / 36e5);
   const list = d.ids.map((id, k) => { const q = bank.get(id); const it = s?.items[k]; const r = it?.result; return `<li><span>${k + 1}. ${esc(SPEC[q?.specialty] || '')}<br><span class="small muted">${q?.type === 'saq' ? 'Short answer' : 'Single correct answer'} · ${esc(DIFF[q?.difficulty] || '')}</span></span>${r ? `<span class="pill ${{ correct: 'ok', wrong: 'bad', partial: 'mid' }[r]}">${RLABEL[r]}</span>` : '<span class="pill">to do</span>'}</li>`; }).join('');
   app.innerHTML = `${topbar('Today\'s challenge')}
   <div class="stack enter">
-    <section class="card hero"><div class="say"><p class="small muted">${new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h2>Five questions. No excuses.</h2>
+    <section class="card hero"><div class="say"><p class="small muted">${new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' })}</p><h2>${N === 10 ? 'Ten' : 'Five'} questions. No excuses.</h2>
       <div class="bubble"><span class="who">The chick says</span>${esc(dline)}</div></div>
       <div>${sticker(dimg)}</div></section>
-    <section class="card stack"><div class="row"><h3 class="grow">Progress</h3><b>${d.done ? 5 : answered}/5</b></div>
-      <div class="progress"><div style="width:${(d.done ? 5 : answered) * 20}%"></div></div><ul class="list">${list}</ul>
+    <section class="card stack"><div class="row"><h3 class="grow">Progress</h3><b>${d.done ? N : answered}/${N}</b></div>
+      <div class="progress"><div style="width:${Math.round((d.done ? N : answered) / N * 100)}%"></div></div><ul class="list">${list}</ul>
       ${d.done ? `<p class="small muted">A new challenge appears in about ${hrs} hour${hrs > 1 ? 's' : ''} (local midnight).</p><button class="btn soft block" data-act="results" data-sid="${d.sid}">Review today's answers</button>`
         : `<button class="btn block" data-act="startDaily">${I.star}${answered ? 'Continue' : 'Start the challenge'}</button>`}</section>
   </div>`;
@@ -539,11 +571,34 @@ function startDaily() {
   go('quiz', { sid: s.id });
 }
 
+// ---------- challenge modes ---------------------------------------------------------------------------
+function vModes() {
+  const sb = E.sbOf(S().profile), scq = bank.list.filter(q => q.type === 'scq').length;
+  const card = (key, title, line, rules, best, act) => `<section class="card hero mode"><div class="say"><h2>${title}</h2>
+      <div class="bubble"><span class="who">The chick says</span>${esc(line)}</div>
+      <p class="small muted" style="margin-top:10px">${rules}</p>
+      <div class="row" style="margin-top:12px"><button class="btn" data-act="${act}">${I.bolt}Start</button><span class="pill">Best: ${best}</span></div></div>
+    <div>${sticker(key)}</div></section>`;
+  app.innerHTML = `${topbar('Challenge modes')}
+  <div class="stack enter">
+    ${card('boxing', 'Sudden death', 'One wrong answer and it\'s over. Like a real resus, but with less paperwork.', `Single-answer questions from every specialty, one after another, until your first wrong answer. Your score is how many you got right in a row.`, `${sb.sdBest} in a row`, 'startSudden')}
+    ${card('alarm', 'Beat the clock', 'Three minutes. As many right answers as you can. Tap an answer and it\'s locked in. No dawdling, mister.', `Three minutes of single-answer questions. Tapping an option answers it straight away, and the next question follows. Wrong answers cost you only time. Explanations are waiting in the results.`, `${sb.clockBest} in 3 min`, 'startClock')}
+    <p class="small muted">Both modes count towards your stats, mistakes queue and achievements. ${scq} single-answer questions in the bank.</p>
+  </div>`;
+}
+function startSpeed(mode) {
+  const ids = E.selectPractice(bank, S().stats, { ...defaultSetup(), format: 'scq', count: 250 }).ids;
+  startSession(mode, ids, { title: MODE_NAME[mode] });
+  const s = sess();
+  if (s && mode === 'clock') { s.endsAt = Date.now() + E.CLOCK_MS; store.touch('sessions', s.id); render(); }
+}
+
 // ---------- question bank / settings --------------------------------------------------------------------
 function vBank() {
   const counts = SPECIALTIES.map(([k, n]) => [n, bank.list.filter(q => q.specialty === k).length]);
   const custom = Object.values(S().custom);
   const bms = Object.entries(S().stats).filter(([id, s]) => s.bookmarked && bank.get(id));
+  const reps = Object.entries(S().stats).filter(([id, s]) => s.report && bank.get(id)).sort((a, b) => b[1].report.at - a[1].report.at);
   const st = { local: 'Progress is saved on this device only. Add the app to your home screen so the browser keeps it, and copy a backup now and then.', readonly: 'You can view this app but your account can\'t save to it, so progress stays in this browser. Ask the owner to give you Contributor access.', offline: 'Can\'t reach your account right now; progress is saved in this browser and syncs when the connection returns.' }[store.status] || 'Progress is saved to your Claude account and syncs across your devices.';
   app.innerHTML = `${topbar('Question bank & data')}
   <div class="stack enter">
@@ -552,6 +607,10 @@ function vBank() {
       <div class="bars">${counts.map(([n, c]) => `<div class="bar"><span>${esc(n)}</span><b>${c}</b><div class="track"><div class="fill" style="width:${Math.round(c / Math.max(...counts.map(x => x[1])) * 100)}%"></div></div></div>`).join('')}</div></section>
     <section class="card stack"><h3>Bookmarked (${bms.length})</h3>
       ${bms.length ? `<ul class="list">${bms.map(([id]) => `<li><span>${esc(bank.get(id).topic)} <span class="small muted">· ${esc(SPEC[bank.get(id).specialty])}</span></span><button class="btn ghost small" data-act="unbm" data-id="${esc(id)}">Remove</button></li>`).join('')}</ul><button class="btn soft" data-act="bmSession">Practise bookmarks</button>` : '<p class="small muted">Tap Save on any question to bookmark it. Bookmarks join your mistakes revision queue.</p>'}</section>
+    <section class="card stack"><h3>Reported questions (${reps.length})</h3>
+      ${reps.length ? `<ul class="list">${reps.map(([id, st]) => `<li><span><b>${esc(bank.get(id).topic)}</b> <span class="small muted">· ${esc(SPEC[bank.get(id).specialty])}</span><br><span class="small">${esc(st.report.text)}</span></span><button class="btn ghost small" data-act="unreport" data-id="${esc(id)}">Remove</button></li>`).join('')}</ul>
+        <p class="small muted">Copy the reports and send them to whoever maintains the questions (or paste them to Claude) to get them fixed.</p><button class="btn soft" data-act="copyReports">Copy all reports</button>`
+        : '<p class="small muted">After answering a question, tap "Report a problem with this question" if an answer, dose or explanation looks wrong. Reports collect here.</p>'}</section>
     <section class="card stack"><h3>Import questions</h3>
       <p class="small">Add questions from a <b>.json</b> file (an array of questions, or {"questions": [...]}) or a <b>.csv</b> file. CSV columns: <code>id, specialty, topic, type, difficulty, tags, stem, option_a … option_e, answer, explanation, why_a … why_e, pearls, references, marking, source</code>. Use <code>|</code> between pearls or references; for SAQs write the marking guide as <code>point ; marks ; keyword, keyword</code> entries separated by <code>||</code>. Set source to <code>past-exam-verified</code> only for genuinely verified past exam questions; they get their own label.</p>
       <p class="small muted">Specialty codes: ${SPECIALTIES.map(s => s[0]).join(', ')}. Type: scq or saq. Difficulty: intermediate, advanced or fellowship.</p>
@@ -591,7 +650,21 @@ document.addEventListener('click', e => {
       if (!has(a.key)) { toast(a.group === 'secret' ? 'Secret. Keep studying and maybe you\'ll find out.' : a.how); break; }
       modal(`${achImg(a, 'ach-big')}<h2>${esc(a.name)}</h2><p>${esc(a.line)}</p><p class="tiny muted">${esc(a.how)}</p><button class="btn" data-m="ok">Close</button>`); break; }
     // quiz
-    case 'choose': if (s && !s.items[s.cursor].submitted) { s.items[s.cursor].choice = +el.dataset.o; store.touch('sessions', s.id); render(); } break;
+    case 'choose': if (s && !s.items[s.cursor].submitted) { s.items[s.cursor].choice = +el.dataset.o; store.touch('sessions', s.id); if (s.mode === 'clock') submit(); else render(); } break;
+    case 'startSudden': startSpeed('sudden'); break;
+    case 'startClock': startSpeed('clock'); break;
+    case 'exam': { const cur = S().profile.examDate || '';
+      modal(`${sticker('calendar')}<h3>When's the exam?</h3><p class="small">The chick counts down on the dashboard. In the last 30 days, today's challenge grows to ten questions.</p><label class="vh" for="exd">Exam date</label><input type="date" id="exd" value="${esc(cur)}" min="${E.addDays(E.today(), -30)}" style="min-height:48px;border-radius:12px;border:1.5px solid var(--line);padding:8px 12px;font-size:16px;width:100%"><div class="row">${cur ? '<button class="btn ghost grow" data-m="clear">Clear</button>' : ''}<button class="btn soft grow" data-m="no">Cancel</button><button class="btn grow" id="exgo">Save</button></div>`,
+        v => { if (v === 'clear') { delete S().profile.examDate; store.touch('profile'); view.msg = null; render(); } });
+      $('#exgo').onclick = () => { const v = $('#exd').value; if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) { toast('Pick a date, mister.'); return; } S().profile.examDate = v; store.touch('profile'); document.querySelector('.modal')?.remove(); view.msg = null; render(); const n = E.examDays(S().profile); toast(n > 0 ? `${n} day${n > 1 ? 's' : ''} to go. The chick is counting. 🔪` : 'Saved.', 'img/react-calendar.webp'); };
+      break; }
+    case 'report': { const it = s?.items[s.cursor] || null; const qid = it?.qid; if (!qid) break; const cur = S().stats[qid]?.report?.text || '';
+      modal(`<h3>Report a problem</h3><p class="small">What looks wrong? The answer, a dose, the explanation, a typo… Your note is saved with the question and listed under Question bank.</p><label class="vh" for="rpt">Your note</label><textarea id="rpt" style="min-height:120px" placeholder="e.g. Answer should be C; the 2024 guideline changed the dose.">${esc(cur)}</textarea><div class="row"><button class="btn soft grow" data-m="no">Cancel</button><button class="btn grow" id="rptgo">Save report</button></div>`);
+      $('#rptgo').onclick = () => { const t = $('#rpt').value.trim(); const st = E.statFor(S(), qid); if (t) st.report = { text: t, at: Date.now() }; else delete st.report; store.touch('stats', qid); document.querySelector('.modal')?.remove(); render(); toast(t ? 'Reported. The chick will have words with the question writer. 🔪' : 'Report removed.'); };
+      break; }
+    case 'unreport': { const st = S().stats[el.dataset.id]; if (st) { delete st.report; store.touch('stats', el.dataset.id); } render(); break; }
+    case 'copyReports': { const txt = Object.entries(S().stats).filter(([id, x]) => x.report && bank.get(id)).map(([id, x]) => { const q = bank.get(id); return `[${id}] ${SPEC[q.specialty]} · ${q.topic}\nQuestion: ${q.stem}\nReport: ${x.report.text}`; }).join('\n\n');
+      navigator.clipboard?.writeText(txt).then(() => toast('Reports copied.'), () => toast('Copy was blocked by the browser.')); break; }
     case 'submit': submit(); break;
     case 'confirm': confirmMarks(); break;
     case 'prev': if (s && s.cursor > 0) moveTo(s.cursor - 1); break;
@@ -601,6 +674,7 @@ document.addEventListener('click', e => {
     case 'sound': { const p = S().profile; p.prefs = { ...(p.prefs || {}), sound: !soundOn() }; store.touch('profile'); if (soundOn()) play('correct'); toast(soundOn() ? 'Sound on.' : 'Sound off.'); render(); break; }
     case 'bookmark': { const it = s.items[s.cursor]; const on = E.toggleBookmark(S(), it.qid); store.touch('stats', it.qid); toast(on ? 'Saved for revision. It will haunt you.' : 'Fine. Your loss.'); render(); checkAchievements(); break; }
     case 'exit': {
+      if (speed(s) && s.status === 'active') { if (s.items.some(i => i.submitted)) finish(); else { store.remove('sessions', s.id); go('modes'); } break; }
       const left = s.items.filter(i => !E.isDone(i)).length;
       if (s.status !== 'active' || !left) { if (s.status === 'active' && !left) finish(); else go('dash'); break; }
       modal(`${sticker('fuji-cross')}<h3>Leaving already, mister?</h3><p>${left} question${left > 1 ? 's' : ''} still unanswered. Bold strategy.</p><div class="row"><button class="btn grow" data-m="stay">Keep going</button><button class="btn soft grow" data-m="leave">Leave for now</button>${s.items.some(i => i.submitted) ? '<button class="btn ghost grow" data-m="end">End and see results</button>' : ''}</div>`,

@@ -1,6 +1,8 @@
 // Pure-ish study logic: selection, scoring, spaced repetition, daily challenge, stats.
 import { SPEC, SPECIALTIES, RAPID_SECONDS } from './content.js';
 
+export const SPEED = ['sudden', 'clock']; // speed modes: Sudden death, Beat the clock
+export const CLOCK_MS = 180000;
 export const INTERVALS = [1, 3, 7, 14, 30]; // days for Leitner boxes 1..5
 const pad = n => String(n).padStart(2, '0');
 export const dateKey = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -85,8 +87,9 @@ export function recordResult(state, q, item, mode) {
   p.dayCounts = { ...(p.dayCounts || {}), [t]: ((p.dayCounts || {})[t] || 0) + 1 };
 }
 
+export const statFor = (state, qid) => state.stats[qid] || (state.stats[qid] = { attempts: 0, correct: 0, partial: 0, wrong: 0, scoreSum: 0, box: 0, due: null, lastResult: null, lastAt: null, bookmarked: false, history: [] });
 export function toggleBookmark(state, qid) {
-  const s = state.stats[qid] || (state.stats[qid] = { attempts: 0, correct: 0, partial: 0, wrong: 0, scoreSum: 0, box: 0, due: null, lastResult: null, lastAt: null, bookmarked: false, history: [] });
+  const s = statFor(state, qid);
   s.bookmarked = !s.bookmarked;
   if (s.bookmarked && !s.due) { s.due = today(); s.box = s.box || 1; }
   return s.bookmarked;
@@ -104,9 +107,16 @@ export function mistakeQueue(bank, stats) {
 }
 
 // ---------- daily challenge ---------------------------------------------------------
+// ---------- exam date ---------------------------------------------------------------------------------
+// Days from today to the exam (0 = exam day, negative = it has passed); null when no date is set.
+export const examDays = p => p.examDate ? dayDiff(today(), p.examDate) : null;
+// The daily challenge grows to ten questions in the last 30 days before the exam.
+export function dailySize(p) { const d = examDays(p); return d != null && d >= 0 && d <= 30 ? 10 : 5; }
+
 export function ensureDaily(state, bank) {
   const t = today(), p = state.profile;
-  if (p.daily && p.daily.date === t && p.daily.ids?.every(id => bank.get(id))) return false;
+  // Keep today's challenge, unless it hasn't been started and its size no longer matches (exam date just set or changed).
+  if (p.daily && p.daily.date === t && p.daily.ids?.every(id => bank.get(id)) && (p.daily.sid || p.daily.done || p.daily.ids.length === dailySize(p))) return false;
   const r = rng(hash('daily:' + t));
   const stats = state.stats;
   const weak = specialtyStats(bank, stats).filter(x => x.n > 0).sort((a, b) => a.acc - b.acc).slice(0, 3).map(x => x.key);
@@ -116,7 +126,8 @@ export function ensureDaily(state, bank) {
   // Two from his weakest areas (struggled questions first), three from other specialties (unseen first).
   for (const w of shuffle(weak, r).slice(0, 2)) take(shuffle(bank.list.filter(q => q.specialty === w && fresh(q)), r));
   const rest = shuffle(bank.list, r).sort((a, b) => (stats[a.id] ? 1 : 0) - (stats[b.id] ? 1 : 0));
-  while (chosen.length < 5) { const before = chosen.length; take(rest); if (chosen.length === before) { used.clear(); take(rest); if (chosen.length === before) break; } }
+  const size = dailySize(p);
+  while (chosen.length < size) { const before = chosen.length; take(rest); if (chosen.length === before) { used.clear(); take(rest); if (chosen.length === before) break; } }
   p.daily = { date: t, ids: chosen, createdAt: Date.now(), sid: null, done: false, score: null };
   return true;
 }
@@ -150,14 +161,14 @@ export function dashboardStats(state, bank) {
   const specs = specialtyStats(bank, state.stats);
   const weakList = specs.filter(s => s.n >= 2).sort((a, b) => a.acc - b.acc).slice(0, 3);
   const sessions = Object.values(state.sessions).sort((a, b) => b.createdAt - a.createdAt);
-  const active = sessions.find(s => s.status === 'active' && s.items.some(i => !isDone(i)));
+  const active = sessions.find(s => s.status === 'active' && !SPEED.includes(s.mode) && s.items.some(i => !isDone(i)));
   const unanswered = active ? active.items.filter(i => !isDone(i)).length : 0;
   const q = mistakeQueue(bank, state.stats);
   const daily = state.profile.daily;
   const paeds = specs.find(s => s.key === 'paeds');
   return { total, acc, week, weakList, weakest: weakList[0], sessions, active, unanswered,
     queue: q.length, due: q.filter(x => x.due).length, dailyDone: !!(daily && daily.date === today() && daily.done),
-    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
+    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, exam: examDays(state.profile), dailyN: daily && daily.date === today() ? daily.ids.length : dailySize(state.profile), gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
 }
 
 export const isDone = i => i.submitted && (i.confirmed || i.result != null);
@@ -195,7 +206,8 @@ export const timerFor = (session, q) => (q && (q.tags || []).includes('rapid') &
 // ---------- achievements --------------------------------------------------------------------------
 // Counters that live in profile.sb: surprise (Surprise me presses), overconf (certain but wrong),
 // improved (right after being wrong before), run (current correct-in-a-row), best (longest run).
-export const sbOf = p => ({ surprise: 0, overconf: 0, improved: 0, run: 0, best: 0, ...(p.sb || {}) });
+// sdBest / clockBest: best Sudden death streak and best Beat the clock score.
+export const sbOf = p => ({ surprise: 0, overconf: 0, improved: 0, run: 0, best: 0, sdBest: 0, clockBest: 0, ...(p.sb || {}) });
 export function achievementContext(state, bank, extra = {}) {
   const st = Object.values(state.stats), p = state.profile, now = new Date(), t = today();
   const spec = Object.fromEntries(specialtyStats(bank, state.stats).map(s => [s.key, { n: s.n, acc: s.acc || 0 }]));

@@ -195,6 +195,24 @@ const ART_PATTERNS = [
   [/ abandoned\. Bold strategy/, 'fire-sulk'],
   [/Your sleep schedule is a crime/, 'laptop-nap'],
   [/ scores are pathetic/, 'tape'],
+  [/^It's exam day/, 'pompoms'],
+  [/ to the exam\. Sleep, eat/, 'tuck-in'],
+  [/ believes in you\. Quietly/, 'foam-finger'],
+  [/ a day from now on, mister/, 'calendar'],
+  [/ left\. Tick tock/, 'alarm'],
+  [/ Plenty of time\. That's what/, 'calendar'],
+  [/ to go\. Every question counts/, 'clipboard'],
+  [/^The exam has been and gone/, 'cat-hug'],
+  [/^When's the exam, mister/, 'calendar'],
+  [/^Ten questions today|^Ten questions now|^Ten a day until/, 'cards'],
+  [/ in a row\. The chick is shaken/, 'trophy'],
+  [/^First question\. FIRST/, 'crime-scene'],
+  [/ in a row, then death/, 'fire-sulk'],
+  [/correct in three minutes\. New record/, 'podium'],
+  [/^Three minutes\. Zero correct/, 'alarm'],
+  [/correct in three minutes\. Your best/, 'watch'],
+  [/^One wrong answer and it's over/, 'boxing'],
+  [/^Three minutes\. As many right answers/, 'alarm'],
 ];
 // The dashboard always shows a sticker: a line's own, or one for the chick's mood.
 export const moodArt = mood => R({ angry: 'rage-aura', suspicious: 'cat-halo', love: 'heart' }[mood] || 'heart');
@@ -204,6 +222,8 @@ export function art(line) {
 }
 
 export const pick = a => a[Math.floor(Math.random() * a.length)];
+// On ten-question days, drop lines that say "five" (keeps at least one line).
+export const forDaily = (lines, n) => { if (n !== 10) return lines; const ok = lines.filter(l => !/\bfive\b/i.test(l)); return ok.length ? ok : lines; };
 
 // Feedback lines
 export const Q = {
@@ -279,6 +299,7 @@ export const Q = {
   ],
   // Daily challenge screen
   dailyStart: ['Five questions. You\'ve survived eight-hour pole sessions. You\'ll survive this.', 'Same five questions all day. Picked from your weak spots, plus a few surprises.'],
+  dailyStart10: ['Ten questions now, mister. The exam is close. No whining.', 'Ten a day until the exam. Picked from your weak spots. Go.'],
   dailyDone: ['Done for today. The chick is temporarily satisfied.', 'Five down. Go have your bubble tea.'],
   // Mistakes screen
   mistakesDue: n => [`${n} question${n > 1 ? 's are' : ' is'} due. Answers stay hidden until you commit. No cheating, mister.`, 'Your mistakes are back. Don\'t run away this time.'],
@@ -360,7 +381,10 @@ export function chickMessage(ctx) {
     'Mister, your past self has left you some homework.',
     'The chick has receipts. All of them.',
     'You can\'t keep avoiding your old mistakes.'], 'suspicious']);
-  if (!ctx.dailyDone) c.push([5, [
+  if (!ctx.dailyDone && ctx.dailyN === 10) c.push([5, [
+    'Ten questions today. The exam is close, mister. No whining.',
+    'Today\'s challenge is waiting. Do it, coward.'], 'suspicious']);
+  else if (!ctx.dailyDone) c.push([5, [
     'Five questions. You\'ve done longer pole sessions than this.',
     'You\'ve got time for eight hours of pole but not five questions? Bold statement, mister.',
     'Today\'s challenge is waiting. Do it, coward.'], 'suspicious']);
@@ -401,6 +425,20 @@ export function chickMessage(ctx) {
     'You could be playing Genshin. Instead, you\'re here. Character development.',
     'Japan isn\'t going anywhere. The exam date is, though.',
     'Look at you. You\'re one step closer to your dream of living in Japan.'], 'suspicious']);
+  // Exam countdown
+  const e = ctx.exam, days = e === 1 ? '1 day' : `${e} days`;
+  if (e === 0) c.push([10, ['It\'s exam day. Breathe. You know more than you think. Go get it, mister. ❤️'], 'love']);
+  else if (e > 0 && e <= 7) c.push([8, [
+    `${days} to the exam. Sleep, eat, revise your mistakes. Nothing new now.`,
+    `${days} left. The chick believes in you. Quietly. With a knife. 🔪`], 'love']);
+  else if (e > 7 && e <= 30) c.push([6, [
+    `${days} to the exam. Ten questions a day from now on, mister.`,
+    `${days} left. Tick tock. 🔪`], 'suspicious']);
+  else if (e > 30) c.push([4.5, [
+    `${days} to the exam. Plenty of time. That's what they all say.`,
+    `${days} to go. Every question counts, mister.`], 'suspicious']);
+  else if (e != null && e < 0 && e >= -14) c.push([7, ['The exam has been and gone. How did it go, mister? Set the next date if there is one.'], 'love']);
+  if (e == null && ctx.total > 0) c.push([3.5, ['When\'s the exam, mister? Set the date so the chick can count down. 🔪'], 'suspicious']);
   const top = Math.max(...c.map(x => x[0]));
   const [, lines, mood] = pick(c.filter(x => x[0] >= top - 1));
   return { text: pick(lines), mood };

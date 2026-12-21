@@ -44,6 +44,12 @@ More questions can be added in either of two ways:
 
 Set `"source": "past-exam-verified"` only for genuinely verified past exam questions. They get a distinct label.
 
+## Exam date, reports and challenge modes
+
+- **Exam countdown:** tap the link under the date on the dashboard to set the exam date (`profile.examDate`). The chick counts down, and in the last 30 days today's challenge grows from five to ten questions.
+- **Reports:** after answering, "Report a problem with this question" saves a note with that question (`stats[id].report`). All reports are listed under Question bank → Reported questions, with a button that copies them, ready to send for fixing.
+- **Challenge modes:** Sudden death (single-answer questions until the first wrong answer) and Beat the clock (three minutes, and tapping an option answers it straight away). Bests are kept in `profile.sb.sdBest` and `profile.sb.clockBest`. Both count towards stats, the mistakes queue and achievements.
+
 ## Achievements book
 
 There are 33 stickers, each unlocked by a milestone (Dashboard → Open the achievements book). Their definitions, unlock rules and the chick's unlock lines are in `ACHIEVEMENTS` in `js/content.js`. The stickers are used only in the book and in the popup when one unlocks. Unlocked stickers are stored in `profile.milestones` as `a:<key>`, and the counters behind them (Surprise me presses, certain-but-wrong answers, comebacks, longest correct run) in `profile.sb`. Both merge across devices. The "How sure are you?" buttons on SCQs feed the Overconfident sticker.

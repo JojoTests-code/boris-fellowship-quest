@@ -1,0 +1,1230 @@
+[
+{
+"id": "tox-53",
+"s": "tox",
+"t": "Colchicine overdose",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"colchicine",
+"multi-organ-failure"
+],
+"q": "A 30-year-old took 40 × 0.5 mg colchicine tablets (about 0.33 mg/kg) 3 hours ago. She has only mild nausea. What is the correct risk assessment and disposition?",
+"o": [
+"Low risk; discharge after psychiatric review",
+"Potentially lethal ingestion: early GI symptoms are followed at 24–72 h by bone marrow suppression, cardiogenic shock and multi-organ failure; give activated charcoal, admit to a monitored/ICU setting with serial FBC, CK, lactate, and supportive care (no specific antidote)",
+"Give an antidote and discharge",
+"Haemodialysis immediately"
+],
+"a": 1,
+"w": [
+"Doses above about 0.1 mg/kg can cause toxicity, and above 0.5 mg/kg carry a high fatality risk. Delayed deterioration is typical.",
+null,
+"No antidote is available in Australia.",
+"Colchicine has a large volume of distribution and is not dialysable."
+],
+"e": "Colchicine inhibits microtubules in every dividing cell. Rosen's notes its narrow therapeutic index. Mortality is high above 0.8 mg/kg. Clinical course: GI phase (0–24 h), then multi-organ failure (24–72 h, including cardiogenic shock, ARDS and pancytopenia), then recovery (alopecia). Seek early toxicology and ICU input.",
+"p": [
+"Colchicine looks harmless on day 1 and kills on day 3."
+],
+"r": [
+"Finkelstein Y et al. Colchicine poisoning: the dark side of an ancient drug. Clin Toxicol 2010;48:407–414",
+"Murray L, Little M, Pascu O, Hoggett K. Toxicology Handbook, 3rd ed. Elsevier Australia, 2015: Colchicine",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 116 Arthritis, p 1509"
+]
+},
+{
+"id": "tox-54",
+"s": "tox",
+"t": "Body packers",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"cocaine",
+"opioids",
+"surgery"
+],
+"q": "An asymptomatic man arrested at the airport has 40 cocaine packets visible on CT, after 6 hours. Later he becomes agitated, tachycardic (150) and hypertensive with seizures. What is the definitive management?",
+"o": [
+"Endoscopic retrieval",
+"Treat sympathomimetic toxicity (benzodiazepines, cooling) and arrange emergency surgical removal of packets, because symptoms indicate packet rupture with ongoing absorption",
+"Whole bowel irrigation and observe",
+"Naloxone infusion"
+],
+"a": 1,
+"w": [
+"Endoscopy risks rupturing packets.",
+null,
+"Appropriate for asymptomatic packers, but not with rupture and cocaine toxicity.",
+"For heroin packers."
+],
+"e": "Rosen's describes body packers (large, well-wrapped packets) and stuffers (small, hastily swallowed). Asymptomatic packers are managed conservatively, with WBI and observation until all packets have passed (confirm with imaging). A symptomatic cocaine packer needs surgery. A heroin packer can be managed with a naloxone infusion while the packets pass.",
+"p": [
+"Symptomatic cocaine packer = surgery. Heroin packer = naloxone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 154 Cocaine and Other Sympathomimetics, pp 2003–2006",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 162 Opioids, pp 2055–2056"
+]
+},
+{
+"id": "tox-55",
+"s": "tox",
+"t": "Bupropion overdose",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"bupropion",
+"seizures",
+"cardiotoxicity"
+],
+"q": "A 19-year-old ingested 6 g of modified-release bupropion 2 hours ago and is currently asymptomatic. What is the most important aspect of management?",
+"o": [
+"Discharge after 6 hours if asymptomatic",
+"Admit for at least 24 hours of monitoring because seizures and cardiotoxicity (QRS widening, arrhythmia) may be delayed; treat seizures with benzodiazepines; activated charcoal if airway safe; consider WBI",
+"Prophylactic phenytoin",
+"Flumazenil"
+],
+"a": 1,
+"w": [
+"Delayed seizures occur with modified-release preparations.",
+null,
+"Not effective for toxic seizures.",
+"Contraindicated, and lowers the seizure threshold."
+],
+"e": "Bupropion is structurally related to amphetamine. Rosen's notes seizures as its main toxicity. Large modified-release ingestions cause delayed seizures, status epilepticus, sodium-channel blockade (wide QRS, treated with bicarbonate) and cardiac arrest. ECMO has been used in refractory cases.",
+"p": [
+"Modified-release bupropion: admit and observe for 24 hours."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 151 Antidepressants, pp 1979–1980",
+"Murray L, Little M, Pascu O, Hoggett K. Toxicology Handbook, 3rd ed. Elsevier Australia, 2015: Bupropion"
+]
+},
+{
+"id": "tox-56",
+"s": "tox",
+"t": "Propranolol overdose",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"beta-blocker",
+"sodium-channel",
+"cardiotoxicity"
+],
+"q": "After a propranolol overdose, a patient has HR 45, BP 70/40, QRS 140 ms and a seizure. Which combination is most appropriate?",
+"o": [
+"Atropine only",
+"Sodium bicarbonate for QRS widening, benzodiazepines for seizures, high-dose insulin euglycaemic therapy and vasopressors/inotropes for shock; consider ECMO or pacing for refractory cases",
+"Glucagon alone as definitive therapy",
+"Beta-agonist nebuliser"
+],
+"a": 1,
+"w": [
+"Rarely sufficient.",
+null,
+"Glucagon has a limited role (nausea, tachyphylaxis, limited supply).",
+"Ineffective."
+],
+"e": "Propranolol is the most toxic beta-blocker. Rosen's explains that its lipophilicity and membrane-stabilising (sodium-channel blocking) activity cause seizures and QRS widening, as in TCA toxicity. Treat each toxic mechanism.",
+"p": [
+"Propranolol acts like a beta-blocker and a TCA. Treat both."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 152 Cardiovascular Drugs, pp 1986–1989",
+"Murray L, Little M, Pascu O, Hoggett K. Toxicology Handbook, 3rd ed. Elsevier Australia, 2015: Propranolol"
+]
+},
+{
+"id": "tox-57",
+"s": "tox",
+"t": "Quetiapine overdose",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"antipsychotics",
+"hypotension"
+],
+"q": "A 25-year-old took 6 g of quetiapine. GCS 9, HR 130, BP 80/40 despite 2 L of crystalloid. QTc 470 ms. Which vasopressor is most appropriate?",
+"o": [
+"Isoprenaline",
+"Noradrenaline (an alpha-agonist, to counter quetiapine's alpha-1 blockade)",
+"Dopamine",
+"Dobutamine"
+],
+"a": 1,
+"w": [
+"Beta-agonism worsens vasodilation and tachycardia.",
+null,
+"Less reliable, and an indirect agent.",
+"Vasodilatory."
+],
+"e": "Quetiapine causes sedation (H1 blockade), tachycardia (antimuscarinic effects) and hypotension (alpha-1 blockade). Large ingestions (above about 3 g) predict the need for intubation. Rosen's covers antipsychotic toxicity. Torsades is rare. Manage the airway and use a direct alpha-agonist.",
+"p": [
+"Quetiapine: noradrenaline for the vasodilation."
+],
+"r": [
+"Isbister GK, Duffull SB. Quetiapine overdose: predicting intubation, duration of ventilation, cardiac monitoring and the effect of activated charcoal. Int Clin Psychopharmacol 2009;24:174–180",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 161 Antipsychotics, pp 2047–2050"
+]
+},
+{
+"id": "tox-58",
+"s": "tox",
+"t": "Calcium channel blocker overdose SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"ccb",
+"saq"
+],
+"q": "A 55-year-old took 300 mg of modified-release amlodipine 2 hours ago. BP 85/50, HR 110. (a) Outline your risk assessment. (b) Outline management, including escalation for refractory shock.",
+"m": [
+[
+"Risk: potentially lethal dose; MR preparation → delayed and prolonged toxicity; amlodipine → vasoplegia, later non-cardiogenic pulmonary oedema; verapamil/diltiazem → bradycardia/heart block",
+2,
+[
+"lethal",
+"modified",
+"delayed",
+"vasopleg",
+"pulmonary oedema"
+]
+],
+[
+"Decontamination: activated charcoal (if airway safe), whole bowel irrigation for MR",
+2,
+[
+"charcoal",
+"whole bowel"
+]
+],
+[
+"IV calcium (e.g. 10% calcium chloride 10–20 mL, repeat/infusion)",
+1,
+[
+"calcium"
+]
+],
+[
+"High-dose insulin euglycaemic therapy (1 U/kg bolus then 1–10 U/kg/h) with dextrose and K⁺ monitoring",
+2,
+[
+"insulin",
+"dextrose",
+"potassium",
+"1 u/kg"
+]
+],
+[
+"Vasopressors (noradrenaline) for vasoplegia; inotropes for myocardial depression; pacing if bradycardic",
+1,
+[
+"noradrenaline",
+"inotrope",
+"pacing"
+]
+],
+[
+"Refractory: lipid emulsion, methylene blue (vasoplegia), VA-ECMO; ICU; toxicology input",
+2,
+[
+"lipid",
+"methylene",
+"ecmo"
+]
+]
+],
+"e": "Rosen's covers CCB toxicity and treatments, including high-dose insulin. Early ECMO referral saves lives in refractory cases.",
+"p": [
+"CCB overdose: charcoal, calcium, high-dose insulin, noradrenaline, and ECMO early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 152 Cardiovascular Drugs, pp 1982–1985",
+"Murray L, Little M, Pascu O, Hoggett K. Toxicology Handbook, 3rd ed. Elsevier Australia, 2015: Calcium channel blockers"
+]
+},
+{
+"id": "tox-59",
+"s": "tox",
+"t": "Toxic alcohol SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"toxic-alcohol",
+"saq"
+],
+"q": "A man with alcohol use disorder has drunk an unknown amount of methylated spirits/antifreeze. pH 7.05, anion gap 32, osmolar gap 35. (a) Interpret the results. (b) Outline management.",
+"m": [
+[
+"High anion gap metabolic acidosis with raised osmolar gap → methanol or ethylene glycol",
+2,
+[
+"anion gap",
+"osmolar gap",
+"methanol",
+"ethylene"
+]
+],
+[
+"Osmolar gap calculation: measured − (2Na + urea + glucose) (± ethanol correction); normal gap does not exclude late presentation",
+1,
+[
+"2na",
+"urea",
+"glucose",
+"late"
+]
+],
+[
+"Block alcohol dehydrogenase: fomepizole (or ethanol if unavailable)",
+2,
+[
+"fomepizole",
+"ethanol"
+]
+],
+[
+"Haemodialysis (removes parent and metabolites) for severe acidosis, visual/neurological signs, AKI, high levels",
+2,
+[
+"dialysis"
+]
+],
+[
+"Sodium bicarbonate for severe acidosis; cofactors: folate (methanol), thiamine & pyridoxine (ethylene glycol)",
+2,
+[
+"bicarbonate",
+"folate",
+"thiamine",
+"pyridoxine"
+]
+],
+[
+"Look for urinary crystals/ hypocalcaemia (EG), visual symptoms (methanol); toxicology input",
+1,
+[
+"crystal",
+"calcium",
+"visual"
+]
+]
+],
+"e": "Rosen's covers the osmolar gap, fomepizole and dialysis. Late presenters may have a normal osmolar gap and a high anion gap.",
+"p": [
+"Gap acidosis plus an osmolar gap: block the enzyme and dialyse."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 155 Toxic Alcohols, pp 2008–2013",
+"Murray L, Little M, Pascu O, Hoggett K. Toxicology Handbook, 3rd ed. Elsevier Australia, 2015: Ethylene glycol; Methanol"
+]
+},
+{
+"id": "tox-60",
+"s": "tox",
+"t": "Risk assessment-based approach SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"approach",
+"saq"
+],
+"q": "Outline a structured approach to the patient presenting after a deliberate self-poisoning.",
+"m": [
+[
+"Resuscitation (ABC, seizures, hypoglycaemia, hyperthermia), antidotes if immediately needed",
+2,
+[
+"resusc",
+"airway",
+"seizure",
+"glucose"
+]
+],
+[
+"Risk assessment: agent(s), dose, time since ingestion, clinical features, patient factors → predict course",
+2,
+[
+"risk assessment",
+"dose",
+"time",
+"course"
+]
+],
+[
+"Screening: ECG, BGL, paracetamol level in all deliberate ingestions",
+2,
+[
+"ecg",
+"paracetamol",
+"glucose"
+]
+],
+[
+"Specific investigations; decontamination (charcoal/WBI) only if benefit outweighs risk",
+1,
+[
+"charcoal",
+"decontaminat"
+]
+],
+[
+"Enhanced elimination (e.g. urinary alkalinisation, dialysis) and antidotes as indicated",
+1,
+[
+"dialysis",
+"alkalin",
+"antidote"
+]
+],
+[
+"Disposition by predicted course; psychosocial/psychiatric assessment; poisons information (13 11 26)",
+2,
+[
+"disposition",
+"psychiatr",
+"poisons",
+"13 11 26"
+]
+]
+],
+"e": "The risk assessment-based approach from the Australian Toxicology Handbook predicts the clinical course, which then guides management and disposition.",
+"p": [
+"Risk-assess first. Every deliberate ingestion gets an ECG, a BGL and a paracetamol level."
+],
+"r": [
+"Murray L, Little M, Pascu O, Hoggett K. Toxicology Handbook, 3rd ed. Elsevier Australia, 2015: Risk assessment-based approach"
+]
+},
+{
+"id": "tra-51",
+"s": "trauma",
+"t": "Prehospital TXA – PATCH-Trauma",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"txa",
+"evidence"
+],
+"q": "What did the Australian-led PATCH-Trauma trial show about prehospital tranexamic acid in major trauma patients at risk of coagulopathy?",
+"o": [
+"It improved survival with favourable functional outcome at 6 months",
+"It did not increase survival with a favourable functional outcome at 6 months, although early mortality was lower; it supports early TXA in bleeding trauma but tempers expectations",
+"It increased VTE substantially",
+"It harmed TBI patients"
+],
+"a": 1,
+"w": [
+"The primary outcome was not met.",
+null,
+"No significant increase in thrombotic events.",
+"Not shown."
+],
+"e": "PATCH-Trauma (Gruen et al., NEJM 2023, n=1,310) found more deaths at 24 hours and 28 days in the placebo group, but no difference in favourable functional outcome. CRASH-2 established TXA within 3 hours for bleeding trauma (1 g over 10 minutes, then 1 g over 8 hours). Rosen's discusses TXA in haemorrhage.",
+"p": [
+"TXA: give it early, and only within 3 hours."
+],
+"r": [
+"PATCH-Trauma Investigators (Gruen RL et al.). Prehospital tranexamic acid for severe trauma. N Engl J Med 2023;389:127–136",
+"CRASH-2 collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage. Lancet 2010;376:23–32"
+]
+},
+{
+"id": "tra-52",
+"s": "trauma",
+"t": "TXA in traumatic brain injury – CRASH-3",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tbi",
+"txa",
+"evidence"
+],
+"q": "A patient with isolated TBI (GCS 12) and small contusions on CT presents 1.5 hours after injury. What did CRASH-3 show?",
+"o": [
+"TXA is harmful in TBI",
+"TXA given within 3 hours reduced head injury-related death in mild to moderate TBI (GCS 9–15), but not in severe TBI or with unreactive pupils; earlier is better",
+"TXA benefits only severe TBI",
+"No effect at any time"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"The benefit was seen in mild to moderate TBI.",
+"A benefit was seen in a prespecified subgroup."
+],
+"e": "In CRASH-3 (Lancet 2019, n=12,737), the overall primary result fell short of statistical significance. In mild to moderate TBI treated within 3 hours, head injury deaths fell, and each 20 minutes of delay reduced effectiveness. Many guidelines now recommend TXA within 3 hours in TBI with intracranial bleeding.",
+"p": [
+"TBI within 3 hours with GCS 9–15: TXA."
+],
+"r": [
+"CRASH-3 trial collaborators. Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3). Lancet 2019;394:1713–1723",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, pp 341–367"
+]
+},
+{
+"id": "tra-53",
+"s": "trauma",
+"t": "Blunt cerebrovascular injury",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"neck",
+"vascular-injury",
+"stroke"
+],
+"q": "A restrained driver in a high-speed crash has a C2 fracture through the transverse foramen and a GCS of 15. He has no neurological deficit. What further investigation is indicated?",
+"o": [
+"None",
+"CT angiography of the neck vessels to screen for blunt cerebrovascular injury (vertebral/carotid), as fractures involving the transverse foramen or C1–C3 meet screening criteria (e.g. Denver/expanded criteria)",
+"MRI lumbar spine",
+"Carotid duplex in 1 week"
+],
+"a": 1,
+"w": [
+"BCVI is often clinically silent before stroke.",
+null,
+"Irrelevant.",
+"Too late."
+],
+"e": "BCVI screening criteria include cervical spine fractures (especially C1–C3, or those through the transverse foramen), Le Fort II/III fractures, basilar skull fractures involving the carotid canal, DAI with GCS under 6, near-hanging, and a seatbelt sign with neck swelling. Early antithrombotic treatment reduces stroke. Rosen's discusses carotid and vertebral injury in blunt neck trauma.",
+"p": [
+"Fracture through the transverse foramen = CTA of the neck."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 427–430",
+"Bromberg WJ et al. Blunt cerebrovascular injury practice management guidelines: the Eastern Association for the Surgery of Trauma. J Trauma 2010;68:471–477"
+]
+},
+{
+"id": "tra-54",
+"s": "trauma",
+"t": "Penetrating cardiac injury",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"penetrating",
+"tamponade",
+"thoracotomy"
+],
+"q": "A man has a stab wound in the left parasternal region. BP 95/60, HR 120, distended neck veins; eFAST shows a pericardial effusion. Cardiothoracic surgery is in-house. What is the best next step?",
+"o": [
+"CT chest",
+"Immediate transfer to the operating theatre for sternotomy/thoracotomy; pericardiocentesis only as a temporising measure if theatre is not immediately available and he deteriorates; resuscitative thoracotomy if he arrests",
+"Observe for 6 hours with serial echo",
+"Chest drain"
+],
+"a": 1,
+"w": [
+"Delays definitive care in an unstable patient.",
+null,
+"Unsafe.",
+"Does not address tamponade."
+],
+"e": "Rosen's describes the 'cardiac box' and the use of ultrasound to detect pericardial blood. A positive pericardial FAST in an unstable patient with a precordial wound is a surgical emergency. Pericardiocentesis often fails because the blood is clotted. ED thoracotomy for penetrating cardiac injury with signs of life has the best survival of any indication.",
+"p": [
+"Stab wound to the box + fluid on FAST = theatre."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 436, 444–448"
+]
+},
+{
+"id": "tra-55",
+"s": "trauma",
+"t": "Unstable pelvic fracture – haemorrhage control",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pelvis",
+"haemorrhage",
+"ir"
+],
+"q": "A patient with an open-book pelvic fracture remains hypotensive despite a pelvic binder and 4 units of blood; eFAST is negative. CT shows arterial blush. What is the most appropriate next step?",
+"o": [
+"Remove the binder for examination",
+"Angioembolisation (arterial bleeding) if immediately available; if too unstable or IR delayed, preperitoneal packing ± external fixation in theatre (REBOA as a bridge in some centres)",
+"Laparotomy",
+"Continue transfusion and observe"
+],
+"a": 1,
+"w": [
+"Never remove the binder until definitive control is achieved.",
+null,
+"Negative FAST, and laparotomy does not control pelvic bleeding.",
+"Ongoing bleeding needs control."
+],
+"e": "About 85% of pelvic bleeding is venous or bony, and angioembolisation controls arterial bleeding. Rosen's describes angiography and embolisation for pelvic haemorrhage. Institutional protocols decide between IR and packing. Continue balanced transfusion and TXA.",
+"p": [
+"Blush = IR. Too unstable for IR = pack."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 665–670"
+]
+},
+{
+"id": "tra-56",
+"s": "trauma",
+"t": "Geriatric trauma – occult shock",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"geriatrics",
+"shock",
+"triage"
+],
+"q": "An 82-year-old on metoprolol has a fall from standing height and has a fractured pelvis. BP 118/70, HR 72. Lactate 4.8 mmol/L. How should you interpret this?",
+"o": [
+"Normal vital signs exclude haemorrhage",
+"Occult hypoperfusion is likely: beta-blockade masks tachycardia and a 'normal' BP may represent relative hypotension in a usually hypertensive patient; treat as significant haemorrhage (trauma team, CT, blood)",
+"The lactate is due to metformin only",
+"Discharge after analgesia"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Assume haemorrhage first.",
+"Unsafe."
+],
+"e": "Older patients are under-triaged. Rosen's describes how medications (beta-blockers, anticoagulants) and comorbidities mask shock. Elevated lactate and base deficit identify occult hypoperfusion. Many systems use SBP below 110 mmHg as the hypotension threshold in patients over 65, and activate the trauma team for low-energy falls with high-risk features.",
+"p": [
+"In older trauma patients, normal vitals can still mean shock."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, pp 324–329"
+]
+},
+{
+"id": "tra-57",
+"s": "trauma",
+"t": "Acute spinal cord injury SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"spinal-cord",
+"saq"
+],
+"q": "A 25-year-old dived into shallow water. He has no movement below the shoulders, BP 80/40, HR 50. (a) Explain the haemodynamics. (b) Outline ED management.",
+"m": [
+[
+"Neurogenic shock: loss of sympathetic tone (lesion above T6) → vasodilation, bradycardia (unopposed vagal); differentiate from spinal shock and exclude haemorrhage",
+2,
+[
+"neurogenic",
+"sympathetic",
+"bradycardia",
+"haemorrhag"
+]
+],
+[
+"Airway: high cervical injury → respiratory failure; manual in-line stabilisation for intubation; monitor FVC",
+2,
+[
+"in-line",
+"intubat",
+"fvc",
+"diaphragm"
+]
+],
+[
+"Haemodynamics: fluids then vasopressor (noradrenaline), atropine/pacing for bradycardia; MAP target 85–90 mmHg (for ~7 days)",
+2,
+[
+"noradrenaline",
+"atropine",
+"85",
+"map"
+]
+],
+[
+"Spinal immobilisation, CT/MRI; urgent spinal surgery (early decompression <24 h)",
+2,
+[
+"mri",
+"decompress",
+"24"
+]
+],
+[
+"No routine steroids; catheter, pressure care, temperature, VTE prophylaxis",
+2,
+[
+"steroid",
+"catheter",
+"pressure",
+"temperature"
+]
+]
+],
+"e": "Rosen's covers spinal cord syndromes and the controversy over steroids. The AANS/CNS guidelines recommend MAP augmentation. STASCIS supported early decompression.",
+"p": [
+"Bradycardic and hypotensive with no movement below the injury = neurogenic shock. Still exclude bleeding."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, pp 390–399, 418–420",
+"Walters BC et al. Guidelines for the management of acute cervical spine and spinal cord injuries: 2013 update. Neurosurgery 2013;60(Suppl 1):82–91",
+"Fehlings MG et al. Early versus delayed decompression for traumatic cervical spinal cord injury (STASCIS). PLoS One 2012;7:e32037"
+]
+},
+{
+"id": "tra-58",
+"s": "trauma",
+"t": "Penetrating chest trauma SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"penetrating",
+"saq"
+],
+"q": "A 20-year-old has a stab wound to the left chest, BP 80/50, HR 130, SpO2 90%. (a) List the life-threatening injuries. (b) Outline your management, including indications for resuscitative thoracotomy.",
+"m": [
+[
+"Tension pneumothorax, massive haemothorax, cardiac tamponade, great vessel injury, open pneumothorax; abdominal injury if below nipple line",
+2,
+[
+"tension",
+"haemothorax",
+"tamponade",
+"great vessel",
+"abdomen"
+]
+],
+[
+"Primary survey with eFAST (pericardial, pleural, abdominal); finger thoracostomy/ICC",
+2,
+[
+"efast",
+"thoracostomy",
+"icc",
+"chest drain"
+]
+],
+[
+"Massive transfusion; permissive hypotension until haemorrhage control",
+1,
+[
+"massive transfusion",
+"permissive"
+]
+],
+[
+"Theatre if: ICC drainage >1500 mL initially or >200 mL/h, tamponade, ongoing instability",
+2,
+[
+"1500",
+"200",
+"theatre"
+]
+],
+[
+"Resuscitative thoracotomy: penetrating trauma with loss of signs of life <15 min (or witnessed arrest); release tamponade, control haemorrhage, cross-clamp aorta, internal massage",
+3,
+[
+"15",
+"signs of life",
+"clamshell",
+"tamponade",
+"cross-clamp"
+]
+]
+],
+"e": "Rosen's covers the indications for thoracotomy and the decisions in chest trauma management. Penetrating cardiac wounds have the best survival after resuscitative thoracotomy.",
+"p": [
+"Stabbed chest in arrest within 15 minutes: open the chest."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 431–448",
+"Seamon MJ et al. An evidence-based approach to patient selection for emergency department thoracotomy: EAST practice management guideline. J Trauma Acute Care Surg 2015;79:159–173"
+]
+},
+{
+"id": "res-58",
+"s": "resus",
+"t": "Calcium in cardiac arrest",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"cardiac-arrest",
+"evidence"
+],
+"q": "During a non-shockable OHCA without suspected hyperkalaemia, hypocalcaemia or CCB toxicity, a colleague suggests routine calcium. What does evidence show?",
+"o": [
+"Routine calcium improves ROSC",
+"Routine calcium did not improve outcomes and may cause harm (COCA trial stopped early); reserve calcium for specific indications",
+"Calcium should replace adrenaline",
+"Calcium improves neurological outcome"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"Not supported.",
+"Not shown."
+],
+"e": "The COCA trial (Vallentin et al., JAMA 2021) found no benefit from calcium in OHCA, with a trend toward harm. Give calcium for hyperkalaemia, hypocalcaemia, hypermagnesaemia or CCB toxicity.",
+"p": [
+"Calcium in arrest only if there is a reason: high K, low Ca, CCB or Mg."
+],
+"r": [
+"Vallentin MF et al. Effect of intravenous or intraosseous calcium vs saline on return of spontaneous circulation in adults with out-of-hospital cardiac arrest (COCA). JAMA 2021;326:2268–2276",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, pp 93–95"
+]
+},
+{
+"id": "res-59",
+"s": "resus",
+"t": "Adrenaline in OHCA – PARAMEDIC2",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"cardiac-arrest",
+"evidence"
+],
+"q": "What did the PARAMEDIC2 trial show about adrenaline in out-of-hospital cardiac arrest?",
+"o": [
+"No effect on any outcome",
+"Adrenaline increased 30-day survival but did not significantly improve survival with favourable neurological outcome; more survivors had severe neurological impairment",
+"It doubled good neurological survival",
+"It reduced ROSC"
+],
+"a": 1,
+"w": [
+"It increased survival and ROSC.",
+null,
+"Not shown.",
+"ROSC increased."
+],
+"e": "PARAMEDIC2 (Perkins et al., NEJM 2018, n=8,014) found 30-day survival of 3.2% with adrenaline versus 2.4% with placebo. Favourable neurological outcome was 2.2% versus 1.9%, not significant. Adrenaline remains in ALS algorithms, and its timing matters (early in non-shockable rhythms). Rosen's discusses vasopressors in arrest.",
+"p": [
+"Adrenaline brings more people back, but not necessarily neurologically intact."
+],
+"r": [
+"Perkins GD et al. A randomized trial of epinephrine in out-of-hospital cardiac arrest (PARAMEDIC2). N Engl J Med 2018;379:711–721",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, pp 93–95"
+]
+},
+{
+"id": "res-60",
+"s": "resus",
+"t": "Mechanical CPR devices",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"cpr",
+"evidence"
+],
+"q": "Which statement about mechanical chest compression devices is best supported?",
+"o": [
+"They improve survival compared with manual CPR in all settings",
+"RCTs (LINC, PARAMEDIC) showed no survival benefit over high-quality manual CPR; they are useful when manual CPR is impractical or unsafe (transport, cath lab, prolonged resuscitation, bridge to ECPR)",
+"They should never be used",
+"They worsen survival in all trials"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"They have a role in specific settings.",
+"Not shown."
+],
+"e": "LINC (Rubertsson et al., JAMA 2014) and PARAMEDIC (Perkins et al., Lancet 2015) showed equivalent outcomes. Deploy the device quickly to limit pauses. Rosen's describes mechanical CPR devices.",
+"p": [
+"Mechanical CPR helps when manual CPR can't be done well, not because it's better."
+],
+"r": [
+"Rubertsson S et al. Mechanical chest compressions and simultaneous defibrillation vs conventional CPR in out-of-hospital cardiac arrest (LINC). JAMA 2014;311:53–61",
+"Perkins GD et al. Mechanical versus manual chest compression for out-of-hospital cardiac arrest (PARAMEDIC). Lancet 2015;385:947–955",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, pp 90–92"
+]
+},
+{
+"id": "res-61",
+"s": "resus",
+"t": "Ultrasound during cardiac arrest",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"cpr",
+"pocus"
+],
+"q": "How should point-of-care ultrasound be used during cardiac arrest?",
+"o": [
+"Continuous scanning with compressions paused as needed",
+"Only during planned rhythm checks (pause <10 s), ideally recording a clip for review; use it to identify reversible causes (tamponade, massive PE, hypovolaemia) and cardiac activity, recognising that cardiac standstill predicts poor outcome but is not absolute",
+"Never",
+"Only after ROSC"
+],
+"a": 1,
+"w": [
+"Prolongs pauses and harms perfusion.",
+null,
+"Ultrasound can identify reversible causes.",
+"Misses causes during the arrest."
+],
+"e": "Studies show ultrasound use is associated with longer compression pauses. Have a dedicated sonographer, a subxiphoid or TOE view, and clip recording. In REASON (Gaspari et al.), cardiac activity predicted ROSC and survival, but some patients with standstill still survived. Rosen's mentions ultrasound in arrest.",
+"p": [
+"Scan during the rhythm check, record a clip, and keep compressing."
+],
+"r": [
+"Huis in 't Veld MA et al. Ultrasound use during cardiopulmonary resuscitation is associated with delays in chest compressions. Resuscitation 2017;119:95–98",
+"Gaspari R et al. Emergency department point-of-care ultrasound in out-of-hospital and in-ED cardiac arrest (REASON). Resuscitation 2016;109:33–39",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, pp 90, 94"
+]
+},
+{
+"id": "res-62",
+"s": "resus",
+"t": "Fluid responsiveness – passive leg raise",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"shock",
+"fluids",
+"haemodynamics"
+],
+"q": "A spontaneously breathing hypotensive patient in AF has had 2 L of fluid. You want to know whether more fluid will increase cardiac output. Which test is most valid?",
+"o": [
+"Pulse pressure variation on the arterial line",
+"Passive leg raise with real-time measurement of cardiac output/stroke volume (e.g. LVOT VTI by echo, increase ≥10%) — valid in spontaneous breathing and arrhythmia",
+"Central venous pressure",
+"IVC diameter alone"
+],
+"a": 1,
+"w": [
+"Invalid with spontaneous breathing and AF.",
+null,
+"A poor predictor.",
+"Limited accuracy, especially with spontaneous breathing."
+],
+"e": "A passive leg raise gives a reversible autotransfusion of about 300 mL. It must be judged by a direct measure of cardiac output, not by BP alone. Many patients are not fluid-responsive after initial resuscitation, so avoiding further unnecessary fluid reduces harm.",
+"p": [
+"Lift the legs, measure the VTI, then decide on more fluid."
+],
+"r": [
+"Monnet X, Teboul JL. Passive leg raising: five rules, not a drop of fluid! Crit Care 2015;19:18",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, pp 67–74"
+]
+},
+{
+"id": "res-63",
+"s": "resus",
+"t": "Family presence during resuscitation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ethics",
+"communication",
+"cpr"
+],
+"q": "The family of a man in cardiac arrest asks to be present. What does evidence suggest?",
+"o": [
+"Family presence impairs resuscitation and should be refused",
+"Offering relatives the option to witness CPR (with a support person) reduced PTSD-related symptoms in relatives without affecting resuscitation quality or medicolegal claims (Jabre et al.)",
+"Family should be present only after death",
+"Only physicians may decide without discussion"
+],
+"a": 1,
+"w": [
+"Not supported.",
+null,
+"Misses the benefit.",
+"Should be collaborative."
+],
+"e": "In the French RCT (NEJM 2013), relatives offered the chance to witness CPR had fewer PTSD symptoms at 90 days, and resuscitation characteristics did not change. Assign a staff member to support the family. Rosen's notes the importance of informing family members.",
+"p": [
+"Offer the family the option to be present, with a staff member beside them."
+],
+"r": [
+"Jabre P et al. Family presence during cardiopulmonary resuscitation. N Engl J Med 2013;368:1008–1018",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, pp 89, 97"
+]
+},
+{
+"id": "res-64",
+"s": "resus",
+"t": "Undifferentiated shock SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"shock",
+"pocus",
+"saq"
+],
+"q": "A 60-year-old has BP 75/40, HR 125 and altered mentation; the cause is unclear. (a) Classify the types of shock with an example of each. (b) Outline how bedside ultrasound helps differentiate them.",
+"m": [
+[
+"Hypovolaemic (haemorrhage, GI losses), distributive (sepsis, anaphylaxis, neurogenic, adrenal), cardiogenic (MI, arrhythmia, valve), obstructive (PE, tamponade, tension pneumothorax)",
+3,
+[
+"hypovol",
+"distributive",
+"cardiogenic",
+"obstructive"
+]
+],
+[
+"Pump: pericardial effusion/tamponade, LV function, RV dilatation (PE)",
+2,
+[
+"pericardial",
+"lv",
+"rv"
+]
+],
+[
+"Tank: IVC size/collapse, free fluid (FAST), pleural fluid, lung (B-lines/oedema), pneumothorax",
+2,
+[
+"ivc",
+"free fluid",
+"b-line",
+"pneumothorax"
+]
+],
+[
+"Pipes: AAA, aortic dissection flap, DVT",
+2,
+[
+"aaa",
+"dissection",
+"dvt"
+]
+],
+[
+"Integrate with clinical picture; mixed shock common; reassess after interventions",
+1,
+[
+"mixed",
+"reassess"
+]
+]
+],
+"e": "The RUSH protocol (pump, tank, pipes) structures assessment. Rosen's covers the classification and treatment of shock.",
+"p": [
+"Pump, tank, pipes."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, pp 67–74",
+"Perera P et al. The RUSH exam: Rapid Ultrasound in SHock in the evaluation of the critically ill. Emerg Med Clin North Am 2010;28:29–56"
+]
+},
+{
+"id": "res-65",
+"s": "resus",
+"t": "Post-cardiac arrest care SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"post-rosc",
+"saq"
+],
+"q": "A 58-year-old has ROSC after 15 minutes of VF arrest. ECG shows anterior ST elevation. GCS 4. (a) Outline post-ROSC priorities. (b) What is your approach to temperature and prognostication?",
+"m": [
+[
+"Airway: intubate, ETCO2, ventilate to normocapnia (PaCO2 35–45), SpO2 92–98% (avoid hyperoxia)",
+2,
+[
+"normocapnia",
+"92",
+"hyperoxia",
+"etco2"
+]
+],
+[
+"Circulation: MAP >65 (consider higher), vasopressors, 12-lead ECG, echo",
+2,
+[
+"map",
+"65",
+"vasopressor",
+"echo"
+]
+],
+[
+"Urgent coronary angiography/PCI for STEMI",
+2,
+[
+"angiograph",
+"pci",
+"cath"
+]
+],
+[
+"Glucose control, seizure monitoring (EEG), treat cause; ICU",
+1,
+[
+"glucose",
+"seizure",
+"eeg",
+"icu"
+]
+],
+[
+"Temperature: prevent fever (≤37.5 °C) for at least 72 h; TTM2 showed no benefit of 33 °C vs normothermia with fever prevention",
+2,
+[
+"fever",
+"37.5",
+"ttm",
+"72"
+]
+],
+[
+"Prognostication: multimodal, delayed ≥72 h after ROSC (exam, EEG, SSEP, NSE, imaging); avoid premature withdrawal",
+1,
+[
+"72",
+"multimodal",
+"ssep",
+"premature"
+]
+]
+],
+"e": "Post-ROSC care bundles improve outcomes. TTM2 (NEJM 2021) changed temperature practice to fever prevention.",
+"p": [
+"After ROSC: cath lab, normal CO2 and O2, no fever, and wait before prognosticating."
+],
+"r": [
+"Dankiewicz J et al. Hypothermia versus normothermia after out-of-hospital cardiac arrest (TTM2). N Engl J Med 2021;384:2283–2294",
+"ANZCOR Guideline 11.7 – Post-resuscitation therapy in adult advanced life support",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, pp 95–97"
+]
+},
+{
+"id": "hae-32",
+"s": "haemonc",
+"t": "Anticoagulant-associated bleeding SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"anticoagulation",
+"reversal",
+"saq"
+],
+"q": "Outline reversal strategies for life-threatening bleeding in patients on: (a) warfarin, (b) dabigatran, (c) apixaban/rivaroxaban, (d) unfractionated heparin and enoxaparin. (e) What general measures apply?",
+"m": [
+[
+"Warfarin: 4F-PCC (Prothrombinex-VF, e.g. 25–50 IU/kg) + vitamin K 5–10 mg IV; FFP if PCC unavailable",
+2,
+[
+"prothrombinex",
+"pcc",
+"vitamin k"
+]
+],
+[
+"Dabigatran: idarucizumab 5 g IV; haemodialysis if unavailable",
+2,
+[
+"idarucizumab",
+"dialysis"
+]
+],
+[
+"Factor Xa inhibitors: PCC (e.g. 50 IU/kg) or andexanet where available",
+2,
+[
+"pcc",
+"andexanet"
+]
+],
+[
+"UFH: protamine (1 mg per 100 units given in last 2–3 h); enoxaparin: protamine partial reversal",
+2,
+[
+"protamine"
+]
+],
+[
+"General: stop drug, local haemostasis, TXA (not in GI bleed), transfusion/MTP, platelets for antiplatelet only if specific indication, check renal function/time of last dose, haematology input",
+2,
+[
+"local",
+"tranexamic",
+"last dose",
+"haematolog"
+]
+]
+],
+"e": "Know the agent, the time of the last dose and renal function. Rosen's covers PCC and protamine. Australian consensus guidelines detail dosing.",
+"p": [
+"Name the drug, the dose and the time. Then reverse it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1613, 1615",
+"Tran HA et al. An update of consensus guidelines for warfarin reversal. Med J Aust 2013;198:198–199",
+"Tran H et al. New oral anticoagulants: a practical guide on prescription, laboratory testing and peri-procedural/bleeding management. Intern Med J 2014;44:525–536"
+]
+},
+{
+"id": "ren-57",
+"s": "renal",
+"t": "Haemodialysis patient emergencies SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"dialysis",
+"saq"
+],
+"q": "List the emergencies specific to patients on haemodialysis, with one key management point for each.",
+"m": [
+[
+"Hyperkalaemia: calcium, insulin–dextrose, salbutamol, urgent dialysis",
+2,
+[
+"hyperkalaemia",
+"calcium",
+"dialysis"
+]
+],
+[
+"Fluid overload/pulmonary oedema: NIV, GTN, urgent dialysis (diuretics ineffective if anuric)",
+2,
+[
+"pulmonary oedema",
+"niv",
+"gtn"
+]
+],
+[
+"Vascular access bleeding: direct pressure, protamine if heparinised, avoid occlusive ligature; access thrombosis (no BP/cannulation in fistula arm)",
+2,
+[
+"pressure",
+"fistula",
+"protamine",
+"thrombosis"
+]
+],
+[
+"Access infection/sepsis (S. aureus): cultures, vancomycin; endocarditis",
+1,
+[
+"vancomycin",
+"staph",
+"line"
+]
+],
+[
+"Dialysis-related: hypotension, disequilibrium syndrome, air embolism (left lateral, head down, 100% O2), uraemic pericarditis/tamponade",
+3,
+[
+"disequilibrium",
+"air embolism",
+"pericarditis",
+"hypotension"
+]
+]
+],
+"e": "Rosen's covers the complications of renal failure and dialysis. Missed dialysis is a common precipitant.",
+"p": [
+"Dialysis patients die of high potassium and fluid overload. Call the renal team early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 97 Renal Failure, pp 1299–1310"
+]
+}
+]

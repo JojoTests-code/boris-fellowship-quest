@@ -28,6 +28,7 @@ const I = {
   book: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
   sound: on => `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/>${on ? '<path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18.2 6.5a7.5 7.5 0 0 1 0 11"/>' : '<path d="M16 9.5l5 5M21 9.5l-5 5"/>'}</svg>`,
   mark: f => `<svg class="icon" viewBox="0 0 24 24" fill="${f ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>`,
+  cal: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
   bolt: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>',
   moon: '<svg viewBox="0 0 64 64" fill="currentColor"><path d="M40 6a26 26 0 1 0 18 44A22 22 0 0 1 40 6z"/></svg>',
 };
@@ -86,7 +87,7 @@ function render() {
   syncPill();
 }
 const SYNC = { local: ['This device', ''], connecting: ['Connecting…', ''], synced: ['Synced', 'ok'], syncing: ['Saving…', 'ok'], readonly: ['This device only', 'warn'], offline: ['Offline', 'warn'] };
-function syncPill() { const el = $('#sync'); if (!el) return; const [t, c] = SYNC[store.status] || SYNC.local; el.className = 'sync ' + c; el.innerHTML = `<b></b>${t}`; }
+function syncPill() { const el = $('#sync'); if (!el) return; const [t, c] = SYNC[store.status] || SYNC.local; el.className = 'sync ' + c; el.innerHTML = `<b></b><span>${t}</span>`; el.title = t; }
 const topbar = (title, back = 'dash', right = '') => `<div class="top">${back ? `<button class="btn ghost" data-act="go" data-to="${back}" aria-label="Back">${I.back}</button>` : ''}<span class="title grow">${title}</span>${right}</div>`;
 
 function toast(msg, img = art(msg)) { document.querySelector('.toast')?.remove(); const t = document.createElement('div'); t.className = 'toast' + (img ? ' with-img' : ''); t.setAttribute('role', 'status'); t.textContent = msg; if (img) { const i = document.createElement('img'); i.src = img; i.alt = ''; t.prepend(i); } document.body.append(t); setTimeout(() => t.remove(), 3200); }
@@ -140,13 +141,13 @@ function vDash() {
   const date = new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' });
   const recent = d.sessions.filter(s => s.status === 'done').slice(0, 5);
   const modeName = s => MODE_NAME[s.mode] || 'Session';
-  app.innerHTML = `${topbar('Fellowship Quest', '', `<span id="sync" class="sync"></span><button class="btn ghost" data-act="go" data-to="bank" aria-label="Question bank">${I.book}</button>`)}
+  app.innerHTML = `${topbar('Fellowship Quest', '', `<button class="countdown${d.exam != null && d.exam >= 0 && d.exam <= 30 ? ' soon' : ''}" data-act="exam" aria-label="Exam date">${I.cal}<span>${d.exam == null ? 'Exam date' : d.exam > 1 ? `${d.exam} days` : d.exam === 1 ? 'Tomorrow' : d.exam === 0 ? 'Exam day' : 'Set next exam'}</span></button><span id="sync" class="sync"></span><button class="btn ghost" data-act="go" data-to="bank" aria-label="Question bank">${I.book}</button>`)}
   <div class="dash enter">
     <div class="col">
       <section class="card hero">
-        <div class="say"><p class="small muted">${esc(date)} · <button class="linkbtn" data-act="exam">${d.exam == null ? 'Set your exam date' : d.exam > 1 ? `${d.exam} days to the exam` : d.exam === 1 ? 'Exam tomorrow' : d.exam === 0 ? 'Exam day' : 'Exam done · set the next one'}</button></p><h1>Welcome back, Boris.</h1>
-          <div class="bubble"><span class="who">The chick says</span>${esc(m.text)}</div></div>
-        <div><img src="${art(m.text) || moodArt(m.mood)}" alt="The chick, holding a knife" class="chick sticker" draggable="false"></div>
+        <div class="say"><p class="small muted">${esc(date)}</p><h1>Welcome back, Boris.</h1></div>
+        <div class="bubble"><span class="who">The chick says</span>${esc(m.text)}</div>
+        <div class="pic"><img src="${art(m.text) || moodArt(m.mood)}" alt="The chick, holding a knife" class="chick sticker" draggable="false"></div>
       </section>
       ${d.active ? `<section class="card resume"><div><b>Unfinished session</b><div class="small muted">${d.unanswered} of ${d.active.items.length} questions still unanswered.</div></div>
         <div class="row"><button class="btn" data-act="resume" data-sid="${d.active.id}">${I.play}Resume</button><button class="btn ghost" data-act="end" data-sid="${d.active.id}">End it</button></div></section>` : ''}

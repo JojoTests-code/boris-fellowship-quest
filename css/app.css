@@ -60,8 +60,16 @@ button{cursor:pointer}
 /* dashboard */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;padding:22px 20px 0;overflow:hidden;
   background:linear-gradient(135deg,#FFFFFF 0%,#FCE7F1 55%,#ECE5FA 100%)}
-.hero .chick{width:clamp(120px,30vw,190px);display:block;margin-bottom:-6px;animation:bob 3.6s ease-in-out infinite}
-.hero .say{padding-bottom:22px}
+.hero .chick{width:clamp(140px,37vw,200px);display:block;margin-bottom:-6px;animation:bob 3.6s ease-in-out infinite}
+.hero{grid-template-areas:"say pic" "bub pic";align-items:start}
+.hero .say{grid-area:say}.hero>.bubble{grid-area:bub;margin:0 0 22px;align-self:start}.hero .pic{grid-area:pic;align-self:end}
+@media(max-width:560px){
+  .hero{grid-template-areas:"say pic" "bub bub";row-gap:0;padding-bottom:20px}
+  .hero .say{align-self:center}
+  .hero .chick{width:clamp(130px,38vw,170px);margin:0 -6px 0 0}
+  .hero>.bubble{margin:4px 0 0}
+  .hero>.bubble::after{right:auto;left:auto;right:48px;top:-8px;bottom:auto;border:9px solid transparent;border-bottom-color:#fff;border-top:0}
+}
 .bubble{position:relative;background:#fff;border-radius:18px;padding:14px 16px;margin-top:12px;font-size:16px;box-shadow:0 6px 16px -10px rgba(89,68,94,.4);border:1px solid var(--line)}
 .bubble::after{content:"";position:absolute;right:-8px;bottom:18px;border:9px solid transparent;border-left-color:#fff;border-right:0}
 .bubble .who{display:block;font-size:12px;color:var(--soft);margin-bottom:2px}
@@ -239,3 +247,9 @@ img.eye{display:block;width:64px;margin:4px 0 0 auto}
 .mode p{margin:0}
 .mode .btn{margin-top:auto}
 .modes-note{max-width:880px;margin:14px auto 0;text-align:center}
+
+/* exam countdown pill in the top bar */
+.countdown{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;font-weight:650;color:var(--plum);padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid var(--line);cursor:pointer;white-space:nowrap}
+.countdown .icon{width:15px;height:15px}
+.countdown.soon{background:#F6D3E3;border-color:#EBB4CC}
+@media(max-width:480px){.sync span{display:none}.sync{padding:7px}.top{gap:6px}}

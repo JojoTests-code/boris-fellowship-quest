@@ -583,8 +583,8 @@ function vModes() {
     </section>`;
   app.innerHTML = `${topbar('Challenge modes')}
   <div class="modes enter">
-    ${card('boxing', 'Sudden death', 'One wrong answer and it\'s over. Like a real resus, but with less paperwork.', `Single-answer questions from every specialty, one after another, until your first wrong answer. Your score is how many you got right in a row.`, `${sb.sdBest} in a row`, 'startSudden')}
-    ${card('alarm', 'Beat the clock', 'Three minutes. As many right answers as you can. Tap an answer and it\'s locked in. No dawdling, mister.', `Three minutes of single-answer questions. Tapping an option answers it straight away, and the next question follows. Wrong answers cost you only time. Explanations are waiting in the results.`, `${sb.clockBest} in 3 min`, 'startClock')}
+    ${card('boxing', 'Sudden death', 'One wrong answer and it\'s over. Like a real resus, but with less paperwork.', `Every specialty. Your score is your streak.`, `${sb.sdBest} in a row`, 'startSudden')}
+    ${card('alarm', 'Beat the clock', 'Three minutes. As many right answers as you can. Tap an answer and it\'s locked in. No dawdling, mister.', `Wrong answers only cost time. Explanations wait in the results.`, `${sb.clockBest} in 3 min`, 'startClock')}
   </div>
   <p class="small muted modes-note">Both modes count towards your stats, mistakes queue and achievements. ${scq} single-answer questions in the bank.</p>`;
 }

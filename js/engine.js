@@ -135,6 +135,12 @@ export function streakInfo(profile) {
   return { streak: n, atRisk: !dc[t] && n > 0, studiedToday: !!dc[t] };
 }
 
+// Days since the last day with any answers (0 = studied today); null if never.
+export function daysSinceStudy(profile) {
+  const last = Object.keys(profile.dayCounts || {}).filter(d => profile.dayCounts[d] > 0).sort().pop();
+  return last ? dayDiff(last, today()) : null;
+}
+
 export function dashboardStats(state, bank) {
   const st = Object.values(state.stats);
   const total = st.reduce((a, s) => a + s.attempts, 0);
@@ -151,7 +157,7 @@ export function dashboardStats(state, bank) {
   const paeds = specs.find(s => s.key === 'paeds');
   return { total, acc, week, weakList, weakest: weakList[0], sessions, active, unanswered,
     queue: q.length, due: q.filter(x => x.due).length, dailyDone: !!(daily && daily.date === today() && daily.done),
-    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, ...streakInfo(state.profile) };
+    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
 }
 
 export const isDone = i => i.submitted && (i.confirmed || i.result != null);

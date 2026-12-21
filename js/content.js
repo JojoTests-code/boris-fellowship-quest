@@ -186,10 +186,37 @@ export function chickMessage(ctx) {
   if (ctx.total === 0) c.push([9, [
     'Zero questions answered. Zero. The exam costs 7,000 USD to retake. Time to call grandma or start studying.',
     'So. Are we studying today, or are we just admiring the dashboard?',
-    'Zero questions answered. Zero. Mister, what exactly have you been doing?'], 'angry']);
+    'Zero questions answered. Zero. Mister, what exactly have you been doing?',
+    'So we\'re just looking at the dashboard today or are we doing something?',
+    'A thousand hobbies and somehow no time for revision. Rude.',
+    'The chick has reviewed your productivity. It is not impressed.',
+    'Mister, procrastination is not a hobby. You already have about a thousand.',
+    'Stop grinding Primogems. Start grinding clinical knowledge.',
+    'The chick would like to remind you that this is a real-life quest.'], 'angry']);
+  // Has studied before, but nothing yet today.
+  if (ctx.total > 0 && !ctx.studiedToday && ctx.gap != null && ctx.gap < 3) c.push([5, [
+    'So we\'re just looking at the dashboard today or are we doing something?',
+    'A thousand hobbies and somehow no time for revision. Rude.',
+    'The chick has reviewed your productivity. It is not impressed.',
+    'Mister, procrastination is not a hobby. You already have about a thousand.',
+    'Stop grinding Primogems. Start grinding clinical knowledge.',
+    'The chick would like to remind you that this is a real-life quest.'], 'suspicious']);
+  // Nothing for three days or more.
+  if (ctx.gap != null && ctx.gap >= 3) c.push([8, [
+    'Oh, hello stranger. Ready to study?',
+    'Been a while, mister. Care to explain?',
+    'I thought you got murdered. Now get back to work 🔪',
+    'So. Have we remembered that we\'re studying for a fellowship?',
+    'Mister, your exam isn\'t going to pass itself.',
+    'The chick has checked the calendar. The chick is not impressed.',
+    '*Jaws theme*'], 'angry']);
   if (n > 0) c.push([8, [
     `Mister, you left ${n} question${n > 1 ? 's' : ''} unanswered. Finish what you started. 🔪`,
-    `${n} question${n > 1 ? 's' : ''} abandoned. Bold strategy, mister.`], 'angry']);
+    `${n} question${n > 1 ? 's' : ''} abandoned. Bold strategy, mister.`,
+    'Mister, finish what you started.',
+    'Running away from your responsibilities? Rude.',
+    'Come back. We weren\'t finished.',
+    'Is this your new hobby? Starting things and disappearing?'], 'angry']);
   if (h >= 0 && h < 5) c.push([7, [
     `Mister, it's ${t}. Your sleep schedule is a crime. Do one set and go to bed.`,
     `It's ${t}. Are we studying or auditioning for the sleep-deprived doctor Olympics?`,
@@ -204,6 +231,13 @@ export function chickMessage(ctx) {
   if (ctx.due > 0) c.push([6, [
     `${ctx.due} mistake${ctx.due > 1 ? 's are' : ' is'} due for revision. They won't fix themselves.`,
     'Mister, your personal hall of shame needs attention. 🔪'], 'suspicious']);
+  // A lot of mistakes waiting.
+  if (ctx.due >= 10) c.push([7, [
+    'Your personal hall of shame is getting crowded.',
+    'So many mistakes, so little time.',
+    'Mister, your past self has left you some homework.',
+    'The chick has receipts. All of them.',
+    'You can\'t keep avoiding your old mistakes.'], 'suspicious']);
   if (!ctx.dailyDone) c.push([5, [
     'Five questions. You\'ve done longer pole sessions than this.',
     'You\'ve got time for eight hours of pole but not five questions? Bold statement, mister.',
@@ -222,7 +256,22 @@ export function chickMessage(ctx) {
     'Small patients, big marks. Excuses won\'t help.',
     'Children. Your favourite. Do them anyway.',
     'Mister, you don\'t have to like children. You just have to know how to treat them.',
-    'Imagine failing because of a question about a toddler. Don\'t let that happen.'], 'angry']);
+    'Imagine failing because of a question about a toddler. Don\'t let that happen.',
+    'One day, a child will thank you. You will survive.',
+    'Mister, they\'re small. The clinical consequences aren\'t.'], 'angry']);
+  // General greetings: on most days these share the bubble with the daily-challenge and streak lines.
+  if (ctx.total > 0) c.push([4, [
+    'Oh, look who decided to show up.',
+    'Well, well. The doctor is in.',
+    'Mister! There you are. I\'ve been waiting. Impatiently.',
+    'No funny business today. 🔪',
+    'You have a medical degree. Let\'s put it to use.',
+    'I see you\'ve returned voluntarily. Interesting.',
+    'The chick thinks you\'ve earned a tea break. After the questions.',
+    'I know you\'ve got this, mister. Keep going. ❤️',
+    'I hope you know I\'m genuinely rooting for you.',
+    'Your brain is a muscle. Allegedly. Let\'s train it.',
+    ...(h >= 5 && h < 12 ? ['Morning, mister. Ready to be academically humbled?'] : [])], 'love']);
   c.push([2, [
     'Mister, procrastination is not a hobby. You already have about a thousand.',
     'A chick with a knife is watching you. Don\'t embarrass yourself.',

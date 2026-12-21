@@ -1,0 +1,707 @@
+[
+{
+"id": "der-01",
+"s": "derm",
+"t": "SJS/TEN – recognition",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sjs-ten",
+"drug-reaction"
+],
+"q": "A 34-year-old started lamotrigine 3 weeks ago. She has fever, painful dusky macules spreading from the trunk, conjunctivitis and oral erosions. Gentle lateral pressure shears off the epidermis. What is the single most important first step?",
+"o": [
+"Start high-dose oral prednisolone and discharge with dermatology follow-up",
+"Stop lamotrigine (and any other non-essential new drug) and arrange transfer to a burns unit or ICU",
+"Prescribe a non-sedating antihistamine and review in 48 hours",
+"Swab the lesions and start flucloxacillin for staphylococcal scalded skin"
+],
+"a": 1,
+"w": [
+"Steroids are controversial and discharge is unsafe: mucosal involvement and a positive Nikolsky sign mean SJS/TEN.",
+null,
+"This is not urticaria. Delay increases mortality.",
+"SSSS spares the mucosa and mostly affects young children. A new drug plus mucosal erosions points to SJS/TEN."
+],
+"e": "Mucosal involvement, painful skin, a positive Nikolsky sign and a new high-risk drug (anticonvulsants, allopurinol, sulfonamides, NSAIDs) within the last 8 weeks mean SJS/TEN until proven otherwise. Rosen's stresses stopping the offending drug and treating in a unit with burns expertise. Supportive care is as for a burn: warmth, fluids, non-adherent dressings, analgesia and early ophthalmology review. Earlier withdrawal of the culprit drug is linked to better survival.",
+"p": [
+"New drug + mucosal erosions + Nikolsky = stop the drug, call the burns unit."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1567–1568",
+"Creamer D et al. UK guidelines for the management of Stevens–Johnson syndrome/toxic epidermal necrolysis in adults 2016. Br J Dermatol 2016;174:1194–1227"
+]
+},
+{
+"id": "der-02",
+"s": "derm",
+"t": "SJS vs TEN – body surface area",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"sjs-ten"
+],
+"q": "In epidermal necrolysis, how are SJS and TEN distinguished?",
+"o": [
+"By the culprit drug",
+"By the percentage of body surface area with epidermal detachment: SJS <10%, overlap 10–30%, TEN >30%",
+"By whether the mucosa is involved",
+"By the presence of fever"
+],
+"a": 1,
+"w": [
+"Many drugs cause both.",
+null,
+"Mucosal involvement occurs in both.",
+"Fever is common to both."
+],
+"e": "SJS and TEN are one disease spectrum. They are classified by the extent of detached or detachable skin: under 10% BSA is SJS, 10–30% is SJS/TEN overlap, and over 30% is TEN. Mortality rises with the extent. Rosen's describes the shared prodrome, mucosal involvement and Nikolsky sign.",
+"p": [
+"<10% SJS, 10–30% overlap, >30% TEN."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1568",
+"Creamer D et al. Br J Dermatol 2016;174:1194–1227"
+]
+},
+{
+"id": "der-03",
+"s": "derm",
+"t": "SCORTEN",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sjs-ten",
+"prognosis"
+],
+"q": "A patient with TEN is being referred to ICU. Which group of variables makes up SCORTEN, the validated severity score used to estimate mortality?",
+"o": [
+"Age, BSA detached, drug class, eosinophil count, CRP, platelet count, INR",
+"Age ≥40, malignancy, HR ≥120, initial BSA detached >10%, urea >10 mmol/L, glucose >14 mmol/L, bicarbonate <20 mmol/L",
+"GCS, MAP, creatinine, bilirubin, platelets, PaO2/FiO2",
+"Fever, mucosal sites involved, Nikolsky sign, BSA, age"
+],
+"a": 1,
+"w": [
+"Not SCORTEN variables.",
+null,
+"These are SOFA components.",
+"Not a validated score."
+],
+"e": "SCORTEN uses seven variables, each scoring 1 point: age ≥40, associated malignancy, heart rate ≥120, initial detached BSA >10%, serum urea >10 mmol/L, glucose >14 mmol/L and bicarbonate <20 mmol/L. Predicted mortality rises steeply with the score: roughly 35% at 3 points and above 90% at 5 or more. Calculate it in the first 24 hours to guide disposition. It is not a reason to delay transfer.",
+"p": [
+"SCORTEN: 7 points, 1 each. 5 or more is grim."
+],
+"r": [
+"Bastuji-Garin S et al. SCORTEN: a severity-of-illness score for toxic epidermal necrolysis. J Invest Dermatol 2000;115:149–153",
+"Creamer D et al. Br J Dermatol 2016;174:1194–1227",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1568"
+]
+},
+{
+"id": "der-04",
+"s": "derm",
+"t": "Staphylococcal scalded skin syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"paediatric",
+"blistering"
+],
+"q": "A 3-year-old has fever, irritability, crusting around the mouth and nose, and tender generalised erythema with superficial peeling in the flexures. The lips and oral mucosa are not involved. What is the most likely diagnosis and treatment?",
+"o": [
+"TEN; stop all medications and transfer to burns",
+"Staphylococcal scalded skin syndrome; IV flucloxacillin (± clindamycin), fluids, analgesia, admit",
+"Scarlet fever; oral penicillin",
+"Kawasaki disease; IVIG and aspirin"
+],
+"a": 1,
+"w": [
+"TEN involves the mucosa and is rare in young children without a drug trigger.",
+null,
+"Scarlet fever has a sandpaper rash and pharyngitis, without sheet-like peeling.",
+"Kawasaki involves the oral mucosa and conjunctivae, and has no superficial sheet-like detachment."
+],
+"e": "Rosen's notes that SSSS mainly affects children aged 6 or under. It begins with perioral crusting and spreads as tender erythema, followed by superficial (intraepidermal, granular-layer) detachment. Exfoliative toxin causes it, the Nikolsky sign is positive, and the mucosa is spared. Treat with an IV antistaphylococcal penicillin; many add clindamycin to suppress toxin production. Give fluids and analgesia, and use gentle skin care.",
+"p": [
+"Positive Nikolsky in a toddler with mucosa spared = SSSS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1567–1568",
+"Therapeutic Guidelines: Antibiotic. Staphylococcal scalded skin syndrome (eTG complete)"
+]
+},
+{
+"id": "der-05",
+"s": "derm",
+"t": "Erythema multiforme",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drug-reaction",
+"rash"
+],
+"q": "A 22-year-old has a symmetrical eruption of fixed target lesions with three concentric zones on the hands and forearms, 10 days after a cold sore. There is minimal oral involvement and he is well. What is the most likely trigger, and what does management involve?",
+"o": [
+"Penicillin; admit for IVIG",
+"Herpes simplex virus; symptomatic care, and consider suppressive antiviral therapy if recurrent",
+"Streptococcus; IV benzylpenicillin",
+"Lyme disease; doxycycline"
+],
+"a": 1,
+"w": [
+"EM minor is mostly infection-triggered. Drugs are more typical of SJS/TEN.",
+null,
+"Not the classic trigger for this picture.",
+"Erythema migrans is a single expanding lesion, not acral targets."
+],
+"e": "Rosen's describes erythema multiforme as acute and usually self-limited, with typical target lesions favouring the extremities, palms and soles. HSV is the commonest precipitant, and in about half of cases no cause is found. EM is now regarded as distinct from SJS/TEN, which has atypical flat targets, widespread distribution and is usually drug-induced.",
+"p": [
+"Raised acral 3-zone targets after a cold sore = EM, not SJS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1569, 1573"
+]
+},
+{
+"id": "der-06",
+"s": "derm",
+"t": "DRESS",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"drug-reaction",
+"eosinophilia"
+],
+"q": "A 68-year-old started allopurinol 5 weeks ago. He has fever, a widespread morbilliform rash, facial oedema and lymphadenopathy. Bloods show eosinophils 2.1 ×10⁹/L, atypical lymphocytes, ALT 410 U/L and creatinine up from baseline. What is the diagnosis and the key management?",
+"o": [
+"Viral exanthem; reassure",
+"DRESS (drug reaction with eosinophilia and systemic symptoms); stop allopurinol, admit, assess organ involvement, and systemic corticosteroids with specialist input",
+"Acute urticaria; oral antihistamine",
+"Erythema multiforme; aciclovir"
+],
+"a": 1,
+"w": [
+"Ignores eosinophilia, facial oedema and organ involvement.",
+null,
+"Urticarial wheals are transient. This is a multisystem reaction.",
+"No target lesions."
+],
+"e": "DRESS typically starts 2–8 weeks after the drug, which is later than most drug eruptions. Common culprits include allopurinol, aromatic anticonvulsants, sulfonamides, vancomycin and abacavir. Facial oedema, eosinophilia and visceral involvement (liver, kidney, lung, heart) are characteristic, and the RegiSCAR score supports the diagnosis. Stop the drug, and record it as an allergy for the patient. Most patients with significant organ involvement need systemic steroids. The illness can relapse during steroid taper, and HHV-6 reactivation is described. Mortality is around 5–10%, mostly from liver failure.",
+"p": [
+"Late-onset rash + facial swelling + eosinophils + raised LFTs = DRESS."
+],
+"r": [
+"Kardaun SH et al. Drug reaction with eosinophilia and systemic symptoms (DRESS): an original multisystem adverse drug reaction. Results from the prospective RegiSCAR study. Br J Dermatol 2013;169:1071–1080",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1567 (drug eruptions)"
+]
+},
+{
+"id": "der-07",
+"s": "derm",
+"t": "Eczema herpeticum",
+"y": "scq",
+"d": "advanced",
+"g": [
+"paediatric",
+"viral",
+"eczema"
+],
+"q": "A 2-year-old with atopic eczema has fever and a rapidly spreading eruption of clustered, monomorphic, punched-out erosions on the face and neck. What is the next step?",
+"o": [
+"Increase topical steroid strength",
+"Start aciclovir (IV if unwell or extensive, or if periocular), and arrange ophthalmology review for any eye involvement",
+"Oral cefalexin alone",
+"Wet wraps and review in a week"
+],
+"a": 1,
+"w": [
+"Potent steroids on uncontrolled HSV worsen dissemination.",
+null,
+"Bacterial superinfection may coexist, but HSV must be treated.",
+"Delays treatment of a medical emergency."
+],
+"e": "Rosen's calls eczema herpeticum a medical emergency. Dome-shaped vesicles evolve into punched-out erosions over eczematous skin, especially on the head, neck and trunk. Treat early with antivirals and check for eye involvement. Swab for HSV PCR, but do not wait for the result.",
+"p": [
+"Eczema + punched-out erosions + fever = aciclovir now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1563–1564"
+]
+},
+{
+"id": "der-08",
+"s": "derm",
+"t": "Bullous pemphigoid vs pemphigus vulgaris",
+"y": "scq",
+"d": "advanced",
+"g": [
+"blistering",
+"elderly"
+],
+"q": "An 82-year-old nursing home resident has weeks of itch, then large tense blisters on urticarial plaques on the thighs and flexures. The mouth is spared and the Nikolsky sign is negative. Which diagnosis is most likely?",
+"o": [
+"Pemphigus vulgaris",
+"Bullous pemphigoid",
+"TEN",
+"Bullous impetigo"
+],
+"a": 1,
+"w": [
+"PV has flaccid, easily ruptured bullae, prominent oral erosions and a positive Nikolsky sign.",
+null,
+"TEN is acute, painful and drug-related, with mucosal involvement and a positive Nikolsky sign.",
+"Bullous impetigo usually causes small, localised flaccid bullae with honey crust, mostly in children."
+],
+"e": "Bullous pemphigoid is the commonest autoimmune blistering disease and favours the elderly. It causes tense subepidermal blisters, often after an itchy urticarial phase, with little mucosal involvement and a negative Nikolsky sign. In pemphigus vulgaris, Rosen's describes flaccid bullae that break easily and a characteristic Nikolsky sign; oral lesions often come first. Both need dermatology input and biopsy. Pemphigus carries the higher mortality, mainly from infection and fluid loss.",
+"p": [
+"Tense = pemphigoid (deeper). Flaccid = pemphigus (superficial)."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1577"
+]
+},
+{
+"id": "der-09",
+"s": "derm",
+"t": "Scabies – treatment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"infestation",
+"community"
+],
+"q": "A 30-year-old has 3 weeks of intense nocturnal itch with burrows in the finger webs and wrists. His partner is also itchy. What is the recommended treatment?",
+"o": [
+"Oral antihistamine only",
+"Permethrin 5% cream applied neck-down (including the scalp in children and the elderly) for 8–14 hours, repeated in 7 days, with simultaneous treatment of all close contacts and hot-washing of linen",
+"Topical hydrocortisone",
+"Oral flucloxacillin"
+],
+"a": 1,
+"w": [
+"Treats the symptom, not the mite.",
+null,
+"Steroids may mask the diagnosis and allow spread.",
+"Only for secondary infection."
+],
+"e": "Rosen's recommends permethrin for scabies. Treat all contacts at the same time or reinfestation follows. Itch can persist for 2–4 weeks after successful treatment. That is not treatment failure, so warn the patient. Oral ivermectin is an alternative, particularly for institutional outbreaks.",
+"p": [
+"Treat everyone in the house on the same day."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1573–1575",
+"Therapeutic Guidelines: Dermatology. Scabies (eTG complete)"
+]
+},
+{
+"id": "der-10",
+"s": "derm",
+"t": "Crusted scabies",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"infestation",
+"remote-health",
+"indigenous-health"
+],
+"q": "A 45-year-old Aboriginal man from a remote Northern Territory community, with HTLV-1 infection, has thick hyperkeratotic crusts on the hands, elbows and buttocks, and recurrent sepsis. Skin scrapings show numerous mites. What is the correct approach?",
+"o": [
+"Single application of permethrin and discharge",
+"Crusted scabies: admit with contact precautions; oral ivermectin on a multi-dose schedule by severity grade, plus topical permethrin and keratolytic therapy; treat sepsis; notify public health and treat household contacts",
+"Topical steroids for psoriasis",
+"Oral antihistamines and follow-up with the GP"
+],
+"a": 1,
+"w": [
+"Crusted scabies carries millions of mites. A single topical treatment fails.",
+null,
+"A misdiagnosis that would spread the infestation.",
+"Inadequate and unsafe."
+],
+"e": "Crusted (Norwegian) scabies occurs with immunosuppression, including HTLV-1 (endemic in central Australia), and causes a massive mite burden. It is highly contagious and often complicated by staphylococcal or streptococcal sepsis, and carries a high mortality. Rosen's describes the hyperkeratotic form and ivermectin therapy. NT protocols grade severity to set the number of ivermectin doses, combined with topical scabicide and keratolytics. Crusted scabies is notifiable in the NT, and a public health response is needed for the household and community.",
+"p": [
+"Crusts + recurrent sepsis + remote community = crusted scabies until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1574–1575",
+"Northern Territory Department of Health. Healthy Skin Program: guidelines for community control of scabies, skin sores, tinea and crusted scabies in the NT (current edition)",
+"Therapeutic Guidelines: Dermatology. Crusted scabies (eTG complete)"
+]
+},
+{
+"id": "der-11",
+"s": "derm",
+"t": "Impetigo (skin sores) in remote Australia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"paediatric",
+"indigenous-health",
+"streptococcal"
+],
+"q": "An 8-year-old from a remote community has multiple purulent and crusted skin sores on the legs. Why does treating these sores matter beyond the skin, and what are the recommended treatment options?",
+"o": [
+"They are cosmetic only; no treatment needed",
+"Group A strep skin infection drives post-streptococcal glomerulonephritis and acute rheumatic fever; treat with oral co-trimoxazole (3 or 5 days) or a single IM benzathine benzylpenicillin",
+"Treat with topical mupirocin for 6 weeks",
+"Oral antivirals"
+],
+"a": 1,
+"w": [
+"False and dangerous in a high-ARF setting.",
+null,
+"Long topical courses breed resistance and are not first-line for widespread sores.",
+"Bacterial, not viral."
+],
+"e": "Skin sores affect a large proportion of children in some remote Australian communities. Group A streptococcal impetigo is linked to APSGN and probably to ARF, and Rosen's notes streptococcal and staphylococcal causes of impetigo. The National Healthy Skin Guideline recommends short-course oral co-trimoxazole or a single dose of IM benzathine benzylpenicillin. Check for haematuria, oedema and hypertension (APSGN) at follow-up.",
+"p": [
+"Skin sores in remote communities are a heart and kidney problem."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1564–1565",
+"Telethon Kids Institute. National Healthy Skin Guideline for the prevention, treatment and public health control of impetigo, scabies, crusted scabies and tinea for Indigenous populations and communities in Australia, 1st ed (2018)"
+]
+},
+{
+"id": "der-12",
+"s": "derm",
+"t": "Acute urticaria",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"urticaria",
+"allergy"
+],
+"q": "A 25-year-old has itchy, transient wheals all over for 6 hours after a viral illness. He has no lip or tongue swelling, no wheeze, no GI symptoms and normal vital signs. What is the best management?",
+"o": [
+"IM adrenaline",
+"A non-sedating second-generation antihistamine (e.g. cetirizine), which may be up-dosed; avoid triggers; return if airway or systemic symptoms",
+"IV promethazine",
+"Prolonged oral steroid course of 4 weeks"
+],
+"a": 1,
+"w": [
+"No features of anaphylaxis.",
+null,
+"Sedating antihistamines are no longer recommended, and IV promethazine can cause tissue injury.",
+"Not routine. At most a very short course for severe symptoms."
+],
+"e": "Acute urticaria (under 6 weeks) is often triggered by a viral infection, drugs or foods, and frequently no cause is found. Rosen's discusses antihistamines for urticaria. ASCIA advises non-sedating antihistamines and recommends against sedating ones. Always screen for anaphylaxis: two or more systems involved, or hypotension or airway compromise, means IM adrenaline.",
+"p": [
+"Wheals alone = antihistamine. Wheals plus anything systemic = adrenaline."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1569",
+"ASCIA. Acute urticaria (information for health professionals)"
+]
+},
+{
+"id": "der-13",
+"s": "derm",
+"t": "Erythema nodosum",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"rash",
+"systemic-disease"
+],
+"q": "A 28-year-old woman has tender red nodules on both shins for a week, with fever and arthralgia. What initial work-up is most useful?",
+"o": [
+"Excision biopsy of each nodule",
+"Throat swab or ASOT, chest X-ray (sarcoidosis/TB), pregnancy test and medication/OCP history, review for IBD symptoms",
+"Doppler ultrasound for DVT",
+"Blood cultures and IV vancomycin"
+],
+"a": 1,
+"w": [
+"Usually unnecessary. Biopsy only if atypical.",
+null,
+"Bilateral tender nodules are not typical of DVT.",
+"Not a sepsis picture."
+],
+"e": "Rosen's lists the associations of erythema nodosum: tuberculosis, sarcoidosis, fungal infections, ulcerative colitis and Crohn's disease, pregnancy, streptococcal infection and drugs. Bilateral hilar lymphadenopathy with EN and arthralgia suggests Löfgren syndrome. Treat the cause and give NSAIDs and rest. Lesions resolve without scarring over weeks.",
+"p": [
+"EN: strep, sarcoid, TB, IBD, pregnancy and pills."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1576"
+]
+},
+{
+"id": "der-14",
+"s": "derm",
+"t": "Erythroderma",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"erythroderma",
+"systemic-complications"
+],
+"q": "A 70-year-old with psoriasis has red, scaling skin over >90% of the body after stopping oral steroids prescribed elsewhere. Temperature 35.4 °C, HR 115. Which complications must be anticipated?",
+"o": [
+"None; it is a skin-only condition",
+"Hypothermia and heat loss, high-output cardiac state, fluid and protein loss, electrolyte disturbance, and secondary infection or sepsis",
+"Only pruritus",
+"Isolated hypercalcaemia"
+],
+"a": 1,
+"w": [
+"Dangerous misconception.",
+null,
+"Underestimates risk.",
+"Not characteristic."
+],
+"e": "Erythroderma (exfoliative dermatitis) means erythema over 90% or more of the body surface. Causes include psoriasis (classically flaring after steroid withdrawal), eczema, drug eruptions and cutaneous T-cell lymphoma. Widespread skin vasodilatation causes heat loss, increased cardiac output and fluid and protein loss, and the broken barrier invites infection. Rosen's advises admission for generalised erythema and exfoliation because of skin breakdown and secondary infection. Manage like a burn: warm environment, fluids, emollients, and avoid stopping steroids abruptly.",
+"p": [
+"Red all over = skin failure. Warm, fluid and admit."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1563, 1567"
+]
+},
+{
+"id": "der-15",
+"s": "derm",
+"t": "Fever and petechial rash in an adult",
+"y": "scq",
+"d": "advanced",
+"g": [
+"rash",
+"sepsis",
+"meningococcal"
+],
+"q": "A 19-year-old university student has fever, myalgia and a new non-blanching petechial rash on the legs that is spreading. BP 95/50. What is the immediate priority?",
+"o": [
+"Wait for blood cultures and FBC before antibiotics",
+"Immediate IV ceftriaxone (or benzylpenicillin) after blood cultures if they can be taken without delay; resuscitate; notify public health",
+"Discharge with oral amoxicillin",
+"Arrange outpatient dermatology review"
+],
+"a": 1,
+"w": [
+"Antibiotics must not be delayed for tests.",
+null,
+"Unsafe.",
+"Unsafe."
+],
+"e": "Fever with a petechial or purpuric rash is meningococcaemia until proven otherwise. Rosen's notes that some viral exanthems, such as echovirus 9, can mimic it, but you cannot safely tell them apart at the bedside. Give antibiotics within minutes. Purpura fulminans with shock needs aggressive resuscitation. Close contacts need clearance antibiotics, arranged through public health.",
+"p": [
+"Fever + petechiae = ceftriaxone first, questions later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1570",
+"Therapeutic Guidelines: Antibiotic. Meningococcal sepsis (eTG complete)"
+]
+},
+{
+"id": "der-16",
+"s": "derm",
+"t": "Bilateral red legs – cellulitis mimic",
+"y": "scq",
+"d": "advanced",
+"g": [
+"cellulitis",
+"diagnostic-error"
+],
+"q": "A 76-year-old with heart failure has both lower legs red, warm, scaly and itchy, with pitting oedema and haemosiderin staining. She is afebrile, her WCC is normal and it has been there for weeks. What is the most likely diagnosis?",
+"o": [
+"Bilateral cellulitis requiring IV cefazolin",
+"Venous stasis dermatitis: compression (if arterial supply adequate), leg elevation, emollients, and a short course of topical steroid",
+"Necrotising fasciitis",
+"DVT in both legs"
+],
+"a": 1,
+"w": [
+"Bilateral cellulitis is rare. Over-diagnosing it leads to unnecessary admissions and antibiotics.",
+null,
+"No systemic toxicity or pain out of proportion.",
+"Bilateral simultaneous DVT is uncommon and does not cause scaly itchy dermatitis."
+],
+"e": "Cellulitis is almost always unilateral. Bilateral, chronic, itchy, scaly erythema with oedema and haemosiderin staining is venous stasis dermatitis. Pseudocellulitis is common: up to a third of patients admitted with 'cellulitis' have another diagnosis. Check ankle–brachial index before compression. Treat with emollients, a short course of topical steroid and leg elevation.",
+"p": [
+"Two red legs ≠ cellulitis."
+],
+"r": [
+"Weng QY et al. Costs and consequences associated with misdiagnosed lower extremity cellulitis. JAMA Dermatol 2017;153:141–146",
+"Therapeutic Guidelines: Dermatology. Venous (stasis) dermatitis (eTG complete)"
+]
+},
+{
+"id": "der-17",
+"s": "derm",
+"t": "SJS/TEN SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"sjs-ten",
+"saq"
+],
+"q": "A 40-year-old started trimethoprim–sulfamethoxazole 10 days ago. She now has fever, painful skin with dusky macules and flaccid blisters over about 25% of the body, oral and genital erosions, and red eyes. (a) Give the likely diagnosis and how you would classify it. (b) Outline your ED management. (c) What determines disposition?",
+"m": [
+[
+"SJS/TEN overlap (10–30% BSA detached); culprit drug: sulfonamide",
+2,
+[
+"overlap",
+"sjs",
+"ten",
+"sulfonamide",
+"cotrimoxazole",
+"trimethoprim"
+]
+],
+[
+"Stop the culprit and all non-essential drugs; record allergy",
+1,
+[
+"stop",
+"cease",
+"withdraw",
+"allergy"
+]
+],
+[
+"Burn-style supportive care: warm room, IV fluids (less than burns formulas), analgesia, non-adherent dressings, avoid adhesives and shearing",
+2,
+[
+"warm",
+"fluid",
+"analges",
+"dressing",
+"burn"
+]
+],
+[
+"Early ophthalmology review (lubricants, prevent synechiae), plus mouth and urogenital care; catheter if needed",
+2,
+[
+"ophthalm",
+"eye",
+"mouth",
+"urogenital",
+"catheter"
+]
+],
+[
+"Bloods including urea, glucose, bicarbonate for SCORTEN; cultures if febrile; no prophylactic antibiotics",
+1,
+[
+"scorten",
+"urea",
+"glucose",
+"bicarbonate",
+"culture"
+]
+],
+[
+"Disposition: transfer to burns unit/ICU given >10% BSA and SCORTEN; dermatology input re adjuncts (e.g. ciclosporin, IVIG are controversial)",
+2,
+[
+"burns unit",
+"icu",
+"dermatolog",
+"ciclosporin",
+"ivig"
+]
+]
+],
+"e": "SJS/TEN overlap, caused by a sulfonamide. Survival depends on stopping the drug early and on expert supportive care in a burns or ICU setting. Rosen's advises management in a centre with burns expertise. The UK guidelines detail eye, mouth and urogenital care. Systemic adjuncts remain controversial.",
+"p": [
+"Eyes, mouth, genitals: examine and protect all three."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1567–1568",
+"Creamer D et al. Br J Dermatol 2016;174:1194–1227",
+"Bastuji-Garin S et al. J Invest Dermatol 2000;115:149–153"
+]
+},
+{
+"id": "der-18",
+"s": "derm",
+"t": "Dangerous rash with fever SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"rash",
+"sepsis",
+"saq"
+],
+"q": "List the life-threatening causes of fever with rash that an emergency physician must consider, with one distinguishing clinical feature of each.",
+"m": [
+[
+"Meningococcaemia: non-blanching petechiae/purpura, rapid progression, shock",
+2,
+[
+"meningococc",
+"petechia",
+"purpura"
+]
+],
+[
+"Toxic shock syndrome: diffuse erythroderma, hypotension, multi-organ involvement, later palmar desquamation",
+2,
+[
+"toxic shock",
+"erythroderma",
+"desquam"
+]
+],
+[
+"SJS/TEN: painful skin, mucosal erosions, Nikolsky positive, recent drug",
+2,
+[
+"sjs",
+"ten",
+"nikolsky",
+"mucos"
+]
+],
+[
+"Necrotising soft tissue infection: pain out of proportion, bullae, crepitus",
+1,
+[
+"necrotising",
+"necrotizing",
+"crepitus",
+"out of proportion"
+]
+],
+[
+"Rickettsial infection (e.g. Queensland tick typhus, scrub typhus): eschar, tick exposure, travel to tropical north",
+1,
+[
+"rickett",
+"typhus",
+"eschar",
+"tick"
+]
+],
+[
+"DRESS: late-onset rash, facial oedema, eosinophilia, hepatitis",
+1,
+[
+"dress",
+"eosinophil"
+]
+],
+[
+"Kawasaki disease (child): fever ≥5 days, conjunctivitis, mucosal changes, extremity changes; plus infective endocarditis (splinter haemorrhages, Janeway lesions)",
+1,
+[
+"kawasaki",
+"endocarditis",
+"janeway"
+]
+]
+],
+"e": "Rosen's organises rash by morphology and stresses identifying the toxic patient early. Petechial or purpuric, desquamating, blistering or necrotic features with fever all mean you should act first and refine the diagnosis later.",
+"p": [
+"Fever + rash + unwell = treat as sepsis while you work it out."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, pp 1567–1570, 1577",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 134 Tick-Borne Illnesses, pp 1795, 1798–1802"
+]
+}
+]

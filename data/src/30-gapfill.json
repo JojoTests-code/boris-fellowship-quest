@@ -1,0 +1,1220 @@
+[
+{
+"id": "res-51",
+"s": "resus",
+"t": "Palliative care – terminal breathlessness",
+"y": "scq",
+"d": "advanced",
+"g": [
+"palliative",
+"end-of-life"
+],
+"q": "A 78-year-old with metastatic lung cancer, on a documented comfort-care plan, presents from home with distressing breathlessness. SpO2 93% on room air, RR 30. He is opioid-naive. What is the most appropriate initial symptom management?",
+"o": [
+"High-flow oxygen at 15 L/min by non-rebreather",
+"Low-dose opioid (e.g. morphine 1–2.5 mg SC, titrated), a fan to the face, upright positioning, and calm reassurance",
+"Non-invasive ventilation",
+"IV furosemide 80 mg"
+],
+"a": 1,
+"w": [
+"Oxygen gives no extra benefit for breathlessness in non-hypoxaemic palliative patients, and a mask can add distress.",
+null,
+"Usually inconsistent with comfort-focused goals and poorly tolerated.",
+"No evidence of fluid overload is given."
+],
+"e": "Low-dose opioids are first-line for refractory breathlessness in advanced illness. Facial airflow from a fan and positioning help. Use oxygen only if it relieves symptoms in a hypoxaemic patient. Benzodiazepines are second-line, for associated anxiety. Confirm the goals of care with the patient and family and document them, then involve the palliative care team.",
+"p": [
+"Breathless and palliative: morphine plus a fan beats a mask."
+],
+"r": [
+"Therapeutic Guidelines: Palliative Care (eTG complete). Breathlessness",
+"Galbraith S et al. Does the use of a handheld fan improve chronic dyspnea? A randomized, controlled, crossover trial. J Pain Symptom Manage 2010;39:831–838"
+]
+},
+{
+"id": "res-52",
+"s": "resus",
+"t": "Palliative care – terminal secretions and agitation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"palliative",
+"end-of-life"
+],
+"q": "An 85-year-old in the last days of life from dementia is restless and has noisy rattling breathing. Family are distressed. Which management is most appropriate?",
+"o": [
+"Deep oropharyngeal suctioning every 30 minutes and IV fluids",
+"Reposition, explain the 'death rattle' to family, consider SC anticholinergic (e.g. glycopyrronium or hyoscine butylbromide); look for reversible causes of agitation (pain, urinary retention, faecal loading) and give SC midazolam ± haloperidol as needed",
+"IV antibiotics for aspiration",
+"Restraints to prevent falls"
+],
+"a": 1,
+"w": [
+"Suctioning is distressing and stimulates secretions. Fluids may worsen secretions.",
+null,
+"Not consistent with goals at end of life unless specifically wanted.",
+"Restraint worsens agitation and harms dignity."
+],
+"e": "Noisy breathing at the end of life usually distresses families more than patients. Anticholinergics work best started early, before secretions accumulate. Terminal restlessness needs a check for treatable causes (a full bladder, constipation, pain, drug toxicity) before sedation. Subcutaneous midazolam is commonly used, and haloperidol suits delirium-predominant agitation. Communicating clearly with the family is part of the treatment.",
+"p": [
+"Check the bladder before you sedate."
+],
+"r": [
+"Therapeutic Guidelines: Palliative Care (eTG complete). Care of the dying patient: terminal respiratory secretions; terminal restlessness"
+]
+},
+{
+"id": "res-53",
+"s": "resus",
+"t": "Advance care directives and goals of care",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"palliative",
+"ethics",
+"law"
+],
+"q": "A 90-year-old with advanced heart failure arrives in cardiac arrest from a nursing home. Paramedics have started CPR. Staff bring a valid advance care directive, completed when he had capacity, refusing CPR. What should you do?",
+"o": [
+"Continue CPR because the family have not yet arrived",
+"Stop resuscitation and provide comfort care: a valid advance care directive refusal made with capacity is legally binding in Australia, and the situation matches the refusal",
+"Continue for 20 minutes and then stop",
+"Ask the nursing home doctor to decide over the phone"
+],
+"a": 1,
+"w": [
+"A valid, applicable refusal does not need family agreement.",
+null,
+"Continuing treatment the patient has validly refused is not lawful.",
+"The treating team in front of the patient decides, applying the directive."
+],
+"e": "In Australia, a competent adult's advance refusal of treatment, if valid and applicable to the situation, must be respected under common law and state or territory legislation. Check that the document is authentic and applies, then stop CPR and support the family. If there is genuine doubt about validity, emergency treatment can proceed while it is clarified. Document carefully. The details of legislation and of substitute decision-maker hierarchies vary by jurisdiction.",
+"p": [
+"A valid, applicable refusal is binding, even in the resus bay."
+],
+"r": [
+"Advance Care Planning Australia. Advance care planning and the law (state and territory summaries)",
+"White B, McDonald F, Willmott L (eds). Health law in Australia, 3rd ed. Thomson Reuters, 2018: refusal of treatment and advance directives",
+"Medical Board of Australia. Good medical practice: a code of conduct for doctors in Australia (2020)"
+]
+},
+{
+"id": "res-54",
+"s": "resus",
+"t": "Aeromedical retrieval – gas expansion",
+"y": "scq",
+"d": "advanced",
+"g": [
+"retrieval",
+"aeromedical",
+"physiology"
+],
+"q": "You are preparing an intubated trauma patient with a small traumatic pneumothorax (no drain) for fixed-wing transfer. Which preparation is most important because of the effect of altitude on trapped gas?",
+"o": [
+"Nothing; pressurised cabins remove all risk",
+"Insert an intercostal catheter before flight, and monitor or fill the ETT cuff with saline; use an NG tube and check air-filled devices",
+"Increase the tidal volume",
+"Give prophylactic antibiotics"
+],
+"a": 1,
+"w": [
+"Cabins are usually pressurised to about 6,000–8,000 ft, not to sea level, so gas still expands about 25–30%.",
+null,
+"Expansion is a closed-space problem. Bigger breaths in a ventilated patient with an undrained pneumothorax risk tension.",
+"Not relevant to gas expansion."
+],
+"e": "Boyle's law: as ambient pressure falls with altitude, trapped gas expands. Rosen's describes the effects on closed body spaces (pneumothorax, bowel, middle ear, sinuses) and on equipment, including ETT and LMA cuffs, air splints and IV fluid systems. Drain pneumothoraces before flight. Use saline-filled cuffs or monitor cuff pressure. Decompress the stomach. The cabin altitude can be lowered, even to sea-level pressure, at the cost of fuel and range.",
+"p": [
+"Up goes the plane, up goes the pneumothorax."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 191 Air Medical Transport, pp 2442–2443"
+]
+},
+{
+"id": "res-55",
+"s": "resus",
+"t": "Aeromedical retrieval – hypoxia at altitude",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"retrieval",
+"aeromedical",
+"physiology"
+],
+"q": "A patient with pneumonia has SpO2 93% on 4 L/min nasal prongs before a fixed-wing retrieval. What should you expect at a cabin altitude of 8,000 ft?",
+"o": [
+"No change",
+"A fall in SpO2 because of the lower partial pressure of inspired oxygen; plan a higher FiO2 (or a lower cabin altitude) and continuous monitoring",
+"A rise in SpO2",
+"A rise in PaCO2 only"
+],
+"a": 1,
+"w": [
+"PiO2 falls with altitude.",
+null,
+"The opposite happens.",
+"Oxygenation is the main problem."
+],
+"e": "Total pressure and the partial pressure of oxygen fall as altitude rises, so marginal patients desaturate. Rosen's explains that Boyle's and Dalton's laws together account for hypoxia at altitude. Anticipate the problem: increase FiO2, consider intubating before departure if the reserve is poor, or request a lower cabin altitude.",
+"p": [
+"Marginal on the ground means hypoxic in the air."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 191 Air Medical Transport, pp 2442–2443"
+]
+},
+{
+"id": "res-56",
+"s": "resus",
+"t": "Retrieval – decompression illness transport",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"retrieval",
+"diving",
+"aeromedical"
+],
+"q": "A diver with neurological decompression illness needs transfer from a regional hospital to a hyperbaric unit 600 km away. Which transport requirement matters most?",
+"o": [
+"Any aircraft at normal cruising altitude",
+"Keep the cabin altitude below about 1000 ft (sea-level cabin pressure in a fixed-wing aircraft; an unpressurised helicopter no more than about 500 ft above the departure point), with 100% oxygen and IV fluids",
+"Ground transport over a mountain range to avoid flying",
+"Delay transfer for 24 hours to stabilise"
+],
+"a": 1,
+"w": [
+"Lower ambient pressure enlarges nitrogen bubbles and worsens DCI.",
+null,
+"Mountain roads also expose the patient to altitude.",
+"Recompression is time-critical."
+],
+"e": "Rosen's explains that lower ambient pressure lets bubbles expand. Ground transport is preferred when it is feasible and does not cross high terrain. If flying, keep the cabin pressure below 1000 ft, and keep unpressurised helicopters within about 500 ft of the departure altitude. Normal commercial cabins sit at 5000–8000 ft. Give 100% oxygen throughout. Contact the hyperbaric unit and the state retrieval coordination service early.",
+"p": [
+"DCI flies at sea level or not at all."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, p 1925",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 191 Air Medical Transport, pp 2442–2443"
+]
+},
+{
+"id": "res-57",
+"s": "resus",
+"t": "Anaphylaxis – observation and discharge",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anaphylaxis",
+"allergy",
+"disposition"
+],
+"q": "A 30-year-old had anaphylaxis to peanut, with resolution after one dose of IM adrenaline. Which discharge plan meets ASCIA guidance?",
+"o": [
+"Discharge immediately with oral antihistamines",
+"Observe for at least 4 hours after the last adrenaline dose (longer if severe, required repeated adrenaline, or presenting at night), then discharge with an adrenaline autoinjector, training, an ASCIA action plan, and allergist referral",
+"Admit for 48 hours",
+"Discharge with a 5-day steroid course instead of an autoinjector"
+],
+"a": 1,
+"w": [
+"Too soon, and no autoinjector.",
+null,
+"Not routinely necessary.",
+"Steroids do not replace adrenaline and have not been shown to prevent biphasic reactions."
+],
+"e": "Rosen's notes that biphasic reactions can recur hours after resolution and cannot be reliably predicted. ASCIA recommends observation for at least 4 hours after the last adrenaline dose, with overnight observation in higher-risk situations. Every patient should leave with an autoinjector prescription, device training, an action plan and specialist referral.",
+"p": [
+"No one leaves without the pen, the plan and the referral."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 119 Allergy, Hypersensitivity, Angioedema, and Anaphylaxis, pp 1550, 1554",
+"ASCIA. Acute management of anaphylaxis guidelines (current)"
+]
+},
+{
+"id": "obs-51",
+"s": "og",
+"t": "Gonorrhoea – treatment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"sti",
+"sexual-health"
+],
+"q": "A 24-year-old woman's endocervical NAAT is positive for gonorrhoea. Which is the recommended first-line treatment in Australia?",
+"o": [
+"Oral amoxicillin 3 g",
+"Ceftriaxone 500 mg IM (in 1% lidocaine) plus azithromycin 1 g orally as a single dose, then contact tracing and test of cure as advised",
+"Oral ciprofloxacin 500 mg",
+"Doxycycline alone for 7 days"
+],
+"a": 1,
+"w": [
+"Widespread resistance.",
+null,
+"Widespread resistance. Only if susceptibility is confirmed.",
+"Inadequate for gonorrhoea."
+],
+"e": "Dual therapy (ceftriaxone plus azithromycin) remains standard in Australian guidelines because of antimicrobial resistance. Take a culture before treatment where possible for susceptibility testing. Test for other STIs, including HIV and syphilis, and arrange partner notification. Rosen's describes ceftriaxone-based therapy.",
+"p": [
+"Gonorrhoea: ceftriaxone IM plus azithromycin, then tell the partners."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1314–1315",
+"Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine (ASHM). Australian STI Management Guidelines for use in primary care (online, current version)"
+]
+},
+{
+"id": "obs-52",
+"s": "og",
+"t": "Pelvic inflammatory disease – outpatient treatment",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sti",
+"pid"
+],
+"q": "A 22-year-old has lower abdominal pain, cervical motion tenderness and adnexal tenderness. Pregnancy test negative, she is afebrile and tolerating oral intake. Ultrasound shows no tubo-ovarian abscess. What is the appropriate regimen?",
+"o": [
+"Azithromycin 1 g single dose only",
+"Ceftriaxone 500 mg IM/IV stat plus metronidazole 400 mg bd and doxycycline 100 mg bd for 14 days, with review in 48–72 hours",
+"Admit for laparoscopy",
+"No treatment until NAAT results"
+],
+"a": 1,
+"w": [
+"Inadequate for PID.",
+null,
+"Not needed for mild–moderate PID.",
+"Treat empirically. A low threshold prevents infertility and ectopic pregnancy."
+],
+"e": "PID is a clinical diagnosis with a low threshold for treatment. Australian guidelines use ceftriaxone plus 14 days of doxycycline and metronidazole for mild to moderate disease. Admit if she is pregnant, has a tubo-ovarian abscess, is severely unwell, or fails oral therapy. Arrange partner treatment.",
+"p": [
+"PID: treat on suspicion; 14 days, not 1."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1320–1321, 1324–1325",
+"Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine (ASHM). Australian STI Management Guidelines for use in primary care (online, current version)",
+"Therapeutic Guidelines: Antibiotic. Pelvic inflammatory disease (eTG complete)"
+]
+},
+{
+"id": "inf-51",
+"s": "id",
+"t": "Syphilis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sti",
+"syphilis",
+"indigenous-health"
+],
+"q": "A 26-year-old from northern Queensland has a non-itchy maculopapular rash including the palms and soles, generalised lymphadenopathy and a healed painless genital ulcer from 2 months ago. What is the diagnosis and treatment?",
+"o": [
+"Pityriasis rosea; reassure",
+"Secondary syphilis; benzathine benzylpenicillin 2.4 million units IM single dose (after serology), warn about the Jarisch–Herxheimer reaction, notify, and trace contacts (and test for pregnancy and HIV)",
+"Drug eruption; stop medications",
+"Scabies; permethrin"
+],
+"a": 1,
+"w": [
+"Palm and sole involvement plus a previous chancre suggests syphilis.",
+null,
+"No drug history.",
+"Not itchy, and no burrows."
+],
+"e": "Rosen's describes secondary syphilis with a palm and sole rash and lymphadenopathy, and recommends benzathine penicillin for early syphilis. Australia has had an ongoing syphilis outbreak, centred on young Aboriginal and Torres Strait Islander people in northern and central Australia, with cases of congenital syphilis. Test every patient with a suggestive rash, and screen in pregnancy. Syphilis is notifiable.",
+"p": [
+"Rash on palms and soles: think syphilis, test, treat, notify."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1315–1317",
+"Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine (ASHM). Australian STI Management Guidelines for use in primary care (online, current version)",
+"Australian Government Department of Health. Infectious syphilis outbreak in northern Australia (surveillance updates)"
+]
+},
+{
+"id": "inf-52",
+"s": "id",
+"t": "Non-occupational HIV PEP",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hiv",
+"pep",
+"sexual-health"
+],
+"q": "A 30-year-old man presents 20 hours after condomless receptive anal intercourse with a casual male partner of unknown HIV status. What is the right approach?",
+"o": [
+"Reassure; the risk is negligible",
+"Offer nPEP as soon as possible (within 72 h) per the ASHM national PEP guidelines; baseline HIV, hepatitis B/C, syphilis and STI testing; a 28-day course with follow-up testing, then discuss PrEP",
+"Wait for the partner to be tested",
+"Give a single dose of azithromycin"
+],
+"a": 1,
+"w": [
+"This is one of the highest-risk sexual exposures.",
+null,
+"Delay reduces efficacy. Only start it if the partner can be tested quickly, with a confirmed undetectable viral load.",
+"Does not prevent HIV."
+],
+"e": "Non-occupational PEP should start as early as possible, within 72 hours. Receptive anal intercourse is the highest-risk sexual exposure. The ASHM guidelines set out the regimen by exposure and source risk. A source on effective treatment with an undetectable viral load does not transmit HIV sexually (U=U). Link the patient to sexual health services for follow-up and PrEP. Rosen's describes prophylaxis after sexual exposure.",
+"p": [
+"72 hours, 28 days, then PrEP."
+],
+"r": [
+"ASHM. National guidelines for post-exposure prophylaxis after non-occupational and occupational exposure to HIV (current, Australia)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, pp 868, 871"
+]
+},
+{
+"id": "inf-53",
+"s": "id",
+"t": "Rickettsial infection in Australia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"tick-borne",
+"rickettsial",
+"travel"
+],
+"q": "A 40-year-old returned from camping in the Litchfield area (NT) 9 days ago with fever, headache, myalgia, a maculopapular rash and a black eschar in the groin. What is the treatment?",
+"o": [
+"Amoxicillin",
+"Doxycycline 100 mg orally bd (start empirically; do not wait for serology), for at least 7 days",
+"Ceftriaxone alone",
+"Supportive care only"
+],
+"a": 1,
+"w": [
+"Rickettsiae are intracellular, and beta-lactams are ineffective.",
+null,
+"Ineffective against rickettsiae.",
+"Untreated scrub typhus can cause ARDS, encephalitis and death."
+],
+"e": "Australia has scrub typhus (Orientia tsutsugamushi) in tropical northern Queensland, the NT and the Kimberley, and Queensland tick typhus (Rickettsia australis) along the east coast. Flinders Island spotted fever also occurs. Fever plus an eschar after exposure should prompt empirical doxycycline, including in children. Serology is retrospective. Rosen's states that doxycycline is the drug of choice for rickettsial disease.",
+"p": [
+"Fever + eschar + the bush = doxycycline today."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 134 Tick-Borne Illnesses, pp 1798–1802",
+"Therapeutic Guidelines: Antibiotic. Rickettsial infections (eTG complete)"
+]
+},
+{
+"id": "inf-54",
+"s": "id",
+"t": "Lyme-like illness in Australia (DSCATT)",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tick-borne",
+"chronic-illness",
+"communication"
+],
+"q": "A 45-year-old with 2 years of fatigue, myalgia and 'brain fog' believes she has Lyme disease from a tick bite near Sydney. She requests IV antibiotics from the ED. What is the most appropriate approach?",
+"o": [
+"Start 4 weeks of IV ceftriaxone",
+"Acknowledge her symptoms, explain there is no evidence of locally acquired classical Lyme borreliosis in Australia, check for alternative treatable diagnoses, and refer to her GP/specialist under the national DSCATT clinical pathway; avoid prolonged antibiotics",
+"Tell her the symptoms are psychological and discharge",
+"Order overseas 'Lyme' testing"
+],
+"a": 1,
+"w": [
+"Prolonged antibiotics have no proven benefit and cause harm, including line sepsis and C. difficile.",
+null,
+"Dismissive and unsupported. Many have treatable alternative diagnoses.",
+"Non-accredited laboratory tests produce false positives."
+],
+"e": "The Australian Government's DSCATT (Debilitating Symptom Complexes Attributed to Ticks) clinical pathway recommends taking these symptoms seriously, doing a thorough assessment for other diagnoses, and providing coordinated multidisciplinary care, without prolonged antibiotics. Rosen's describes Lyme disease as a North American and European illness. It is acquired overseas, not locally in Australia.",
+"p": [
+"Validate the suffering, investigate properly, but no IV antibiotics."
+],
+"r": [
+"Australian Government Department of Health. Debilitating Symptom Complexes Attributed to Ticks (DSCATT) clinical pathway (2020)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 134 Tick-Borne Illnesses, pp 1785–1786"
+]
+},
+{
+"id": "inf-55",
+"s": "id",
+"t": "Fever after solid organ transplant",
+"y": "scq",
+"d": "advanced",
+"g": [
+"transplant",
+"immunocompromised"
+],
+"q": "A kidney transplant recipient 3 months post-transplant (on tacrolimus, mycophenolate and prednisolone) has fever, dry cough and hypoxia. Which pathogens are most characteristic of this time window?",
+"o": [
+"Only community-acquired pathogens",
+"Opportunistic infections, e.g. CMV and Pneumocystis jirovecii, as well as conventional pathogens; discuss with the transplant team early",
+"Nosocomial wound infections only",
+"Varicella only"
+],
+"a": 1,
+"w": [
+"That is the profile after 6 months, in a patient doing well.",
+null,
+"Typical of the first month.",
+"Too narrow."
+],
+"e": "Rosen's describes a timeline for post-transplant infection. The first month is dominated by nosocomial and surgical infections. Months 1–6 bring opportunistic infections such as CMV, PJP, fungi and nocardia, especially once prophylaxis stops. After 6 months, community pathogens predominate, unless rejection therapy has intensified immunosuppression. Immunosuppression blunts fever and other signs. Do not adjust immunosuppressants without the transplant team.",
+"p": [
+"Transplant timeline: 1 month nosocomial, 1–6 months opportunistic, then community."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 184 The Solid Organ Transplant Patient, pp 2369–2370, 2372–2373"
+]
+},
+{
+"id": "ren-51",
+"s": "renal",
+"t": "Tacrolimus toxicity – drug interaction",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"transplant",
+"drug-interaction",
+"aki"
+],
+"q": "A renal transplant patient on tacrolimus was started on clarithromycin for pneumonia 4 days ago. He now has tremor, headache, creatinine double baseline and K⁺ 6.2 mmol/L. What is the mechanism?",
+"o": [
+"Clarithromycin-induced interstitial nephritis only",
+"CYP3A4 inhibition by clarithromycin raising tacrolimus levels, causing calcineurin inhibitor nephrotoxicity, hyperkalaemia and neurotoxicity",
+"Acute rejection from low tacrolimus levels",
+"Rhabdomyolysis from statins"
+],
+"a": 1,
+"w": [
+"Possible, but it does not explain the tremor and neurotoxicity.",
+null,
+"Rejection follows low levels, for example with CYP inducers such as rifampicin.",
+"No statin is mentioned."
+],
+"e": "Calcineurin inhibitors (tacrolimus, ciclosporin) are metabolised by CYP3A4. Macrolides (except azithromycin), azole antifungals, diltiazem, verapamil and grapefruit raise their levels. Rifampicin, carbamazepine, phenytoin and St John's wort lower them, risking rejection. Rosen's lists these interactions and the toxicities: nephrotoxicity, hyperkalaemia, tremor, hypertension and PRES. Check a trough level, treat the hyperkalaemia, stop the interacting drug and involve the transplant team.",
+"p": [
+"Transplant patient + new antibiotic: check the interaction before you prescribe."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 184 The Solid Organ Transplant Patient, p 2371"
+]
+},
+{
+"id": "gas-51",
+"s": "gi",
+"t": "Bloody diarrhoea – STEC",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gastroenteritis",
+"hus"
+],
+"q": "A 6-year-old has 3 days of bloody diarrhoea and cramping without fever after a farm visit. Stool PCR shows Shiga toxin-producing E. coli. Which management is correct?",
+"o": [
+"Azithromycin and loperamide",
+"Supportive care with hydration; avoid antibiotics and antimotility agents; monitor FBC, film, creatinine and urine output for HUS; notify public health",
+"Ciprofloxacin",
+"Discharge without follow-up"
+],
+"a": 1,
+"w": [
+"Both are associated with a higher risk of HUS in STEC.",
+null,
+"Antibiotics may increase toxin release.",
+"HUS typically develops 5–10 days after the diarrhoea starts, so arrange follow-up."
+],
+"e": "Rosen's notes that antibiotics are generally avoided in STEC (E. coli O157 and others) because of the possible increased risk of haemolytic uraemic syndrome. Watch for falling platelets, haemolysis and rising creatinine. Isotonic volume expansion may protect the kidneys. STEC and HUS are notifiable.",
+"p": [
+"Bloody diarrhoea in a child: no antibiotics until STEC is excluded, and watch for HUS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1234–1235, 1239–1240"
+]
+},
+{
+"id": "pae-51",
+"s": "paeds",
+"t": "Dehydration assessment and rehydration",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"gastroenteritis",
+"dehydration"
+],
+"q": "A 2-year-old with gastroenteritis has prolonged capillary refill, reduced skin turgor and deep breathing, but is alert. Vomiting has settled after ondansetron. What is the preferred rehydration approach?",
+"o": [
+"IV 20 mL/kg bolus then maintenance as first-line",
+"Oral rehydration solution in small frequent volumes, or rapid nasogastric rehydration if oral fails; IV if shocked or NG fails",
+"Fruit juice and lemonade",
+"Nil by mouth for 6 hours"
+],
+"a": 1,
+"w": [
+"IV is reserved for shock, or for when the enteral route fails.",
+null,
+"Hyperosmolar drinks worsen diarrhoea.",
+"Prolongs dehydration."
+],
+"e": "The best single signs of dehydration are prolonged capillary refill, abnormal skin turgor and an abnormal respiratory pattern. Rosen's supports oral rehydration therapy as first-line for mild to moderate dehydration, with NG rehydration as an effective alternative. Australian paediatric guidelines (RCH, PREDICT) favour rapid NG rehydration when oral intake fails.",
+"p": [
+"ORS first, the NG tube second, the drip last."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 173 Infectious Diarrheal Disease and Dehydration, pp 2191–2193, 2196–2200",
+"Steiner MJ et al. Is this child dehydrated? JAMA 2004;291:2746–2754",
+"Royal Children's Hospital Melbourne. Clinical practice guideline: Gastroenteritis"
+]
+},
+{
+"id": "pae-52",
+"s": "paeds",
+"t": "Incomplete Kawasaki disease",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"kawasaki",
+"cardiology"
+],
+"q": "A 4-month-old has 7 days of fever, irritability and only conjunctival injection. CRP 120 mg/L, platelets 520 ×10⁹/L, albumin 28 g/L, sterile pyuria. No other source is found. What is the next step?",
+"o": [
+"Discharge; criteria for Kawasaki disease are not met",
+"Consider incomplete Kawasaki disease: urgent echocardiography and paediatric discussion regarding IVIG and aspirin",
+"Repeat bloods in a week",
+"Oral antibiotics for UTI"
+],
+"a": 1,
+"w": [
+"Infants under 6 months often present incompletely and have the highest risk of coronary aneurysm.",
+null,
+"Delay increases the aneurysm risk. IVIG is most effective within 10 days.",
+"Sterile pyuria is part of the Kawasaki picture, not proof of UTI."
+],
+"e": "Rosen's notes that incomplete Kawasaki disease is commonest in infants under 6 months. Every child with suspected classic or incomplete Kawasaki disease needs echocardiography. The AHA algorithm uses prolonged fever plus supportive labs (CRP, albumin, ALT, platelets, WCC, sterile pyuria, anaemia) to guide treatment.",
+"p": [
+"Young infant + long fever + inflamed bloods = think incomplete Kawasaki."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 171 Cardiac Disorders, pp 2161–2164",
+"McCrindle BW et al. Diagnosis, treatment, and long-term management of Kawasaki disease: AHA scientific statement. Circulation 2017;135:e927–e999"
+]
+},
+{
+"id": "neu-51",
+"s": "neuro",
+"t": "First seizure – driving advice",
+"y": "scq",
+"d": "advanced",
+"g": [
+"seizure",
+"driving",
+"law"
+],
+"q": "A 32-year-old private car driver has had a first unprovoked generalised seizure. Workup is normal and he is going home. What driving advice should you give under the Austroads Assessing Fitness to Drive standards?",
+"o": [
+"He may drive tomorrow",
+"He should not drive for a minimum of 6 months (private licence; longer for commercial), subject to specialist review; document the advice and remind him of his duty to notify the licensing authority",
+"He may drive if accompanied",
+"No restriction if the EEG is normal"
+],
+"a": 1,
+"w": [
+"Unsafe.",
+null,
+"Not permitted.",
+"A normal EEG does not remove the standard."
+],
+"e": "Assessing Fitness to Drive sets the medical standards for driving in Australia. After a first seizure, a private licence holder generally must not drive for at least 6 months, with stricter standards for commercial vehicles. Doctors must advise and document. In most jurisdictions the patient is responsible for notifying the licensing authority, but reporting laws differ (for example, mandatory reporting in SA and the NT). Rosen's discusses driving advice after seizures.",
+"p": [
+"First seizure: no driving, document the advice, refer to neurology."
+],
+"r": [
+"Austroads & National Transport Commission. Assessing Fitness to Drive for commercial and private vehicle drivers (2022 ed), Neurological conditions: seizures and epilepsy",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, pp 1376, 1384"
+]
+},
+{
+"id": "car-51",
+"s": "cardio",
+"t": "DVT – diagnosis and outpatient treatment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"vte",
+"dvt",
+"anticoagulation"
+],
+"q": "A 50-year-old has a swollen left calf. Wells DVT score is 2 (likely). What is the best diagnostic and treatment pathway?",
+"o": [
+"D-dimer alone; if negative, discharge",
+"Proceed to compression ultrasound; if a proximal DVT is confirmed and there are no contraindications, start a DOAC (e.g. apixaban 10 mg bd for 7 days then 5 mg bd) as an outpatient",
+"Admit for IV heparin regardless",
+"CT venogram first-line"
+],
+"a": 1,
+"w": [
+"In a 'DVT likely' patient a negative D-dimer does not exclude DVT without imaging (unless a validated combined strategy is used).",
+null,
+"Most patients can be treated as outpatients.",
+"Ultrasound is first-line."
+],
+"e": "Rosen's describes combining pre-test probability with D-dimer and ultrasound. In DVT-unlikely patients, a negative D-dimer excludes DVT. In DVT-likely patients, image them. Uncomplicated proximal DVT is managed as an outpatient with a DOAC, provided bleeding risk, renal function, drug interactions and follow-up are acceptable. Treat for at least 3 months.",
+"p": [
+"DVT likely? Scan. Confirmed? Start a DOAC and send home."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 88 Pulmonary Embolism and Deep Vein Thrombosis, pp 1157–1160, 1163–1165",
+"Tran HA et al. New guidelines from the Thrombosis and Haemostasis Society of Australia and New Zealand for the diagnosis and management of venous thromboembolism. Med J Aust 2019;210:227–235"
+]
+},
+{
+"id": "pro-51",
+"s": "proc",
+"t": "Methoxyflurane analgesia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"analgesia",
+"prehospital"
+],
+"q": "Which statement about inhaled methoxyflurane (Penthrox) for emergency analgesia in Australia is correct?",
+"o": [
+"It can be repeated without limit",
+"It is limited by maximum dosing (about 6 mL per day and 15 mL per week) because of dose-related nephrotoxicity, and is contraindicated in renal impairment, malignant hyperthermia susceptibility, and altered consciousness",
+"It is safe in malignant hyperthermia",
+"It is a long-acting analgesic lasting 12 hours"
+],
+"a": 1,
+"w": [
+"Doses are capped.",
+null,
+"It is a volatile anaesthetic and a malignant hyperthermia trigger.",
+"Onset and offset are rapid, over minutes."
+],
+"e": "Methoxyflurane is widely used by Australian paramedics and EDs as a self-administered, rapid-onset analgesic bridge. Know its limits: the dose cap (nephrotoxicity at anaesthetic doses), malignant hyperthermia risk, avoidance in renal or hepatic disease and pregnancy (per product information), and occupational exposure, so ventilate the room. Rosen's is a US text and does not cover it. Cite the Australian product information.",
+"p": [
+"Penthrox: fast, useful, but capped and not for the kidneys."
+],
+"r": [
+"Penthrox (methoxyflurane) Australian Product Information, TGA (current)",
+"Australian Medicines Handbook. Methoxyflurane (current)"
+]
+},
+{
+"id": "pro-52",
+"s": "proc",
+"t": "Sub-dissociative ketamine analgesia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"analgesia",
+"ketamine"
+],
+"q": "A patient with a femoral fracture has severe pain despite IV fentanyl, and his BP is borderline. What is the recommended dose of ketamine for analgesia (rather than sedation)?",
+"o": [
+"1–2 mg/kg IV",
+"0.1–0.3 mg/kg IV, given slowly (or as an infusion), with monitoring",
+"5 mg/kg IM",
+"10 mg/kg IV"
+],
+"a": 1,
+"w": [
+"That is a dissociative or induction dose.",
+null,
+"That is an IM dissociative dose.",
+"A toxic dose."
+],
+"e": "Rosen's describes low-dose ketamine as an analgesic adjunct that spares opioids and maintains airway reflexes and blood pressure. Slow administration reduces dysphoria. It works well alongside a fascia iliaca or femoral nerve block for femoral fractures.",
+"p": [
+"Ketamine for pain: about 0.1–0.3 mg/kg, slowly."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 3 Pain Management, p 37"
+]
+},
+{
+"id": "gov-51",
+"s": "gov",
+"t": "Elder abuse",
+"y": "scq",
+"d": "advanced",
+"g": [
+"elder-abuse",
+"safeguarding",
+"ethics"
+],
+"q": "An 82-year-old woman with capacity, living with her adult son, has unexplained bruises of different ages and says her son controls her money. She does not want police involved. What is the most appropriate ED response?",
+"o": [
+"Call the police immediately against her wishes",
+"Assess capacity and immediate safety, document injuries objectively, involve social work, offer support and referral (e.g. elder abuse helpline/advocacy services), and respect her decision; escalate to police if there is a serious crime or imminent danger",
+"Ignore it; elder abuse is a private matter",
+"Report to the son"
+],
+"a": 1,
+"w": [
+"Overrides a competent adult's autonomy unless there is serious risk or a crime that warrants it.",
+null,
+"Neglects safeguarding.",
+"May increase her risk."
+],
+"e": "Rosen's describes the patterns of elder abuse (physical, financial, psychological, sexual and neglect) and the ED's role in detecting it. In Australia, community-dwelling older adults have no general mandatory reporting requirement like child protection. Residential aged care providers report under the Serious Incident Response Scheme. With a competent adult, the emphasis is on safety planning and consent. Financial abuse is the commonest form. The national helpline is 1800 ELDERHelp (1800 353 374).",
+"p": [
+"Competent older adult: support her choice, but plan for her safety."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 885–886, 888–891",
+"Aged Care Quality and Safety Commission. Serious Incident Response Scheme (SIRS)"
+]
+},
+{
+"id": "gov-52",
+"s": "gov",
+"t": "One-minute preceptor",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"teaching",
+"education"
+],
+"q": "A busy shift: an intern presents a patient with chest pain. You want to teach efficiently. Which sequence reflects the one-minute preceptor model?",
+"o": [
+"Give a lecture on ACS, then see the patient",
+"Get a commitment (what do you think is going on?), probe for supporting evidence, teach a general rule, reinforce what was done well, and correct mistakes",
+"Take over the case and let the intern watch",
+"Ask the intern to read about it later"
+],
+"a": 1,
+"w": [
+"Inefficient on the floor.",
+null,
+"Removes active learning.",
+"A missed opportunity."
+],
+"e": "The one-minute preceptor (Neher 1992) uses five microskills to make case-based teaching efficient: get a commitment, probe for evidence, teach general rules, reinforce what was right, and correct errors. It fits the ED because it builds teaching into the case presentation itself.",
+"p": [
+"Commit, probe, teach, praise, correct."
+],
+"r": [
+"Neher JO et al. A five-step 'microskills' model of clinical teaching. J Am Board Fam Pract 1992;5:419–424"
+]
+},
+{
+"id": "gov-53",
+"s": "gov",
+"t": "Giving feedback",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"teaching",
+"feedback"
+],
+"q": "A registrar's handover was disorganised, and a critical result was missed. What is the best way to give feedback?",
+"o": [
+"Point it out loudly at the handover to teach the group",
+"Soon after, in private: ask for their self-assessment, give specific, behaviour-focused observations and the impact, agree an action plan, and follow up (e.g. 'ask–tell–ask')",
+"Wait for the end-of-term assessment",
+"Give general praise to preserve morale"
+],
+"a": 1,
+"w": [
+"Public criticism humiliates and shuts down learning.",
+null,
+"Delayed feedback is less useful and can feel like an ambush.",
+"Vague praise does not change behaviour."
+],
+"e": "Effective feedback (Ende 1983) is timely, specific and based on observed behaviour rather than personality, and it is given with the learner as an ally. Starting from their self-assessment (ask–tell–ask) increases acceptance. Agree a plan and check it later. A patient safety issue should also go into the incident reporting and learning system.",
+"p": [
+"Specific, private, timely, and about behaviour, not the person."
+],
+"r": [
+"Ende J. Feedback in clinical medical education. JAMA 1983;250:777–781"
+]
+},
+{
+"id": "gov-54",
+"s": "gov",
+"t": "Simulation debriefing",
+"y": "scq",
+"d": "advanced",
+"g": [
+"teaching",
+"simulation",
+"debriefing"
+],
+"q": "After an in-situ simulation, a nurse made a drug-dose error and looks embarrassed. Which debriefing approach is best supported?",
+"o": [
+"Name the error and move on quickly",
+"Establish psychological safety, then use advocacy–inquiry: state your observation and your view, and genuinely ask about their frame ('I saw X, I was concerned about Y; I'm curious what was going through your mind?')",
+"Ask the group to vote on who made the mistake",
+"Skip the debrief to save time"
+],
+"a": 1,
+"w": [
+"Misses the thinking behind the action.",
+null,
+"Destroys psychological safety.",
+"The debrief is where most of the learning happens."
+],
+"e": "'Debriefing with good judgment' (Rudolph et al.) pairs an honest observation with curiosity about the learner's frame, which is what drives the behaviour. PEARLS (Eppich and Cheng) combines reactions, description, analysis (learner self-assessment, directive feedback or advocacy–inquiry) and summary. Psychological safety is essential.",
+"p": [
+"Honest observation plus real curiosity."
+],
+"r": [
+"Rudolph JW et al. Debriefing with good judgment: combining rigorous feedback with genuine inquiry. Anesthesiol Clin 2007;25:361–376",
+"Eppich W, Cheng A. Promoting Excellence and Reflective Learning in Simulation (PEARLS). Simul Healthc 2015;10:106–115"
+]
+},
+{
+"id": "gov-55",
+"s": "gov",
+"t": "Teaching a procedure – Peyton's four steps",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"teaching",
+"procedures"
+],
+"q": "You are teaching a junior doctor to insert an arterial line. Which sequence describes Peyton's four-step approach?",
+"o": [
+"See one, do one, teach one",
+"Demonstration at normal speed; deconstruction (slowly, with explanation); comprehension (learner talks you through it while you perform); performance (learner performs)",
+"Read the manual then attempt",
+"Video only"
+],
+"a": 1,
+"w": [
+"An outdated and unsafe model.",
+null,
+"Lacks scaffolding.",
+"Lacks practice and feedback."
+],
+"e": "Peyton's four-step approach scaffolds skill acquisition: demonstration, deconstruction, comprehension and performance. It is commonly used in procedural teaching and simulation courses. Watch the learner's performance and give feedback.",
+"p": [
+"Demonstrate, deconstruct, comprehend, perform."
+],
+"r": [
+"Walker M, Peyton JWR. Teaching in theatre. In: Peyton JWR (ed). Teaching and learning in medical practice. Manticore Europe, 1998",
+"Krautter M et al. Effects of Peyton's four-step approach on objective performance measures in technical skills training: a controlled trial. Teach Learn Med 2011;23:244–250"
+]
+},
+{
+"id": "gov-56",
+"s": "gov",
+"t": "Supervision and entrustment",
+"y": "scq",
+"d": "advanced",
+"g": [
+"supervision",
+"patient-safety"
+],
+"q": "A PGY2 who has done two supervised chest drains asks to insert one alone overnight in an unstable patient while you are in resus. What is the best decision?",
+"o": [
+"Allow it to build confidence",
+"Decide entrustment based on the learner's demonstrated competence, the patient's risk and the context: here, provide direct supervision (or do it yourself) and debrief afterwards",
+"Refuse to ever let juniors do procedures",
+"Ask the patient to wait until morning"
+],
+"a": 1,
+"w": [
+"Not safe given limited experience and a high-risk patient.",
+null,
+"Learners need graded autonomy.",
+"Inappropriate for an unstable patient."
+],
+"e": "Entrustment decisions (ten Cate's EPAs) weigh the trainee's ability, the task's complexity, the patient's condition and the available supervision. Supervision levels run from observation only through direct and indirect supervision to unsupervised practice. Supervisors remain responsible for appropriate supervision under the Medical Board code.",
+"p": [
+"Entrustment depends on the trainee, the task, the patient and the context."
+],
+"r": [
+"ten Cate O. Entrustability of professional activities and competency-based training. Med Educ 2005;39:1176–1177",
+"Medical Board of Australia. Good medical practice: a code of conduct for doctors in Australia (2020): teaching, supervising and assessing"
+]
+},
+{
+"id": "gov-57",
+"s": "gov",
+"t": "Trainee in difficulty",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"supervision",
+"education",
+"wellbeing"
+],
+"q": "Several nurses report that a registrar is often late, slow to see patients and short-tempered. What is the most appropriate first approach?",
+"o": [
+"Report them immediately to AHPRA",
+"Meet privately and early; explore causes (health, personal stress, knowledge or skill gaps, system issues), give specific feedback, agree a documented support plan with the Director of Emergency Medicine Training, and offer wellbeing resources",
+"Ignore the reports until the end of term",
+"Remove them from the roster without discussion"
+],
+"a": 1,
+"w": [
+"Disproportionate unless there is a risk to the public or notifiable conduct.",
+null,
+"Problems escalate, and patients and staff may be harmed.",
+"Punitive and lacks due process."
+],
+"e": "Trainees in difficulty usually have more than one contributing cause: health, personal life, skills, attitude or the system. Early identification, a non-judgemental conversation, documentation and a structured support plan through the training programme lead to better outcomes. Use the employer's and ACEM's processes. If impairment puts the public at substantial risk, mandatory notification obligations apply.",
+"p": [
+"The problem trainee usually has a problem. Find it early."
+],
+"r": [
+"Steinert Y. The 'problem' learner: whose problem is it? AMEE Guide No. 76. Med Teach 2013;35:e1035–e1045",
+"Medical Board of Australia. Good medical practice: a code of conduct for doctors in Australia (2020): teaching, supervising and assessing; doctors' health"
+]
+},
+{
+"id": "gov-58",
+"s": "gov",
+"t": "Resuscitation team leadership",
+"y": "scq",
+"d": "advanced",
+"g": [
+"leadership",
+"crm",
+"teamwork"
+],
+"q": "You lead a chaotic cardiac arrest: several people are shouting orders and the adrenaline timing is unclear. What is the most effective leadership action?",
+"o": [
+"Perform compressions yourself to set an example",
+"Step back, state clearly that you are leading, assign roles by name, use closed-loop communication, and periodically summarise to create a shared mental model ('10 seconds for 10 minutes')",
+"Let the most senior nurse take over",
+"Stop the resuscitation to reorganise"
+],
+"a": 1,
+"w": [
+"The leader loses situational awareness.",
+null,
+"Leadership must be clear. Hand over explicitly if needed.",
+"Interrupting CPR harms the patient."
+],
+"e": "Crisis resource management principles include clear role allocation, closed-loop communication, shared mental models, effective use of resources and regular summarising. Rosen's discusses teamwork training and communication failures as a source of error in emergency care.",
+"p": [
+"Hands-off leader, names not 'someone', and close the loop."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2506–2507",
+"Hicks CM, Bandiera GW, Denny CJ. Building a simulation-based crisis resource management course for emergency medicine, phase 1: results from an interdisciplinary needs assessment survey. Acad Emerg Med 2008;15:1136–1143"
+]
+},
+{
+"id": "gov-59",
+"s": "gov",
+"t": "Hot debrief after a critical incident",
+"y": "scq",
+"d": "advanced",
+"g": [
+"debriefing",
+"wellbeing",
+"leadership"
+],
+"q": "Your team has just finished an unsuccessful paediatric resuscitation. What is the best immediate step?",
+"o": [
+"Everyone back to work; there's a full waiting room",
+"A brief, structured hot debrief: check on team wellbeing, acknowledge the emotional impact, identify what went well and any immediate safety issues, and signpost support services (EAP, a later cold debrief)",
+"Find who made mistakes",
+"Hold a formal root cause analysis on the spot"
+],
+"a": 1,
+"w": [
+"Ignores staff distress.",
+null,
+"Blame destroys safety and learning.",
+"Formal reviews come later and are separate."
+],
+"e": "A hot debrief is short and conducted soon after the event. It focuses on the team's wellbeing and on immediate learning or safety issues. A cold debrief and formal review come later. Leaders model psychological safety and make sure staff know about support such as the EAP or peer support.",
+"p": [
+"Check the people before you check the protocol."
+],
+"r": [
+"Kessler DO, Cheng A, Mullan PC. Debriefing in the emergency department after clinical events: a practical guide. Ann Emerg Med 2015;65:690–698"
+]
+},
+{
+"id": "gov-60",
+"s": "gov",
+"t": "Leading change in the ED",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"leadership",
+"change-management",
+"quality"
+],
+"q": "You want to introduce a new sepsis pathway, but staff are resistant ('another form'). Which approach is most likely to succeed?",
+"o": [
+"Email the protocol and mandate it from tomorrow",
+"Create urgency with local data, build a guiding coalition (nursing and medical champions), communicate a clear vision, remove barriers, test with PDSA cycles, celebrate early wins, and embed in systems",
+"Wait for staff to request it",
+"Use punitive audit"
+],
+"a": 1,
+"w": [
+"Top-down mandates without buy-in rarely last.",
+null,
+"Passive.",
+"Fear damages culture and reporting."
+],
+"e": "Kotter's change model (urgency, coalition, vision, communication, removing barriers, short-term wins, consolidation, anchoring in culture) and PDSA cycles from improvement science are the standard frameworks. Rosen's describes PDSA and process improvement in emergency care.",
+"p": [
+"Data, champions, small tests, quick wins."
+],
+"r": [
+"Kotter JP. Leading change. Harvard Business School Press, 1996",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2508–2510"
+]
+},
+{
+"id": "gov-61",
+"s": "gov",
+"t": "Bullying and harassment – bystander response",
+"y": "scq",
+"d": "advanced",
+"g": [
+"professionalism",
+"culture"
+],
+"q": "You witness a senior consultant from another unit belittle a junior nurse in front of patients in the ED. What is the most appropriate response?",
+"o": [
+"Say nothing; it's not your department",
+"Intervene calmly at the time if safe (e.g. redirect the conversation), support the nurse afterwards, document, and escalate through the appropriate organisational channels",
+"Confront the consultant aggressively in front of patients",
+"Post about it on social media"
+],
+"a": 1,
+"w": [
+"The standard you walk past is the standard you accept.",
+null,
+"Escalates the conflict and harms patients' confidence.",
+"Unprofessional, and breaches confidentiality."
+],
+"e": "Bullying and harassment harm staff and patient safety. Bystanders should intervene safely, support the person targeted, and report through local processes. ACEM's policy and the Medical Board's code require respectful professional behaviour.",
+"p": [
+"Calm intervention, support, document, escalate."
+],
+"r": [
+"Medical Board of Australia. Good medical practice: a code of conduct for doctors in Australia (2020): professional behaviour; working with colleagues",
+"ACEM. Discrimination, Bullying and Sexual Harassment policy (current)"
+]
+},
+{
+"id": "gov-62",
+"s": "gov",
+"t": "Inter-unit referral conflict",
+"y": "scq",
+"d": "advanced",
+"g": [
+"professionalism",
+"communication",
+"patient-flow"
+],
+"q": "A surgical registrar refuses to review a patient you believe has acute mesenteric ischaemia, saying 'it sounds medical'. The patient is deteriorating. What is your best course?",
+"o": [
+"Argue on the phone until they agree",
+"Stay patient-focused: give a concise ISBAR with the specific concern and what you need, and if still declined, escalate promptly consultant-to-consultant while continuing resuscitation; document the conversation",
+"Discharge the patient to the GP",
+"Admit under the ED without a plan"
+],
+"a": 1,
+"w": [
+"Unproductive and delays care.",
+null,
+"Unsafe.",
+"Does not get the patient the definitive care needed."
+],
+"e": "Disagreement between teams should be resolved quickly, respectfully and with the patient at the centre. A specific request with clear clinical reasoning works better than a vague one. Escalate early to senior clinicians and, if needed, through hospital escalation pathways. Document times and conversations.",
+"p": [
+"Name your worry, say what you need, escalate senior-to-senior."
+],
+"r": [
+"Medical Board of Australia. Good medical practice: a code of conduct for doctors in Australia (2020): working with other health practitioners",
+"Australian Commission on Safety and Quality in Health Care. Communicating for Safety Standard (NSQHS Standards, 2nd ed)"
+]
+},
+{
+"id": "gov-63",
+"s": "gov",
+"t": "Teaching and supervision SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"teaching",
+"supervision",
+"saq"
+],
+"q": "You are the new Director of Emergency Medicine Training. (a) List four strategies to improve teaching during clinical shifts. (b) Outline how you would manage a trainee who is underperforming.",
+"m": [
+[
+"On-the-floor teaching: one-minute preceptor, case-based teaching at handover, teaching rounds",
+2,
+[
+"preceptor",
+"handover",
+"case",
+"bedside"
+]
+],
+[
+"Protected teaching time, simulation programme with structured debriefing",
+2,
+[
+"protected",
+"simulation",
+"debrief"
+]
+],
+[
+"Workplace-based assessments with timely specific feedback; supervisor-trainee meetings",
+2,
+[
+"feedback",
+"assessment",
+"wba",
+"meeting"
+]
+],
+[
+"Underperforming trainee: early private meeting, explore causes (health, personal, knowledge, system)",
+2,
+[
+"early",
+"private",
+"explore",
+"cause",
+"health"
+]
+],
+[
+"Documented learning plan with goals, supports, timelines and review; involve ACEM processes and employer",
+2,
+[
+"plan",
+"document",
+"review",
+"acem"
+]
+],
+[
+"Wellbeing support (EAP, GP); mandatory notification if substantial risk to public",
+1,
+[
+"wellbeing",
+"eap",
+"notif"
+]
+]
+],
+"e": "Good clinical teaching works with the realities of the ED. Managing underperformance well depends on early, compassionate, structured and documented support.",
+"p": [
+"Teach on the floor, and support struggling trainees early."
+],
+"r": [
+"Neher JO et al. J Am Board Fam Pract 1992;5:419–424",
+"Steinert Y. Med Teach 2013;35:e1035–e1045",
+"Medical Board of Australia. Good medical practice: a code of conduct for doctors in Australia (2020)"
+]
+}
+]

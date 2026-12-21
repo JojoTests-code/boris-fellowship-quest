@@ -6,6 +6,7 @@ export const SPECIALTIES = [
   ['endo', 'Endocrinology'], ['gi', 'Gastroenterology'], ['env', 'Environmental emergencies'],
   ['msk', 'Musculoskeletal'], ['entoph', 'ENT & ophthalmology'], ['psych', 'Psychiatry'],
   ['proc', 'Emergency procedures'], ['gov', 'Clinical governance & professionalism'],
+  ['haemonc', 'Haematology & oncology'], ['derm', 'Dermatology'],
 ];
 export const SPEC = Object.fromEntries(SPECIALTIES);
 export const FORMATS = [

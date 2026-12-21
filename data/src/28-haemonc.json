@@ -1,0 +1,1105 @@
+[
+{
+"id": "hae-01",
+"s": "haemonc",
+"t": "Haemophilia and head injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"haemophilia",
+"trauma"
+],
+"q": "A man with severe haemophilia A bumped his head 2 hours ago. He has a mild headache and GCS 15. What is the first priority?",
+"o": [
+"CT brain, then factor if a bleed is seen",
+"Give factor VIII replacement (to about 100% activity) immediately, before imaging, and contact the haemophilia centre",
+"Observe for 4 hours",
+"Give FFP"
+],
+"a": 1,
+"w": [
+"Delaying factor while awaiting imaging risks progression of intracranial haemorrhage.",
+null,
+"Unsafe without factor cover.",
+"Large volume and much less effective than specific factor concentrate."
+],
+"e": "Rosen's emphasises early factor replacement in haemophilia for significant head trauma, guided by the patient's haemophilia plan. Treat first, image second. Many patients carry a letter or card with their usual dose. Avoid IM injections, arterial punctures and NSAIDs.",
+"p": [
+"Haemophilia + head injury = factor before CT."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1612–1614",
+"Srivastava A et al. WFH Guidelines for the Management of Hemophilia, 3rd ed. Haemophilia 2020"
+]
+},
+{
+"id": "hae-02",
+"s": "haemonc",
+"t": "Haemophilia with inhibitors",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"haemophilia"
+],
+"q": "A patient with haemophilia A and a known high-titre factor VIII inhibitor has a large muscle bleed. Factor VIII is ineffective. What treatment is used?",
+"o": [
+"Higher-dose factor VIII",
+"A bypassing agent (recombinant factor VIIa or activated prothrombin complex concentrate), guided by the haemophilia centre",
+"Vitamin K",
+"Platelets"
+],
+"a": 1,
+"w": [
+"High-titre inhibitors neutralise factor VIII.",
+null,
+"Not relevant.",
+"Platelet count is normal."
+],
+"e": "Rosen's notes inhibitors complicate replacement therapy. Many patients now take emicizumab prophylaxis, which affects aPTT-based tests and interacts with aPCC (thrombotic microangiopathy risk): always ask the haemophilia centre before giving bypassing agents.",
+"p": [
+"On emicizumab? Ask before giving aPCC."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1606–1607, 1613–1614",
+"Srivastava A et al. WFH Guidelines for the Management of Hemophilia, 3rd ed. 2020"
+]
+},
+{
+"id": "hae-03",
+"s": "haemonc",
+"t": "Von Willebrand disease",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"bleeding-disorders"
+],
+"q": "A woman with known type 1 von Willebrand disease has prolonged epistaxis. What treatment is commonly used?",
+"o": [
+"Factor IX",
+"Desmopressin (DDAVP) and tranexamic acid, with local measures",
+"Vitamin K",
+"Platelet transfusion first"
+],
+"a": 1,
+"w": [
+"For haemophilia B.",
+null,
+"Not relevant.",
+"Not first-line."
+],
+"e": "Desmopressin releases vWF from endothelial stores in type 1 disease (Rosen's). Watch for hyponatraemia; fluid restriction is needed after desmopressin. Type 2B or 3 may need vWF-containing concentrate.",
+"p": [
+"Desmopressin → restrict fluids (hyponatraemia)."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1610–1613, 1615"
+]
+},
+{
+"id": "hae-04",
+"s": "haemonc",
+"t": "Heparin-induced thrombocytopenia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"platelets",
+"anticoagulation"
+],
+"q": "Eight days after starting enoxaparin, a patient's platelets fall from 250 to 90 and a new DVT develops. What is the management?",
+"o": [
+"Continue enoxaparin; it's mild",
+"Stop all heparin (including flushes), start a non-heparin anticoagulant (e.g. argatroban, fondaparinux or a DOAC per haematology), send HIT antibody tests; avoid platelet transfusion",
+"Switch to unfractionated heparin",
+"Give platelets"
+],
+"a": 1,
+"w": [
+"HIT is prothrombotic.",
+null,
+"Cross-reacts.",
+"May worsen thrombosis."
+],
+"e": "Use the 4Ts score (thrombocytopenia, timing, thrombosis, other causes). HIT usually occurs 5–10 days after heparin starts. Rosen's describes HIT as a prothrombotic disorder. Don't start warfarin until platelets recover (venous limb gangrene).",
+"p": [
+"Falling platelets + new clot on heparin = HIT."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1608, 1610",
+"Cuker A et al. ASH 2018 guidelines: heparin-induced thrombocytopenia. Blood Adv 2018"
+]
+},
+{
+"id": "hae-05",
+"s": "haemonc",
+"t": "Thrombotic thrombocytopenic purpura",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"platelets",
+"haemolysis"
+],
+"q": "A 35-year-old is confused with platelets 15, Hb 80, schistocytes on film, LDH high and creatinine mildly raised. What is the urgent treatment?",
+"o": [
+"Platelet transfusion",
+"Urgent plasma exchange (with steroids; caplacizumab per haematology); give FFP if exchange is delayed",
+"Antibiotics",
+"IVIG alone"
+],
+"a": 1,
+"w": [
+"Platelets may worsen thrombosis; give only for life-threatening bleeding.",
+null,
+"Not infection.",
+"Not first-line in TTP."
+],
+"e": "TTP is caused by severe ADAMTS13 deficiency. Untreated mortality is very high. Rosen's describes TTP features; the classic pentad is often incomplete. The PLASMIC score helps estimate probability. Draw ADAMTS13 before plasma.",
+"p": [
+"Low platelets + schistocytes + unwell = TTP until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1609–1611",
+"Zheng XL et al. ISTH guidelines for treatment of TTP. J Thromb Haemost 2020"
+]
+},
+{
+"id": "hae-06",
+"s": "haemonc",
+"t": "Immune thrombocytopenia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"platelets"
+],
+"q": "A well 25-year-old has petechiae and platelets 8 with otherwise normal FBC and film. No active bleeding. What is appropriate?",
+"o": [
+"Platelet transfusion",
+"Haematology review; treatment with corticosteroids (± IVIG) is typical at this count; platelets reserved for life-threatening bleeding",
+"No treatment ever",
+"Splenectomy today"
+],
+"a": 1,
+"w": [
+"Transfused platelets are rapidly destroyed; use only for severe bleeding.",
+null,
+"Treatment is usually needed at this level.",
+"Not first-line."
+],
+"e": "ITP is a diagnosis of exclusion: check the film (exclude TTP, leukaemia), HIV and HCV, medications. Rosen's describes ITP. Avoid antiplatelets and NSAIDs.",
+"p": [
+"Isolated thrombocytopenia with normal film → think ITP."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1610–1611",
+"Neunert C et al. ASH 2019 guidelines for ITP. Blood Adv 2019"
+]
+},
+{
+"id": "hae-07",
+"s": "haemonc",
+"t": "Haemolytic uraemic syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"paediatric",
+"haemolysis"
+],
+"q": "A 4-year-old had bloody diarrhoea a week ago and now has pallor, reduced urine output, platelets 40 and schistocytes. What is true?",
+"o": [
+"Antibiotics are indicated for STEC",
+"STEC-associated HUS: supportive care (fluids, dialysis if needed); avoid antibiotics and antimotility agents in suspected STEC diarrhoea",
+"Plasma exchange first-line",
+"Platelet transfusion"
+],
+"a": 1,
+"w": [
+"May increase toxin release and HUS risk.",
+null,
+"Not first-line in STEC HUS.",
+"Avoid unless bleeding or procedures."
+],
+"e": "HUS is the most common cause of AKI in young children. Notify public health. Careful fluid balance.",
+"p": [
+"Bloody diarrhoea in a child: no antibiotics until STEC excluded."
+],
+"r": [
+"Royal Children's Hospital Melbourne Clinical Practice Guidelines: Haemolytic uraemic syndrome",
+"Freedman SB et al. Shiga toxin-producing E. coli infection, antibiotics and risk of HUS. Clin Infect Dis 2016"
+]
+},
+{
+"id": "hae-08",
+"s": "haemonc",
+"t": "Sickle cell pain crisis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"sickle-cell"
+],
+"q": "A patient with sickle cell disease presents with severe limb pain typical of their crises. What is the priority?",
+"o": [
+"Wait for bloods before analgesia",
+"Rapid, adequate analgesia (parenteral opioid within 30–60 minutes), individualised care plan, assess for complications",
+"Paracetamol only",
+"Large-volume IV fluids for all"
+],
+"a": 1,
+"w": [
+"Delays are common and harmful.",
+null,
+"Usually inadequate.",
+"Over-hydration can cause acute chest syndrome."
+],
+"e": "Rosen's describes vaso-occlusive crisis. Look for fever, chest symptoms, neurological signs, priapism and splenic enlargement. Avoid stigmatising language.",
+"p": [
+"Treat pain fast; they know their disease."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1594–1598",
+"Brandow AM et al. ASH 2020 guidelines for sickle cell disease: pain. Blood Adv 2020"
+]
+},
+{
+"id": "hae-09",
+"s": "haemonc",
+"t": "Acute chest syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sickle-cell"
+],
+"q": "A sickle cell patient admitted with pain develops fever, chest pain, hypoxia and a new infiltrate. What is the management?",
+"o": [
+"Treat as simple pneumonia with oral amoxicillin",
+"Acute chest syndrome: oxygen, antibiotics covering atypicals (e.g. ceftriaxone plus azithromycin), analgesia, incentive spirometry and early haematology input for transfusion or exchange",
+"Diuretics",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Inadequate.",
+null,
+"Not indicated.",
+"Unsafe."
+],
+"e": "Acute chest syndrome is a leading cause of death in sickle cell disease (Rosen's). Worsening hypoxia needs exchange transfusion.",
+"p": [
+"Sickle + new infiltrate = acute chest syndrome."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, p 1597"
+]
+},
+{
+"id": "hae-10",
+"s": "haemonc",
+"t": "Splenic sequestration",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sickle-cell",
+"paediatric"
+],
+"q": "A 2-year-old with sickle cell disease is pale and lethargic with a rapidly enlarging spleen and Hb drop from 80 to 45. What is this?",
+"o": [
+"Aplastic crisis",
+"Acute splenic sequestration: urgent careful transfusion and resuscitation",
+"Vaso-occlusive crisis",
+"Hepatitis"
+],
+"a": 1,
+"w": [
+"Reticulocytes are low and the spleen isn't enlarged.",
+null,
+"Doesn't cause sudden Hb fall with splenomegaly.",
+"No."
+],
+"e": "Splenic sequestration occurs mainly in young children before autosplenectomy (Rosen's). It can cause hypovolaemic shock. Teach parents to palpate the spleen.",
+"p": [
+"Big spleen + falling Hb in a sickle child = sequestration."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1598–1599"
+]
+},
+{
+"id": "hae-11",
+"s": "haemonc",
+"t": "Aplastic crisis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"haemolysis",
+"infection"
+],
+"q": "A child with hereditary spherocytosis has a sudden fall in Hb with a very low reticulocyte count after a viral illness. What is the likely cause?",
+"o": [
+"Haemolytic crisis",
+"Parvovirus B19 aplastic crisis",
+"Iron deficiency",
+"Splenic sequestration"
+],
+"a": 1,
+"w": [
+"Reticulocytes would be high.",
+null,
+"Gradual.",
+"Spleen enlarges and reticulocytes remain high."
+],
+"e": "Parvovirus B19 infects erythroid precursors, causing transient red cell aplasia. In chronic haemolytic states this causes severe anaemia (Rosen's). Patients are infectious: isolate from pregnant staff.",
+"p": [
+"Low reticulocytes in haemolytic disease = aplastic crisis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1593–1594"
+]
+},
+{
+"id": "hae-12",
+"s": "haemonc",
+"t": "G6PD deficiency",
+"y": "scq",
+"d": "advanced",
+"g": [
+"haemolysis",
+"toxicology"
+],
+"q": "Which drug should be avoided in a patient with known G6PD deficiency?",
+"o": [
+"Paracetamol at standard doses",
+"Rasburicase, primaquine, dapsone and methylene blue",
+"Amoxicillin",
+"Ondansetron"
+],
+"a": 1,
+"w": [
+"Generally safe at therapeutic doses.",
+null,
+"Safe.",
+"Safe."
+],
+"e": "Oxidant stress causes haemolysis in G6PD deficiency (Rosen's). Methylene blue is ineffective and can cause haemolysis in methaemoglobinaemia with G6PD deficiency. Check G6PD before rasburicase and primaquine.",
+"p": [
+"Check G6PD before rasburicase."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1595–1596"
+]
+},
+{
+"id": "hae-13",
+"s": "haemonc",
+"t": "Haemolysis laboratory pattern",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"haemolysis"
+],
+"q": "Which laboratory pattern suggests haemolysis?",
+"o": [
+"Low LDH, high haptoglobin",
+"Raised LDH, raised unconjugated bilirubin, low haptoglobin and raised reticulocytes",
+"Low reticulocytes and microcytosis",
+"High ferritin only"
+],
+"a": 1,
+"w": [
+"Opposite.",
+null,
+"Suggests marrow failure or iron deficiency.",
+"Non-specific."
+],
+"e": "Then look for the cause: film (spherocytes, schistocytes, bite cells), direct antiglobulin test (immune vs non-immune), drugs, infection. Rosen's describes the evaluation of anaemia.",
+"p": [
+"Schistocytes = microangiopathy: think TTP, HUS, DIC, valves."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1587–1592"
+]
+},
+{
+"id": "hae-14",
+"s": "haemonc",
+"t": "Iron deficiency anaemia in ED",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"anaemia",
+"transfusion"
+],
+"q": "A stable 65-year-old man has Hb 82 with microcytosis and low ferritin. No active bleeding. What is appropriate?",
+"o": [
+"Transfuse 2 units",
+"Avoid transfusion if stable; iron replacement (IV iron if needed), and arrange endoscopic investigation for a GI source",
+"Discharge with no follow-up",
+"Bone marrow biopsy"
+],
+"a": 1,
+"w": [
+"Not needed in a stable patient (PBM).",
+null,
+"Miss GI malignancy.",
+"Not indicated."
+],
+"e": "Iron deficiency in men and postmenopausal women needs GI investigation. National Blood Authority patient blood management guidelines support restrictive transfusion. Rosen's describes iron deficiency.",
+"p": [
+"Iron deficiency in an older man = look for colon cancer."
+],
+"r": [
+"National Blood Authority. Patient Blood Management Guidelines: Module 3 (Medical)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1589–1591"
+]
+},
+{
+"id": "hae-15",
+"s": "haemonc",
+"t": "Warfarin over-anticoagulation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anticoagulation"
+],
+"q": "A patient on warfarin has INR 9.5 and no bleeding. What is recommended?",
+"o": [
+"Prothrombinex and IV vitamin K",
+"Withhold warfarin and give vitamin K (orally, or low-dose IV, per local protocol); recheck INR within 24 h",
+"FFP",
+"Continue warfarin"
+],
+"a": 1,
+"w": [
+"For bleeding.",
+null,
+"Not needed without bleeding.",
+"Unsafe."
+],
+"e": "Australasian consensus guidance (Tran et al.): for INR above 9 without bleeding, cease warfarin and give vitamin K, with the route and dose set by bleeding risk and local protocol; Prothrombinex-VF is reserved for bleeding or very high bleeding risk. Major bleeding: Prothrombinex-VF 25–50 IU/kg plus IV vitamin K 5–10 mg. Rosen's notes vitamin K reverses warfarin.",
+"p": [
+"Bleeding → Prothrombinex + IV vitamin K."
+],
+"r": [
+"Tran HA et al. An update of consensus guidelines for warfarin reversal. Med J Aust 2013;198:198–199",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1609, 1612"
+]
+},
+{
+"id": "hae-16",
+"s": "haemonc",
+"t": "Acute promyelocytic leukaemia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"leukaemia",
+"coagulopathy"
+],
+"q": "A 40-year-old has gum bleeding, bruising, pancytopenia with abnormal promyelocytes on film, low fibrinogen and raised INR. What is the key early step?",
+"o": [
+"Wait for bone marrow results",
+"Suspect acute promyelocytic leukaemia: urgent haematology, start all-trans retinoic acid (ATRA) immediately on suspicion, and aggressively correct coagulopathy (cryoprecipitate, platelets, FFP)",
+"Heparin",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Early death from haemorrhage is common.",
+null,
+"Not indicated.",
+"Unsafe."
+],
+"e": "APML is highly curable but early deaths from DIC-related haemorrhage are common. ATRA treatment is started on clinical suspicion. Avoid invasive procedures where possible.",
+"p": [
+"Leukaemia + DIC = think APML."
+],
+"r": [
+"Sanz MA et al. Management of acute promyelocytic leukemia: European LeukemiaNet recommendations. Blood 2019",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1589–1593"
+]
+},
+{
+"id": "hae-17",
+"s": "haemonc",
+"t": "Leukostasis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"leukaemia"
+],
+"q": "A patient with new AML has WBC 180 × 10⁹/L, confusion and hypoxia. ABG shows PaO2 50 mmHg but pulse oximetry is 96%. What is going on?",
+"o": [
+"Pulse oximeter fault only",
+"Leukostasis, with 'leukocyte larceny' (white cells consuming oxygen in the sample) falsely lowering PaO2; urgent haematology for cytoreduction (hydroxyurea, leukapheresis); avoid red cell transfusion",
+"Pulmonary embolism",
+"Methaemoglobinaemia"
+],
+"a": 1,
+"w": [
+"Discrepancy has a known cause.",
+null,
+"Possible but less likely.",
+"Would lower SpO2."
+],
+"e": "Rosen's describes leukostasis (hyperleukocytosis). Transfusion increases viscosity. Also anticipate tumour lysis. Put the ABG sample on ice and analyse promptly.",
+"p": [
+"Trust the SpO2 in hyperleukocytosis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, p 1604"
+]
+},
+{
+"id": "hae-18",
+"s": "haemonc",
+"t": "Febrile neutropenia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"oncology",
+"sepsis"
+],
+"q": "A patient 10 days after chemotherapy has temperature 38.4 °C. Neutrophils are 0.3. They look well. What is the management?",
+"o": [
+"Wait for cultures before antibiotics",
+"Empirical broad-spectrum antibiotics (e.g. piperacillin–tazobactam) within 60 minutes of arrival, after cultures; risk-stratify (MASCC)",
+"Oral antibiotics and discharge immediately",
+"Paracetamol and review tomorrow"
+],
+"a": 1,
+"w": [
+"Delay increases mortality.",
+null,
+"Possible later only for low-risk patients after assessment, per protocol.",
+"Unsafe."
+],
+"e": "Febrile neutropenia is an oncological emergency. Rosen's describes infection in neutropenic patients. Australian eviQ and Therapeutic Guidelines support antibiotics within 1 hour. Add vancomycin for line infection, MRSA or haemodynamic instability.",
+"p": [
+"Chemo + fever = antibiotics within the hour."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1618–1619",
+"eviQ. Immediate management of neutropenic fever (Cancer Institute NSW)",
+"Therapeutic Guidelines: Antibiotic – Febrile neutropenia"
+]
+},
+{
+"id": "hae-19",
+"s": "haemonc",
+"t": "Tumour lysis syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"oncology",
+"electrolytes"
+],
+"q": "Two days after starting chemotherapy for Burkitt lymphoma, which laboratory pattern indicates tumour lysis syndrome?",
+"o": [
+"Low potassium, low phosphate",
+"High potassium, high phosphate, high uric acid and low calcium, with rising creatinine",
+"High calcium",
+"Normal labs"
+],
+"a": 1,
+"w": [
+"Opposite.",
+null,
+"Calcium falls (phosphate binds it).",
+"No."
+],
+"e": "Treatment (Rosen's):\n- Aggressive IV fluids.\n- Rasburicase (check G6PD).\n- Treat hyperkalaemia.\n- Dialysis for refractory cases.\nTreat hypocalcaemia only if symptomatic: giving calcium with high phosphate risks calcium phosphate deposition.",
+"p": [
+"Symptomatic low calcium only: treat cautiously."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1621–1622"
+]
+},
+{
+"id": "hae-20",
+"s": "haemonc",
+"t": "Hypercalcaemia of malignancy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"oncology",
+"electrolytes"
+],
+"q": "A patient with metastatic breast cancer is confused with corrected calcium 3.6 mmol/L. What is first-line treatment?",
+"o": [
+"Furosemide first",
+"IV normal saline rehydration, then a bisphosphonate (e.g. zoledronic acid); denosumab or calcitonin in selected cases",
+"Calcium gluconate",
+"Thiazide"
+],
+"a": 1,
+"w": [
+"Only after rehydration, if fluid overloaded.",
+null,
+"Worsens it.",
+"Raises calcium."
+],
+"e": "Rosen's describes hypercalcaemia of malignancy (often PTHrP mediated). Bisphosphonates take 2–4 days to act; calcitonin works within hours. Check renal function for bisphosphonate dosing.",
+"p": [
+"Rehydrate first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1623–1625"
+]
+},
+{
+"id": "hae-21",
+"s": "haemonc",
+"t": "Superior vena cava obstruction",
+"y": "scq",
+"d": "advanced",
+"g": [
+"oncology"
+],
+"q": "A smoker has facial swelling, distended neck veins and dilated chest wall veins. He's stable with no stridor. What is appropriate?",
+"o": [
+"High-dose steroids immediately",
+"Head up, CT chest with contrast, obtain a tissue diagnosis before steroids or radiotherapy if stable (steroids can obscure lymphoma), and consider stenting",
+"Emergency radiotherapy before diagnosis",
+"Diuretics only"
+],
+"a": 1,
+"w": [
+"May compromise lymphoma diagnosis; reserve for airway compromise or specific indications.",
+null,
+"Not first in stable patients.",
+"Not definitive."
+],
+"e": "Rosen's notes SVC syndrome is rarely an immediate emergency unless there is airway or cerebral compromise. Endovascular stenting gives rapid relief.",
+"p": [
+"Stridor or confusion = emergency."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1619–1620"
+]
+},
+{
+"id": "hae-22",
+"s": "haemonc",
+"t": "Hyperviscosity syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"oncology"
+],
+"q": "A patient with Waldenström macroglobulinaemia has headache, blurred vision, epistaxis and retinal vein engorgement. What is the definitive emergency treatment?",
+"o": [
+"Red cell transfusion",
+"Plasmapheresis",
+"Heparin",
+"Steroids"
+],
+"a": 1,
+"w": [
+"Increases viscosity.",
+null,
+"Not the treatment.",
+"Not definitive."
+],
+"e": "Hyperviscosity from IgM paraprotein is most common in Waldenström's (Rosen's). Isovolaemic phlebotomy with saline replacement is a temporising option if plasmapheresis isn't immediately available.",
+"p": [
+"Bleeding + neuro + visual symptoms + paraprotein = hyperviscosity."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1622–1623"
+]
+},
+{
+"id": "hae-23",
+"s": "haemonc",
+"t": "Immune checkpoint inhibitor toxicity",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"oncology"
+],
+"q": "A melanoma patient on pembrolizumab has 8 watery stools a day and abdominal pain. What is the likely cause and management?",
+"o": [
+"Viral gastroenteritis; supportive",
+"Immune-related colitis: exclude infection, start high-dose corticosteroids (e.g. IV methylprednisolone 1–2 mg/kg for severe), oncology input; withhold the drug",
+"Chemotherapy neutropenia",
+"Antibiotics only"
+],
+"a": 1,
+"w": [
+"Missed immune toxicity can be fatal.",
+null,
+"Immunotherapy isn't cytotoxic chemotherapy.",
+"Not the treatment."
+],
+"e": "Immune checkpoint inhibitors cause immune-related adverse events in any organ: colitis, pneumonitis, hepatitis, hypophysitis, adrenal insufficiency, type 1 diabetes, myocarditis. Ask every cancer patient what treatment they're on.",
+"p": [
+"Immunotherapy patient + new symptom = think immune toxicity."
+],
+"r": [
+"eviQ. Management of immune-related adverse events",
+"Schneider BJ et al. ASCO guideline: immune-related adverse events. J Clin Oncol 2021"
+]
+},
+{
+"id": "hae-24",
+"s": "haemonc",
+"t": "Cancer-associated VTE",
+"y": "scq",
+"d": "advanced",
+"g": [
+"oncology",
+"vte"
+],
+"q": "A patient with active (non-GI) cancer has a new proximal DVT. What anticoagulation is generally recommended?",
+"o": [
+"No treatment",
+"LMWH or a DOAC (apixaban, rivaroxaban, edoxaban), considering bleeding risk, drug interactions and GI or GU tumours",
+"Aspirin",
+"Warfarin preferred"
+],
+"a": 1,
+"w": [
+"High recurrence risk.",
+null,
+"Inadequate.",
+"Less effective than LMWH in cancer."
+],
+"e": "Trials (Hokusai-VTE Cancer, SELECT-D, CARAVAGGIO) support DOACs. GI and GU cancers have higher bleeding risk with some DOACs.",
+"p": [
+"Check drug interactions with chemotherapy."
+],
+"r": [
+"Key NS et al. ASCO guideline: VTE prophylaxis and treatment in cancer. J Clin Oncol 2023",
+"Agnelli G et al. Apixaban for cancer-associated VTE (CARAVAGGIO). NEJM 2020"
+]
+},
+{
+"id": "hae-25",
+"s": "haemonc",
+"t": "TRALI vs TACO",
+"y": "scq",
+"d": "advanced",
+"g": [
+"transfusion"
+],
+"q": "Within 2 hours of transfusion, an elderly patient becomes hypoxic with bilateral infiltrates, hypertension, raised JVP and raised BNP. What is most likely?",
+"o": [
+"TRALI",
+"Transfusion-associated circulatory overload (TACO): stop transfusion, sit up, diuretics",
+"Anaphylaxis",
+"Febrile non-haemolytic reaction"
+],
+"a": 1,
+"w": [
+"Typically hypotension and no volume overload.",
+null,
+"Would cause urticaria, bronchospasm, hypotension.",
+"Fever without hypoxia."
+],
+"e": "Rosen's describes both. TACO is more common; risk factors include age, heart failure and renal impairment. TRALI is non-cardiogenic and needs supportive ventilation. Report both to the blood bank and haemovigilance.",
+"p": [
+"Hypertension + overload = TACO; hypotension + fever = TRALI."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 7 Blood and Blood Components, pp 78–79",
+"Australian Red Cross Lifeblood. Transfusion reactions"
+]
+},
+{
+"id": "hae-26",
+"s": "haemonc",
+"t": "Febrile non-haemolytic transfusion reaction",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"transfusion"
+],
+"q": "During a red cell transfusion, the patient's temperature rises 1.2 °C. Vital signs are otherwise stable. What is the first step?",
+"o": [
+"Slow the transfusion and give paracetamol",
+"Stop the transfusion, check patient and product identification, assess, and notify the blood bank; exclude haemolytic reaction and bacterial contamination before considering restarting",
+"Continue at the same rate",
+"Give adrenaline"
+],
+"a": 1,
+"w": [
+"Fever can be the first sign of a serious reaction.",
+null,
+"Unsafe.",
+"Not indicated without anaphylaxis."
+],
+"e": "Febrile non-haemolytic reactions are common but are a diagnosis of exclusion. Rosen's describes transfusion reactions. Identification errors are the leading preventable cause of acute haemolytic reactions.",
+"p": [
+"Stop, check, call."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 7 Blood and Blood Components, pp 78–79"
+]
+},
+{
+"id": "hae-27",
+"s": "haemonc",
+"t": "Irradiated blood",
+"y": "scq",
+"d": "advanced",
+"g": [
+"transfusion"
+],
+"q": "Which patient needs irradiated cellular blood products to prevent transfusion-associated graft-versus-host disease?",
+"o": [
+"Healthy trauma patient",
+"Patient with Hodgkin lymphoma, recent purine analogue (e.g. fludarabine) therapy, or stem cell transplant",
+"Iron deficiency",
+"Elderly patient"
+],
+"a": 1,
+"w": [
+"Not needed.",
+null,
+"Not needed.",
+"Not needed alone."
+],
+"e": "TA-GVHD is almost always fatal. Rosen's lists indications for irradiated blood. In Australia, Lifeblood supplies irradiated components on request.",
+"p": [
+"Ask the oncology patient: 'Do you need irradiated blood?'"
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 7 Blood and Blood Components, p 80",
+"ANZSBT. Guidelines for prevention of transfusion-associated graft-versus-host disease (2011)"
+]
+},
+{
+"id": "hae-28",
+"s": "haemonc",
+"t": "Cryoprecipitate",
+"y": "scq",
+"d": "advanced",
+"g": [
+"transfusion",
+"haemorrhage"
+],
+"q": "In massive haemorrhage, fibrinogen is 1.0 g/L. What product is given?",
+"o": [
+"Platelets",
+"Cryoprecipitate (or fibrinogen concentrate) to maintain fibrinogen above about 1.5 g/L (2 g/L in obstetric haemorrhage)",
+"Albumin",
+"Vitamin K"
+],
+"a": 1,
+"w": [
+"Doesn't replace fibrinogen.",
+null,
+"No.",
+"No."
+],
+"e": "Fibrinogen falls early in major haemorrhage. Rosen's describes cryoprecipitate content (fibrinogen, factor VIII, vWF, factor XIII). Viscoelastic testing (ROTEM/TEG) guides targeted replacement.",
+"p": [
+"Obstetric haemorrhage: fibrinogen drops early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 7 Blood and Blood Components, pp 76, 78",
+"National Blood Authority. PBM Guidelines Module 1: Critical bleeding/massive transfusion"
+]
+},
+{
+"id": "hae-29",
+"s": "haemonc",
+"t": "Febrile neutropenia SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"oncology",
+"sepsis"
+],
+"q": "A 55-year-old on chemotherapy for lymphoma presents with fever 38.9 °C, HR 120, BP 85/50. Outline your management.",
+"m": [
+[
+"Recognise febrile neutropenia with septic shock; triage category; isolate (protective)",
+1,
+[
+"neutropeni",
+"sepsis",
+"isolat"
+]
+],
+[
+"Blood cultures (peripheral and from each lumen of central line) then antibiotics within 60 min: piperacillin–tazobactam plus vancomycin (shock/line); consider gentamicin per local protocol",
+2,
+[
+"culture",
+"piperacillin",
+"vancomycin",
+"60"
+]
+],
+[
+"Resuscitation: fluid boluses, early vasopressors (noradrenaline), lactate",
+2,
+[
+"fluid",
+"noradrenaline",
+"vasopressor",
+"lactate"
+]
+],
+[
+"Look for source: line, chest, urine, skin, perianal (no PR exam), mucositis; FBC, UEC, LFT",
+1,
+[
+"source",
+"line",
+"perianal",
+"urine"
+]
+],
+[
+"Oncology/haematology and ICU involvement; consider G-CSF per oncology; goals of care",
+2,
+[
+"oncolog",
+"haematolog",
+"icu",
+"goals"
+]
+]
+],
+"e": "Febrile neutropenia mortality rises with antibiotic delay. Rosen's and eviQ cover management.",
+"p": [
+"No rectal exams in neutropenic patients."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1618–1619",
+"eviQ. Immediate management of neutropenic fever"
+]
+},
+{
+"id": "hae-30",
+"s": "haemonc",
+"t": "Sickle cell disease SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"sickle-cell"
+],
+"q": "A 22-year-old with sickle cell disease presents with chest pain, fever and SpO2 89%. Outline your assessment and management.",
+"m": [
+[
+"Recognise possible acute chest syndrome; differentials: pneumonia, PE, MI, vaso-occlusive pain",
+1,
+[
+"acute chest",
+"pneumonia",
+"pe"
+]
+],
+[
+"Oxygen to target SpO2, analgesia (opioids, titrated), incentive spirometry",
+2,
+[
+"oxygen",
+"opioid",
+"analges",
+"spirometr"
+]
+],
+[
+"Antibiotics: ceftriaxone + azithromycin (atypicals)",
+1,
+[
+"ceftriaxone",
+"azithromycin"
+]
+],
+[
+"Bloods: FBC, reticulocytes, group and crossmatch (extended phenotype), UEC, LFTs; CXR",
+2,
+[
+"reticulocyte",
+"crossmatch",
+"phenotype",
+"x-ray"
+]
+],
+[
+"Early haematology: transfusion or exchange transfusion for hypoxia/deterioration; ICU review; avoid over-hydration",
+2,
+[
+"haematolog",
+"exchange",
+"transfus",
+"icu",
+"hydrat"
+]
+]
+],
+"e": "Rosen's describes acute chest syndrome. Use the patient's individual care plan.",
+"p": [
+"Extended phenotype-matched blood reduces alloimmunisation."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 121 Anemia, Polycythemia, and White Blood Cell Disorders, pp 1594–1599"
+]
+},
+{
+"id": "hae-31",
+"s": "haemonc",
+"t": "Tumour lysis SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"oncology",
+"electrolytes"
+],
+"q": "A patient with bulky lymphoma started chemotherapy 36 hours ago. K 6.9, phosphate 3.2, urate high, calcium 1.7 (corrected), creatinine doubled. Outline your management.",
+"m": [
+[
+"ECG and cardiac monitoring; treat hyperkalaemia (calcium for ECG changes, insulin–dextrose, salbutamol)",
+2,
+[
+"ecg",
+"insulin",
+"calcium",
+"salbutamol"
+]
+],
+[
+"IV fluids aiming for high urine output (unless oliguric/overloaded)",
+1,
+[
+"fluid",
+"urine"
+]
+],
+[
+"Rasburicase (after G6PD check if possible); stop allopurinol if using rasburicase",
+2,
+[
+"rasburicase",
+"g6pd"
+]
+],
+[
+"Calcium only if symptomatic hypocalcaemia (risk of calcium phosphate precipitation)",
+1,
+[
+"symptomatic",
+"precipit"
+]
+],
+[
+"Early renal/ICU referral for dialysis if refractory hyperkalaemia, oliguria, fluid overload",
+2,
+[
+"dialysis",
+"icu",
+"renal"
+]
+]
+],
+"e": "Rosen's describes TLS. The Cairo-Bishop criteria define laboratory and clinical TLS.",
+"p": [
+"Rasburicase works fast; allopurinol prevents, doesn't treat."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1621–1622",
+"Cairo MS, Bishop M. Tumour lysis syndrome. Br J Haematol 2004"
+]
+}
+]

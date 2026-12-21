@@ -1,7 +1,7 @@
 // Merges data/src/*.json (compact authoring format) into data/questions.json,
 // validating every question. Run: node tools/build-questions.mjs
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
-const SPEC = ['resus','cardio','resp','neuro','trauma','tox','paeds','og','id','renal','endo','gi','env','msk','entoph','psych','proc','gov'];
+const SPEC = ['resus','cardio','resp','neuro','trauma','tox','paeds','og','id','renal','endo','gi','env','msk','entoph','psych','proc','gov','haemonc','derm'];
 const DIFF = ['intermediate','advanced','fellowship'];
 const VERIFIED = '2026-12-20';
 const dir = new URL('../data/src/', import.meta.url);

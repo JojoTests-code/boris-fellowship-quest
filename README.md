@@ -10,7 +10,7 @@ A mobile-first ACEM Fellowship (FACEM) practice app. It has solo practice (SCQ a
 
 Edit any file on github.com: open it, click the pencil, then Commit changes. GitHub Pages redeploys within a minute or two, and Boris gets the change the next time he opens the app with a connection.
 
-- The chick's lines are in `js/content.js`.
+- The chick's lines are in `js/content.js`, with the sticker each one shows: `LINE_REACT` for answer feedback, `LINE_ART` for everything else.
 - Questions live in `data/src/*.json`. After editing those, run `node tools/build-questions.mjs` to rebuild `data/questions.json`, or ask Claude to do it.
 - You can also add questions without touching code: Question bank → Import, in the app. Imported questions stay on the device that imported them.
 
@@ -31,6 +31,7 @@ The same files also run as a Claude artifact, where progress syncs to the viewer
 | `data/src/*.json` | Question sources in compact authoring format |
 | `data/questions.json` | Built bank (`node tools/build-questions.mjs`) |
 | `tools/cutout.py` | Rebuilds the transparent mascot images from the originals |
+| `tools/cutout-sheet.py` | Cuts reaction stickers out of a sheet of separate stickers (no banners), named in reading order |
 | `tools/cutout-stickers.py` | Cuts the achievement stickers (`img/ach-*.webp`) out of the sticker sheets |
 
 ## Question bank

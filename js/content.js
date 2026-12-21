@@ -27,21 +27,21 @@ export const CHICK = {
 // Reaction stickers, shown only beside answer feedback (dashboard and home keep the original chick).
 const R = n => `img/react-${n}.webp`;
 // Every feedback line has its own sticker, chosen to match what the line says.
-// Lines marked `true` are generic, so the paeds toddler or the late-night nightcap may stand in for their sticker.
+// Lines marked `true` are generic, so the paeds toddler or the late-night laptop nap may stand in for their sticker.
 const LINE_REACT = {
   "Correct. Don't let it go to your head.": ['halo-tick'],
   'Fine. That one was right.': ['devil-tick'],
   'Look at that. A functioning frontal lobe.': ['book-party'],
   'Correct. The chick lowers the knife. Slightly.': ['cat-tick'],
-  'Yes. One step closer to Japan.': ['sunrise'],
+  'Yes. One step closer to Japan.': ['japan-trip'],
   'Hot. Next.': ['heart'],
   'Look at you, mister. Getting things right.': ['book-party'],
   "Not bad. I'm almost impressed.": ['party-cat'],
-  "Right answer. I'm clapping from across the ocean, well done.": ['wave-heart'],
+  "Right answer. I'm clapping from across the ocean, well done.": ['clap-lithuania'],
   'Wrong. Read the explanation. All of it 🔪.': ['devil-paper', true],
   "No. That's 7,000 USD down the drain in the real exam.": ['fuji-cross'],
   'Wrong. Mister, what are we doing here? 🔪': ['boba-rage', true],
-  'Nope. The chick is sharpening the knife.': ['zap'],
+  'Nope. The chick is sharpening the knife.': ['sharpen'],
   'Too much pole, not enough pharmacology?': ['pole'],
   'Boooo. Try again.': ['devil-fail', true],
   'Mister. Please.': ['cross', true],
@@ -58,20 +58,20 @@ const LINE_REACT = {
   "Mister, we've discussed this.": ['devil-paper', true],
   'Do I need to get an orange cat to explain it to you?': ['cat-halo'],
   'Same question. Same mistake. The chick is not amused.': ['rage-aura', true],
-  'There we go. See? Not a lost cause.': ['hatch'],
-  'Got it this time. Look at you!': ['wave-heart'],
+  'There we go. See? Not a lost cause.': ['rope-climb'],
+  'Got it this time. Look at you!': ['you-did-it'],
   'Correct now. Your past self is embarrassed, as they should be.': ['devil-tick'],
   'Finally! The chick can put the knife down.': ['cat-hug'],
   'Hot. We love a redemption arc.': ['angel'],
 };
 const stickerFor = line => R((LINE_REACT[line] || ['heart'])[0]);
 // Pick a feedback line and its matching sticker. A missed paeds question gets the crying toddler,
-// and 12–5am misses may get the nightcap, but only with a generic line so the picture never contradicts the words.
+// and 12–5am misses may get the laptop nap, but only with a generic line so the picture never contradicts the words.
 export function feedbackPick(kind, lines, q) {
   const good = kind === 'correct' || kind === 'improved';
   let special = null;
   if (!good && q?.specialty === 'paeds') special = 'toddler';
-  else if (!good && new Date().getHours() < 5 && Math.random() < .5) special = 'nightcap';
+  else if (!good && new Date().getHours() < 5 && Math.random() < .5) special = 'laptop-nap';
   if (special) {
     const generic = lines.filter(l => LINE_REACT[l]?.[1]);
     if (generic.length) return { line: pick(generic), react: R(special) };
@@ -80,6 +80,85 @@ export function feedbackPick(kind, lines, q) {
   return { line, react: stickerFor(line) };
 }
 export const reaction = (kind, line) => stickerFor(line);
+
+// Stickers for every other line (dashboard, questions you've missed before, paeds, results, screens).
+// art(line) returns the image for a line, or null when the line has no sticker of its own.
+const LINE_ART = {
+  // dashboard: no questions / procrastination
+  'Zero questions answered. Zero. The exam costs 7,000 USD to retake. Time to call grandma or start studying.': 'grandma',
+  'So. Are we studying today, or are we just admiring the dashboard?': 'popcorn',
+  'Zero questions answered. Zero. Mister, what exactly have you been doing?': 'zero',
+  "So we're just looking at the dashboard today or are we doing something?": 'watch',
+  'A thousand hobbies and somehow no time for revision. Rude.': 'hobbies',
+  'The chick has reviewed your productivity. It is not impressed.': 'report-f',
+  'Mister, procrastination is not a hobby. You already have about a thousand.': 'couch',
+  'Stop grinding Primogems. Start grinding clinical knowledge.': 'gem-smash',
+  'The chick would like to remind you that this is a real-life quest.': 'quest',
+  // dashboard: mistakes, streak, doing well, greetings, background
+  'Mister, your personal hall of shame needs attention. 🔪': 'dusting',
+  "You can't keep avoiding your old mistakes.": 'mirror',
+  'Your streak is at risk. Chop chop, mister. 🔪': 'alarm',
+  'Look at you. One step closer to Japan.': 'stepping-stones',
+  'Not bad, mister. Maybe you do know a thing or two.': 'grad-cap',
+  'At this rate, you might actually get to live between Japan and Australia.': 'japan-australia',
+  'Hot. Keep going.': 'fan-love',
+  "I see you've returned voluntarily. Interesting.": 'reading',
+  "I know you've got this, mister. Keep going. ❤️": 'pompoms',
+  "I hope you know I'm genuinely rooting for you.": 'foam-finger',
+  "Your brain is a muscle. Allegedly. Let's train it.": 'brain-gym',
+  "Japan isn't going anywhere. The exam date is, though.": 'calendar',
+  // questions you've missed before
+  "Remember this one? Apparently your brain didn't.": 'head-knock',
+  "We've met this question before. It did not go well for you.": 'handshake',
+  'Mister, last time you lost. Again?': 'boxing',
+  'Oh, this one. Your old enemy.': 'standoff',
+  "Let's see if you've learned anything.": 'clipboard',
+  'The chick remembers. Do you?': 'cabinet',
+  // paediatrics (question screen and dashboard)
+  'Children. Your favourite. Enjoy, mister.': 'baby-handover',
+  'Children. Your favourite. Do them anyway.': 'baby-handover',
+  'Yes, paediatrics. I know. Terrible news.': 'terrible-news',
+  'Small patients, big marks. Deal with it.': 'trophy',
+  "Small patients, big marks. Excuses won't help.": 'trophy',
+  "Mister, you don't have to like children. You just have to know how to treat them.": 'teddy',
+  "Imagine failing because of a question about a toddler. Don't let that happen.": 'grad-baby',
+  'The children are not going away. Neither is this question.': 'toddlers',
+  // results headlines
+  'Look at you. Not bad, mister.': 'slow-clap',
+  'Hot. The chick is almost proud.': 'fan-blush',
+  'Well, well. Someone has been studying.': 'sunglasses',
+  'Japan is getting closer.': 'paper-plane',
+  'Not terrible. Not great. We can do better.': 'so-so',
+  'Somewhere between competent and concerning.': 'seesaw',
+  "Mister, there's room for improvement. Quite a bit of it.": 'tape',
+  'Oh dear. Do I need to whoop your ass?': 'sleeves',
+  'Mister, what happened here?': 'crime-scene',
+  "That's not a score. That's a cry for help.": 'help',
+  '7,000 USD, mister. SEVEN THOUSAND.': 'money',
+  'Done. The bare minimum has been achieved.': 'done-flag',
+  'Five questions down. The chick approves. Temporarily.': 'thumbs-up',
+  'Look at you being productive. Weird.': 'magnifier',
+  'Daily done. Now go to bed at a normal hour 🔪.': 'tuck-in',
+  'No change. Consistency is not always a compliment.': 'two-papers',
+  // today's challenge and mistakes screens
+  'Same five questions all day. Picked from your weak spots, plus a few surprises.': 'cards',
+  'Nothing due today. Look at you being organised.': 'checklist',
+  'Nothing on file yet. Suspicious, mister.': 'detective',
+  // pop-up messages
+  "Wiped. A fresh start. Don't waste it.": 'broom',
+  "That doesn't look like a backup from this app.": 'confused',
+};
+// Lines with a number or name in them.
+const ART_PATTERNS = [
+  [/sleep-deprived doctor Olympics/, 'podium'],
+  [/scores are \d+%\. Rude/, 'red-pen'],
+  [/ at \d+%\. Mister, explain yourself/, 'judge'],
+  [/ due for revision\. They won't fix themselves/, 'toolbox'],
+];
+export function art(line) {
+  const k = LINE_ART[line] || ART_PATTERNS.find(([re]) => re.test(line || ''))?.[1];
+  return k ? R(k) : null;
+}
 
 export const pick = a => a[Math.floor(Math.random() * a.length)];
 
@@ -325,8 +404,8 @@ export const ACHIEVEMENTS = [
   spec('psych', 'Head Case', 'Let\'s share how our parents traumatised us! You first.'),
   spec('proc', 'Steady Hands', 'Steady hands, mister. The chick is choosing to trust you.'),
   spec('gov', 'Paperwork', 'Nobody likes paperwork. You did it anyway. Character development.'),
-  spec('haemonc', 'Blood Bank', 'Clots, cancers and cryo. The chick would let you near her platelets.', false),
-  spec('derm', 'Thick Skin', 'Rashes sorted. You\'ll need the thick skin for the exam anyway, mister.', false),
+  spec('haemonc', 'Blood Bank', 'Clots, cancers and cryo. The chick would let you near her platelets.'),
+  spec('derm', 'Thick Skin', 'Rashes sorted. You\'ll need the thick skin for the exam anyway, mister.'),
   { key: 'flawless', name: 'Flawless', group: 'rare', how: 'Score 100% on a session of 20 or more questions.', test: c => c.fin && c.fin.total >= 20 && c.fin.correct === c.fin.total,
     line: 'Fine. FINE. That\'s actually impressive. Don\'t get smug, mister.' },
   { key: 'on-fire', name: 'On Fire', group: 'rare', how: 'Get 15 questions right in a row.', test: c => c.sb.best >= 15, prog: c => [Math.min(c.sb.best, 15), 15],

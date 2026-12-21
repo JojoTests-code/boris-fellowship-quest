@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, chickMessage, reaction, feedbackPick, art, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -86,7 +86,7 @@ const SYNC = { local: ['This device', ''], connecting: ['Connecting…', ''], sy
 function syncPill() { const el = $('#sync'); if (!el) return; const [t, c] = SYNC[store.status] || SYNC.local; el.className = 'sync ' + c; el.innerHTML = `<b></b>${t}`; }
 const topbar = (title, back = 'dash', right = '') => `<div class="top">${back ? `<button class="btn ghost" data-act="go" data-to="${back}" aria-label="Back">${I.back}</button>` : ''}<span class="title grow">${title}</span>${right}</div>`;
 
-function toast(msg) { document.querySelector('.toast')?.remove(); const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), 3200); }
+function toast(msg, img = art(msg)) { document.querySelector('.toast')?.remove(); const t = document.createElement('div'); t.className = 'toast' + (img ? ' with-img' : ''); t.setAttribute('role', 'status'); t.textContent = msg; if (img) { const i = document.createElement('img'); i.src = img; i.alt = ''; t.prepend(i); } document.body.append(t); setTimeout(() => t.remove(), 3200); }
 function modal(html, onAct, onClose) {
   const m = document.createElement('div'); m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
   m.innerHTML = `<div class="card stack">${html}</div>`;
@@ -143,7 +143,7 @@ function vDash() {
       <section class="card hero">
         <div class="say"><p class="small muted">${esc(date)}</p><h1>Welcome back, Boris.</h1>
           <div class="bubble"><span class="who">The chick says</span>${esc(m.text)}</div></div>
-        <div>${chickImg('love')}</div>
+        <div>${art(m.text) ? `<img src="${art(m.text)}" alt="The chick, holding a knife" class="chick sticker" draggable="false">` : chickImg('love')}</div>
       </section>
       ${d.active ? `<section class="card resume"><div><b>Unfinished session</b><div class="small muted">${d.unanswered} of ${d.active.items.length} questions still unanswered.</div></div>
         <div class="row"><button class="btn" data-act="resume" data-sid="${d.active.id}">${I.play}Resume</button><button class="btn ghost" data-act="end" data-sid="${d.active.id}">End it</button></div></section>` : ''}
@@ -230,6 +230,7 @@ function startPractice(cfg) {
 
 // ---------- quiz --------------------------------------------------------------------------------
 const sess = () => S().sessions[view.sid];
+const qLines = new Map(); // chick lines picked per question, so they don't change on every re-render
 function vQuiz() {
   const s = sess();
   if (!s) return go('dash');
@@ -243,8 +244,9 @@ function vQuiz() {
   const right = `${showTimer ? '<span id="timer" class="timer" aria-live="off"></span>' : ''}<button class="bm snd" data-act="sound" aria-pressed="${soundOn()}" aria-label="Sound effects">${I.sound(soundOn())}</button><button class="bm" data-act="bookmark" aria-pressed="${!!st?.bookmarked}" aria-label="Bookmark for revision">${I.mark(st?.bookmarked)}<span class="small">${st?.bookmarked ? 'Saved' : 'Save'}</span></button>`;
   const dot = (i, k) => { const cls = k === s.cursor ? 'cur ' : ''; const r = i.result ? { correct: 'ok', wrong: 'bad', partial: 'mid' }[i.result] : i.submitted ? 'pend' : ''; return `<button class="dot ${cls}${r}" data-act="jump" data-i="${k}" aria-label="Question ${k + 1}">${k + 1}</button>`; };
   if (!q) { app.innerHTML = `${topbar(title, 'dash')}<div class="card empty">${sticker('cat-halo')}<p>This question no longer exists in the bank.</p><button class="btn" data-act="next">Skip</button></div>`; return; }
-  const remember = !it.submitted && st && (st.wrong + st.partial) > 0 ? `<div class="remember"><img src="img/react-devil-paper.webp" alt="">${esc(pick(Q.remember))} <span class="muted">(${st.wrong + st.partial} miss${st.wrong + st.partial > 1 ? 'es' : ''} on record)</span></div>` : '';
-  const paeds = q.specialty === 'paeds' && !it.submitted ? `<p class="small muted">${esc(pick(Q.paeds))}</p>` : '';
+  const key = s.id + ':' + s.cursor, said = qLines.get(key) || qLines.set(key, { rem: pick(Q.remember), paeds: pick(Q.paeds) }).get(key);
+  const remember = !it.submitted && st && (st.wrong + st.partial) > 0 ? `<div class="remember"><img src="${art(said.rem) || 'img/react-devil-paper.webp'}" alt="">${esc(said.rem)} <span class="muted">(${st.wrong + st.partial} miss${st.wrong + st.partial > 1 ? 'es' : ''} on record)</span></div>` : '';
+  const paeds = q.specialty === 'paeds' && !it.submitted ? `<div class="remember paeds"><img src="${art(said.paeds) || 'img/react-toddler.webp'}" alt="">${esc(said.paeds)}</div>` : '';
   app.innerHTML = `${topbar(title, '', right)}
   <div class="qhead"><button class="btn ghost" data-act="exit" aria-label="Exit to dashboard">${I.back}<span class="small">Exit</span></button><b class="grow">Question ${s.cursor + 1} of ${n}</b><span class="small muted">${done}/${n} answered</span></div>
   <div class="progress" aria-hidden="true"><div style="width:${Math.round(done / n * 100)}%"></div></div>
@@ -288,7 +290,7 @@ function scqBlock(q, it) {
 }
 function saqBlock(q, it) {
   if (!it.submitted) return `<label class="vh" for="saq">Your answer</label><textarea id="saq" placeholder="Write your answer as you would in the exam. Bullet points are fine.">${esc(it.text)}</textarea>
-    <p class="tiny muted">The marking guide stays hidden until you submit. Then you mark yourself against it, HONESTLY. The chick will know 🔪.</p>`;
+    <p class="tiny muted">The marking guide stays hidden until you submit. Then you mark yourself against it, HONESTLY. The chick will know 🔪.</p><img class="eye" src="img/react-third-eye.webp" alt="">`;
   const ticks = it.ticks || q.marking.map(() => false);
   const sc = E.saqScore(q, ticks);
   return `<div class="sect"><h4>YOUR ANSWER</h4><div class="yours">${esc(it.text || '(blank)')}</div></div>
@@ -301,7 +303,7 @@ function feedback(q, it, s) {
   const prevBad = it.prev && it.prev.wrong > 0;
   const kind = r === 'correct' ? (prevBad ? 'improved' : 'correct') : r === 'partial' ? 'partial' : (prevBad ? 'rewrong' : 'wrong');
   if (!it.quip) { const f = feedbackPick(kind, Q[kind], q); it.quip = f.line; it.react = f.react; }
-  if (!/toddler|nightcap/.test(it.react || '')) it.react = reaction(kind, it.quip);
+  if (!/toddler|laptop-nap/.test(it.react || '')) it.react = reaction(kind, it.quip);
   const line = it.quip;
   const head = { correct: 'Correct', wrong: it.choice == null && q.type === 'scq' ? 'No answer (time ran out)' : 'Incorrect', partial: 'Partially correct' }[r];
   const ans = q.type === 'scq' ? `<p><b>Correct answer:</b> ${LETTERS[(it.order || []).indexOf(q.answer)] || ''}. ${esc(q.options[q.answer])}</p>` : `<p><b>Score:</b> ${Math.round(it.score * q.maxMarks * 10) / 10} / ${q.maxMarks} (${pct(it.score)})</p>`;
@@ -357,7 +359,7 @@ function checkMilestones() {
   const hit = MILESTONES.find(m => !(p.milestones || []).includes(m.key) && m.test(d));
   if (!hit) return;
   p.milestones = [...(p.milestones || []), hit.key]; store.touch('profile');
-  celebrate(`${sticker(pick(['book-party', 'sunrise', 'wave-heart']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
+  celebrate(`${sticker(pick(['book-party', 'party-cat', 'slow-clap']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
 }
 
 // ---------- achievements --------------------------------------------------------------------------
@@ -445,7 +447,7 @@ function vResults() {
   const line = s.mode === 'daily' ? pick(Q.daily) : sm.pct >= .75 ? pick(Q.resHigh) : sm.pct >= .5 ? pick(Q.resMid) : pick(Q.resLow);
   if (!view.line) view.line = line;
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
-  if (!view.sticker) view.sticker = /go to bed/.test(view.line) ? 'nightcap' : perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel', 'wave-heart', 'sunrise'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail', 'zap']);
+  if (!view.sticker) view.sticker = (art(view.line) || '').replace(/^img\/react-|\.webp$/g, '') || (perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail']));
   const perfect = sm.total > 0 && sm.correct === sm.total;
   const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct } : null;
   if (view.fresh) { if (perfect) { petals(); sfx('perfect'); } view.fresh = false; }
@@ -455,7 +457,7 @@ function vResults() {
   const title = { practice: 'Solo practice', mistakes: 'Mistakes revision', daily: 'Today\'s challenge', repeat: 'Repeat incorrect' }[s.mode] || 'Session';
   const compare = sm.compared ? `<section class="card stack"><h3>Compared with your history</h3>
      <div class="compare"><span>Before<br><span class="big">${pct(sm.before)}</span></span><span aria-hidden="true">→</span><span>Today<br><span class="big">${pct(sm.after)}</span></span>
-     <span class="grow small">${sm.after > sm.before ? esc(pick(Q.improved)) : sm.after === sm.before ? 'No change. Consistency is not always a compliment.' : esc(pick(Q.rewrong))}</span></div>
+     <span class="grow small">${sm.after > sm.before ? esc(pick(Q.improved)) : sm.after === sm.before ? `<img class="inline-sticker" src="img/react-two-papers.webp" alt="">No change. Consistency is not always a compliment.` : esc(pick(Q.rewrong))}</span></div>
      <p class="small muted">On the ${sm.compared} question${sm.compared > 1 ? 's' : ''} you had answered before, comparing your average score then with today.</p></section>` : '';
   app.innerHTML = `${topbar(title + ' · results')}
   <div class="stack enter">
@@ -485,14 +487,14 @@ function vMistakes() {
   const q = E.mistakeQueue(bank, S().stats), due = q.filter(x => x.due), bm = q.filter(x => x.s.bookmarked);
   const n = view.n || 10;
   if (!q.length) {
-    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${sticker('hatch')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
+    app.innerHTML = `${topbar('Test me on my mistakes')}<div class="card empty enter">${sticker('detective')}<h2>No mistakes on file.</h2><p class="muted">${esc(pick(Q.mistakesEmpty))}</p><button class="btn" data-act="go" data-to="setup">Start practising</button></div>`;
     return;
   }
   const rows = q.slice(0, 8).map(x => { const qq = bank.get(x.id); return `<li><span>${esc(qq.topic)}<br><span class="small muted">${esc(SPEC[qq.specialty])} · wrong ${x.s.wrong}×${x.s.partial ? `, partial ${x.s.partial}×` : ''}${x.s.bookmarked ? ' · bookmarked' : ''}</span></span><span class="pill ${x.due ? 'bad' : ''}">${x.due ? (x.overdue > 0 ? `${x.overdue}d overdue` : 'due today') : `in ${-x.overdue}d`}</span></li>`; }).join('');
   app.innerHTML = `${topbar('Test me on my mistakes')}
   <div class="stack enter">
     <section class="card hero"><div class="say"><h2>Your personal hall of shame.</h2>
-      <div class="bubble"><span class="who">The chick says</span>${esc(due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${sticker(due.length ? pick(['devil-paper', 'zap']) : pick(['halo-tick', 'sunrise']))}</div></section>
+      <div class="bubble"><span class="who">The chick says</span>${esc(view.mline ||= due.length ? pick(Q.mistakesDue(due.length)) : pick(Q.mistakesNone))}</div></div><div>${sticker(due.length ? 'shame-wall' : 'checklist')}</div></section>
     <section class="stats"><div class="stat"><div class="n">${due.length}</div><div class="l">due now</div></div><div class="stat"><div class="n">${q.length}</div><div class="l">in revision queue</div></div><div class="stat"><div class="n">${bm.length}</div><div class="l">bookmarked</div></div><div class="stat"><div class="n">${Object.values(S().stats).filter(s => (s.wrong + s.partial) > 0 && s.box >= E.INTERVALS.length).length}</div><div class="l">mastered</div></div></section>
     <section class="card stack"><h3>How many?</h3><div class="seg">${[5, 10, 15, 20].map(v => `<button class="chip" data-act="mn" data-v="${v}" aria-pressed="${n === v}">${v}</button>`).join('')}</div>
       <button class="btn block" data-act="startMistakes">${I.redo}Start revision</button>
@@ -512,7 +514,7 @@ function vDaily() {
   const d = S().profile.daily, s = d.sid ? S().sessions[d.sid] : null;
   const answered = s ? s.items.filter(E.isDone).length : 0;
   const dline = d.done ? `${pick(Q.dailyDone)} Score: ${pct(d.score)}.` : answered ? `You're ${answered}/5 in. Finish what you started, mister.` : pick(Q.dailyStart);
-  const dimg = d.done ? (/bubble tea/.test(dline) ? 'boba-rage' : 'cat-hug') : answered ? 'zap' : /pole/.test(dline) ? 'pole' : 'sunrise';
+  const dimg = d.done ? (/bubble tea/.test(dline) ? 'boba-rage' : 'cat-hug') : answered ? 'watch' : /pole/.test(dline) ? 'pole' : 'cards';
   const nextMidnight = new Date(); nextMidnight.setHours(24, 0, 0, 0);
   const hrs = Math.ceil((nextMidnight - Date.now()) / 36e5);
   const list = d.ids.map((id, k) => { const q = bank.get(id); const it = s?.items[k]; const r = it?.result; return `<li><span>${k + 1}. ${esc(SPEC[q?.specialty] || '')}<br><span class="small muted">${q?.type === 'saq' ? 'Short answer' : 'Single correct answer'} · ${esc(DIFF[q?.difficulty] || '')}</span></span>${r ? `<span class="pill ${{ correct: 'ok', wrong: 'bad', partial: 'mid' }[r]}">${RLABEL[r]}</span>` : '<span class="pill">to do</span>'}</li>`; }).join('');

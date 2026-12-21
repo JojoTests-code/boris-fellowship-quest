@@ -217,6 +217,7 @@ const ART_PATTERNS = [
 // The dashboard always shows a sticker: a line's own, or one for the chick's mood.
 export const moodArt = mood => R({ angry: 'rage-aura', suspicious: 'cat-halo', love: 'heart' }[mood] || 'heart');
 export function art(line) {
+  line = (line || '').replace(/^\d+ days in a row\. (?=Look at you\. You're)/, '').replace(/^\d+% overall\. /, '');
   const k = LINE_ART[line] || ART_PATTERNS.find(([re]) => re.test(line || ''))?.[1];
   return k ? R(k) : null;
 }
@@ -389,14 +390,16 @@ export function chickMessage(ctx) {
     'You\'ve got time for eight hours of pole but not five questions? Bold statement, mister.',
     'Today\'s challenge is waiting. Do it, coward.'], 'suspicious']);
   if (ctx.streak >= 7) c.push([6, ['A whole week of studying. Who are you, and what have you done with Boris?'], 'love']);
-  else if (ctx.streak >= 3) c.push([6, ['Three days in a row! Look at you, mister. Proud of you.'], 'love']);
+  else if (ctx.streak >= 3) c.push([6, ['Three days in a row! Look at you, mister. Proud of you.',
+    `${ctx.streak} days in a row. Look at you. You're one step closer to your dream of living in Japan.`], 'love']);
   if (ctx.streak === 0 && ctx.total > 0) c.push([6, ['Your streak is dead. The chick held a small funeral. Start a new one.'], 'angry']);
   if (ctx.atRisk) c.push([7, ['Your streak is at risk. Chop chop, mister. 🔪'], 'suspicious']);
+  // Praise only when the numbers back it up; the line says which number it's about.
   if (ctx.acc >= 0.75 && ctx.total >= 20) c.push([5, [
     'Look at you. One step closer to Japan.',
     'Not bad, mister. Maybe you do know a thing or two.',
     'At this rate, you might actually get to live between Japan and Australia.',
-    'Hot. Keep going.'], 'love']);
+    'Hot. Keep going.'].map(l => `${Math.round(ctx.acc * 100)}% overall. ${l}`), 'love']);
   if (ctx.paedsWeak) c.push([5, [
     'You hate paediatrics. Unfortunately, the examiners don\'t care.',
     'Small patients, big marks. Excuses won\'t help.',
@@ -423,8 +426,7 @@ export function chickMessage(ctx) {
     'A chick with a knife is watching you. Don\'t embarrass yourself.',
     '7,000 USD is a lot of bubble tea in Tokyo. Pass the first time.',
     'You could be playing Genshin. Instead, you\'re here. Character development.',
-    'Japan isn\'t going anywhere. The exam date is, though.',
-    'Look at you. You\'re one step closer to your dream of living in Japan.'], 'suspicious']);
+    'Japan isn\'t going anywhere. The exam date is, though.'], 'suspicious']);
   // Exam countdown
   const e = ctx.exam, days = e === 1 ? '1 day' : `${e} days`;
   if (e === 0) c.push([10, ['It\'s exam day. Breathe. You know more than you think. Go get it, mister. ❤️'], 'love']);

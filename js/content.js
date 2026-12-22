@@ -441,9 +441,22 @@ export function chickMessage(ctx) {
     `${days} to go. Every question counts, mister.`], 'suspicious']);
   else if (e != null && e < 0 && e >= -14) c.push([7, ['The exam has been and gone. How did it go, mister? Set the next date if there is one.'], 'love']);
   if (e == null && ctx.total > 0) c.push([3.5, ['When\'s the exam, mister? Set the date so the chick can count down. 🔪'], 'suspicious']);
+  return chooseLine(c, ctx.recent || []);
+}
+
+// Picks one line across all pools. Each line's chance drops by about a third for every point its pool sits below the
+// most relevant pool, so urgent situations still win, but every line gets its turn. Lines shown
+// recently (ctx.recent, newest first) are skipped while there are others to choose from.
+function chooseLine(c, recent) {
   const top = Math.max(...c.map(x => x[0]));
-  const [, lines, mood] = pick(c.filter(x => x[0] >= top - 1));
-  return { text: pick(lines), mood };
+  const all = c.filter(x => x[0] >= top - 3).flatMap(([w, lines, mood]) => lines.map(text => ({ text, mood, w: 1.6 ** (w - top) })));
+  const seen = new Set(recent);
+  let pool = all.filter(x => !seen.has(x.text));
+  if (!pool.length) pool = all.filter(x => x.text !== recent[0]);
+  if (!pool.length) pool = all;
+  let r = Math.random() * pool.reduce((t, x) => t + x.w, 0);
+  const hit = pool.find(x => (r -= x.w) < 0) || pool[pool.length - 1];
+  return { text: hit.text, mood: hit.mood };
 }
 
 // ---------- achievements book ---------------------------------------------------------------

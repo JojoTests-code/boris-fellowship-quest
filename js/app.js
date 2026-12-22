@@ -135,7 +135,11 @@ function vWelcome() {
 function vDash() {
   if (E.ensureDaily(S(), bank)) store.touch('profile');
   const d = E.dashboardStats(S(), bank);
-  if (!view.msg) view.msg = chickMessage(d);
+  if (!view.msg) {
+    let recent = []; try { recent = JSON.parse(localStorage.getItem('bfq:recentLines')) || []; } catch (e) {}
+    view.msg = chickMessage({ ...d, recent });
+    try { localStorage.setItem('bfq:recentLines', JSON.stringify([view.msg.text, ...recent.filter(t => t !== view.msg.text)].slice(0, 12))); } catch (e) {}
+  }
   const m = view.msg;
   const got = ACHIEVEMENTS.filter(a => has(a.key)).length;
   const date = new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' });

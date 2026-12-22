@@ -411,10 +411,10 @@ function vAch() {
     const pr = !on && a.prog ? a.prog(c) : null;
     const when = at[a.key] ? 'Unlocked ' + new Date(at[a.key]).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' }) : 'Unlocked';
     return `<button class="ach ${on ? 'on' : 'off'}" data-act="ach" data-k="${a.key}" aria-label="${secret ? 'Secret sticker, locked' : esc(a.name) + (on ? ', unlocked' : ', locked')}">
-      ${secret ? '<div class="ach-none" aria-hidden="true">?</div>' : achImg(a)}
       <b>${secret ? '???' : esc(a.name)}</b>
-      <span class="tiny muted">${on ? when : secret ? 'Secret. The chick isn\'t telling.' : esc(a.how)}</span>
-      ${pr ? `<span class="ach-prog" aria-hidden="true"><i style="width:${Math.round(pr[0] / pr[1] * 100)}%"></i></span><span class="tiny muted">${pr[0]} / ${pr[1]}</span>` : ''}
+      ${secret ? '<div class="ach-none" aria-hidden="true">?</div>' : achImg(a)}
+      <span class="ach-foot"><span class="tiny muted">${secret ? 'Secret. The chick isn\'t telling.' : esc(a.how)}</span>
+      ${pr ? `<span class="ach-prog" aria-hidden="true"><i style="width:${Math.round(pr[0] / pr[1] * 100)}%"></i></span><span class="tiny muted">${pr[0]} / ${pr[1]}</span>` : ''}${on ? `<span class="tiny ach-when">${when}</span>` : ''}</span>
     </button>`;
   };
   app.innerHTML = `${topbar('Achievements book')}

@@ -66,7 +66,7 @@ const LINE_REACT = {
   // Christmas week answer lines
   "A Christmas miracle! Correct.": ['xmas-trophy'],
   "Correct. Consider this your tiny festive applause.": ['xmas-party'],
-  "Ho ho ho. Someone has been paying attention.": ['xmas-tick'],
+  "Ho ho ho. Someone has been paying attention.": ['xmas-party'],
   "Santa saw that. He's disappointed, mister.": ['xmas-cross'],
   "Coal. Straight into the stocking.": ['xmas-cry'],
   "I asked Santa for better answers. He said that's your responsibility.": ['xmas-grumpy-lights'],
@@ -96,16 +96,18 @@ const XMAS_LINES = {
 export const xmasWeek = (d = new Date()) => d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
 const XMAS_KEEP = new Set(['Hot. Next.']); // these keep their usual sticker in Christmas week
 const XMAS_GOOD = new Set(['halo-tick', 'devil-tick', 'cat-tick', 'book-party', 'party-cat', 'heart', 'angel', 'cat-hug', 'you-did-it', 'rope-climb']);
-const XMAS = { correct: ['xmas-tick', 'xmas-party', 'xmas-tick'], improved: ['xmas-trophy'], wrong: ['xmas-cross', 'xmas-cry', 'xmas-grumpy-lights'],
+// null keeps the usual sticker for that share of answers.
+const XMAS = { correct: [null, 'xmas-party', null], improved: ['xmas-trophy'], wrong: ['xmas-cross', 'xmas-cry', 'xmas-grumpy-lights'],
   partial: ['xmas-confused'], rewrong: ['xmas-grumpy-lights', 'xmas-cry'] };
 function xmasSwap(kind, line) {
   if (!xmasWeek() || !XMAS[kind] || Math.random() > 0.7) return null;
   if (XMAS_KEEP.has(line)) return null;
   const [usual, generic] = LINE_REACT[line] || [];
-  return XMAS_GOOD.has(usual) || generic ? R(pick(XMAS[kind])) : null;
+  const x = XMAS_GOOD.has(usual) || generic ? pick(XMAS[kind]) : null;
+  return x && R(x);
 }
 // Results screen stickers in Christmas week.
-export const xmasResult = pct => pick(pct >= .75 ? ['xmas-party', 'xmas-trophy', 'xmas-tick'] : pct >= .5 ? ['xmas-confused', 'xmas-cocoa-mug'] : ['xmas-cry', 'xmas-cross', 'xmas-grumpy-lights']);
+export const xmasResult = pct => pick(pct >= .75 ? ['xmas-party', 'xmas-trophy', null] : pct >= .5 ? ['xmas-confused', 'xmas-cocoa-mug'] : ['xmas-cry', 'xmas-cross', 'xmas-grumpy-lights']);
 export const reaction = (kind, line) => stickerFor(line);
 
 // Stickers for every other line (dashboard, questions you've missed before, paeds, results, screens).
@@ -113,7 +115,7 @@ export const reaction = (kind, line) => stickerFor(line);
 const LINE_ART = {
   // Christmas week dashboard lines (Christmas stickers, plus the clapping one for "across the ocean")
   "The chick is wearing a hat. You could at least open a question.": 'xmas-grumpy-lights',
-  "Christmas Eve study session? Bold. I respect it.": 'xmas-tick',
+  "Christmas Eve study session? Bold. I respect it.": 'xmas-gift-box',
   "Merry Christmas, mister. The knife is down. For today. ❤️": 'xmas-gingerbread',
   "No guilt today. The chick has authorised a festive break.": 'xmas-sweater',
   "Santa says you've earned a day off. Don't make me regret agreeing.": 'xmas-cocoa-mug',

@@ -485,7 +485,7 @@ function vResults() {
   if (!view.line && view.best && s.mode === 'clock') view.line = view.best.record && view.best.n ? `${view.best.n} correct in three minutes. New record. Fast AND right. Who knew.` : !view.best.n ? 'Three minutes. Zero correct. The clock won, mister.' : `${view.best.n} correct in three minutes. Your best is ${view.best.prev}. The clock is laughing.`;
   if (!view.line) view.line = line;
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
-  if (!view.sticker && xmasWeek() && !speed(s) && (Q.resHigh.includes(view.line) || Q.resMid.includes(view.line) || Q.resLow.includes(view.line))) view.sticker = xmasResult(sm.pct).replace(/^img\/react-|\.webp$/g, '');
+  if (!view.sticker && xmasWeek() && !speed(s) && (Q.resHigh.includes(view.line) || Q.resMid.includes(view.line) || Q.resLow.includes(view.line))) view.sticker = xmasResult(sm.pct);
   if (!view.sticker) view.sticker = (art(view.line) || '').replace(/^img\/react-|\.webp$/g, '') || (perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail']));
   const perfect = sm.total > 0 && sm.correct === sm.total;
   const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct, mode: s.mode, spec: sessionSpecs(s) } : null;

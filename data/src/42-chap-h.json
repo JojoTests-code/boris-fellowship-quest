@@ -1,0 +1,906 @@
+[
+{
+"id": "inf-66",
+"s": "id",
+"t": "Tetanus-prone wound management",
+"y": "scq",
+"d": "advanced",
+"g": [
+"tetanus",
+"wounds"
+],
+"q": "A 70-year-old with unknown vaccination history has a soil-contaminated puncture wound to the foot. What is the tetanus management?",
+"o": [
+"Tetanus toxoid only",
+"Tetanus-containing vaccine (e.g. dTpa) plus tetanus immunoglobulin (250 IU IM at a different site), wound debridement, and complete primary course",
+"Nothing if wound looks clean",
+"Antibiotics only"
+],
+"a": 1,
+"w": [
+"Immunoglobulin is also needed for a tetanus-prone wound with uncertain vaccination.",
+null,
+"Unsafe.",
+"Insufficient."
+],
+"e": "Rosen's describes tetanus prevention. The Australian Immunisation Handbook gives the wound management table. Older people are often under-immunised.",
+"p": [
+"Dirty wound + unknown vaccination = vaccine AND immunoglobulin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 129 Bacteria, pp 1696–1697, 1699–1703",
+"Australian Immunisation Handbook. Tetanus (current)"
+]
+},
+{
+"id": "inf-67",
+"s": "id",
+"t": "Toxic shock syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"toxic-shock",
+"sepsis"
+],
+"q": "A woman using tampons has fever, hypotension, diffuse erythroderma, vomiting and diarrhoea. What is the key management?",
+"o": [
+"Antibiotics only",
+"Remove the source (tampon), aggressive resuscitation, and antibiotics including a protein synthesis inhibitor (clindamycin or lincomycin) plus an anti-staphylococcal agent; consider IVIG for refractory cases",
+"Antihistamine",
+"Steroids"
+],
+"a": 1,
+"w": [
+"Clindamycin is needed to stop toxin production.",
+null,
+"Wrong.",
+"Not first-line."
+],
+"e": "Rosen's describes staphylococcal and streptococcal toxic shock syndrome. Desquamation follows at 1–2 weeks.",
+"p": [
+"TSS: remove the source and add clindamycin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 129 Bacteria, pp 1713–1716"
+]
+},
+{
+"id": "inf-68",
+"s": "id",
+"t": "Australian bat lyssavirus exposure",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"rabies",
+"lyssavirus",
+"post-exposure"
+],
+"q": "A wildlife carer is scratched by a flying fox in Queensland. She has never been vaccinated. What is the management?",
+"o": [
+"Reassure; bats in Australia don't carry rabies",
+"Immediately wash the wound with soap and water for 15 minutes, apply virucidal antiseptic, and give post-exposure prophylaxis via public health: rabies immunoglobulin (HRIG) infiltrated into the wound plus rabies vaccine (days 0, 3, 7, 14); test the bat if available",
+"Antibiotics only",
+"Wait for the bat result before any treatment"
+],
+"a": 1,
+"w": [
+"Australian bat lyssavirus is a rabies-like fatal infection.",
+null,
+"Insufficient.",
+"Do not delay."
+],
+"e": "Rosen's describes rabies post-exposure prophylaxis. In Australia, ABLV is managed the same way. Death is almost certain once symptoms begin.",
+"p": [
+"Any bat scratch in Australia: wash it and give PEP."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 131 Rabies, pp 1743–1750",
+"Australian Immunisation Handbook. Rabies and other lyssaviruses (current)"
+]
+},
+{
+"id": "inf-69",
+"s": "id",
+"t": "Rabies PEP in a previously vaccinated traveller",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"rabies",
+"travel"
+],
+"q": "A traveller who completed pre-exposure rabies vaccination before travel is bitten by a dog in Bali. What PEP is required?",
+"o": [
+"HRIG plus 4 doses of vaccine",
+"Wound care plus 2 booster doses of vaccine (days 0 and 3); HRIG not required",
+"Nothing",
+"HRIG only"
+],
+"a": 1,
+"w": [
+"HRIG is not needed after pre-exposure vaccination.",
+null,
+"Boosters are needed.",
+"Wrong."
+],
+"e": "Rosen's discusses post-exposure regimens. Bali is rabies-endemic.",
+"p": [
+"Pre-vaccinated: 2 boosters, no immunoglobulin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 131 Rabies, pp 1743–1744, 1746–1749"
+]
+},
+{
+"id": "inf-70",
+"s": "id",
+"t": "Clinical rabies",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"rabies",
+"encephalitis"
+],
+"q": "A traveller returned from India 2 months ago has agitation, hydrophobia, hypersalivation and fluctuating consciousness. What is the diagnosis and prognosis?",
+"o": [
+"Viral meningitis; good prognosis",
+"Furious rabies encephalitis: almost uniformly fatal; palliative/supportive care, infection control (staff PEP if exposed to saliva), notify",
+"Tetanus",
+"Alcohol withdrawal"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Trismus, without hydrophobia.",
+"Wrong."
+],
+"e": "Rosen's describes the clinical stages of rabies and the long incubation period.",
+"p": [
+"Hydrophobia after travel to Asia = rabies."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 131 Rabies, pp 1745–1746"
+]
+},
+{
+"id": "inf-71",
+"s": "id",
+"t": "Rabies vaccine schedule",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"rabies",
+"vaccination"
+],
+"q": "For an unvaccinated immunocompetent person with a category III exposure, how many vaccine doses are given in the Australian schedule?",
+"o": [
+"One",
+"Four doses (days 0, 3, 7, 14) plus HRIG on day 0 (a fifth dose at day 28 if immunocompromised)",
+"Two",
+"Ten"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"For pre-vaccinated people.",
+"Wrong."
+],
+"e": "Rosen's discusses regimens. The Australian Immunisation Handbook gives the details.",
+"p": [
+"Unvaccinated: HRIG + 4 doses."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 131 Rabies, pp 1743–1744, 1747–1749",
+"Australian Immunisation Handbook. Rabies and other lyssaviruses (current)"
+]
+},
+{
+"id": "inf-72",
+"s": "id",
+"t": "PCP pneumonia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hiv",
+"pneumocystis"
+],
+"q": "A patient with newly diagnosed HIV (CD4 60) has progressive dyspnoea, dry cough, desaturation on exertion and PaO2 60 mmHg on air. What is the management?",
+"o": [
+"Amoxicillin",
+"Trimethoprim–sulfamethoxazole high dose plus adjunctive prednisolone (PaO2 <70 mmHg or A–a gradient >35); start ART within 2 weeks",
+"Fluconazole",
+"Steroids alone"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes PCP. Adjunctive steroids reduce mortality in moderate to severe disease. Look for pneumothorax.",
+"p": [
+"PCP + PaO2 under 70 = give steroids."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 132 HIV Infection and AIDS, pp 1751, 1753, 1755–1759"
+]
+},
+{
+"id": "inf-73",
+"s": "id",
+"t": "IRIS",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hiv",
+"iris"
+],
+"q": "Three weeks after starting ART, a patient with treated TB has new fever and enlarging lymph nodes. What is the likely diagnosis?",
+"o": [
+"TB treatment failure",
+"Immune reconstitution inflammatory syndrome (paradoxical worsening as immunity recovers); continue ART and TB therapy, NSAIDs/steroids for significant symptoms; exclude drug resistance and new infection",
+"Drug allergy",
+"Lymphoma"
+],
+"a": 1,
+"w": [
+"Possible, but timing suggests IRIS.",
+null,
+"Wrong.",
+"Consider, but less likely."
+],
+"e": "Rosen's describes IRIS.",
+"p": [
+"New ART + flare of an old infection = IRIS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 132 HIV Infection and AIDS, pp 1760–1761, 1765, 1767"
+]
+},
+{
+"id": "inf-74",
+"s": "id",
+"t": "Falciparum malaria",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"malaria",
+"travel"
+],
+"q": "A traveller back from PNG has fever, confusion and 8% parasitaemia with P. falciparum. What is the treatment?",
+"o": [
+"Oral artemether–lumefantrine",
+"IV artesunate (severe malaria criteria: impaired consciousness, parasitaemia >2–5%, etc.), ICU, monitor glucose; switch to oral therapy once improving; check for post-artesunate haemolysis",
+"Chloroquine",
+"Await species confirmation"
+],
+"a": 1,
+"w": [
+"For uncomplicated malaria.",
+null,
+"Resistance.",
+"Do not delay."
+],
+"e": "Rosen's describes falciparum malaria. Severe malaria needs IV artesunate.",
+"p": [
+"Severe falciparum: IV artesunate now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections, pp 1768–1771, 1773–1774, 1776"
+]
+},
+{
+"id": "inf-75",
+"s": "id",
+"t": "Strongyloides hyperinfection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"strongyloides",
+"immunosuppressed"
+],
+"q": "A patient from a remote NT community starts high-dose steroids and develops gram-negative sepsis, pneumonitis and abdominal pain. What should be considered?",
+"o": [
+"Steroid side effects",
+"Strongyloides hyperinfection syndrome: ivermectin, and broad-spectrum antibiotics for enteric gram-negative sepsis; screen (serology) and treat before immunosuppression in at-risk patients",
+"Pneumocystis",
+"Viral illness"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Possible, but the pattern fits strongyloides.",
+"Wrong."
+],
+"e": "Rosen's describes strongyloides hyperinfection. It is endemic in remote Aboriginal communities and in migrants from endemic regions.",
+"p": [
+"Steroids + at-risk patient + gram-negative sepsis = strongyloides."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections, pp 1770–1771, 1774, 1778, 1780–1782"
+]
+},
+{
+"id": "inf-76",
+"s": "id",
+"t": "Queensland tick typhus",
+"y": "scq",
+"d": "advanced",
+"g": [
+"rickettsia",
+"tick",
+"doxycycline"
+],
+"q": "A bushwalker in coastal Queensland has fever, headache, a maculopapular rash and an eschar. What is the treatment?",
+"o": [
+"Amoxicillin",
+"Doxycycline (also in children for suspected rickettsial infection), started empirically",
+"No treatment",
+"Ciprofloxacin"
+],
+"a": 1,
+"w": [
+"Ineffective.",
+null,
+"Unsafe.",
+"Not first-line."
+],
+"e": "Rosen's describes rickettsial diseases and doxycycline. Queensland tick typhus is caused by Rickettsia australis.",
+"p": [
+"Tick + fever + eschar = doxycycline."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 134 Tick-Borne Illnesses, pp 1785–1786, 1792–1796"
+]
+},
+{
+"id": "inf-77",
+"s": "id",
+"t": "Tick paralysis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tick",
+"paralysis",
+"paediatric"
+],
+"q": "A toddler in NSW has an ascending flaccid paralysis and ataxia over 24 hours. What is the most important examination?",
+"o": [
+"Lumbar puncture",
+"Thorough search for an embedded tick (scalp, ears, skin folds) and removal (freeze-kill rather than squeeze); observe, as weakness may worsen for 24–48 hours after removal in Australian Ixodes holocyclus",
+"MRI only",
+"Nerve conduction studies"
+],
+"a": 1,
+"w": [
+"Not the first step.",
+null,
+"Not first.",
+"Not first."
+],
+"e": "Rosen's describes tick paralysis. In Australia, Ixodes holocyclus causes paralysis that may worsen after removal. Monitor respiratory function.",
+"p": [
+"Floppy kid: search for a tick."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 134 Tick-Borne Illnesses, pp 1786, 1807"
+]
+},
+{
+"id": "inf-78",
+"s": "id",
+"t": "TB isolation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"tb",
+"infection-control"
+],
+"q": "A patient with weight loss, night sweats and an upper lobe cavitating lesion is in the ED. What is the immediate priority?",
+"o": [
+"Routine bed",
+"Airborne isolation (negative-pressure room, N95/P2 masks for staff, surgical mask for patient during transport), sputum for AFB smear/PCR/culture ×3, and notify the TB service",
+"Start four-drug therapy before sampling",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Exposes others.",
+null,
+"Sample first if stable.",
+"Unsafe."
+],
+"e": "Rosen's describes TB isolation. Check HIV status and a drug resistance history.",
+"p": [
+"Cavity + night sweats = airborne isolation."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 135 Tuberculosis, pp 1809–1810, 1814, 1816, 1821, 1826–1827"
+]
+},
+{
+"id": "inf-79",
+"s": "id",
+"t": "TB and HIV",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tb",
+"hiv"
+],
+"q": "How does HIV infection alter the presentation of TB?",
+"o": [
+"No difference",
+"Advanced HIV causes atypical TB: lower lobe or miliary disease, lymphadenopathy, extrapulmonary disease, less cavitation, negative smear; the chest X-ray may be normal",
+"Only latent TB occurs",
+"TB is less common"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"More common."
+],
+"e": "Rosen's discusses TB in HIV.",
+"p": [
+"HIV + TB = atypical films."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 135 Tuberculosis, pp 1809, 1811–1815, 1817"
+]
+},
+{
+"id": "inf-80",
+"s": "id",
+"t": "TB meningitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tb",
+"meningitis"
+],
+"q": "A patient from a TB-endemic country has 2 weeks of headache, fever, cranial nerve palsy and confusion. CSF shows lymphocytes, very high protein and low glucose. What is the treatment?",
+"o": [
+"Viral; supportive",
+"Empirical TB meningitis treatment (four-drug therapy) plus adjunctive dexamethasone; imaging for hydrocephalus and tuberculomas",
+"Ceftriaxone alone",
+"Aciclovir"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Insufficient.",
+"Wrong."
+],
+"e": "Rosen's describes extrapulmonary TB, including meningitis. Delay worsens outcome.",
+"p": [
+"Subacute meningitis + low CSF glucose + cranial nerve palsy = TB."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 135 Tuberculosis, pp 1810, 1812–1815, 1818–1819"
+]
+},
+{
+"id": "msk-78",
+"s": "msk",
+"t": "Diabetic foot osteomyelitis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"osteomyelitis",
+"diabetes"
+],
+"q": "A diabetic patient has a plantar ulcer that probes to bone. What does this indicate?",
+"o": [
+"Superficial infection",
+"High likelihood of osteomyelitis: X-ray, MRI, bone biopsy/culture, tailored antibiotics, high-risk foot team review",
+"Gout",
+"Normal finding"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes the probe-to-bone test in diabetic foot osteomyelitis.",
+"p": [
+"Probes to bone = osteomyelitis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 136 Bone and Joint Infections, pp 1831–1837"
+]
+},
+{
+"id": "env-58",
+"s": "env",
+"t": "Frostbite rewarming",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"frostbite",
+"cold"
+],
+"q": "A climber has frostbite of both hands. When and how should rewarming occur?",
+"o": [
+"Rub with snow",
+"Rapid rewarming in 37–39 °C circulating water for 15–30 minutes once there is no risk of refreezing; analgesia; then consider thrombolysis (tPA) or iloprost for severe frostbite presenting within 24 hours; delay amputation until demarcation",
+"Dry heat from a fire",
+"Rewarm and allow refreezing"
+],
+"a": 1,
+"w": [
+"Worsens injury.",
+null,
+"Risk of burns.",
+"Refreezing is worse."
+],
+"e": "Rosen's describes frostbite management. Iloprost and tPA reduce amputation rates. Demarcation takes weeks.",
+"p": [
+"Frostbite: warm water bath, never refreeze, and amputate late."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1879–1882"
+]
+},
+{
+"id": "env-59",
+"s": "env",
+"t": "Frostbite blister care",
+"y": "scq",
+"d": "advanced",
+"g": [
+"frostbite",
+"wounds"
+],
+"q": "Which is correct about blisters in frostbite?",
+"o": [
+"Debride all blisters",
+"Clear blisters may be debrided or aspirated (contain prostaglandins/thromboxanes); haemorrhagic blisters are left intact (deeper injury); topical aloe vera and NSAIDs (ibuprofen) are often used",
+"Leave everything",
+"Apply silver to all"
+],
+"a": 1,
+"w": [
+"Not for haemorrhagic blisters.",
+null,
+"Not best practice.",
+"Not standard."
+],
+"e": "Rosen's describes blister management in frostbite.",
+"p": [
+"Clear blisters drained, bloody blisters left alone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1881–1882"
+]
+},
+{
+"id": "env-60",
+"s": "env",
+"t": "Frostbite prognosis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"frostbite",
+"imaging"
+],
+"q": "Which investigation helps predict tissue viability early in severe frostbite?",
+"o": [
+"X-ray",
+"Technetium-99m bone scan or MRI/MRA (within days) to assess perfusion and guide thrombolysis and surgery",
+"CT",
+"No investigation helps"
+],
+"a": 1,
+"w": [
+"Not useful early.",
+null,
+"Not useful.",
+"Wrong."
+],
+"e": "Rosen's discusses imaging in frostbite.",
+"p": [
+"Bone scan predicts what will survive."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1879–1882"
+]
+},
+{
+"id": "env-61",
+"s": "env",
+"t": "Lightning strike triage",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"lightning",
+"mass-casualty"
+],
+"q": "Several people are struck by lightning. Some are apnoeic and pulseless; others are moving. Who should be treated first?",
+"o": [
+"Those moving and talking",
+"'Reverse triage': prioritise those in cardiac/respiratory arrest, as many have primary respiratory arrest and survive with prompt ventilation and CPR",
+"Children only",
+"No one"
+],
+"a": 1,
+"w": [
+"Moving patients usually survive.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes reverse triage in lightning injury. Keraunoparalysis (transient limb paralysis) is common.",
+"p": [
+"Lightning: treat the 'dead' first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1906–1912"
+]
+},
+{
+"id": "env-62",
+"s": "env",
+"t": "HAPE",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"altitude",
+"pulmonary-oedema"
+],
+"q": "A trekker at 4,500 m has dyspnoea at rest, cough and pink frothy sputum. What is the treatment?",
+"o": [
+"Acetazolamide alone",
+"Immediate descent (or portable hyperbaric bag), oxygen, nifedipine as adjunct; avoid exertion",
+"Diuretics",
+"Antibiotics"
+],
+"a": 1,
+"w": [
+"Prevention, not treatment.",
+null,
+"Not indicated.",
+"Not indicated."
+],
+"e": "Rosen's describes HAPE. Descent is definitive. Phosphodiesterase inhibitors are an alternative.",
+"p": [
+"HAPE: go down, oxygen, nifedipine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1928–1932, 1934–1935"
+]
+},
+{
+"id": "env-63",
+"s": "env",
+"t": "HACE",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"altitude",
+"cerebral-oedema"
+],
+"q": "A climber at altitude has ataxia, confusion and headache. What is the treatment?",
+"o": [
+"Rest",
+"High-altitude cerebral oedema: immediate descent, oxygen, dexamethasone 8 mg then 4 mg 6-hourly, hyperbaric bag if descent impossible",
+"Ibuprofen only",
+"Stay and acclimatise"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Insufficient.",
+"Dangerous."
+],
+"e": "Rosen's describes HACE. Ataxia is a key sign.",
+"p": [
+"Ataxia at altitude = HACE. Go down and give dexamethasone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1928, 1930–1935"
+]
+},
+{
+"id": "env-64",
+"s": "env",
+"t": "Drowning in cold water – prognosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"drowning",
+"hypothermia",
+"cardiac-arrest"
+],
+"q": "A child is pulled from icy water after 20 minutes' submersion, in cardiac arrest, temperature 26 °C. What is the approach?",
+"o": [
+"Pronounce death",
+"Continue resuscitation with active rewarming (consider ECMO); 'not dead until warm and dead', though prolonged submersion is still associated with poor outcome",
+"Stop after 10 minutes",
+"Give surfactant"
+],
+"a": 1,
+"w": [
+"Premature.",
+null,
+"Premature.",
+"Wrong."
+],
+"e": "Rosen's describes drowning prognosis, which is better in cold water.",
+"p": [
+"Cold drowning: rewarm before deciding."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 145 Drowning, pp 1942–1944",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1890–1895"
+]
+},
+{
+"id": "env-65",
+"s": "env",
+"t": "Acute radiation syndrome triage",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"radiation",
+"mass-casualty"
+],
+"q": "After a radiation accident, which test best estimates absorbed dose in the first 48 hours?",
+"o": [
+"CT",
+"Absolute lymphocyte count kinetics (a fall to <1.0 ×10⁹/L within 48 h suggests significant dose), time to onset of vomiting (earlier means higher dose), and cytogenetic dosimetry",
+"Thyroid function",
+"Urine drug screen"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes acute radiation syndrome and dose estimation. Vomiting within 1 hour suggests a high dose.",
+"p": [
+"Early vomiting + falling lymphocytes = high radiation dose."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 146 Radiation Injuries, pp 1948–1951"
+]
+},
+{
+"id": "env-66",
+"s": "env",
+"t": "Radiation decontamination",
+"y": "scq",
+"d": "advanced",
+"g": [
+"radiation",
+"decontamination"
+],
+"q": "A contaminated, injured patient arrives from a radiation incident. What is the priority?",
+"o": [
+"Decontamination before any treatment",
+"Treat life threats first (radiation contamination rarely poses immediate danger to staff); remove clothing (removes ~90% of contamination), use standard PPE, then decontaminate skin and wounds with water",
+"Leave the patient outside",
+"Give potassium iodide to all"
+],
+"a": 1,
+"w": [
+"Delays life-saving care.",
+null,
+"Dangerous.",
+"Only for radioiodine exposure."
+],
+"e": "Rosen's describes radiation decontamination.",
+"p": [
+"Radiation: treat the trauma first and strip the clothes."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 146 Radiation Injuries, pp 1950–1951, 1953–1954"
+]
+},
+{
+"id": "env-67",
+"s": "env",
+"t": "Potassium iodide",
+"y": "scq",
+"d": "advanced",
+"g": [
+"radiation",
+"pharmacology"
+],
+"q": "In a nuclear reactor accident with release of radioactive iodine, what is the role of potassium iodide?",
+"o": [
+"It protects all organs",
+"It blocks thyroid uptake of radioactive iodine; most effective given before or within hours of exposure; highest priority for children and pregnant women",
+"It treats acute radiation syndrome",
+"It removes caesium"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"That is Prussian blue."
+],
+"e": "Rosen's describes radiation countermeasures: KI for iodine, Prussian blue for caesium and thallium, DTPA for plutonium and americium.",
+"p": [
+"KI protects only the thyroid."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 146 Radiation Injuries, p 1952"
+]
+},
+{
+"id": "env-68",
+"s": "env",
+"t": "Time, distance, shielding",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"radiation",
+"staff-safety"
+],
+"q": "Which principles reduce radiation exposure to staff?",
+"o": [
+"None are needed",
+"Minimise time near the source, maximise distance (inverse square law), use shielding; standard PPE and dosimetry",
+"Only lead aprons",
+"Only distance"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Incomplete.",
+"Incomplete."
+],
+"e": "Rosen's describes the principles of radiation protection.",
+"p": [
+"Time, distance, shielding."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 146 Radiation Injuries, pp 1945–1951"
+]
+},
+{
+"id": "env-69",
+"s": "env",
+"t": "Radiation units",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"radiation",
+"physics"
+],
+"q": "What does a dose of 4 Gy whole-body radiation imply?",
+"o": [
+"Minimal effect",
+"Around the LD50/60 without treatment (haematopoietic syndrome); supportive care with growth factors and possibly stem cell transplant improves survival",
+"Certain death",
+"Cutaneous only"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Not certain.",
+"Wrong."
+],
+"e": "Rosen's describes dose–response in acute radiation syndrome.",
+"p": [
+"4 Gy ≈ LD50."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 146 Radiation Injuries, pp 1945–1951"
+]
+}
+]

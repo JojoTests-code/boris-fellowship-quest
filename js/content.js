@@ -63,11 +63,19 @@ const LINE_REACT = {
   'Correct now. Your past self is embarrassed, as they should be.': ['devil-tick'],
   'Finally! The chick can put the knife down.': ['cat-hug'],
   'Hot. We love a redemption arc.': ['angel'],
+  // Christmas week answer lines
+  "A Christmas miracle! Correct.": ['xmas-trophy'],
+  "Correct. Consider this your tiny festive applause.": ['xmas-party'],
+  "Ho ho ho. Someone has been paying attention.": ['xmas-tick'],
+  "Santa saw that. He's disappointed, mister.": ['xmas-cross'],
+  "Coal. Straight into the stocking.": ['xmas-cry'],
+  "I asked Santa for better answers. He said that's your responsibility.": ['xmas-grumpy-lights'],
 };
 const stickerFor = line => R((LINE_REACT[line] || ['heart'])[0]);
 // Pick a feedback line and its matching sticker. A missed paeds question gets the crying toddler,
 // and 12–5am misses may get the laptop nap, but only with a generic line so the picture never contradicts the words.
 export function feedbackPick(kind, lines, q) {
+  if (xmasWeek() && XMAS_LINES[kind]) lines = [...lines, ...XMAS_LINES[kind], ...XMAS_LINES[kind]];
   const good = kind === 'correct' || kind === 'improved';
   let special = null;
   if (!good && q?.specialty === 'paeds') special = 'toddler';
@@ -81,6 +89,10 @@ export function feedbackPick(kind, lines, q) {
 }
 // Christmas week (20-26 Dec): most answers get a Christmas sticker instead, but only where the usual
 // sticker is a plain reaction (a tick, a party, a sulk), so the picture still matches the words.
+const XMAS_LINES = {
+  correct: ['A Christmas miracle! Correct.', 'Correct. Consider this your tiny festive applause.', 'Ho ho ho. Someone has been paying attention.'],
+  wrong: ["Santa saw that. He's disappointed, mister.", 'Coal. Straight into the stocking.', "I asked Santa for better answers. He said that's your responsibility."],
+};
 export const xmasWeek = (d = new Date()) => d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
 const XMAS_GOOD = new Set(['halo-tick', 'devil-tick', 'cat-tick', 'book-party', 'party-cat', 'heart', 'angel', 'cat-hug', 'you-did-it', 'rope-climb']);
 const XMAS = { correct: ['xmas-tick', 'xmas-party', 'xmas-tick'], improved: ['xmas-trophy'], wrong: ['xmas-cross', 'xmas-cry', 'xmas-grumpy-lights'],
@@ -98,6 +110,23 @@ export const reaction = (kind, line) => stickerFor(line);
 // art(line) returns the image for a line, or null when the line has no sticker of its own.
 const LINE_ART = {
   // Christmas week dashboard lines (Christmas stickers, plus the clapping one for "across the ocean")
+  "The chick is wearing a hat. You could at least open a question.": 'xmas-grumpy-lights',
+  "Christmas Eve study session? Bold. I respect it.": 'xmas-tick',
+  "Merry Christmas, mister. The knife is down. For today. ❤️": 'xmas-gingerbread',
+  "No guilt today. The chick has authorised a festive break.": 'xmas-sweater',
+  "Santa says you've earned a day off. Don't make me regret agreeing.": 'xmas-cocoa-mug',
+  "Back to work. Santa can't sit your fellowship exam for you.": 'xmas-grumpy-lights',
+  "Seven-day streak! Someone's getting a little something under the tree.": 'xmas-present',
+  "Your progress is looking suspiciously festive.": 'xmas-tree',
+  "Another topic mastered. That's one more present from the chick.": 'xmas-gift-box',
+  "A Christmas star earned. Don't spend it all in one place.": 'xmas-trophy',
+  "Oh, you're alive. Santa was about to file a missing person report.": 'xmas-detective',
+  "The chick has been guarding your unfinished topics. You're welcome.": 'xmas-grumpy-lights',
+  "All I want for Christmas is for you to know your differentials.": 'xmas-present',
+  "The only thing getting roasted today should be the Christmas dinner.": 'xmas-gingerbread',
+  "You have been naughty. Your question accuracy has been noted.": 'xmas-detective',
+  "Santa's workshop has elves. Your study plan has excuses.": 'xmas-confused',
+  "Silent night? Not with that unanswered question bank.": 'xmas-stocking-nap',
   "Naughty or nice depends entirely on today's challenge.": 'xmas-detective',
   "All I want for Christmas is you… passing the fellowship. ❤️": 'xmas-present',
   "'Tis the season to be studying. Fa la la la la. 🔪": 'xmas-tree',
@@ -453,20 +482,40 @@ export function chickMessage(ctx) {
     'Japan isn\'t going anywhere. The exam date is, though.'], 'suspicious']);
   // Christmas week (20-26 Dec). Christmas Day outranks almost everything; the rest mix in with the usual lines.
   const now = new Date(), mo = now.getMonth() + 1, dd = now.getDate();
+  const xw = mo === 12 && dd >= 20 && dd <= 26;
   if (mo === 12 && dd >= 20 && dd <= 23) c.push([5.5, [
     "Naughty or nice depends entirely on today's challenge.",
     "All I want for Christmas is you… passing the fellowship. ❤️",
     "'Tis the season to be studying. Fa la la la la. 🔪"], 'love']);
+  if (xw && dd !== 25) c.push([5.5, [
+    "All I want for Christmas is for you to know your differentials.",
+    "The only thing getting roasted today should be the Christmas dinner.",
+    "You have been naughty. Your question accuracy has been noted.",
+    "Santa's workshop has elves. Your study plan has excuses.",
+    ...(ctx.unanswered > 0 || dd === 24 ? ["Silent night? Not with that unanswered question bank."] : [])], 'suspicious']);
+  if (xw && dd !== 25 && ctx.total > 0 && !ctx.studiedToday) c.push([6, ["The chick is wearing a hat. You could at least open a question."], 'suspicious']);
+  if (xw && ctx.gap != null && ctx.gap >= 3) c.push([8, [
+    "Oh, you're alive. Santa was about to file a missing person report.",
+    "The chick has been guarding your unfinished topics. You're welcome."], 'angry']);
+  if (xw && ctx.streak >= 7) c.push([6.5, ["Seven-day streak! Someone's getting a little something under the tree."], 'love']);
+  if (xw && ctx.streak >= 3) c.push([6, ["Your progress is looking suspiciously festive."], 'love']);
+  if (xw && ctx.mastered > 0) c.push([5, ["Another topic mastered. That's one more present from the chick."], 'love']);
+  if (xw && ctx.dailyDone) c.push([6, ["A Christmas star earned. Don't spend it all in one place."], 'love']);
   if (mo === 12 && dd === 24) c.push([7, [
     "It's Christmas Eve. Santa is working tonight. So are you, mister.",
-    "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists."], 'love']);
+    "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists.",
+    ...(ctx.studiedToday ? ["Christmas Eve study session? Bold. I respect it."] : [])], 'love']);
   if (mo === 12 && dd === 25) c.push([9, [
     "Merry Christmas. Eat well, rest, and maybe answer one question. For the chick.",
     "It's Christmas. Even the chick is taking the day off. Mostly. 🎄",
-    "Merry Christmas from across the ocean, mister. ❤️"], 'love']);
+    "Merry Christmas from across the ocean, mister. ❤️",
+    "Merry Christmas, mister. The knife is down. For today. ❤️",
+    "No guilt today. The chick has authorised a festive break.",
+    "Santa says you've earned a day off. Don't make me regret agreeing."], 'love']);
   if (mo === 12 && dd === 26) c.push([7, [
     "Boxing Day. Box up the leftovers and open the question bank.",
-    "Food coma? A few questions will wake the brain up, mister."], 'suspicious']);
+    "Food coma? A few questions will wake the brain up, mister.",
+    "Back to work. Santa can't sit your fellowship exam for you."], 'suspicious']);
   // Exam countdown
   const e = ctx.exam, days = e === 1 ? '1 day' : `${e} days`;
   if (e === 0) c.push([10, ['It\'s exam day. Breathe. You know more than you think. Go get it, mister. ❤️'], 'love']);

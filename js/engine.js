@@ -168,7 +168,7 @@ export function dashboardStats(state, bank) {
   const paeds = specs.find(s => s.key === 'paeds');
   return { total, acc, week, weakList, weakest: weakList[0], sessions, active, unanswered,
     queue: q.length, due: q.filter(x => x.due).length, dailyDone: !!(daily && daily.date === today() && daily.done),
-    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, exam: examDays(state.profile), dailyN: daily && daily.date === today() ? daily.ids.length : dailySize(state.profile), gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
+    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, mastered: specs.filter(x => x.n >= 15 && x.acc >= 0.8).length, exam: examDays(state.profile), dailyN: daily && daily.date === today() ? daily.ids.length : dailySize(state.profile), gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
 }
 
 export const isDone = i => i.submitted && (i.confirmed || i.result != null);

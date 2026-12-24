@@ -1,0 +1,961 @@
+[
+{
+"id": "neu-75",
+"s": "neuro",
+"t": "Medication-overuse headache",
+"y": "scq",
+"d": "advanced",
+"g": [
+"headache",
+"chronic"
+],
+"q": "A 38-year-old has daily headaches for 4 months and takes paracetamol–codeine most days. Neurological exam is normal. What is the most useful ED intervention?",
+"o": [
+"Increase codeine dose",
+"Recognise likely medication-overuse headache: avoid opioids, provide an effective non-opioid acute treatment (e.g. NSAID, antiemetic such as metoclopramide/prochlorperazine), and arrange GP follow-up for withdrawal of overused analgesics and preventive therapy",
+"CT brain urgently",
+"Prescribe a benzodiazepine"
+],
+"a": 1,
+"w": [
+"Worsens the cycle.",
+null,
+"Not indicated with a stable pattern and normal exam.",
+"Not appropriate."
+],
+"e": "Regular use of simple analgesics on 15 or more days a month, or of combination analgesics or opioids on 10 or more days, perpetuates headache. Rosen's discusses rebound or analgesic-overuse headache. Opioids for primary headache in the ED are associated with return visits.",
+"p": [
+"Daily headache on daily codeine: the codeine is the problem."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 20 Headache, p 175",
+"Headache Classification Committee of the International Headache Society. ICHD-3. Cephalalgia 2018;38:1–211"
+]
+},
+{
+"id": "eye-32",
+"s": "entoph",
+"t": "Red eye red flags",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"red-eye",
+"triage"
+],
+"q": "Which feature in a patient with a red eye most strongly indicates a sight-threatening cause needing same-day ophthalmology?",
+"o": [
+"Gritty sensation with bilateral discharge",
+"Reduced visual acuity, severe pain, photophobia, ciliary (perilimbal) flush, an abnormal or fixed pupil, or corneal opacity",
+"Itch with seasonal pattern",
+"Painless sectoral redness after coughing"
+],
+"a": 1,
+"w": [
+"Typical of conjunctivitis.",
+null,
+"Allergic conjunctivitis.",
+"Subconjunctival haemorrhage."
+],
+"e": "Rosen's approach separates benign conjunctival redness from deeper inflammation (keratitis, uveitis, scleritis, angle closure). Always check visual acuity first, and look for photophobia, ciliary flush and pupil changes.",
+"p": [
+"Red eye + reduced vision or photophobia = refer today."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 22 Red and Painful Eye, pp 184–189"
+]
+},
+{
+"id": "eye-33",
+"s": "entoph",
+"t": "Hyperacute conjunctivitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"conjunctivitis",
+"gonorrhoea",
+"sti"
+],
+"q": "A 22-year-old has a 12-hour history of copious purulent discharge, marked lid swelling and chemosis in one eye. What is the most important consideration?",
+"o": [
+"Viral conjunctivitis; reassure",
+"Hyperacute bacterial conjunctivitis (likely Neisseria gonorrhoeae): urgent Gram stain/culture/NAAT, systemic ceftriaxone plus saline irrigation, ophthalmology review (risk of corneal perforation), STI screen and partner treatment",
+"Allergic conjunctivitis",
+"Topical chloramphenicol only"
+],
+"a": 1,
+"w": [
+"The speed and purulence are atypical for viral conjunctivitis.",
+null,
+"Not purulent.",
+"Inadequate, as there is a risk of corneal perforation."
+],
+"e": "Gonococcal conjunctivitis progresses rapidly and can perforate the cornea. Treatment is systemic. Rosen's ophthalmology chapter describes gonococcal ocular infection. Also test for chlamydia and other STIs.",
+"p": [
+"Pus pouring from the eye within hours = gonococcus. Give ceftriaxone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, p 919",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 22 Red and Painful Eye, pp 184–186",
+"ASHM. Australian STI Management Guidelines: Gonorrhoea"
+]
+},
+{
+"id": "eye-34",
+"s": "entoph",
+"t": "Topical anaesthetic for discharge",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"corneal-abrasion",
+"prescribing"
+],
+"q": "A patient with a corneal abrasion asks for tetracaine drops to take home. What is the best response?",
+"o": [
+"Prescribe tetracaine for frequent use",
+"Use topical anaesthetic for examination only; repeated use impairs epithelial healing and can cause keratopathy; provide oral analgesia, lubricant or antibiotic ointment, and review if not improving",
+"Patch the eye for 3 days",
+"Steroid drops"
+],
+"a": 1,
+"w": [
+"Prolonged use risks corneal melt.",
+null,
+"Patching does not speed healing and is not recommended.",
+"Contraindicated, as steroids worsen infection and slow healing."
+],
+"e": "Rosen's cautions against dispensing topical anaesthetics. Some small studies suggest very short courses of dilute anaesthetic are safe, but it is not standard practice. Contact lens wearers need anti-pseudomonal cover.",
+"p": [
+"Topical anaesthetic is for the examination only, not for home."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 22 Red and Painful Eye, pp 188, 191, 194–195"
+]
+},
+{
+"id": "eye-35",
+"s": "entoph",
+"t": "Corticosteroids for sore throat",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sore-throat",
+"evidence"
+],
+"q": "What does RCT evidence show about a single dose of oral dexamethasone for acute sore throat in adults?",
+"o": [
+"No effect at any time",
+"It increased complete resolution of symptoms at 48 hours (TOAST) without increasing adverse events, though no significant difference at 24 hours",
+"It replaces antibiotics in streptococcal pharyngitis",
+"It is contraindicated"
+],
+"a": 1,
+"w": [
+"A benefit was shown at 48 hours.",
+null,
+"It does not replace antibiotics where they are indicated.",
+"Not contraindicated."
+],
+"e": "TOAST (Hayward et al., JAMA 2017) studied dexamethasone 10 mg in adults with sore throat not requiring immediate antibiotics. Rosen's notes that steroids can provide symptomatic relief. Steroids may also help peritonsillar abscess and severe tonsillitis.",
+"p": [
+"A single steroid dose helps sore throat, modestly."
+],
+"r": [
+"Hayward GN et al. Effect of oral dexamethasone without immediate antibiotics vs placebo on acute sore throat in adults (TOAST). JAMA 2017;317:1535–1543",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, pp 201–202"
+]
+},
+{
+"id": "eye-36",
+"s": "entoph",
+"t": "Diphtheria",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sore-throat",
+"vaccine-preventable",
+"public-health"
+],
+"q": "An unvaccinated traveller returned from South-East Asia with sore throat, low-grade fever, a grey adherent pharyngeal membrane that bleeds when scraped, and 'bull neck' swelling. What is the key management?",
+"o": [
+"Amoxicillin and discharge",
+"Suspect diphtheria: isolate, airway assessment, urgent diphtheria antitoxin via public health (don't wait for culture), antibiotics (penicillin or erythromycin/azithromycin), ECG monitoring for myocarditis, notify, and contact prophylaxis",
+"Steroids only",
+"Tonsillectomy"
+],
+"a": 1,
+"w": [
+"Misses a notifiable, potentially lethal toxin-mediated illness.",
+null,
+"Inadequate.",
+"Inappropriate."
+],
+"e": "Rosen's describes the adherent pseudomembrane of diphtheria and its toxin-mediated myocarditis and neuropathy. The antitoxin is obtained through public health. Diphtheria (including cutaneous disease) has occurred in Australia, especially in northern communities.",
+"p": [
+"Grey membrane that bleeds when scraped + unvaccinated = diphtheria."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, pp 199–200",
+"Communicable Diseases Network Australia. Diphtheria: CDNA National Guidelines for Public Health Units (current)"
+]
+},
+{
+"id": "eye-37",
+"s": "entoph",
+"t": "Sore throat red flags",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sore-throat",
+"airway"
+],
+"q": "Which feature in a patient with sore throat most strongly indicates a deep space infection or airway threat?",
+"o": [
+"Cough and rhinorrhoea",
+"Drooling, trismus, stridor, muffled 'hot potato' voice, inability to swallow saliva, neck swelling, or pain out of proportion to pharyngeal findings",
+"Tender anterior cervical nodes",
+"Tonsillar exudate"
+],
+"a": 1,
+"w": [
+"Suggests a viral cause.",
+null,
+"Common in tonsillitis.",
+"Common in tonsillitis."
+],
+"e": "Rosen's lists the danger signs: epiglottitis, peritonsillar, retropharyngeal and parapharyngeal abscesses, Ludwig's angina and Lemierre syndrome. Severe pain with a normal-looking pharynx suggests epiglottitis.",
+"p": [
+"Severe pain with a normal-looking throat = epiglottitis until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, pp 198, 200–201"
+]
+},
+{
+"id": "eye-38",
+"s": "entoph",
+"t": "EBV mononucleosis – splenic rupture risk",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"sore-throat",
+"ebv",
+"sport"
+],
+"q": "A 19-year-old rugby player has confirmed infectious mononucleosis. What advice regarding sport is appropriate?",
+"o": [
+"Return immediately",
+"Avoid contact sports and heavy exertion for at least 3–4 weeks from symptom onset (risk of splenic rupture, highest in the first 3 weeks), with individualised return",
+"Avoid sport for 1 year",
+"No restriction if no splenomegaly palpable"
+],
+"a": 1,
+"w": [
+"Risky.",
+null,
+"Excessive.",
+"Clinical examination misses splenomegaly."
+],
+"e": "Splenic rupture in mononucleosis is rare but mostly occurs within 3–4 weeks and can happen spontaneously. Rosen's discusses mononucleosis and splenic involvement. Also avoid amoxicillin, which causes a rash.",
+"p": [
+"Mono: no contact sport for about 4 weeks."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, p 200",
+"Putukian M et al. Mononucleosis and athletic participation: an evidence-based subject review. Clin J Sport Med 2008;18:309–315"
+]
+},
+{
+"id": "eye-39",
+"s": "entoph",
+"t": "Pharyngeal gonorrhoea",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sore-throat",
+"sti"
+],
+"q": "A 28-year-old man who has sex with men has a 1-week sore throat and exudative pharyngitis. Rapid strep test is negative. Which test and treatment should be considered?",
+"o": [
+"No STI testing needed",
+"Pharyngeal NAAT (and full STI/HIV screen) for gonorrhoea and chlamydia; ceftriaxone-based regimen per ASHM if positive (pharyngeal gonorrhoea is harder to eradicate); test of cure",
+"Oral penicillin",
+"Oral fluconazole"
+],
+"a": 1,
+"w": [
+"Misses a common STI that may also be the presentation of acute HIV.",
+null,
+"Insufficient for gonorrhoea.",
+"Wrong."
+],
+"e": "Rosen's includes gonococcal pharyngitis in the sore throat differential. Pharyngeal infection is a reservoir for antimicrobial resistance. Consider acute HIV seroconversion and syphilis.",
+"p": [
+"Sore throat + sexual risk = pharyngeal swab for gonorrhoea, and an HIV test."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, p 202",
+"ASHM. Australian STI Management Guidelines: Gonorrhoea"
+]
+},
+{
+"id": "rsp-57",
+"s": "resp",
+"t": "Pseudo-haemoptysis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"haemoptysis",
+"diagnosis"
+],
+"q": "A patient reports 'coughing blood' after a nosebleed overnight. How should true haemoptysis be distinguished from pseudo-haemoptysis?",
+"o": [
+"Not necessary",
+"Look for upper airway/nasopharyngeal (posterior epistaxis) or GI sources: haematemesis is often dark, acidic, with food; haemoptysis is bright red, frothy, alkaline and mixed with sputum; examine the nose and oropharynx",
+"Always bronchoscopy",
+"CT chest for all"
+],
+"a": 1,
+"w": [
+"Determines management.",
+null,
+"Not as a first step.",
+"Not always needed."
+],
+"e": "Rosen's discusses distinguishing haemoptysis from bleeding of nasopharyngeal or GI origin. Posterior epistaxis can drain backwards and be coughed up.",
+"p": [
+"Before calling it haemoptysis, check the nose and the stomach."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 24 Hemoptysis, p 203"
+]
+},
+{
+"id": "rsp-58",
+"s": "resp",
+"t": "Massive haemoptysis – imaging",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"haemoptysis",
+"imaging",
+"ir"
+],
+"q": "A patient with bronchiectasis has 300 mL of haemoptysis in 2 hours, is now stable with SpO2 94%. What investigation best localises bleeding and plans definitive treatment?",
+"o": [
+"Chest X-ray only",
+"CT angiography of the chest (localises site, identifies bronchial/non-bronchial systemic arteries) to guide bronchial artery embolisation; bronchoscopy if unstable or for airway control",
+"Ventilation–perfusion scan",
+"Echocardiography"
+],
+"a": 1,
+"w": [
+"Insufficient alone.",
+null,
+"Not used.",
+"Not localising."
+],
+"e": "Rosen's describes CT and angiography in evaluating haemoptysis. Most massive haemoptysis comes from bronchial arteries. Bronchial artery embolisation is first-line definitive therapy. Position the patient bleeding side down, and use a single-lumen tube into the non-bleeding main bronchus if needed.",
+"p": [
+"Stable massive haemoptysis: CTA, then embolisation."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 24 Hemoptysis, pp 204–205"
+]
+},
+{
+"id": "rsp-59",
+"s": "resp",
+"t": "Dyspnoea with clear lungs",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"dyspnoea",
+"differential"
+],
+"q": "A 45-year-old is acutely breathless with a clear chest X-ray and clear lungs on auscultation. Which group of causes must be considered?",
+"o": [
+"Pneumonia and pulmonary oedema only",
+"Pulmonary embolism, metabolic acidosis (e.g. DKA, toxic ingestion), severe anaemia, tamponade, early asthma (silent chest), upper airway obstruction, neuromuscular weakness, and anxiety as a diagnosis of exclusion",
+"Asthma only",
+"Nothing serious"
+],
+"a": 1,
+"w": [
+"Those cause abnormal films or signs.",
+null,
+"One cause among many.",
+"Dangerous."
+],
+"e": "Rosen's dyspnoea framework includes cardiac, pulmonary, metabolic, haematological and neuromuscular causes. A clear film should broaden the search: VBG for acidosis, haemoglobin, D-dimer or CTPA, echo and FVC.",
+"p": [
+"Breathless with a clear film: think PE, acid, blood and tamponade."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 25 Dyspnea, pp 206–208, 210–211"
+]
+},
+{
+"id": "rsp-60",
+"s": "resp",
+"t": "Kussmaul breathing",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"dyspnoea",
+"acidosis"
+],
+"q": "A patient has deep, rapid, sighing respirations and no hypoxia. What does this suggest?",
+"o": [
+"Primary lung disease",
+"Respiratory compensation for metabolic acidosis (Kussmaul respiration): check VBG, glucose, ketones, lactate, renal function, and toxic alcohols/salicylates",
+"Panic attack",
+"Heart failure"
+],
+"a": 1,
+"w": [
+"Not with this pattern and normal oxygenation.",
+null,
+"A diagnosis of exclusion.",
+"Unlikely without other signs."
+],
+"e": "Rosen's notes that metabolic acidosis presents as dyspnoea from compensatory hyperventilation. Patients with DKA or salicylate toxicity can be mislabelled as anxious.",
+"p": [
+"Deep sighing breaths with normal oxygen: measure the pH."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 25 Dyspnea, p 207"
+]
+},
+{
+"id": "rsp-61",
+"s": "resp",
+"t": "Orthopnoea in neuromuscular disease",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"dyspnoea",
+"diaphragm",
+"neuromuscular"
+],
+"q": "A patient with motor neurone disease has severe orthopnoea and paradoxical abdominal movement when supine, with a clear chest X-ray apart from elevated hemidiaphragms. What is the mechanism and next step?",
+"o": [
+"Heart failure; furosemide",
+"Bilateral diaphragmatic weakness: measure supine vs upright FVC (a fall >25% supine), ABG for hypercapnia, and consider NIV in line with goals of care",
+"Pulmonary embolism",
+"Anxiety"
+],
+"a": 1,
+"w": [
+"No evidence of fluid overload.",
+null,
+"Does not explain the paradoxical movement.",
+"Not appropriate."
+],
+"e": "Rosen's lists orthopnoea from diaphragmatic paralysis among the non-cardiac causes of orthopnoea. Paradoxical inward abdominal movement on inspiration is characteristic. NIV improves symptoms and survival in MND, and goals of care should guide decisions about intubation.",
+"p": [
+"Orthopnoea + paradoxical abdomen + clear lungs = diaphragm failure."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 25 Dyspnea, pp 206–209"
+]
+},
+{
+"id": "car-61",
+"s": "cardio",
+"t": "Aortic dissection detection risk score",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"dissection",
+"decision-rules"
+],
+"q": "A 55-year-old has sudden chest pain radiating to the back. Which strategy has been studied to safely reduce CT use in low-risk patients with suspected acute aortic syndrome?",
+"o": [
+"D-dimer alone in everyone",
+"Aortic Dissection Detection Risk Score (ADD-RS) ≤1 combined with a negative D-dimer (<500 ng/mL) (ADvISED study); patients with ADD-RS ≥2 proceed directly to CT angiography",
+"Chest X-ray widening only",
+"Troponin"
+],
+"a": 1,
+"w": [
+"D-dimer alone is not validated for every risk level.",
+null,
+"Insensitive.",
+"Does not exclude dissection."
+],
+"e": "ADD-RS covers high-risk conditions (Marfan syndrome, aortic disease), pain features (abrupt, severe, tearing) and examination findings (pulse deficit, BP differential, focal neurology, new murmur, hypotension). Rosen's chest pain chapter stresses considering dissection in all chest pain. The ADvISED study (Nazerian et al.) supports this combined strategy.",
+"p": [
+"Low ADD-RS + negative D-dimer makes dissection unlikely."
+],
+"r": [
+"Nazerian P et al. Diagnostic accuracy of the aortic dissection detection risk score plus D-dimer for acute aortic syndromes: the ADvISED prospective multicenter study. Circulation 2018;137:250–258",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 26 Chest Pain, pp 214–218"
+]
+},
+{
+"id": "car-62",
+"s": "cardio",
+"t": "Spontaneous coronary artery dissection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"acs",
+"women",
+"pregnancy"
+],
+"q": "A 38-year-old woman, 3 weeks postpartum, with no risk factors has chest pain, anterior ST elevation and rising troponin. What diagnosis must be considered, and how does it affect management?",
+"o": [
+"Pericarditis; NSAIDs",
+"Spontaneous coronary artery dissection (SCAD): urgent angiography; conservative management is often preferred if stable (PCI has higher complication rates); thrombolysis should be avoided",
+"Takotsubo only",
+"Anxiety"
+],
+"a": 1,
+"w": [
+"ST elevation with rising troponin in this setting needs angiography.",
+null,
+"A differential, but angiography is needed.",
+"Dangerous."
+],
+"e": "SCAD is a leading cause of MI in young women, and in peripartum women in particular. It is associated with fibromuscular dysplasia. Rosen's notes that atypical and young presentations of ACS are under-recognised. Fibrinolysis can extend a dissection.",
+"p": [
+"Young or postpartum woman with STEMI: think SCAD, angiography, and no lysis."
+],
+"r": [
+"Hayes SN et al. Spontaneous coronary artery dissection: current state of the science. AHA scientific statement. Circulation 2018;137:e523–e557",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 26 Chest Pain, pp 214, 220–221"
+]
+},
+{
+"id": "car-63",
+"s": "cardio",
+"t": "Atypical ACS presentations",
+"y": "scq",
+"d": "advanced",
+"g": [
+"acs",
+"diagnostic-error"
+],
+"q": "Which patient group is most likely to present with ACS without chest pain?",
+"o": [
+"Young men",
+"Older adults, women, and people with diabetes, who may present with dyspnoea, fatigue, nausea, syncope or confusion",
+"Athletes",
+"Smokers"
+],
+"a": 1,
+"w": [
+"Typical presentations are more common in this group.",
+null,
+"Not a recognised group.",
+"Not specifically."
+],
+"e": "Rosen's discusses atypical presentations and the risk of missed MI in older patients, women and diabetics. Get an ECG early for any of these symptoms in at-risk groups.",
+"p": [
+"Older, female or diabetic with odd symptoms: get an ECG."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 26 Chest Pain, pp 214, 216, 220–221"
+]
+},
+{
+"id": "car-64",
+"s": "cardio",
+"t": "Chest pain SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"chest-pain",
+"saq"
+],
+"q": "List six immediately life-threatening causes of acute chest pain, giving one key clinical or investigation feature for each, then outline an approach to disposition of a patient with low-risk chest pain.",
+"m": [
+[
+"ACS (ECG ischaemia/troponin rise); aortic dissection (abrupt tearing pain, pulse deficit, mediastinal widening)",
+2,
+[
+"acs",
+"troponin",
+"dissection",
+"pulse deficit"
+]
+],
+[
+"PE (risk factors, hypoxia, RV strain); tension pneumothorax (absent breath sounds, hypotension)",
+2,
+[
+"pulmonary embol",
+"rv",
+"tension"
+]
+],
+[
+"Tamponade (Beck's triad, effusion on ultrasound); oesophageal rupture (vomiting, subcutaneous emphysema, pleural effusion)",
+2,
+[
+"tamponade",
+"beck",
+"oesophag",
+"boerhaave"
+]
+],
+[
+"Low-risk pathway: ECG, hs-troponin protocol (0/1–2 h), validated score (e.g. HEART/EDACS)",
+2,
+[
+"hs-troponin",
+"heart",
+"edacs",
+"0/1"
+]
+],
+[
+"Low-risk discharge with outpatient follow-up/functional testing as indicated; safety-net advice",
+2,
+[
+"discharge",
+"follow-up",
+"safety"
+]
+]
+],
+"e": "Rosen's chest pain chapter organises the differential around the life threats. Australian pathways use hs-troponin with EDACS or HEART scores.",
+"p": [
+"Rule out the six killers, then use a validated pathway."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 26 Chest Pain, pp 214–222",
+"Chew DP et al. National Heart Foundation of Australia & CSANZ: Australian clinical guidelines for the management of acute coronary syndromes 2016. Heart Lung Circ 2016;25:895–951"
+]
+},
+{
+"id": "gas-64",
+"s": "gi",
+"t": "Analgesia in undifferentiated abdominal pain",
+"y": "scq",
+"d": "advanced",
+"g": [
+"abdominal-pain",
+"analgesia",
+"evidence"
+],
+"q": "A surgical registrar asks you to withhold analgesia until they examine a patient with acute abdominal pain. What does evidence show?",
+"o": [
+"Analgesia masks peritonitis and causes missed diagnoses",
+"Opioid analgesia does not significantly increase diagnostic errors or management errors in acute abdominal pain; give titrated analgesia early",
+"Only NSAIDs are allowed",
+"Wait for imaging"
+],
+"a": 1,
+"w": [
+"Not supported by RCTs or Cochrane review.",
+null,
+"Opioids are appropriate.",
+"Unnecessary suffering."
+],
+"e": "Cochrane (Manterola et al.) found no increase in management errors with opioid analgesia. Rosen's supports early analgesia in abdominal pain. Pain relief often improves the quality of the examination.",
+"p": [
+"Treat the pain. It won't hide the diagnosis."
+],
+"r": [
+"Manterola C et al. Analgesia in patients with acute abdominal pain. Cochrane Database Syst Rev 2011;(1):CD005660",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 27 Abdominal Pain, p 231"
+]
+},
+{
+"id": "gas-65",
+"s": "gi",
+"t": "Very high transaminases",
+"y": "scq",
+"d": "advanced",
+"g": [
+"jaundice",
+"hepatitis"
+],
+"q": "A patient has ALT 4,500 U/L and mild jaundice. Which causes characteristically produce aminotransferases above about 1,000 U/L?",
+"o": [
+"Alcoholic hepatitis and choledocholithiasis",
+"Acute viral hepatitis, ischaemic hepatitis ('shock liver'), and drug/toxin injury (especially paracetamol); also autoimmune hepatitis and acute Budd–Chiari",
+"Gilbert syndrome",
+"Haemolysis"
+],
+"a": 1,
+"w": [
+"Alcoholic hepatitis rarely exceeds about 400 U/L, and stones cause only transient rises.",
+null,
+"Isolated unconjugated hyperbilirubinaemia with normal enzymes.",
+"Unconjugated bilirubin without major transaminase elevation."
+],
+"e": "Rosen's approach to jaundice separates pre-hepatic, hepatocellular and cholestatic patterns. Always check a paracetamol level and INR. A rising INR and encephalopathy indicate acute liver failure.",
+"p": [
+"ALT in the thousands: virus, ischaemia or paracetamol."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 28 Jaundice, pp 233–236"
+]
+},
+{
+"id": "gas-66",
+"s": "gi",
+"t": "Painless obstructive jaundice",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"jaundice",
+"malignancy"
+],
+"q": "A 70-year-old has painless jaundice, pale stools, dark urine, itch and weight loss. Ultrasound shows a dilated common bile duct and a palpable gallbladder. What is the most likely diagnosis?",
+"o": [
+"Gallstone cholecystitis",
+"Malignant obstruction (e.g. pancreatic head carcinoma or cholangiocarcinoma), the classic Courvoisier sign: arrange CT pancreas protocol and specialist referral",
+"Hepatitis A",
+"Gilbert syndrome"
+],
+"a": 1,
+"w": [
+"Cholecystitis is typically painful, and gallbladder stones usually shrink a fibrotic gallbladder.",
+null,
+"No obstructive picture.",
+"No obstruction."
+],
+"e": "Rosen's notes that painless jaundice with weight loss suggests malignancy. Look for cholangitis, which needs urgent decompression, and coagulopathy from vitamin K malabsorption.",
+"p": [
+"Painless jaundice + palpable gallbladder = think cancer."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 28 Jaundice, pp 232–235"
+]
+},
+{
+"id": "gas-67",
+"s": "gi",
+"t": "Acute fatty liver of pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"jaundice",
+"pregnancy"
+],
+"q": "At 36 weeks' gestation, a woman has nausea, abdominal pain, jaundice, hypoglycaemia, raised creatinine and INR 2.0. Platelets are 110 ×10⁹/L and BP is normal. What is the most likely diagnosis and treatment?",
+"o": [
+"HELLP syndrome; magnesium only",
+"Acute fatty liver of pregnancy: correct hypoglycaemia and coagulopathy, and arrange urgent delivery with obstetric, ICU and hepatology involvement",
+"Hyperemesis gravidarum",
+"Viral hepatitis; supportive care"
+],
+"a": 1,
+"w": [
+"Overlaps, but hypoglycaemia and coagulopathy without marked hypertension favour AFLP.",
+null,
+"Occurs in the first trimester.",
+"Possible but less likely. Test, but do not delay delivery."
+],
+"e": "AFLP is a third-trimester mitochondrial fatty acid oxidation disorder causing liver failure. The Swansea criteria support diagnosis. Rosen's lists AFLP among the causes of jaundice in pregnancy. Delivery is the treatment.",
+"p": [
+"Late pregnancy + jaundice + low glucose + high INR = AFLP. Deliver."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 28 Jaundice, pp 233–236",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 178 Acute Complications of Pregnancy, pp 2294–2296"
+]
+},
+{
+"id": "pae-61",
+"s": "paeds",
+"t": "Conjugated jaundice in an infant",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"jaundice",
+"neonate",
+"biliary-atresia"
+],
+"q": "A 5-week-old breastfed infant is still jaundiced with pale stools and dark urine. What is the key test and why is timing important?",
+"o": [
+"None; breast milk jaundice",
+"Fractionated (conjugated) bilirubin: conjugated hyperbilirubinaemia is always pathological; biliary atresia must be identified quickly because a Kasai portoenterostomy before about 60 days improves outcome",
+"Repeat in 3 months",
+"Phototherapy"
+],
+"a": 1,
+"w": [
+"Breast milk jaundice is unconjugated, with normal stools.",
+null,
+"Dangerous delay.",
+"Ineffective for conjugated jaundice."
+],
+"e": "Prolonged jaundice beyond 2–3 weeks needs fractionated bilirubin. Rosen's discusses jaundice in infants. Pale stools are a red flag.",
+"p": [
+"Pale stools + prolonged jaundice in an infant = conjugated bilirubin today."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 28 Jaundice, pp 235, 237"
+]
+},
+{
+"id": "gas-68",
+"s": "gi",
+"t": "Vomiting – metabolic alkalosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vomiting",
+"acid-base"
+],
+"q": "After 5 days of persistent vomiting, a patient has pH 7.52, HCO3 38, Cl⁻ 82, K⁺ 2.6. Why does urine pH remain acidic despite systemic alkalosis, and what corrects it?",
+"o": [
+"Renal tubular acidosis; give bicarbonate",
+"Volume and chloride depletion stimulate aldosterone and sodium reabsorption in exchange for H⁺ and K⁺ (paradoxical aciduria); correct with IV 0.9% saline and potassium replacement",
+"Primary hyperaldosteronism",
+"Give acetazolamide first"
+],
+"a": 1,
+"w": [
+"Wrong mechanism, and harmful.",
+null,
+"Not primary.",
+"Not first-line in volume depletion."
+],
+"e": "Gastric losses cause hypochloraemic, hypokalaemic metabolic alkalosis. Rosen's covers the electrolyte consequences of vomiting. This is a chloride-responsive alkalosis (urine Cl <20 mmol/L).",
+"p": [
+"Vomiting alkalosis is fixed with saline and potassium."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 29 Nausea and Vomiting, pp 239, 242",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 124 Acid-Base Disorders, pp 1633–1634"
+]
+},
+{
+"id": "gas-69",
+"s": "gi",
+"t": "Vomiting – dangerous causes",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vomiting",
+"red-flags"
+],
+"q": "Which presentation of vomiting most needs a serious non-GI cause excluded?",
+"o": [
+"Vomiting and diarrhoea in a family with the same symptoms",
+"Vomiting without diarrhoea in a child with polyuria and abdominal pain (DKA), or with headache and drowsiness (raised ICP), or in an older patient with diaphoresis (MI)",
+"Vomiting after a large meal",
+"Motion sickness"
+],
+"a": 1,
+"w": [
+"Typical of gastroenteritis.",
+null,
+"Benign.",
+"Benign."
+],
+"e": "Rosen's stresses that vomiting can be the presenting feature of DKA, MI, raised intracranial pressure, pregnancy, testicular or ovarian torsion, toxicity (digoxin, lithium) and sepsis. 'Gastro' without diarrhoea should prompt a wider search.",
+"p": [
+"'Gastro' without diarrhoea isn't gastro until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 29 Nausea and Vomiting, pp 238, 240–244"
+]
+},
+{
+"id": "gas-70",
+"s": "gi",
+"t": "Antiemetic evidence",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vomiting",
+"evidence",
+"pharmacology"
+],
+"q": "What does systematic review evidence show about antiemetics for undifferentiated nausea and vomiting in adult ED patients?",
+"o": [
+"Ondansetron is far superior to all others",
+"No antiemetic has been convincingly shown to be superior to another or (in some trials) to placebo; choose by side-effect profile and patient factors, and treat dehydration",
+"Metoclopramide is contraindicated",
+"IV fluids alone are always enough"
+],
+"a": 1,
+"w": [
+"Not supported.",
+null,
+"It is commonly used.",
+"Fluids help, but they are not always enough."
+],
+"e": "Furyk et al. (Cochrane 2015) found no clear superiority among droperidol, metoclopramide, ondansetron and prochlorperazine. Rosen's lists the agents and their side effects: QT prolongation with ondansetron and droperidol, akathisia and dystonia with metoclopramide and prochlorperazine.",
+"p": [
+"Antiemetics are similar. Choose by side-effect profile."
+],
+"r": [
+"Furyk JS, Meek RA, Egerton-Warburton D. Drugs for the treatment of nausea and vomiting in adults in the emergency department setting. Cochrane Database Syst Rev 2015;(9):CD010106",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 29 Nausea and Vomiting, pp 245–246"
+]
+},
+{
+"id": "gas-71",
+"s": "gi",
+"t": "Metoclopramide akathisia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vomiting",
+"adverse-drug-reaction"
+],
+"q": "Ten minutes after IV metoclopramide, a patient becomes intensely restless and wants to leave. What is happening and what reduces the risk?",
+"o": [
+"Anxiety; give more metoclopramide",
+"Akathisia (a dopamine-antagonist adverse effect); treat with benzodiazepine or anticholinergic (benztropine) or diphenhydramine-like agent; slower infusion (over 15 minutes) reduces incidence",
+"Allergy; adrenaline",
+"Hypoglycaemia"
+],
+"a": 1,
+"w": [
+"Worsens it.",
+null,
+"Not allergic.",
+"Check glucose, but this fits akathisia."
+],
+"e": "Rosen's notes that akathisia follows dopamine antagonists. Slowing the infusion reduces its incidence (Parlak et al.). Patients may abscond or become distressed. Recognising it lets you reassure and treat.",
+"p": [
+"Restless after metoclopramide = akathisia. Infuse it slowly."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 29 Nausea and Vomiting, p 245",
+"Parlak I et al. Rate of metoclopramide infusion affects the severity and incidence of akathisia. Emerg Med J 2005;22:621–624"
+]
+},
+{
+"id": "gas-72",
+"s": "gi",
+"t": "Antiemetics in Parkinson's disease",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vomiting",
+"parkinsons",
+"prescribing"
+],
+"q": "A patient with Parkinson's disease is vomiting. Which antiemetic is preferred?",
+"o": [
+"Metoclopramide",
+"Ondansetron (or domperidone, which does not cross the blood–brain barrier), avoiding centrally acting dopamine antagonists such as metoclopramide, prochlorperazine, haloperidol and droperidol",
+"Prochlorperazine",
+"Droperidol"
+],
+"a": 1,
+"w": [
+"Worsens parkinsonism.",
+null,
+"Worsens parkinsonism.",
+"Worsens parkinsonism."
+],
+"e": "Central dopamine blockade can precipitate severe rigidity or akinetic crisis. Don't omit Parkinson's medications, and give them on time or via NG if the patient is NBM. Rosen's antiemetic discussion lists extrapyramidal effects.",
+"p": [
+"Parkinson's + vomiting: ondansetron or domperidone. Never metoclopramide."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 29 Nausea and Vomiting, pp 245–246",
+"Australian Medicines Handbook. Antiemetics: drug choice in Parkinson disease (current)"
+]
+}
+]

@@ -465,10 +465,11 @@ function chooseLine(c, recent) {
 // the book shows a placeholder until the image is added (see tools/cutout-stickers.py).
 // test(c) gets the context from engine.achievementContext(); c.fin is set only when a session just finished,
 // c.open only when the dashboard opens. prog(c) returns [have, need] for the progress hint on locked entries.
+const festiveSpec = (c, k) => { const x = c.fin.spec?.[k]; return !!x && x.n >= 5 && x.correct / x.n >= 0.8; };
 const spec = (key, name, line, art = true) => ({ key, name, group: 'spec', art,
   how: `Score 80% or more over at least 15 ${SPEC[key].toLowerCase()} questions.`,
   test: c => c.spec[key].n >= 15 && c.spec[key].acc >= 0.8, prog: c => [Math.min(c.spec[key].n, 15), 15], line });
-export const ACH_GROUPS = [['common', 'Getting started'], ['spec', 'Specialties'], ['rare', 'Rare'], ['secret', 'Secret']];
+export const ACH_GROUPS = [['common', 'Getting started'], ['spec', 'Specialties'], ['rare', 'Rare'], ['festive', 'Festive'], ['secret', 'Secret']];
 export const ACHIEVEMENTS = [
   { key: 'fledgling', name: 'Fledgling', group: 'common', how: 'Finish your first session.', test: c => !!c.fin,
     line: 'First session completed. Look at you, mister. The egg has hatched. Try not to make me regret this.' },
@@ -514,6 +515,22 @@ export const ACHIEVEMENTS = [
     line: 'Three old enemies defeated. See? You can learn from your mistakes. Who knew?' },
   { key: 'phoenix', name: 'Fellowship Phoenix', group: 'rare', how: 'Answer 1,000 questions.', test: c => c.total >= 1000, prog: c => [Math.min(c.total, 1000), 1000],
     line: 'One thousand questions. ONE THOUSAND. Japan is getting closer, mister. Look at you. ❤️' },
+  // Festive: only unlockable in the Christmas season (20 Dec to 6 Jan); in season the group moves to the top of the book.
+  { key: 'christmas-call', name: 'Christmas Call', group: 'festive', how: 'Finish a session on Christmas Day.',
+    test: c => c.fin && c.month === 12 && c.day === 25,
+    line: 'Studying on Christmas Day. The chick is moved. Slightly. Now go eat something. 🎄' },
+  { key: 'tinsel-trauma', name: 'Tinsel Trauma', group: 'festive', how: 'Score 80% or more on 5+ trauma questions in one session, 20 Dec to 6 Jan.',
+    test: c => c.fin && c.festive && festiveSpec(c, 'trauma'),
+    line: 'Tangled in tinsel and still nailed the trauma. A Christmas miracle, mister.' },
+  { key: 'code-rudolph', name: 'Code Rudolph', group: 'festive', how: 'Get 10 in a row in Sudden death, 20 Dec to 6 Jan.',
+    test: c => c.fin && c.festive && c.fin.mode === 'sudden' && c.fin.correct >= 10,
+    line: 'Shocked back to life on Christmas. Rudolph is proud. So is the chick. ⚡' },
+  { key: 'eggnog-tox', name: 'Eggnog Toxicity', group: 'festive', how: 'Score 80% or more on 5+ toxicology questions in one session, 20 Dec to 6 Jan.',
+    test: c => c.fin && c.festive && festiveSpec(c, 'tox'),
+    line: 'Eggnog levels within normal limits. Tox knowledge also within normal limits. Merry Christmas, mister.' },
+  { key: 'silent-night', name: 'Silent Night', group: 'festive', how: 'Finish a session late at night (10 pm to 5 am) on Christmas Eve or Christmas night.',
+    test: c => c.fin && c.month === 12 && ((c.day === 24 && c.fin.hour >= 22) || (c.day === 25 && (c.fin.hour < 5 || c.fin.hour >= 22)) || (c.day === 26 && c.fin.hour < 5)),
+    line: 'All is calm, all is bright, and you\'re doing questions at midnight. The chick will allow it. Once. 🔪' },
   { key: 'knife-down', name: 'Knife Down', group: 'secret', how: 'Open the app on Christmas Day.', test: c => c.open && c.month === 12 && c.day === 25,
     line: 'It\'s Christmas, mister. The knife is down. For today. Merry Christmas. ❤️' },
   { key: 'chaos', name: 'Chaos', group: 'secret', how: 'Press "Surprise me" 10 times.', test: c => c.sb.surprise >= 10,

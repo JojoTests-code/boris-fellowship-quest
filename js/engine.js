@@ -208,11 +208,13 @@ export const timerFor = (session, q) => (q && (q.tags || []).includes('rapid') &
 // improved (right after being wrong before), run (current correct-in-a-row), best (longest run).
 // sdBest / clockBest: best Sudden death streak and best Beat the clock score.
 export const sbOf = p => ({ surprise: 0, overconf: 0, improved: 0, run: 0, best: 0, sdBest: 0, clockBest: 0, ...(p.sb || {}) });
+// Christmas season: 20 December to 6 January.
+export const festive = (d = new Date()) => { const m = d.getMonth() + 1, day = d.getDate(); return (m === 12 && day >= 20) || (m === 1 && day <= 6); };
 export function achievementContext(state, bank, extra = {}) {
   const st = Object.values(state.stats), p = state.profile, now = new Date(), t = today();
   const spec = Object.fromEntries(specialtyStats(bank, state.stats).map(s => [s.key, { n: s.n, acc: s.acc || 0 }]));
   const before = Object.keys(p.dayCounts || {}).filter(d => d < t && p.dayCounts[d] > 0).sort().pop();
   return { total: st.reduce((a, s) => a + s.attempts, 0), bookmarks: st.filter(s => s.bookmarked).length, spec, sb: sbOf(p),
-    streak: streakInfo(p).streak, month: now.getMonth() + 1, day: now.getDate(),
+    streak: streakInfo(p).streak, month: now.getMonth() + 1, day: now.getDate(), festive: festive(now),
     gap: before && !(p.dayCounts || {})[t] ? dayDiff(before, t) : 0, ...extra };
 }

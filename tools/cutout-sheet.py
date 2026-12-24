@@ -36,6 +36,22 @@ for sy in range(h):
                 if 0 <= nx < w and 0 <= ny < h and fg[j] and not lab[j]: lab[j] = n; q.append((nx, ny))
         parts.append((n, size, x0, y0, x1, y1))
 big = [p for p in parts if p[1] >= MIN_PART]
+# A piece mostly under or over another (such as a name banner with a gap above it) joins that sticker.
+groups = [[p] for p in sorted(big, key=lambda p: -p[1])]
+def overlap(a, b): return max(0, min(a[4], b[4]) - max(a[2], b[2])) / max(1, min(a[4] - a[2], b[4] - b[2]))
+merged = True
+while merged:
+    merged = False
+    for i in range(len(groups)):
+        for j in range(i + 1, len(groups)):
+            A, B = groups[i], groups[j]
+            ba = (min(p[2] for p in A), min(p[3] for p in A), max(p[4] for p in A), max(p[5] for p in A))
+            bb = (min(p[2] for p in B), min(p[3] for p in B), max(p[4] for p in B), max(p[5] for p in B))
+            gap = max(bb[1] - ba[3], ba[1] - bb[3])
+            if overlap((0, 0, ba[0], 0, ba[2]), (0, 0, bb[0], 0, bb[2])) > 0.8 and gap < 60:
+                groups[i] = A + B; del groups[j]; merged = True; break
+        if merged: break
+big = [(tuple(p[0] for p in g), sum(p[1] for p in g), min(p[2] for p in g), min(p[3] for p in g), max(p[4] for p in g), max(p[5] for p in g)) for g in groups]
 # Reading order: group into rows by vertical centre, then left to right.
 big.sort(key=lambda p: (p[3] + p[5]) / 2)
 rows = []
@@ -51,7 +67,7 @@ for name, (n, size, x0, y0, x1, y1) in zip(names, order):
     mask = Image.new('L', im.size, 0); mp = mask.load()
     for y in range(y0, y1 + 1):
         for x in range(x0, x1 + 1):
-            if lab[y * w + x] == n: mp[x - x0, y - y0] = 255
+            if lab[y * w + x] in n: mp[x - x0, y - y0] = 255
     im.putalpha(mask.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.9)))
     im.thumbnail((360, 360), Image.LANCZOS)
     im.save(f'{out}/{prefix}{name}.webp', quality=86, method=6)

@@ -52,7 +52,11 @@ Set `"source": "past-exam-verified"` only for genuinely verified past exam quest
 
 ## Achievements book
 
-There are 33 stickers, each unlocked by a milestone (Dashboard → Open the achievements book). Their definitions, unlock rules and the chick's unlock lines are in `ACHIEVEMENTS` in `js/content.js`. The stickers are used only in the book and in the popup when one unlocks. Unlocked stickers are stored in `profile.milestones` as `a:<key>`, and the counters behind them (Surprise me presses, certain-but-wrong answers, comebacks, longest correct run) in `profile.sb`. Both merge across devices. The "How sure are you?" buttons on SCQs feed the Overconfident sticker.
+There are 40 stickers, each unlocked by a milestone (Dashboard → Open the achievements book). Their definitions, unlock rules and the chick's unlock lines are in `ACHIEVEMENTS` in `js/content.js`. The stickers are used only in the book and in the popup when one unlocks. Unlocked stickers are stored in `profile.milestones` as `a:<key>`, and the counters behind them (Surprise me presses, certain-but-wrong answers, comebacks, longest correct run) in `profile.sb`. Both merge across devices. The "How sure are you?" buttons on SCQs feed the Overconfident sticker.
+
+The five Festive stickers can only be unlocked in the Christmas season (20 December to 6 January, `festive()` in `js/engine.js`), and in season their group moves to the top of the book. Tinsel Trauma and Eggnog Toxicity look at the finished session's own trauma or toxicology answers (`fin.spec`).
+
+A sheet of separate bannered stickers on a plain background can also be cut with `python3 tools/cutout-sheet.py <sheet> img ach- <key> <key> ...` (keys in reading order). A banner with a small gap under its sticker stays attached.
 
 To redraw or add stickers, save the sheets under the names in `tools/cutout-stickers.py` and run `python3 tools/cutout-stickers.py <sheets folder> img`.
 

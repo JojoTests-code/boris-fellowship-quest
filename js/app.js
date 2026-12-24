@@ -383,6 +383,8 @@ function checkMilestones() {
 // ---------- achievements --------------------------------------------------------------------------
 // Unlocked keys live in profile.milestones as 'a:<key>', so they merge across devices like milestones do.
 const has = k => (S().profile.milestones || []).includes('a:' + k);
+// Per-specialty answered/correct counts for one session (festive stickers look at these).
+const sessionSpecs = s => { const o = {}; for (const it of s.items) { const q = bank.get(it.qid); if (!q || !it.result) continue; const x = o[q.specialty] ||= { n: 0, correct: 0 }; x.n++; if (it.result === 'correct') x.correct++; } return o; };
 const achImg = (a, cls = '') => a.art === false ? `<div class="ach-none ${cls}" aria-hidden="true">✦</div>` : `<img src="img/ach-${a.key}.webp" alt="" class="${cls}" draggable="false">`;
 // Popups (milestones and new stickers) wait their turn, so two never stack on top of each other.
 const queue = [];
@@ -420,7 +422,7 @@ function vAch() {
   app.innerHTML = `${topbar('Achievements book')}
   <div class="stack enter">
     <section class="card"><h2>${got} of ${ACHIEVEMENTS.length} stickers</h2><p class="muted small">${got === ACHIEVEMENTS.length ? 'Every single one. The chick has nothing left to give you. Go pass the exam.' : got ? 'Keep going, mister. The empty spaces are watching you.' : 'Empty. Completely empty. Answer some questions and this fills up.'}</p></section>
-    ${ACH_GROUPS.map(([g, name]) => { const list = ACHIEVEMENTS.filter(a => a.group === g); return `<section class="card stack"><h3>${name} <span class="small muted" style="font-family:var(--sans)">${list.filter(a => has(a.key)).length} / ${list.length}</span></h3><div class="achs">${list.map(tile).join('')}</div></section>`; }).join('')}
+    ${(E.festive() ? [...ACH_GROUPS].sort((a, b) => (b[0] === 'festive') - (a[0] === 'festive')) : ACH_GROUPS).map(([g, name]) => { const list = ACHIEVEMENTS.filter(a => a.group === g); return `<section class="card stack"><h3>${name} <span class="small muted" style="font-family:var(--sans)">${list.filter(a => has(a.key)).length} / ${list.length}</span></h3><div class="achs">${list.map(tile).join('')}</div></section>`; }).join('')}
   </div>`;
 }
 function finish() {
@@ -485,7 +487,7 @@ function vResults() {
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
   if (!view.sticker) view.sticker = (art(view.line) || '').replace(/^img\/react-|\.webp$/g, '') || (perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail']));
   const perfect = sm.total > 0 && sm.correct === sm.total;
-  const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct } : null;
+  const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct, mode: s.mode, spec: sessionSpecs(s) } : null;
   if (view.fresh) { if (perfect || view.best?.record && view.best.n) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
   const time = mins >= 60 ? `${Math.floor(mins / 60)} min ${mins % 60} s` : `${mins} s`;

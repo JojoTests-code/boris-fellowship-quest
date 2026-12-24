@@ -1,0 +1,719 @@
+[
+{
+"id": "env-57",
+"s": "env",
+"t": "Escharotomy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"burns",
+"procedure"
+],
+"q": "A patient with full-thickness circumferential chest burns has rising peak airway pressures and falling tidal volumes on the ventilator. What is the treatment?",
+"o": [
+"Increase sedation",
+"Chest escharotomy (bilateral anterior axillary lines joined across the costal margin) to restore chest wall compliance",
+"Bronchoscopy",
+"Increase PEEP"
+],
+"a": 1,
+"w": [
+"Does not address the restriction.",
+null,
+"May be needed for inhalation injury, but not for restriction.",
+"Worsens barotrauma."
+],
+"e": "Rosen's describes escharotomy for circumferential burns that restrict ventilation or compromise limb perfusion. Discuss with a burns unit, though it may be needed before transfer.",
+"p": [
+"Tight chest eschar: cut it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, pp 811, 815–817"
+]
+},
+{
+"id": "tox-61",
+"s": "tox",
+"t": "Hydrofluoric acid burn",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"chemical",
+"hydrofluoric",
+"calcium"
+],
+"q": "A glass etcher has severe finger pain after a small HF splash, with minimal visible skin change. What is the treatment?",
+"o": [
+"Water irrigation only",
+"Irrigation then topical calcium gluconate gel; if pain persists, intradermal/subcutaneous or intra-arterial/Bier block calcium gluconate; monitor Ca²⁺, Mg²⁺ and ECG for systemic toxicity in larger exposures",
+"Topical steroids",
+"Neutralise with sodium bicarbonate"
+],
+"a": 1,
+"w": [
+"Inadequate.",
+null,
+"Not effective.",
+"Not used."
+],
+"e": "Rosen's describes how fluoride ions bind calcium and magnesium, causing deep tissue injury and potentially fatal hypocalcaemia and arrhythmias. Pain out of proportion to visible injury is typical. Relief of pain is the endpoint of treatment.",
+"p": [
+"HF: pain out of proportion. Give calcium."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 820–821"
+]
+},
+{
+"id": "tox-62",
+"s": "tox",
+"t": "Alkali eye injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"chemical",
+"eye",
+"irrigation"
+],
+"q": "A worker has an alkali splash to both eyes. What is the immediate management?",
+"o": [
+"Wait for pH paper",
+"Immediate copious irrigation (litres of saline/water, with topical anaesthetic and a Morgan lens if available) until conjunctival pH is 7.0–7.5 after 5–10 minutes' pause, sweep the fornices, then ophthalmology",
+"Antibiotic drops",
+"Patch the eye"
+],
+"a": 1,
+"w": [
+"Delay worsens injury.",
+null,
+"Not the priority.",
+"Contraindicated."
+],
+"e": "Rosen's notes that alkalis cause liquefactive necrosis and penetrate deeply. Speed of irrigation determines outcome. Limbal ischaemia indicates a poor prognosis.",
+"p": [
+"Chemical in the eye: irrigate first, everything else later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 818–821",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, pp 910–912"
+]
+},
+{
+"id": "tox-63",
+"s": "tox",
+"t": "Cement burns",
+"y": "scq",
+"d": "advanced",
+"g": [
+"chemical",
+"alkali"
+],
+"q": "A labourer knelt in wet concrete for hours and now has painful deep burns over both knees. What is the mechanism?",
+"o": [
+"Thermal burn",
+"Alkali burn (calcium hydroxide, pH ~12–13) with delayed pain and full-thickness injury; plus abrasion and hyperosmolar effects; irrigate thoroughly and refer to burns",
+"Contact dermatitis only",
+"Pressure injury"
+],
+"a": 1,
+"w": [
+"Curing heat is minor.",
+null,
+"Underestimates the injury.",
+"Not the main mechanism."
+],
+"e": "Rosen's describes cement burns as alkali injuries with insidious onset. Burns are often deeper than they look.",
+"p": [
+"Kneeling in wet cement = an alkali burn."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 818, 820, 822–823"
+]
+},
+{
+"id": "tox-64",
+"s": "tox",
+"t": "Elemental metals and phosphorus",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"chemical",
+"burns"
+],
+"q": "A soldier has burns with embedded white phosphorus particles that smoulder. Which measure is correct?",
+"o": [
+"Allow to dry",
+"Keep wounds wet (saline-soaked dressings or submersion), remove particles mechanically; avoid oily dressings; monitor calcium/phosphate and ECG",
+"Apply oil-based ointment",
+"Irrigate with sodium metal"
+],
+"a": 1,
+"w": [
+"White phosphorus ignites on contact with air.",
+null,
+"Increases absorption.",
+"Absurd."
+],
+"e": "Rosen's describes white phosphorus and elemental metals (sodium, potassium, lithium). For the metals, water causes violent reactions: cover them with mineral oil and remove the fragments.",
+"p": [
+"Phosphorus: keep it wet. Sodium metal: keep it dry and use oil."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 818–819, 822–824"
+]
+},
+{
+"id": "tox-65",
+"s": "tox",
+"t": "Chemical decontamination principles",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"chemical",
+"decontamination"
+],
+"q": "Which principle applies to most cutaneous chemical exposures?",
+"o": [
+"Neutralise with an opposite-pH agent",
+"Remove contaminated clothing and irrigate with large volumes of water for prolonged periods (alkalis longer than acids); protect staff with PPE",
+"Apply occlusive dressings first",
+"Irrigate for 1 minute only"
+],
+"a": 1,
+"w": [
+"Exothermic reactions worsen injury.",
+null,
+"Delays decontamination.",
+"Insufficient."
+],
+"e": "Rosen's chemical injury chapter emphasises early, prolonged water irrigation, with a few exceptions such as elemental metals.",
+"p": [
+"Dilute, dilute, dilute."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 818–821"
+]
+},
+{
+"id": "gov-77",
+"s": "gov",
+"t": "Gunshot wound documentation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"forensic",
+"documentation"
+],
+"q": "When documenting a gunshot wound in the ED, which practice is recommended?",
+"o": [
+"Label wounds definitively as 'entry' or 'exit'",
+"Describe wounds objectively (location, size, shape, abrasion collar, soot/stippling) and photograph with a scale, rather than labelling entry/exit, which is often inaccurate clinically",
+"Cut through bullet holes in clothing",
+"Wash wounds before photographing"
+],
+"a": 1,
+"w": [
+"Clinicians are often wrong about this, which affects legal proceedings.",
+null,
+"Destroys evidence. Cut around the holes.",
+"Loses evidence."
+],
+"e": "Rosen's forensic chapter recommends objective description, and preserving clothing and projectiles (handled by hand or rubber-tipped instruments, placed in paper bags) with a chain of custody.",
+"p": [
+"Describe wounds, don't diagnose them. Bag the clothes in paper."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 829–832, 834"
+]
+},
+{
+"id": "gov-78",
+"s": "gov",
+"t": "Chain of custody",
+"y": "scq",
+"d": "advanced",
+"g": [
+"forensic",
+"medicolegal"
+],
+"q": "A bullet is removed in the ED. How should it be handled?",
+"o": [
+"Placed in a metal kidney dish and discarded",
+"Handled with gloved fingers or rubber-tipped forceps (to avoid marking), placed in a labelled container, with documented chain of custody (each person who handles it, times) until handed to police",
+"Given to the patient",
+"Washed with saline and stored in formalin"
+],
+"a": 1,
+"w": [
+"Evidence destroyed.",
+null,
+"Inappropriate.",
+"Can damage the evidence."
+],
+"e": "Rosen's describes the evidence handling practices important for criminal proceedings.",
+"p": [
+"Bullets: use rubber-tipped forceps, label them, and document who handled them."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 830, 832, 834, 836, 839"
+]
+},
+{
+"id": "gov-79",
+"s": "gov",
+"t": "Patterned injuries",
+"y": "scq",
+"d": "advanced",
+"g": [
+"forensic",
+"child-protection",
+"elder-abuse"
+],
+"q": "Which feature of an injury most suggests inflicted rather than accidental trauma?",
+"o": [
+"Bruises over bony prominences in a mobile toddler",
+"Patterned injuries (loop marks, hand slap marks, bites, ligature marks), bruises on protected areas (ears, neck, buttocks, genitals), or injuries inconsistent with the history or developmental stage",
+"Forehead bruise after a fall",
+"Shin bruises"
+],
+"a": 1,
+"w": [
+"Typical of accidents.",
+null,
+"Typical of accidents.",
+"Typical of accidents."
+],
+"e": "Rosen's forensic chapter describes patterned injuries. Bite marks with an intercanine distance over 3 cm suggest an adult. Photograph with a scale.",
+"p": [
+"Pattern + protected site + doesn't fit the story = think inflicted."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 830, 837–839, 841–842"
+]
+},
+{
+"id": "obs-69",
+"s": "og",
+"t": "Emergency contraception after sexual assault",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sexual-assault",
+"contraception"
+],
+"q": "A woman presents 90 hours after sexual assault. BMI 33. Which emergency contraception is most effective?",
+"o": [
+"Levonorgestrel 1.5 mg",
+"Copper IUD (most effective, up to 5 days) or ulipristal acetate 30 mg (effective up to 120 hours, less affected by BMI than levonorgestrel)",
+"No option beyond 72 hours",
+"Combined pill"
+],
+"a": 1,
+"w": [
+"Less effective beyond 72 hours and with higher BMI.",
+null,
+"Options exist up to 120 hours.",
+"The Yuzpe method is inferior."
+],
+"e": "Rosen's discusses emergency contraception after sexual assault. Australian guidance supports ulipristal or the copper IUD in this situation.",
+"p": [
+"Late or higher BMI: copper IUD or ulipristal."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, pp 857, 868–869",
+"Australian Medicines Handbook. Emergency contraception (current)"
+]
+},
+{
+"id": "obs-70",
+"s": "og",
+"t": "HIV PEP after sexual assault",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sexual-assault",
+"hiv",
+"pep"
+],
+"q": "A patient presents 30 hours after receptive anal sexual assault by an unknown assailant. What regarding HIV PEP is correct?",
+"o": [
+"PEP is only effective within 6 hours",
+"Assess risk; PEP should be started as soon as possible and within 72 hours (a 28-day course of a recommended regimen, e.g. tenofovir/emtricitabine ± dolutegravir per ASHM risk); baseline HIV, hepatitis B/C, syphilis, and follow-up",
+"PEP is never indicated after sexual assault",
+"Wait for the assailant's HIV status"
+],
+"a": 1,
+"w": [
+"The window is 72 hours.",
+null,
+"It may be indicated depending on risk.",
+"Do not delay."
+],
+"e": "Rosen's describes STI and HIV prophylaxis after sexual assault. ASHM national PEP guidelines direct decisions by exposure type and source risk. Also give hepatitis B vaccination or immunoglobulin, and STI prophylaxis or testing.",
+"p": [
+"PEP: as soon as possible, within 72 hours, for 28 days."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, pp 867–871",
+"ASHM. National guidelines for post-exposure prophylaxis after non-occupational and occupational exposure to HIV (current)"
+]
+},
+{
+"id": "obs-71",
+"s": "og",
+"t": "Consent and forensic examination",
+"y": "scq",
+"d": "advanced",
+"g": [
+"sexual-assault",
+"consent",
+"medicolegal"
+],
+"q": "An adult reports sexual assault but is unsure whether she wants police involvement. What is the best approach?",
+"o": [
+"Notify police without consent",
+"Prioritise medical care and safety; offer a forensic examination by trained staff with informed consent for each component; in many Australian jurisdictions, evidence can be collected and stored while the patient decides about reporting",
+"Refuse forensic examination unless she reports now",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Adults generally decide about reporting, except where mandatory reporting applies.",
+null,
+"Not necessary.",
+"Inappropriate."
+],
+"e": "Rosen's notes that informed consent and patient autonomy are central. Get specialist sexual assault services involved early.",
+"p": [
+"She controls the process. Care first, evidence if she wants it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, pp 855–858, 861–862"
+]
+},
+{
+"id": "obs-72",
+"s": "og",
+"t": "Trauma-informed care after sexual assault",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"sexual-assault",
+"psychological"
+],
+"q": "Which communication approach is most appropriate after a sexual assault disclosure?",
+"o": [
+"Ask why she didn't fight back",
+"Trauma-informed care: believe and validate, explain each step, give control (including stopping the exam), minimise repeated retelling, offer support person and counselling referral",
+"Delay care until the police arrive",
+"Make judgements about intoxication"
+],
+"a": 1,
+"w": [
+"Victim-blaming.",
+null,
+"Not appropriate.",
+"Victim-blaming."
+],
+"e": "Rosen's discusses the psychological response to sexual assault and the clinician's role in reducing re-traumatisation.",
+"p": [
+"Believe her, explain everything, and give her control."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, pp 855–857"
+]
+},
+{
+"id": "gov-80",
+"s": "gov",
+"t": "IPV screening",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ipv",
+"screening"
+],
+"q": "Which approach to IPV screening in the ED is recommended?",
+"o": [
+"Ask in front of the partner",
+"Ask privately (separating from partner, using professional interpreters not family), in a non-judgemental way, with a plan for positive disclosures (safety assessment, social work, referral)",
+"Only ask if injuries are visible",
+"Never ask"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Misses many cases.",
+"Misses opportunities."
+],
+"e": "Rosen's discusses screening and the safety of asking. Pregnancy is a high-risk period. In many Australian states, routine antenatal screening is standard.",
+"p": [
+"Ask alone, never through family, and have a plan."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 875–880"
+]
+},
+{
+"id": "gov-81",
+"s": "gov",
+"t": "IPV risk assessment",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ipv",
+"safety-planning"
+],
+"q": "A woman discloses IPV. Which factors indicate high risk of lethality?",
+"o": [
+"Isolated verbal argument",
+"Previous non-fatal strangulation, escalating frequency/severity, threats to kill, access to firearms, recent separation, pregnancy, partner's controlling jealousy, stalking, and threats to children",
+"Partner unemployment alone",
+"Disagreements about money"
+],
+"a": 1,
+"w": [
+"Not high-risk alone.",
+null,
+"Not high-risk alone.",
+"Not high-risk alone."
+],
+"e": "Rosen's discusses lethality assessment and safety planning. Strangulation increases the risk of homicide many times over. Refer to specialist family violence services. Recent separation is a dangerous time.",
+"p": [
+"Strangulation, threats, guns or separation = high lethality risk."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 875–876, 880–883"
+]
+},
+{
+"id": "gov-82",
+"s": "gov",
+"t": "IPV documentation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ipv",
+"documentation",
+"medicolegal"
+],
+"q": "How should IPV-related injuries be documented?",
+"o": [
+"Write 'domestic assault' only",
+"Use the patient's own words in quotes for the history, describe injuries objectively with body maps and photographs (with consent), record the date and time, and avoid opinions on credibility",
+"Omit details to protect her",
+"Write 'alleged' throughout"
+],
+"a": 1,
+"w": [
+"Insufficient for future protection orders.",
+null,
+"Undermines her future legal options.",
+"Can imply doubt."
+],
+"e": "Rosen's describes documentation that supports protection orders and prosecution.",
+"p": [
+"Quote her, draw the injuries, take photos."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 873–875, 878–880"
+]
+},
+{
+"id": "gov-83",
+"s": "gov",
+"t": "IPV in pregnancy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ipv",
+"pregnancy"
+],
+"q": "Which statement about IPV during pregnancy is correct?",
+"o": [
+"Pregnancy is protective",
+"IPV often begins or escalates during pregnancy; abdominal blows are associated with placental abruption, preterm labour and fetal loss; screen at every antenatal and ED contact",
+"IPV only affects socially disadvantaged women",
+"Injuries are mostly to the limbs"
+],
+"a": 1,
+"w": [
+"False.",
+null,
+"False. IPV crosses all demographics.",
+"The abdomen, breasts and genitals are often targeted."
+],
+"e": "Rosen's notes that IPV is common in pregnancy, as are its fetal consequences.",
+"p": [
+"Pregnancy is a high-risk time for IPV. Ask."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 874–877, 880"
+]
+},
+{
+"id": "gov-84",
+"s": "gov",
+"t": "Forms of elder abuse",
+"y": "scq",
+"d": "advanced",
+"g": [
+"elder-abuse",
+"neglect"
+],
+"q": "Which presentation most suggests elder neglect?",
+"o": [
+"Bruise on the shin after a fall",
+"Severe pressure injuries, dehydration, malnutrition, poor hygiene, missed medications, and delay in seeking care in a dependent older person",
+"A single fracture with a clear mechanism",
+"A urinary tract infection"
+],
+"a": 1,
+"w": [
+"Common accidental injury.",
+null,
+"Consistent history.",
+"Common."
+],
+"e": "Rosen's describes physical, psychological, sexual and financial abuse, neglect and self-neglect. Neglect is the most common form.",
+"p": [
+"Bed sores + dehydration + a delay in coming in = think neglect."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 885–889"
+]
+},
+{
+"id": "gov-85",
+"s": "gov",
+"t": "Financial abuse of older people",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"elder-abuse",
+"financial"
+],
+"q": "An older patient with mild cognitive impairment says her son controls her bank account, she has no money for food, and he pressures her to sign documents. What is the appropriate ED action?",
+"o": [
+"Not a medical issue",
+"Recognise likely financial abuse; assess capacity and safety, involve social work, and refer to elder abuse services (e.g. the state elder abuse helpline/Office of the Public Advocate); consider guardianship/administration applications",
+"Ask the son for his view in front of her",
+"Discharge with the son"
+],
+"a": 1,
+"w": [
+"It affects her health and safety.",
+null,
+"Unsafe.",
+"Unsafe."
+],
+"e": "Rosen's notes that financial abuse is common and often accompanies other forms. Australian jurisdictions vary in reporting requirements. Aged care has compulsory reporting under the Serious Incident Response Scheme.",
+"p": [
+"No money for food + controlling son = financial abuse."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 885–890",
+"Australian Government. National Plan to Respond to the Abuse of Older Australians 2019–2023"
+]
+},
+{
+"id": "gov-86",
+"s": "gov",
+"t": "Reporting elder abuse in residential aged care",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"elder-abuse",
+"reporting",
+"aged-care"
+],
+"q": "An aged care resident has unexplained bruising and a disclosure of rough handling by staff. What reporting applies in Australia?",
+"o": [
+"No reporting",
+"The approved provider must report under the Serious Incident Response Scheme (SIRS) to the Aged Care Quality and Safety Commission (and police for unlawful/assault); ED clinicians should document, ensure safety, and inform the appropriate authorities per local policy",
+"Only family can report",
+"Report only if fracture"
+],
+"a": 1,
+"w": [
+"Mandatory reporting exists for providers.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's elder abuse chapter discusses reporting requirements, which differ by jurisdiction. In Australia, SIRS has applied since 2021.",
+"p": [
+"Abuse in aged care has to be reported (SIRS)."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 886, 888, 890–892",
+"Aged Care Quality and Safety Commission. Serious Incident Response Scheme (2021)"
+]
+},
+{
+"id": "eye-40",
+"s": "entoph",
+"t": "Avulsed permanent tooth",
+"y": "scq",
+"d": "advanced",
+"g": [
+"dental",
+"trauma"
+],
+"q": "A 12-year-old's permanent incisor was avulsed 20 minutes ago. What is the best management?",
+"o": [
+"Store in water and see a dentist in 24 hours",
+"Handle by the crown, rinse gently, replant immediately (or store in milk/saline/Hank's solution if not possible), splint, tetanus, antibiotics and urgent dental follow-up",
+"Do not replant",
+"Scrub the root"
+],
+"a": 1,
+"w": [
+"Water damages the periodontal ligament cells.",
+null,
+"Replant permanent teeth.",
+"Destroys the periodontal ligament."
+],
+"e": "Rosen's describes the time-critical replantation of avulsed permanent teeth. Do not replant primary teeth.",
+"p": [
+"Permanent tooth out: put it back in now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 70 Oral Medicine, pp 897–902"
+]
+},
+{
+"id": "rsp-62",
+"s": "resp",
+"t": "Oxygen in COPD exacerbation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"copd",
+"oxygen"
+],
+"q": "A patient with a COPD exacerbation is on high-flow oxygen with SpO2 99% and becomes drowsy. What explains this and what is the management?",
+"o": [
+"Sepsis",
+"Oxygen-induced hypercapnia (V/Q mismatch, Haldane effect, reduced drive): titrate oxygen to SpO2 88–92%, check a blood gas, and start NIV if pH <7.35 with PaCO2 >45",
+"Stroke",
+"Give naloxone"
+],
+"a": 1,
+"w": [
+"Possible, but not the mechanism here.",
+null,
+"Not likely.",
+"Not indicated."
+],
+"e": "Rosen's discusses oxygen-induced hypercapnia in COPD. Titrated oxygen reduces mortality (Austin et al., BMJ 2010, a Tasmanian prehospital RCT).",
+"p": [
+"COPD: aim for 88–92%. High oxygen can make them narcotised."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 74 Chronic Obstructive Pulmonary Disease, pp 957–959, 961–962",
+"Austin MA et al. Effect of high flow oxygen on mortality in chronic obstructive pulmonary disease patients in prehospital setting: randomised controlled trial. BMJ 2010;341:c5462"
+]
+}
+]

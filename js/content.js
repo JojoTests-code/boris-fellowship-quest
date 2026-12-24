@@ -94,11 +94,13 @@ const XMAS_LINES = {
   wrong: ["Santa saw that. He's disappointed, mister.", 'Coal. Straight into the stocking.', "I asked Santa for better answers. He said that's your responsibility."],
 };
 export const xmasWeek = (d = new Date()) => d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
+const XMAS_KEEP = new Set(['Hot. Next.']); // these keep their usual sticker in Christmas week
 const XMAS_GOOD = new Set(['halo-tick', 'devil-tick', 'cat-tick', 'book-party', 'party-cat', 'heart', 'angel', 'cat-hug', 'you-did-it', 'rope-climb']);
 const XMAS = { correct: ['xmas-tick', 'xmas-party', 'xmas-tick'], improved: ['xmas-trophy'], wrong: ['xmas-cross', 'xmas-cry', 'xmas-grumpy-lights'],
   partial: ['xmas-confused'], rewrong: ['xmas-grumpy-lights', 'xmas-cry'] };
 function xmasSwap(kind, line) {
   if (!xmasWeek() || !XMAS[kind] || Math.random() > 0.7) return null;
+  if (XMAS_KEEP.has(line)) return null;
   const [usual, generic] = LINE_REACT[line] || [];
   return XMAS_GOOD.has(usual) || generic ? R(pick(XMAS[kind])) : null;
 }
@@ -126,7 +128,7 @@ const LINE_ART = {
   "The only thing getting roasted today should be the Christmas dinner.": 'xmas-gingerbread',
   "You have been naughty. Your question accuracy has been noted.": 'xmas-detective',
   "Santa's workshop has elves. Your study plan has excuses.": 'xmas-confused',
-  "Silent night? Not with that unanswered question bank.": 'xmas-stocking-nap',
+  "Silent night? Not when I whoop your ass for not studying.": 'sleeves',
   "Naughty or nice depends entirely on today's challenge.": 'xmas-detective',
   "All I want for Christmas is you… passing the fellowship. ❤️": 'xmas-present',
   "'Tis the season to be studying. Fa la la la la. 🔪": 'xmas-tree',
@@ -492,7 +494,7 @@ export function chickMessage(ctx) {
     "The only thing getting roasted today should be the Christmas dinner.",
     "You have been naughty. Your question accuracy has been noted.",
     "Santa's workshop has elves. Your study plan has excuses.",
-    ...(ctx.unanswered > 0 || dd === 24 ? ["Silent night? Not with that unanswered question bank."] : [])], 'suspicious']);
+    ...(!ctx.studiedToday ? ["Silent night? Not when I whoop your ass for not studying."] : [])], 'suspicious']);
   if (xw && dd !== 25 && ctx.total > 0 && !ctx.studiedToday) c.push([6, ["The chick is wearing a hat. You could at least open a question."], 'suspicious']);
   if (xw && ctx.gap != null && ctx.gap >= 3) c.push([8, [
     "Oh, you're alive. Santa was about to file a missing person report.",

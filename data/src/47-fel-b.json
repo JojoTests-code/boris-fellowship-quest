@@ -1,0 +1,1293 @@
+[
+{
+"id": "gas-95",
+"s": "gi",
+"t": "Sigmoid volvulus",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"large-bowel",
+"obstruction"
+],
+"q": "A frail aged-care resident has massive abdominal distension and a 'coffee bean' sign on X-ray. No peritonism. What is the management?",
+"o": [
+"Immediate laparotomy",
+"Endoscopic (flexible sigmoidoscopic) decompression with a rectal tube, then planned discussion of elective sigmoid resection (high recurrence); surgery if ischaemia/perforation",
+"Oral laxatives",
+"Barium enema"
+],
+"a": 1,
+"w": [
+"Reserved for ischaemia, perforation or failed decompression.",
+null,
+"Dangerous with obstruction.",
+"Not therapeutic and risks perforation."
+],
+"e": "Rosen's describes sigmoid volvulus, which is most common in older, institutionalised and constipated patients.",
+"p": [
+"Coffee bean in an aged-care resident = scope and decompress."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 95 Disorders of the Large Intestine, pp 1265–1269, 1275"
+]
+},
+{
+"id": "gas-96",
+"s": "gi",
+"t": "Toxic megacolon",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ibd",
+"colitis"
+],
+"q": "A patient with ulcerative colitis has fever, tachycardia, abdominal distension and a transverse colon of 7 cm on X-ray. What is the management?",
+"o": [
+"Loperamide and discharge",
+"Toxic megacolon: resuscitation, IV corticosteroids, stop antimotility/anticholinergic/opioid drugs, exclude C. difficile and CMV, broad-spectrum antibiotics, early colorectal surgery (colectomy if no improvement within 24–72 hours or perforation)",
+"Colonoscopy",
+"Oral mesalazine only"
+],
+"a": 1,
+"w": [
+"Precipitates and worsens megacolon.",
+null,
+"Risk of perforation.",
+"Inadequate."
+],
+"e": "Rosen's describes toxic megacolon as a complication of colitis.",
+"p": [
+"Colitis + colon over 6 cm + toxic = surgeons early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 95 Disorders of the Large Intestine, pp 1268–1273"
+]
+},
+{
+"id": "gas-97",
+"s": "gi",
+"t": "Fournier gangrene",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"necrotising",
+"perineal"
+],
+"q": "A diabetic man has perineal pain out of proportion, scrotal swelling, crepitus and fever. What is the management?",
+"o": [
+"Oral antibiotics",
+"Fournier gangrene (necrotising fasciitis): resuscitation, IV broad-spectrum antibiotics (e.g. meropenem/piperacillin–tazobactam + clindamycin ± vancomycin), and emergency surgical debridement",
+"Ultrasound and outpatient review",
+"Analgesia only"
+],
+"a": 1,
+"w": [
+"Inadequate.",
+null,
+"Delay increases mortality.",
+"Dangerous."
+],
+"e": "Rosen's describes Fournier gangrene. Surgical debridement is the definitive treatment.",
+"p": [
+"Perineal pain out of proportion + crepitus = debride now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 96 Disorders of the Anorectum, p 1282"
+]
+},
+{
+"id": "gas-98",
+"s": "gi",
+"t": "Thrombosed external haemorrhoid",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"anorectal",
+"procedure"
+],
+"q": "A patient has a very painful thrombosed external haemorrhoid for 36 hours. What is the best management?",
+"o": [
+"Topical steroid only",
+"Within about 72 hours: excision of the thrombosed haemorrhoid under local anaesthetic (better pain relief and lower recurrence than incision alone); after 72 hours conservative care",
+"Rubber band ligation",
+"Incision and drainage only"
+],
+"a": 1,
+"w": [
+"Insufficient.",
+null,
+"For internal haemorrhoids only. Banding an external one is very painful.",
+"Higher recurrence than excision."
+],
+"e": "Rosen's describes thrombosed external haemorrhoids.",
+"p": [
+"Under 72 hours: excise. After that: conservative care."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 96 Disorders of the Anorectum, pp 1279–1280"
+]
+},
+{
+"id": "ren-64",
+"s": "renal",
+"t": "Post-obstructive diuresis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"urinary-retention",
+"electrolytes"
+],
+"q": "After catheterisation for chronic retention (residual 2.2 L), a patient passes 400 mL/h of urine with rising creatinine. What is the concern and management?",
+"o": [
+"Normal; discharge",
+"Post-obstructive diuresis: admit, monitor urine output, electrolytes and volume status; replace a fraction of losses (e.g. half) with isotonic fluid to avoid perpetuating diuresis; watch Na, K, Mg",
+"Clamp the catheter",
+"Furosemide"
+],
+"a": 1,
+"w": [
+"Risk of hypovolaemia and electrolyte derangement.",
+null,
+"Intermittent clamping is not supported.",
+"Worsens volume loss."
+],
+"e": "Rosen's describes urinary retention and post-obstructive diuresis.",
+"p": [
+"Big residual + polyuria after the catheter = admit and replace part of the losses."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 99 Selected Urologic Problems, pp 1326–1330, 1334"
+]
+},
+{
+"id": "ren-65",
+"s": "renal",
+"t": "Epididymo-orchitis vs torsion",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"scrotum",
+"sti"
+],
+"q": "A 30-year-old has 3 days of gradually increasing testicular pain, dysuria and a tender epididymis. Doppler shows increased flow. What is the management?",
+"o": [
+"Urgent exploration",
+"Epididymo-orchitis: in sexually active men under 35, ceftriaxone plus doxycycline (STI cover); older men or insertive anal sex: cover enteric organisms; NAAT, urine culture; review if not improving",
+"Discharge without antibiotics",
+"IV vancomycin"
+],
+"a": 1,
+"w": [
+"Not indicated with gradual onset and increased flow.",
+null,
+"Needs treatment.",
+"Wrong spectrum."
+],
+"e": "Rosen's describes epididymitis and distinguishes it from torsion.",
+"p": [
+"Gradual pain + increased flow = epididymitis. Cover STIs."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 99 Selected Urologic Problems, pp 1342–1347",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Epididymo-orchitis"
+]
+},
+{
+"id": "neu-90",
+"s": "neuro",
+"t": "Status epilepticus second-line (ESETT)",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"status-epilepticus",
+"evidence"
+],
+"q": "Seizures persist after two doses of benzodiazepine. What did the ESETT and ConSEPT/EcLiPSE trials show about second-line agents?",
+"o": [
+"Phenytoin is clearly superior",
+"Levetiracetam, fosphenytoin/phenytoin and valproate have similar efficacy (about 50% seizure cessation); choose by patient factors (e.g. avoid valproate in pregnancy/liver disease, phenytoin in cardiac conduction disease)",
+"Valproate is harmful in all",
+"Propofol should be second-line"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"Not for all patients.",
+"Third-line, with intubation."
+],
+"e": "Rosen's describes status epilepticus management. ConSEPT (ANZ paediatric) and ESETT support these choices.",
+"p": [
+"Second-line agents are equivalent. Choose by the patient."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, pp 1375–1379, 1381",
+"Kapur J et al. Randomized trial of three anticonvulsant medications for status epilepticus (ESETT). N Engl J Med 2019;381:2103–2113"
+]
+},
+{
+"id": "neu-91",
+"s": "neuro",
+"t": "Non-convulsive status",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"status-epilepticus",
+"eeg"
+],
+"q": "After a generalised seizure treated with benzodiazepines, a patient remains unresponsive at 45 minutes with subtle eye twitching. What must be considered?",
+"o": [
+"Post-ictal state; wait",
+"Non-convulsive status epilepticus: urgent EEG, further antiepileptic therapy, and look for causes (hypoglycaemia, toxins, CNS infection, structural lesion)",
+"Psychogenic unresponsiveness",
+"Sedation from benzodiazepines only"
+],
+"a": 1,
+"w": [
+"Prolonged unresponsiveness with subtle signs needs EEG.",
+null,
+"Subtle motor signs after a witnessed generalised seizure point to ongoing electrical activity, not a functional cause.",
+"Possible, but don't assume."
+],
+"e": "Rosen's describes non-convulsive status.",
+"p": [
+"Not waking after a fit = think NCSE and get an EEG."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, pp 1375–1377, 1379–1381"
+]
+},
+{
+"id": "neu-92",
+"s": "neuro",
+"t": "Central cord syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"spinal-cord",
+"trauma"
+],
+"q": "An older man with cervical spondylosis has a hyperextension injury and now has arm weakness greater than leg weakness, with variable sensory loss. What is the syndrome?",
+"o": [
+"Anterior cord syndrome",
+"Central cord syndrome: upper limbs more affected than lower (central fibres); often without fracture; MRI and spinal surgery referral; MAP targets",
+"Brown-Séquard syndrome",
+"Conus medullaris"
+],
+"a": 1,
+"w": [
+"Causes motor loss with pain and temperature loss but spared proprioception.",
+null,
+"Ipsilateral motor and proprioception loss with contralateral pain and temperature loss.",
+"Saddle and bladder signs."
+],
+"e": "Rosen's describes the incomplete cord syndromes.",
+"p": [
+"Arms worse than legs after hyperextension = central cord."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1420–1421"
+]
+},
+{
+"id": "neu-93",
+"s": "neuro",
+"t": "Transverse myelitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"spinal-cord",
+"inflammatory"
+],
+"q": "A patient has 2 days of bilateral leg weakness, a sensory level at T8 and urinary retention. MRI excludes compression. What is the next step?",
+"o": [
+"Discharge with outpatient neurology review",
+"Consider transverse myelitis: LP, MRI brain (MS, NMO), aquaporin-4/MOG antibodies, high-dose IV methylprednisolone with neurology input; plasma exchange if refractory",
+"Oral prednisolone 5 mg",
+"Physiotherapy only"
+],
+"a": 1,
+"w": [
+"A sensory level with retention is a neurological emergency.",
+null,
+"Inadequate dose.",
+"Incomplete."
+],
+"e": "Rosen's describes transverse myelitis. Compression must be excluded first.",
+"p": [
+"Sensory level + normal compression imaging = myelitis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1423–1425"
+]
+},
+{
+"id": "inf-85",
+"s": "id",
+"t": "Dexamethasone in bacterial meningitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"meningitis",
+"steroids"
+],
+"q": "When should dexamethasone be given in suspected bacterial meningitis in adults?",
+"o": [
+"After antibiotics, only if pneumococcus is confirmed",
+"Before or with the first antibiotic dose (0.15 mg/kg IV 6-hourly for 4 days), reducing mortality and hearing loss in pneumococcal meningitis; stop if non-pneumococcal/not bacterial",
+"Never; steroids worsen bacterial infection",
+"Only in children"
+],
+"a": 1,
+"w": [
+"Benefit depends on early administration.",
+null,
+"Supported by de Gans (NEJM 2002).",
+"Also used in adults."
+],
+"e": "Rosen's describes adjunctive steroids.",
+"p": [
+"Dexamethasone with or before the first antibiotic dose."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1456–1457",
+"de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. N Engl J Med 2002;347:1549–1556"
+]
+},
+{
+"id": "inf-86",
+"s": "id",
+"t": "CT before LP",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"meningitis",
+"lp"
+],
+"q": "Which patient should have CT before lumbar puncture for suspected meningitis?",
+"o": [
+"All patients",
+"Those with focal neurology, papilloedema, reduced GCS, new seizure, immunocompromise or history of CNS lesion; give antibiotics (and steroids) before CT so treatment is not delayed",
+"No one; CT never changes management",
+"Only children"
+],
+"a": 1,
+"w": [
+"Delays treatment unnecessarily.",
+null,
+"Herniation risk.",
+"Applies to adults."
+],
+"e": "Rosen's describes CT before LP (Hasbun, NEJM 2001).",
+"p": [
+"Antibiotics first. CT only if there are red flags."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1451–1453, 1459",
+"Hasbun R et al. Computed tomography of the head before lumbar puncture in adults with suspected meningitis. N Engl J Med 2001;345:1727–1733"
+]
+},
+{
+"id": "psy-82",
+"s": "psych",
+"t": "Anxiety vs pulmonary embolism",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"anxiety",
+"diagnostic-error"
+],
+"q": "A 28-year-old on the oral contraceptive pill has acute dyspnoea, tachycardia and paraesthesia, labelled 'panic attack' by triage. SpO2 95%. What is the approach?",
+"o": [
+"Breathing into a paper bag",
+"Do not attribute to anxiety until PE and other causes are considered: risk assessment (Wells/PERC), D-dimer or CTPA as indicated, ECG; hyperventilation can mask hypoxaemia",
+"Benzodiazepine and discharge",
+"Psychiatry referral"
+],
+"a": 1,
+"w": [
+"Dangerous: it causes hypoxaemia and misses PE.",
+null,
+"Premature.",
+"Premature."
+],
+"e": "Rosen's warns against diagnosing anxiety before organic causes are excluded.",
+"p": [
+"Panic on the pill? Rule out PE first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 112 Anxiety Disorders, pp 1474–1479"
+]
+},
+{
+"id": "psy-83",
+"s": "psych",
+"t": "Benzodiazepines for anxiety in the ED",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"anxiety",
+"prescribing"
+],
+"q": "What is the appropriate role of benzodiazepines for acute anxiety in the ED?",
+"o": [
+"Long-term prescription on discharge",
+"Short-term use for severe distress only, avoiding discharge prescriptions where possible; refer for CBT and SSRI treatment",
+"Never, in any situation",
+"High-dose IV"
+],
+"a": 1,
+"w": [
+"Dependence risk.",
+null,
+"Occasionally appropriate.",
+"Unnecessary."
+],
+"e": "Rosen's describes anxiety treatment.",
+"p": [
+"Benzos short-term only. CBT and an SSRI for the long term."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 112 Anxiety Disorders, pp 1474–1479"
+]
+},
+{
+"id": "msk-81",
+"s": "msk",
+"t": "Septic vs aseptic olecranon bursitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"bursitis",
+"aspiration"
+],
+"q": "How is septic bursitis distinguished from non-infectious bursitis?",
+"o": [
+"By the size of the swelling",
+"Bursal aspirate Gram stain/culture, WBC count (often >5,000–20,000 cells/µL suggests infection), and crystals; clinical warmth, erythema, cellulitis and fever favour infection",
+"By X-ray",
+"By CRP alone"
+],
+"a": 1,
+"w": [
+"Size doesn't discriminate.",
+null,
+"Not helpful.",
+"Non-specific."
+],
+"e": "Rosen's describes the aspiration of bursitis.",
+"p": [
+"Aspirate the bursa to decide."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1524–1526"
+]
+},
+{
+"id": "msk-82",
+"s": "msk",
+"t": "Lateral epicondylalgia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tendinopathy",
+"evidence"
+],
+"q": "What does evidence show about corticosteroid injection for lateral epicondylalgia?",
+"o": [
+"Long-term cure",
+"Short-term pain relief but worse outcomes and higher recurrence at 1 year than physiotherapy or wait-and-see (Coombes, JAMA 2013)",
+"No effect at any time point",
+"Better than surgery"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"There is a short-term effect.",
+"Not compared."
+],
+"e": "Rosen's describes tendinopathy. The Australian RCT (Coombes) showed long-term harm from steroid injection.",
+"p": [
+"Tennis elbow: steroids help now and hurt later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1518–1519, 1521–1522",
+"Coombes BK et al. Effect of corticosteroid injection, physiotherapy, or both on lateral epicondylalgia. JAMA 2013;309:461–469"
+]
+},
+{
+"id": "inf-87",
+"s": "id",
+"t": "Measles exposure",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"measles",
+"public-health"
+],
+"q": "A patient with fever, cough, conjunctivitis and a maculopapular rash starting on the face attended a crowded ED waiting room. What is required?",
+"o": [
+"Standard precautions and routine discharge",
+"Airborne isolation, notify public health immediately, PCR testing; contact tracing with post-exposure MMR within 72 hours or normal immunoglobulin within 6 days for susceptible contacts (infants, pregnant, immunocompromised)",
+"Droplet precautions only",
+"Empirical antibiotics for scarlet fever"
+],
+"a": 1,
+"w": [
+"Measles is highly contagious.",
+null,
+"Insufficient, as measles is airborne.",
+"The coryzal prodrome with a rash starting on the face is measles. Antibiotics don't help, and the airborne risk remains."
+],
+"e": "Rosen's describes measles. Koplik spots are pathognomonic.",
+"p": [
+"Measles: airborne isolation and notify now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 130 Viral Illnesses, pp 1718–1720, 1724–1726",
+"CDNA. Measles: National Guidelines for Public Health Units (current)"
+]
+},
+{
+"id": "inf-88",
+"s": "id",
+"t": "Varicella in pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"varicella",
+"pregnancy"
+],
+"q": "A non-immune pregnant woman at 20 weeks had close contact with chickenpox 3 days ago. What is the management?",
+"o": [
+"No action unless she develops a rash",
+"Zoster immunoglobulin (or post-exposure valaciclovir as an alternative where VZIG unavailable) within 10 days of exposure; if varicella develops, oral aciclovir/valaciclovir within 24 hours of rash, and IV if pneumonia",
+"Live vaccine",
+"Termination"
+],
+"a": 1,
+"w": [
+"Post-exposure prophylaxis must be given before the rash appears to work.",
+null,
+"Contraindicated in pregnancy.",
+"Inappropriate."
+],
+"e": "Rosen's describes varicella. The Australian Immunisation Handbook guides use of VZIG.",
+"p": [
+"Non-immune pregnant contact: VZIG within 10 days."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 130 Viral Illnesses, pp 1718–1720, 1722–1723, 1726",
+"Australian Immunisation Handbook. Varicella (current)"
+]
+},
+{
+"id": "msk-83",
+"s": "msk",
+"t": "Paediatric septic arthritis vs transient synovitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"septic-arthritis",
+"paediatric"
+],
+"q": "A 5-year-old has a limp, fever 38.8 °C, refuses to weight-bear, ESR 50, WCC 14. What is the probability of septic arthritis by Kocher criteria, and next step?",
+"o": [
+"Low; NSAIDs",
+"High (3 of 4 criteria, ~93% probability): ultrasound for effusion, urgent orthopaedic joint aspiration, blood cultures, IV antibiotics (flucloxacillin or cefazolin; consider Kingella)",
+"Moderate; review in a week",
+"X-ray only"
+],
+"a": 1,
+"w": [
+"With 3 of 4 Kocher criteria the probability is high. NSAIDs would mask fever and delay aspiration.",
+null,
+"Dangerous.",
+"Insufficient."
+],
+"e": "Rosen's describes the Kocher criteria (fever, non-weight-bearing, ESR above 40, WCC above 12). CRP above 20 adds predictive value.",
+"p": [
+"Febrile limping kid who won't weight-bear = aspirate the joint."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 136 Bone and Joint Infections, pp 1831, 1833–1837",
+"Kocher MS et al. Differentiating between septic arthritis and transient synovitis of the hip in children. J Bone Joint Surg Am 1999;81:1662–1670"
+]
+},
+{
+"id": "msk-84",
+"s": "msk",
+"t": "Prosthetic joint infection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"septic-arthritis",
+"prosthetic"
+],
+"q": "A patient with a hip replacement 18 months ago has new pain and fever. What should be avoided in the ED?",
+"o": [
+"Blood cultures",
+"Empirical antibiotics before joint aspiration (unless septic), and aspirating the prosthetic joint in the ED; refer to orthopaedics for aspiration in sterile conditions",
+"Inflammatory markers",
+"Analgesia"
+],
+"a": 1,
+"w": [
+"Recommended.",
+null,
+"Recommended.",
+"Fine."
+],
+"e": "Rosen's describes prosthetic joint infection. Culture yield drops after antibiotics.",
+"p": [
+"Prosthetic joint infection: no antibiotics before orthopaedic aspiration unless septic."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 136 Bone and Joint Infections, pp 1831, 1833, 1838, 1848"
+]
+},
+{
+"id": "tox-104",
+"s": "tox",
+"t": "Risk assessment in poisoning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"toxicology",
+"risk-assessment"
+],
+"q": "What is the central principle of the Australian approach to the poisoned patient?",
+"o": [
+"Universal antidotes for all",
+"Structured risk assessment (agent, dose, time, clinical features, patient factors) to predict course and guide decontamination, enhanced elimination, antidotes and disposition; plus resuscitation, screening tests (ECG, paracetamol level, BGL)",
+"Comprehensive urine drug screen for all",
+"Gastric lavage for all"
+],
+"a": 1,
+"w": [
+"The 'coma cocktail' approach is outdated.",
+null,
+"Rarely changes management.",
+"Rarely indicated."
+],
+"e": "Rosen's describes the general approach to poisoning. Australian toxicology services emphasise risk assessment.",
+"p": [
+"Toxicology: risk-assess, then act."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 147 General Approach to the Poisoned Patient, pp 1955–1959",
+"Murray L et al. Toxicology Handbook, 4th ed. Elsevier 2020"
+]
+},
+{
+"id": "tox-105",
+"s": "tox",
+"t": "Activated charcoal",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"toxicology",
+"decontamination"
+],
+"q": "When is single-dose activated charcoal most appropriate?",
+"o": [
+"All overdoses at any time",
+"Within 1–2 hours (longer for sustained-release or anticholinergic agents) of a potentially toxic ingestion of a charcoal-adsorbed agent, in a patient with a protected or intact airway",
+"For iron, lithium, alcohol or caustics",
+"For drowsy patients without airway protection"
+],
+"a": 1,
+"w": [
+"Not routinely.",
+null,
+"These don't bind.",
+"Aspiration risk."
+],
+"e": "Rosen's describes charcoal and its limitations.",
+"p": [
+"Charcoal: early, for something that binds, with a safe airway."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 147 General Approach to the Poisoned Patient, pp 1958–1959"
+]
+},
+{
+"id": "tox-106",
+"s": "tox",
+"t": "Cyanide in smoke inhalation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"cyanide",
+"smoke-inhalation"
+],
+"q": "A fire victim has GCS 8, hypotension and lactate 12 mmol/L. COHb is 15%. What treatment should be considered?",
+"o": [
+"Hyperbaric oxygen only",
+"Empirical hydroxocobalamin (5 g IV) for suspected cyanide toxicity (lactate >8–10 in smoke inhalation is suggestive), plus 100% oxygen and airway protection",
+"Sodium nitrite in all",
+"Methylene blue"
+],
+"a": 1,
+"w": [
+"Doesn't treat cyanide, and transfer delays care.",
+null,
+"Nitrites cause methaemoglobinaemia, which worsens oxygen delivery in CO poisoning.",
+"Wrong toxin."
+],
+"e": "Rosen's describes cyanide in smoke inhalation. Hydroxocobalamin is safe and turns urine red.",
+"p": [
+"Smoke + high lactate + shock = hydroxocobalamin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2037–2042"
+]
+},
+{
+"id": "tox-107",
+"s": "tox",
+"t": "Hyperbaric oxygen for CO",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"carbon-monoxide",
+"hyperbaric"
+],
+"q": "Which patient with CO poisoning is most often considered for hyperbaric oxygen?",
+"o": [
+"Mild headache with COHb 8%",
+"Loss of consciousness, neurological deficits, COHb >25%, pregnancy (COHb >15% or fetal distress), or cardiac ischaemia; evidence is mixed (Weaver 2002 positive, others negative); discuss with hyperbaric unit",
+"All patients",
+"No patients; HBOT is never indicated"
+],
+"a": 1,
+"w": [
+"Normobaric oxygen suffices.",
+null,
+"Not justified.",
+"Some benefit is suggested."
+],
+"e": "Rosen's describes hyperbaric oxygen in CO poisoning.",
+"p": [
+"Severe CO: discuss HBOT."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2036–2037, 2040–2043",
+"Weaver LK et al. Hyperbaric oxygen for acute carbon monoxide poisoning. N Engl J Med 2002;347:1057–1067"
+]
+},
+{
+"id": "pae-87",
+"s": "paeds",
+"t": "Severe croup",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"croup",
+"airway"
+],
+"q": "A 2-year-old with croup has stridor at rest, marked recession and agitation. What is the management?",
+"o": [
+"Oral dexamethasone and discharge",
+"Nebulised adrenaline (e.g. 0.5 mL/kg of 1:1000, max 5 mL), dexamethasone (0.15–0.6 mg/kg), minimal handling, observe at least 3–4 hours after adrenaline; senior anaesthetic help if not improving",
+"IV antibiotics for presumed epiglottitis",
+"Lateral neck X-ray"
+],
+"a": 1,
+"w": [
+"Severe croup needs adrenaline.",
+null,
+"The barking cough and stridor fit croup. Epiglottitis would mean drooling and a toxic, upright child, managed in theatre.",
+"Not needed, and it distresses the child."
+],
+"e": "Rosen's describes croup severity and treatment.",
+"p": [
+"Stridor at rest = adrenaline nebuliser."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 168 Pediatric Respiratory Emergencies: Upper Airway Obstruction and Infections, pp 2106–2108, 2110–2112"
+]
+},
+{
+"id": "pae-88",
+"s": "paeds",
+"t": "Bacterial tracheitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"airway",
+"paediatric",
+"infection"
+],
+"q": "A child with croup-like illness becomes toxic with high fever and stridor, and doesn't respond to adrenaline. What is suspected?",
+"o": [
+"Viral croup",
+"Bacterial tracheitis (often S. aureus): airway management in theatre (intubation, bronchoscopy), IV antibiotics",
+"Asthma",
+"Foreign body only"
+],
+"a": 1,
+"w": [
+"Croup responds to adrenaline and isn't toxic.",
+null,
+"Asthma causes wheeze, not stridor with toxicity.",
+"Possible, but toxicity suggests tracheitis."
+],
+"e": "Rosen's describes bacterial tracheitis.",
+"p": [
+"Toxic croup that doesn't respond = bacterial tracheitis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 168 Pediatric Respiratory Emergencies: Upper Airway Obstruction and Infections, pp 2107, 2114–2116"
+]
+},
+{
+"id": "pae-89",
+"s": "paeds",
+"t": "Haemolytic uraemic syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hus",
+"aki"
+],
+"q": "A child had bloody diarrhoea a week ago and is now pale, oliguric and drowsy. What is likely and what is the management?",
+"o": [
+"Dehydration; IV fluids and discharge",
+"HUS: FBC, blood film (schistocytes), platelets, creatinine, LDH; careful fluid management, avoid antibiotics/antimotility drugs, transfuse cautiously, early nephrology (dialysis)",
+"ITP",
+"Sepsis only"
+],
+"a": 1,
+"w": [
+"Misses HUS.",
+null,
+"Doesn't explain the renal failure.",
+"Incomplete."
+],
+"e": "Rosen's describes HUS in children.",
+"p": [
+"Bloody diarrhoea, then pale and oliguric = HUS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2207, 2212–2213, 2217–2219"
+]
+},
+{
+"id": "pae-90",
+"s": "paeds",
+"t": "Posterior urethral valves",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"urology",
+"neonate"
+],
+"q": "A male neonate has poor urinary stream, a palpable bladder and rising creatinine. What is the likely diagnosis?",
+"o": [
+"UTI only",
+"Posterior urethral valves: bladder catheterisation (feeding tube), renal ultrasound, paediatric urology",
+"Hydrocele",
+"Phimosis"
+],
+"a": 1,
+"w": [
+"Incomplete.",
+null,
+"A hydrocele causes scrotal swelling, not obstruction or renal impairment.",
+"Physiological in neonates."
+],
+"e": "Rosen's describes PUV.",
+"p": [
+"Male baby + poor stream + big bladder = PUV."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2213, 2217–2218"
+]
+},
+{
+"id": "obs-81",
+"s": "og",
+"t": "Resuscitative hysterotomy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pregnancy",
+"cardiac-arrest"
+],
+"q": "A woman at 32 weeks' gestation has a cardiac arrest in the ED. What is the key intervention if ROSC is not achieved quickly?",
+"o": [
+"Continue standard CPR for 30 minutes",
+"Manual left uterine displacement during CPR and resuscitative hysterotomy (perimortem caesarean) started by 4 minutes and delivery by 5 minutes, to improve maternal (and fetal) outcome",
+"Wait for obstetrics",
+"Defibrillation is contraindicated"
+],
+"a": 1,
+"w": [
+"Delaying hysterotomy reduces the chance of maternal survival.",
+null,
+"Do not wait.",
+"Defibrillation is safe in pregnancy."
+],
+"e": "Rosen's describes perimortem caesarean. A uterus at or above the umbilicus (20 weeks or more) causes aortocaval compression.",
+"p": [
+"Pregnant arrest: displace the uterus, and hysterotomy by 4 minutes."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2278, 2280–2281",
+"ANZCOR Guideline 11.10 – Resuscitation in special circumstances (pregnancy)"
+]
+},
+{
+"id": "obs-82",
+"s": "og",
+"t": "Physiological changes in pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pregnancy",
+"physiology"
+],
+"q": "Which normal physiological change in late pregnancy affects interpretation of an ABG?",
+"o": [
+"Compensated metabolic acidosis",
+"Compensated respiratory alkalosis (PaCO2 ~28–32 mmHg, HCO3 ~18–21), so a 'normal' PaCO2 of 40 indicates respiratory failure",
+"Hypercapnia",
+"ABG values are unchanged from non-pregnant adults"
+],
+"a": 1,
+"w": [
+"Bicarbonate falls as renal compensation for respiratory alkalosis, not from a primary acidosis.",
+null,
+"PaCO2 falls in pregnancy.",
+"PaCO2 and bicarbonate are lower in pregnancy."
+],
+"e": "Rosen's describes the physiology of pregnancy: increased minute ventilation from progesterone.",
+"p": [
+"A normal CO2 in late pregnancy is abnormal."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2274, 2276, 2278, 2280–2281"
+]
+},
+{
+"id": "obs-83",
+"s": "og",
+"t": "Anticoagulation in pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pregnancy",
+"vte",
+"pharmacology"
+],
+"q": "A pregnant woman is diagnosed with PE. Which anticoagulant is preferred?",
+"o": [
+"Warfarin",
+"Weight-adjusted LMWH (e.g. enoxaparin 1 mg/kg twice daily) throughout pregnancy and postpartum; DOACs and warfarin avoided (warfarin embryopathy, DOAC safety data lacking)",
+"Rivaroxaban",
+"Aspirin"
+],
+"a": 1,
+"w": [
+"Teratogenic.",
+null,
+"Avoid.",
+"Inadequate."
+],
+"e": "Rosen's describes anticoagulation in pregnancy.",
+"p": [
+"Pregnant VTE: LMWH."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 180 Drug Therapy in Pregnancy, pp 2318, 2322–2323, 2330"
+]
+},
+{
+"id": "obs-84",
+"s": "og",
+"t": "Antiepileptics in pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pregnancy",
+"epilepsy",
+"teratogen"
+],
+"q": "A woman of childbearing age with epilepsy is on sodium valproate. What advice is correct?",
+"o": [
+"Valproate is safe",
+"Valproate carries the highest teratogenic risk (neural tube defects, neurodevelopmental impairment); specialist review to switch to lamotrigine or levetiracetam where possible, high-dose folic acid, effective contraception; do not stop abruptly",
+"Stop all antiepileptics immediately when pregnant",
+"Folate is not needed"
+],
+"a": 1,
+"w": [
+"False.",
+null,
+"Risks status epilepticus.",
+"False."
+],
+"e": "Rosen's describes antiepileptic drugs in pregnancy. The TGA restricts valproate in women of childbearing potential.",
+"p": [
+"Valproate + childbearing age = specialist review."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 180 Drug Therapy in Pregnancy, p 2329",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 179 Chronic Medical Illness during Pregnancy, pp 2307–2308"
+]
+},
+{
+"id": "tox-108",
+"s": "tox",
+"t": "Wernicke encephalopathy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"alcohol",
+"thiamine"
+],
+"q": "A malnourished alcohol-dependent patient is confused and ataxic. What thiamine regimen is appropriate?",
+"o": [
+"Oral thiamine 100 mg daily",
+"High-dose IV thiamine (e.g. 300–500 mg IV three times daily for 3–5 days) before or with glucose; the full triad is often absent",
+"No thiamine until MRI",
+"IM thiamine 50 mg once"
+],
+"a": 1,
+"w": [
+"Oral absorption is poor and the dose is inadequate.",
+null,
+"Delay.",
+"Inadequate."
+],
+"e": "Rosen's describes Wernicke encephalopathy. Australian guidelines recommend high-dose parenteral thiamine.",
+"p": [
+"Confused drinker: high-dose IV thiamine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 185 Alcohol-Related Disease, pp 2381–2382, 2386–2387, 2389"
+]
+},
+{
+"id": "tox-109",
+"s": "tox",
+"t": "Alcoholic ketoacidosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"alcohol",
+"acidosis"
+],
+"q": "A patient after a binge has vomiting, abdominal pain, high anion gap acidosis, normal/low glucose and modest ketones on urine dip. What is the treatment?",
+"o": [
+"Insulin infusion",
+"Alcoholic ketoacidosis: IV dextrose-containing fluids, thiamine, electrolytes (K, Mg, PO4); urine dip may underestimate ketosis (β-hydroxybutyrate predominates); exclude toxic alcohols and pancreatitis",
+"Bicarbonate infusion",
+"Fomepizole for all"
+],
+"a": 1,
+"w": [
+"Not needed. Dextrose and fluids suppress ketogenesis.",
+null,
+"Not routine.",
+"Only if toxic alcohols are suspected."
+],
+"e": "Rosen's describes alcoholic ketoacidosis.",
+"p": [
+"AKA: dextrose, fluids and thiamine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 185 Alcohol-Related Disease, p 2388"
+]
+},
+{
+"id": "tox-110",
+"s": "tox",
+"t": "Alcohol withdrawal severity",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"alcohol",
+"withdrawal"
+],
+"q": "A patient with alcohol withdrawal has hallucinations, tremor and HR 130. What is first-line treatment?",
+"o": [
+"Haloperidol alone",
+"Benzodiazepines titrated to symptoms (e.g. diazepam 10–20 mg, symptom-triggered using a scale), thiamine, electrolytes; escalate to ICU for delirium tremens/refractory cases (phenobarbital adjunct)",
+"Beta-blockers alone",
+"Alcohol"
+],
+"a": 1,
+"w": [
+"Lowers the seizure threshold. Adjunct only.",
+null,
+"Masks signs.",
+"Not appropriate."
+],
+"e": "Rosen's describes alcohol withdrawal and delirium tremens.",
+"p": [
+"Withdrawal: benzos and thiamine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 185 Alcohol-Related Disease, pp 2381–2384, 2386–2387"
+]
+},
+{
+"id": "gov-109",
+"s": "gov",
+"t": "Chest pain observation pathway",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"observation",
+"acs"
+],
+"q": "A patient with intermediate-risk chest pain has two negative hs-troponins and a non-ischaemic ECG. What is appropriate?",
+"o": [
+"Admit to cardiology",
+"Discharge with early outpatient follow-up or functional/anatomical testing as indicated, or brief observation if the clinical picture is concerning; routine provocative testing before discharge is not required in all",
+"Repeat troponin in 24 hours",
+"Empirical dual antiplatelet therapy for 12 months"
+],
+"a": 1,
+"w": [
+"Not routinely needed.",
+null,
+"Unnecessary.",
+"Without evidence of ACS, DAPT adds bleeding risk without benefit."
+],
+"e": "Rosen's describes chest pain observation units. hs-troponin pathways have reduced the need for them.",
+"p": [
+"Two negative hs-troponins: outpatient follow-up."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 195 Observation Medicine and Clinical Decision Units, pp 2481–2485, 2487"
+]
+},
+{
+"id": "pro-63",
+"s": "proc",
+"t": "eFAST for pneumothorax",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ultrasound",
+"trauma"
+],
+"q": "In a supine trauma patient, which ultrasound finding confirms pneumothorax?",
+"o": [
+"Presence of lung sliding",
+"Absence of lung sliding and B-lines, with a lung point (which is specific); eFAST is more sensitive than supine CXR",
+"Comet tails",
+"Pleural effusion"
+],
+"a": 1,
+"w": [
+"Excludes pneumothorax at that site.",
+null,
+"Comet tails exclude pneumothorax at that site.",
+"Different diagnosis."
+],
+"e": "Rosen's describes eFAST.",
+"p": [
+"A lung point confirms pneumothorax."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 196 Emergency Ultrasound, pp 2492, 2494–2497, 2499"
+]
+},
+{
+"id": "pro-64",
+"s": "proc",
+"t": "Ultrasound in undifferentiated shock",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ultrasound",
+"shock"
+],
+"q": "Which bedside ultrasound findings suggest obstructive shock from PE?",
+"o": [
+"Small hyperdynamic LV, collapsed IVC",
+"Dilated RV (RV:LV >1), septal flattening (D-sign), McConnell sign, plethoric IVC, and possibly DVT on compression ultrasound",
+"Pericardial effusion with RV diastolic collapse",
+"Poor LV function with B-lines"
+],
+"a": 1,
+"w": [
+"Suggests hypovolaemia or distributive shock.",
+null,
+"Tamponade.",
+"Cardiogenic shock."
+],
+"e": "Rosen's describes point-of-care ultrasound in shock (the RUSH protocol).",
+"p": [
+"Big RV + D-sign = think PE."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 196 Emergency Ultrasound, pp 2492, 2495–2497"
+]
+},
+{
+"id": "pro-65",
+"s": "proc",
+"t": "Bedside ultrasound in pregnancy SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"ultrasound",
+"ectopic",
+"saq"
+],
+"q": "A woman at 7 weeks by dates has pain and a positive hCG. (a) Outline the bedside ultrasound findings that confirm an intrauterine pregnancy. (b) List findings that raise concern for ectopic pregnancy. (c) Outline management if she is unstable.",
+"m": [
+[
+"IUP: gestational sac within the uterus with yolk sac or fetal pole; myometrial mantle >7–8 mm (not interstitial)",
+3,
+[
+"yolk sac",
+"fetal pole",
+"myometrial"
+]
+],
+[
+"Concern: empty uterus with positive hCG, free fluid (especially in Morison's pouch), adnexal mass, pseudosac",
+3,
+[
+"empty uterus",
+"free fluid",
+"morison",
+"adnexal",
+"pseudosac"
+]
+],
+[
+"Heterotopic pregnancy risk with IVF",
+1,
+[
+"heterotopic",
+"ivf"
+]
+],
+[
+"Unstable: resuscitation, massive transfusion, Rh status, immediate gynaecology for surgery",
+3,
+[
+"resuscitat",
+"transfus",
+"rh",
+"surgery"
+]
+]
+],
+"e": "Rosen's describes bedside ultrasound for ectopic pregnancy. Free fluid in Morison's pouch with a positive hCG means theatre.",
+"p": [
+"Positive hCG + empty uterus + free fluid = ectopic until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 196 Emergency Ultrasound, pp 2492, 2495–2496, 2499"
+]
+}
+]

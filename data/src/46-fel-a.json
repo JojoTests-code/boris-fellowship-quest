@@ -1,0 +1,1117 @@
+[
+{
+"id": "pro-59",
+"s": "proc",
+"t": "Fascia iliaca block for hip fracture",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"analgesia",
+"regional",
+"geriatrics"
+],
+"q": "An 88-year-old with a fractured neck of femur and moderate dementia is in severe pain. Morphine 2.5 mg has caused drowsiness. What is the best next analgesic step?",
+"o": [
+"Further IV morphine boluses until comfortable",
+"Ultrasound-guided fascia iliaca compartment block (or femoral nerve block) with long-acting local anaesthetic, dosed within safe mg/kg limits, plus regular paracetamol",
+"Oral oxycodone slow-release 10 mg twice daily",
+"IM ketorolac 30 mg"
+],
+"a": 1,
+"w": [
+"Escalating opioids in a drowsy older patient with dementia risks respiratory depression and delirium, and they may still not control movement pain.",
+null,
+"Slow-release opioids are inappropriate for acute pain titration and add delirium risk.",
+"NSAIDs carry renal and GI bleeding risk in older people, and IM injection adds no benefit."
+],
+"e": "Rosen's describes regional anaesthesia as effective, opioid-sparing analgesia. The ANZ Hip Fracture Guideline and Clinical Care Standard recommend a nerve block soon after presentation. It reduces opioid requirement and delirium.",
+"p": [
+"Hip fracture: block it early. It spares opioids and reduces delirium."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 3 Pain Management, pp 37–38, 46–48",
+"Australian Commission on Safety and Quality in Health Care. Hip Fracture Clinical Care Standard (2023)"
+]
+},
+{
+"id": "pro-60",
+"s": "proc",
+"t": "Analgesia in the opioid-tolerant patient",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"analgesia",
+"opioids",
+"buprenorphine"
+],
+"q": "A patient on buprenorphine 16 mg daily for opioid use disorder has a closed tibial fracture and severe pain. What is the most appropriate approach?",
+"o": [
+"Stop buprenorphine and give full-agonist opioids",
+"Continue buprenorphine (possibly split into divided doses), add multimodal analgesia (paracetamol, NSAID if safe, regional block, low-dose ketamine), and use higher-dose short-acting full agonists if needed with monitoring and addiction medicine input",
+"Withhold all opioids because of addiction risk",
+"Give naloxone before analgesia"
+],
+"a": 1,
+"w": [
+"Stopping risks relapse, and re-induction later is difficult. Current guidance favours continuing it.",
+null,
+"Undertreating pain in patients with opioid use disorder is common and harmful.",
+"Naloxone precipitates withdrawal and has no role here."
+],
+"e": "Rosen's discusses tolerance and hyperalgesia in opioid-tolerant patients. They need higher doses and multimodal strategies. Ketamine is a useful adjunct.",
+"p": [
+"On buprenorphine: keep it going, add multimodal analgesia, and expect to need more."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 3 Pain Management, pp 34, 37–40",
+"Quaye AN, Zhang Y. Perioperative management of buprenorphine: solving the conundrum. Pain Med 2019;20:1395–1408"
+]
+},
+{
+"id": "pro-61",
+"s": "proc",
+"t": "Laryngospasm during ketamine sedation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sedation",
+"ketamine",
+"airway"
+],
+"q": "During ketamine sedation for a child's forearm fracture, there is sudden stridor then silent chest with falling saturations. What is the sequence of management?",
+"o": [
+"Give more ketamine to deepen sedation",
+"Jaw thrust with firm pressure at the laryngospasm notch, 100% oxygen with CPAP via a tight-fitting mask; if unresolved, small-dose propofol and/or suxamethonium (e.g. 0.5–1 mg/kg IV, or IM 4 mg/kg if no access) and BVM ventilation",
+"Immediate surgical airway",
+"Nebulised adrenaline"
+],
+"a": 1,
+"w": [
+"Deeper ketamine sedation does not relax the cords and delays definitive treatment.",
+null,
+"Laryngospasm almost always responds to positive pressure or paralysis. A surgical airway is not first-line.",
+"Adrenaline is for croup or angioedema, not laryngospasm."
+],
+"e": "Rosen's describes laryngospasm as an uncommon but recognised complication of ketamine. Risk factors include URTI, airway manipulation and secretions. Prepare suction and suxamethonium beforehand.",
+"p": [
+"Ketamine laryngospasm: jaw thrust, CPAP, then propofol or sux."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 4 Procedural Sedation and Analgesia, pp 55, 57",
+"Green SM et al. Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update. Ann Emerg Med 2011;57:449–461"
+]
+},
+{
+"id": "pro-62",
+"s": "proc",
+"t": "Fasting and procedural sedation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sedation",
+"aspiration",
+"evidence"
+],
+"q": "A patient who ate 2 hours ago needs urgent sedation for reduction of a dislocated hip. What does evidence suggest about fasting?",
+"o": [
+"Sedation must be delayed until 6 hours have passed",
+"Recent oral intake has not been shown to increase aspiration risk in ED sedation; individualise based on urgency, depth of sedation and patient risk factors (e.g. bowel obstruction, reduced consciousness, difficult airway) rather than delaying by fasting time alone",
+"Intubation is mandatory for non-fasted patients",
+"Give metoclopramide and proceed with deep sedation without monitoring"
+],
+"a": 1,
+"w": [
+"Rigid fasting rules delay time-critical procedures without evidence of benefit in ED sedation.",
+null,
+"Not required. RSI carries its own risks.",
+"Prokinetics do not justify reduced monitoring."
+],
+"e": "Rosen's discusses fasting in procedural sedation. ACEP's 2014 policy and the ANZCA guideline support risk-based decisions. Aspiration during ED sedation is extremely rare.",
+"p": [
+"Ate recently? Weigh the urgency and the risk. Don't just count hours."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 4 Procedural Sedation and Analgesia, pp 52, 57, 60",
+"Godwin SA et al. Clinical policy: procedural sedation and analgesia in the emergency department. Ann Emerg Med 2014;63:247–258"
+]
+},
+{
+"id": "pae-81",
+"s": "paeds",
+"t": "Paediatric shockable arrest dosing",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"paediatric-resuscitation",
+"als"
+],
+"q": "A 20 kg child is in VF. After the second shock, what drug doses are given per ANZCOR paediatric ALS?",
+"o": [
+"Adrenaline 1 mg and amiodarone 300 mg",
+"Adrenaline 10 microg/kg (200 microg) IV/IO after the second shock, repeated every second cycle; amiodarone 5 mg/kg (100 mg) after the third shock; shocks at 4 J/kg",
+"Adrenaline 0.1 mg/kg (2 mg)",
+"No drugs until after the fifth shock"
+],
+"a": 1,
+"w": [
+"Adult doses are wrong for a 20 kg child.",
+null,
+"Ten times the correct dose.",
+"Delays recommended therapy."
+],
+"e": "Rosen's describes paediatric resuscitation and weight-based dosing. Use a length-based tape or the formula weight = (age + 4) × 2. IO access is quick when IV access is difficult.",
+"p": [
+"Kids in VF: 4 J/kg, adrenaline 10 microg/kg, amiodarone 5 mg/kg."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 10 Pediatric Resuscitation, pp 100, 102–104, 107–108",
+"ANZCOR Guideline 12.4 – Medications and fluids in paediatric advanced life support"
+]
+},
+{
+"id": "pae-82",
+"s": "paeds",
+"t": "Cuffed tubes in children",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"paediatric-airway",
+"intubation"
+],
+"q": "What is the current recommendation regarding cuffed endotracheal tubes in young children?",
+"o": [
+"Uncuffed tubes are mandatory under 8 years",
+"Cuffed tubes are acceptable and often preferred in infants and children (fewer tube changes, better ventilation and capnography accuracy) provided cuff pressure is monitored (<20–25 cmH2O); size cuffed tube ≈ (age/4) + 3.5",
+"Cuffed tubes cause subglottic stenosis at any pressure, so avoid",
+"Always use a tube one size larger than formula"
+],
+"a": 1,
+"w": [
+"Outdated teaching.",
+null,
+"Stenosis risk relates to excessive pressure, which is controlled by monitoring.",
+"Oversizing risks airway trauma."
+],
+"e": "Rosen's discusses tube selection in paediatric resuscitation. Current paediatric guidelines support cuffed tubes with appropriate sizing.",
+"p": [
+"Cuffed tubes are fine in kids. Size them by age/4 + 3.5 and check the cuff pressure."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 10 Pediatric Resuscitation, pp 109, 111"
+]
+},
+{
+"id": "pae-83",
+"s": "paeds",
+"t": "Meconium-stained non-vigorous newborn",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"neonatal-resuscitation",
+"meconium"
+],
+"q": "A term baby born through thick meconium is floppy and apnoeic. What is the current initial approach?",
+"o": [
+"Routine intubation and tracheal suctioning before any breaths",
+"Start standard resuscitation: warm, dry, position, clear the airway if obstructed, and begin positive-pressure ventilation within the first minute; tracheal suction only if airway obstruction is suspected",
+"Wait for spontaneous breathing for 2 minutes",
+"Immediate chest compressions"
+],
+"a": 1,
+"w": [
+"No longer recommended routinely. It delays ventilation, which is the key intervention.",
+null,
+"Delaying ventilation worsens hypoxia.",
+"Compressions only if HR stays below 60 despite 30 seconds of effective ventilation."
+],
+"e": "Rosen's describes meconium management. ANZCOR and ILCOR moved away from routine tracheal suction (Chettri et al.). Effective ventilation is the priority.",
+"p": [
+"Meconium + floppy baby: ventilate. Don't suction routinely."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 11 Neonatal Resuscitation, pp 113–116, 118",
+"ANZCOR Guideline 13.5 – Tracheal intubation and ventilation of the newborn"
+]
+},
+{
+"id": "pae-84",
+"s": "paeds",
+"t": "Neonatal compressions",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"neonatal-resuscitation",
+"compressions"
+],
+"q": "A newborn's heart rate remains 50/min after 30 seconds of effective ventilation (chest rising). What is next?",
+"o": [
+"Continue ventilation alone",
+"Start chest compressions at a 3:1 ratio with ventilation (90 compressions + 30 breaths/min), increase oxygen to 100%, consider intubation, and prepare adrenaline (10–30 microg/kg IV via UVC) if HR stays below 60",
+"Adrenaline via ETT immediately without compressions",
+"Sodium bicarbonate"
+],
+"a": 1,
+"w": [
+"HR below 60 despite adequate ventilation needs compressions.",
+null,
+"IV adrenaline is preferred, and compressions must start first.",
+"Not routine."
+],
+"e": "Rosen's describes neonatal resuscitation. The ratio differs from paediatric CPR because neonatal arrest is almost always respiratory.",
+"p": [
+"Newborn with HR under 60 despite good breaths: 3:1 compressions with 100% oxygen."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 11 Neonatal Resuscitation, pp 112–114, 116–117",
+"ANZCOR Guideline 13.6 – Chest compressions during resuscitation of the newborn"
+]
+},
+{
+"id": "gas-89",
+"s": "gi",
+"t": "Mesenteric ischaemia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"abdominal-pain",
+"vascular",
+"diagnostic-error"
+],
+"q": "A 78-year-old with AF has severe abdominal pain out of proportion to a soft, mildly tender abdomen. Lactate is 2.1. What is the next step?",
+"o": [
+"Normal lactate excludes ischaemia; analgesia and review",
+"CT angiography of the abdomen urgently, with early surgical/vascular involvement; lactate is insensitive early",
+"Abdominal X-ray",
+"Gastroscopy"
+],
+"a": 1,
+"w": [
+"Lactate is often normal early. A normal level does not exclude ischaemia.",
+null,
+"Insensitive.",
+"Irrelevant to the likely diagnosis."
+],
+"e": "Rosen's highlights mesenteric ischaemia as a dangerous diagnosis in older patients, with pain out of proportion to the examination. Mortality rises with delay.",
+"p": [
+"Pain out of proportion + AF = CTA now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 27 Abdominal Pain, pp 223, 227–228",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 92 Disorders of the Small Intestine, pp 1220–1224"
+]
+},
+{
+"id": "gas-90",
+"s": "gi",
+"t": "Abdominal pain in the elderly",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"abdominal-pain",
+"geriatrics"
+],
+"q": "Why is undifferentiated abdominal pain in older patients high risk?",
+"o": [
+"Most have benign gastroenteritis",
+"They have higher rates of surgical pathology and mortality; atypical presentations (minimal fever, leucocytosis or tenderness) are common, and vascular catastrophes (AAA, ischaemia, MI) present as abdominal pain; have a low threshold for CT and admission",
+"Pain is more severe and so easier to diagnose",
+"Analgesia should be withheld"
+],
+"a": 1,
+"w": [
+"The opposite: rates of surgical causes and mortality are much higher.",
+null,
+"Pain is often blunted.",
+"Analgesia does not impair diagnosis."
+],
+"e": "Rosen's describes the risk of abdominal pain in elderly patients.",
+"p": [
+"Older people with abdominal pain: assume something bad and scan."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 27 Abdominal Pain, pp 223, 225, 227, 229–230"
+]
+},
+{
+"id": "gas-91",
+"s": "gi",
+"t": "Diarrhoea in the immunocompromised",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"diarrhoea",
+"hiv",
+"immunocompromised"
+],
+"q": "A patient with advanced HIV (CD4 30) has 6 weeks of watery diarrhoea and weight loss. Which pathogens should be targeted in testing?",
+"o": [
+"Norovirus only",
+"Opportunistic organisms: Cryptosporidium, Microsporidia, Cystoisospora, CMV colitis, MAC, plus usual bacteria and C. difficile; stool PCR/ova and cysts, CMV testing, possibly colonoscopy; ART is key to resolution",
+"Only Salmonella",
+"No testing; start loperamide"
+],
+"a": 1,
+"w": [
+"Norovirus is acute, not chronic.",
+null,
+"Too narrow.",
+"Misses treatable causes."
+],
+"e": "Rosen's describes chronic diarrhoea in the immunocompromised.",
+"p": [
+"Low CD4 + chronic diarrhoea = cryptosporidium, CMV and MAC."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, pp 254–255, 257–259"
+]
+},
+{
+"id": "gas-92",
+"s": "gi",
+"t": "Invasive diarrhoea – empirical antibiotics",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"diarrhoea",
+"antibiotics"
+],
+"q": "An adult has fever 39 °C, bloody diarrhoea and tenesmus after a barbecue. STEC has not been excluded. What is the approach to antibiotics?",
+"o": [
+"Ciprofloxacin for all bloody diarrhoea immediately",
+"Send stool PCR/culture; withhold empirical antibiotics until STEC is excluded where possible (risk of HUS), but treat if severely unwell or septic, with azithromycin or ciprofloxacin per local guidance",
+"Metronidazole for presumed amoebiasis",
+"Loperamide"
+],
+"a": 1,
+"w": [
+"May increase HUS risk if STEC.",
+null,
+"Not the likely pathogen.",
+"Contraindicated in invasive diarrhoea."
+],
+"e": "Rosen's describes inflammatory diarrhoea (Campylobacter, Shigella, Salmonella, STEC). Therapeutic Guidelines advise caution with antibiotics until STEC is excluded.",
+"p": [
+"Bloody diarrhoea: test first, think STEC, and treat only if very unwell."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, pp 254–259",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Acute infectious diarrhoea"
+]
+},
+{
+"id": "pae-85",
+"s": "paeds",
+"t": "PECARN head CT rule",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"head-injury",
+"decision-rules",
+"radiation"
+],
+"q": "A 4-year-old fell from a playground platform (1 m), GCS 15, no LOC, no vomiting, acting normally, with a small frontal haematoma. What does PECARN suggest?",
+"o": [
+"CT head for all head injuries",
+"Very low risk of clinically important TBI; observation rather than CT is appropriate (non-frontal haematoma, LOC, severe mechanism or altered behaviour would increase risk)",
+"Skull X-ray",
+"MRI"
+],
+"a": 1,
+"w": [
+"Unnecessary radiation, with a cancer risk.",
+null,
+"No role.",
+"Not practical."
+],
+"e": "Rosen's describes paediatric head injury and radiation risk. PECARN (Kuppermann 2009) and the Australasian PREDICT validation support it. Frontal haematomas are lower risk than parietal or occipital ones.",
+"p": [
+"Well kid with a frontal bump: observe, don't scan."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, pp 305–310",
+"Kuppermann N et al. Identification of children at very low risk of clinically-important brain injuries after head trauma. Lancet 2009;374:1160–1170"
+]
+},
+{
+"id": "pae-86",
+"s": "paeds",
+"t": "Abusive head trauma",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"child-protection",
+"head-injury"
+],
+"q": "A 4-month-old is brought in with 'rolled off the couch', is irritable and vomiting. CT shows subdural haematomas of different ages. What else is required?",
+"o": [
+"Discharge if neurologically stable",
+"Child protection notification; skeletal survey, ophthalmology (retinal haemorrhages), bloods (FBC, coagulation, LFT, lipase), and sibling assessment; admit",
+"Repeat CT in a week",
+"MRI only"
+],
+"a": 1,
+"w": [
+"Unsafe. The history doesn't fit the injury.",
+null,
+"Misses the abuse work-up.",
+"Incomplete."
+],
+"e": "Rosen's describes inflicted injury in paediatric trauma. A history inconsistent with developmental stage (a 4-month-old rarely rolls far) is a red flag.",
+"p": [
+"Subdurals of different ages in an infant = child protection."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, pp 305, 310–311, 313, 315, 318",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 849–852"
+]
+},
+{
+"id": "tra-81",
+"s": "trauma",
+"t": "Orbital compartment syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"facial-trauma",
+"eye"
+],
+"q": "After facial trauma, a patient has proptosis, tense eyelids, reduced acuity, a relative afferent pupillary defect and IOP 50 mmHg. What is the immediate treatment?",
+"o": [
+"CT first, then ophthalmology in the morning",
+"Immediate lateral canthotomy and inferior cantholysis in the ED (within about 90–120 minutes of vision loss), then imaging",
+"Topical timolol only",
+"Ice packs"
+],
+"a": 1,
+"w": [
+"Delay causes permanent blindness.",
+null,
+"Insufficient.",
+"Insufficient."
+],
+"e": "Rosen's describes retrobulbar haemorrhage. It is a clinical diagnosis, and canthotomy should not wait for CT.",
+"p": [
+"Tense proptosis + RAPD = canthotomy now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, pp 369, 372–374, 376, 378"
+]
+},
+{
+"id": "tra-82",
+"s": "trauma",
+"t": "Orbital floor fracture with entrapment",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"facial-trauma",
+"paediatric"
+],
+"q": "A 12-year-old hit in the eye has restricted upgaze, nausea, bradycardia, but little bruising ('white-eyed blowout'). CT shows a trapdoor orbital floor fracture. What is the management?",
+"o": [
+"Outpatient review in 2 weeks",
+"Urgent maxillofacial/ophthalmic surgery (within 24–48 hours) to release entrapped muscle; the oculocardiac reflex can cause bradycardia and syncope",
+"Steroids only",
+"Discharge with nose-blowing precautions"
+],
+"a": 1,
+"w": [
+"Muscle ischaemia causes permanent diplopia.",
+null,
+"Not sufficient.",
+"Unsafe with entrapment."
+],
+"e": "Rosen's describes orbital blowout fractures and entrapment. Children's elastic bones produce trapdoor fractures.",
+"p": [
+"Child + restricted upgaze + bradycardia = entrapment. Surgery urgently."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, pp 369, 372–374"
+]
+},
+{
+"id": "tra-83",
+"s": "trauma",
+"t": "Seatbelt sign and hollow viscus injury",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"abdominal-trauma",
+"ct"
+],
+"q": "A restrained driver has a seatbelt abdominal bruise, mild tenderness, and CT shows free fluid without solid organ injury. What is the interpretation?",
+"o": [
+"Free fluid without solid organ injury is benign; discharge",
+"Free fluid without solid organ injury in a male (or with a seatbelt sign) suggests hollow viscus or mesenteric injury; admit for serial examination and surgical review, low threshold for laparoscopy",
+"Repeat CT in 1 week",
+"Discharge with analgesia"
+],
+"a": 1,
+"w": [
+"CT misses bowel injury, and free fluid is a warning sign.",
+null,
+"Too late.",
+"Unsafe."
+],
+"e": "Rosen's describes seatbelt injuries: hollow viscus injury and Chance fractures. CT sensitivity for bowel injury is limited.",
+"p": [
+"Seatbelt sign + free fluid with no solid organ injury = bowel until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 459, 461–464, 466"
+]
+},
+{
+"id": "tra-84",
+"s": "trauma",
+"t": "Unstable abdominal trauma",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"abdominal-trauma",
+"fast",
+"resuscitation"
+],
+"q": "A hypotensive patient after a motorbike crash has a positive FAST in the right upper quadrant despite 2 units of blood. What is next?",
+"o": [
+"CT abdomen",
+"Immediate laparotomy (or angiography in selected centres for isolated solid organ injury if responding), with massive transfusion and damage control resuscitation",
+"Repeat FAST in 30 minutes",
+"Diagnostic peritoneal lavage"
+],
+"a": 1,
+"w": [
+"Unstable patients should not go to CT.",
+null,
+"Delay.",
+"Unnecessary when FAST is positive."
+],
+"e": "Rosen's describes FAST in unstable patients. A positive FAST in a non-responder means theatre.",
+"p": [
+"Unstable + positive FAST = theatre."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 459–460, 462–464, 467"
+]
+},
+{
+"id": "msk-79",
+"s": "msk",
+"t": "High-pressure injection injury",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hand",
+"surgical-emergency"
+],
+"q": "A painter injected paint into his index finger with a high-pressure gun. The finger looks almost normal with a tiny puncture. What is the management?",
+"o": [
+"Reassure and review in 48 hours",
+"Urgent hand surgery referral for debridement (oil-based paint causes severe chemical injury and high amputation rates); X-ray, antibiotics, tetanus, analgesia; avoid digital blocks, which add volume and raise tissue pressure",
+"Ice and elevation",
+"Steroid injection"
+],
+"a": 1,
+"w": [
+"The innocent appearance hides extensive tracking. Delay increases amputation.",
+null,
+"Insufficient.",
+"Contraindicated."
+],
+"e": "Rosen's describes high-pressure injection injuries. Outcome depends on the material and the time to debridement.",
+"p": [
+"Tiny hole + paint gun = surgery today."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 50 Hand, pp 562–563"
+]
+},
+{
+"id": "msk-80",
+"s": "msk",
+"t": "Flexor tenosynovitis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hand",
+"infection"
+],
+"q": "A patient has a fusiform swollen finger held in flexion, with pain on passive extension and tenderness along the flexor sheath. What is the management?",
+"o": [
+"Oral antibiotics and review",
+"Kanavel signs: IV antibiotics (anti-staphylococcal ± streptococcal cover), elevation, and urgent hand surgery for sheath irrigation",
+"Steroid injection",
+"Incision over the finger pulp in ED"
+],
+"a": 1,
+"w": [
+"Inadequate.",
+null,
+"Contraindicated.",
+"Wrong procedure."
+],
+"e": "Rosen's describes flexor tenosynovitis and the Kanavel signs. Delay risks tendon necrosis.",
+"p": [
+"Kanavel signs = hand surgery."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 50 Hand, pp 541, 566–568"
+]
+},
+{
+"id": "tra-85",
+"s": "trauma",
+"t": "Wound irrigation fluid",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"wounds",
+"evidence"
+],
+"q": "What does evidence show about tap water for wound irrigation?",
+"o": [
+"Tap water increases infection compared with sterile saline",
+"Potable tap water is as effective as sterile saline for irrigating simple lacerations; volume and pressure matter more than the fluid",
+"Povidone-iodine full-strength irrigation is superior",
+"Hydrogen peroxide is best"
+],
+"a": 1,
+"w": [
+"Not supported (Cochrane).",
+null,
+"Full-strength antiseptics are toxic to tissue.",
+"Cytotoxic, with no benefit."
+],
+"e": "Rosen's discusses irrigation. A Cochrane review found no difference between tap water and saline.",
+"p": [
+"Tap water works. Volume and pressure are what matter."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 59 Wound Management Principles, pp 754–756, 763–764, 766",
+"Fernandez R, Griffiths R. Water for wound cleansing. Cochrane Database Syst Rev 2012;(2):CD003861"
+]
+},
+{
+"id": "tra-86",
+"s": "trauma",
+"t": "Prophylactic antibiotics for lacerations",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"wounds",
+"antibiotics"
+],
+"q": "Which wound most warrants prophylactic antibiotics?",
+"o": [
+"Clean scalp laceration closed within 3 hours",
+"Cat bite to the hand, wounds involving tendon/joint/bone, heavily contaminated or crush wounds, and wounds in immunocompromised or diabetic patients",
+"Simple forearm laceration from glass",
+"Facial laceration in a healthy adult"
+],
+"a": 1,
+"w": [
+"Low risk.",
+null,
+"Low risk.",
+"Low risk, as the face has a good blood supply."
+],
+"e": "Rosen's describes the limited role of prophylactic antibiotics in simple wounds and the risk factors for infection.",
+"p": [
+"Antibiotics for bites, hands, joints and dirty wounds. Not for clean cuts."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 59 Wound Management Principles, pp 756, 762–766"
+]
+},
+{
+"id": "gas-93",
+"s": "gi",
+"t": "Oesophageal food bolus",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"foreign-body",
+"oesophagus"
+],
+"q": "A patient has had a steak bolus impaction for 6 hours and cannot swallow saliva. What is appropriate?",
+"o": [
+"Meat tenderiser (papain)",
+"Urgent endoscopy (within 6 hours for complete obstruction/drooling); glucagon is unlikely to help; biopsy for eosinophilic oesophagitis",
+"Wait 24 hours",
+"Induce vomiting"
+],
+"a": 1,
+"w": [
+"Risk of oesophageal perforation.",
+null,
+"Complete obstruction risks aspiration and perforation.",
+"Risk of perforation."
+],
+"e": "Rosen's describes oesophageal foreign bodies and food impaction. Eosinophilic oesophagitis is a common underlying cause.",
+"p": [
+"Can't swallow spit = endoscopy now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 60 Foreign Bodies, pp 767, 772–776"
+]
+},
+{
+"id": "gas-94",
+"s": "gi",
+"t": "Multiple magnet ingestion",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"foreign-body",
+"paediatric"
+],
+"q": "A 3-year-old swallowed several small neodymium magnets 2 hours ago and is asymptomatic. X-ray shows them in the stomach. What is the management?",
+"o": [
+"Observe for passage",
+"Urgent gastroenterology/surgical review for endoscopic removal while still accessible (magnets attract across bowel walls, causing pressure necrosis, perforation and fistula)",
+"Laxatives",
+"Repeat X-ray in a week"
+],
+"a": 1,
+"w": [
+"Dangerous with multiple magnets.",
+null,
+"Can promote attraction across loops.",
+"Too late."
+],
+"e": "Rosen's describes magnet ingestion. A single magnet may pass, but multiple magnets (or a magnet plus metal) need retrieval.",
+"p": [
+"Several magnets swallowed = get them out."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 60 Foreign Bodies, pp 768, 771, 776, 784"
+]
+},
+{
+"id": "inf-83",
+"s": "id",
+"t": "Cat bite antibiotics",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"bites",
+"pasteurella"
+],
+"q": "A patient has a deep cat bite to the hand. What is the antibiotic choice?",
+"o": [
+"Flucloxacillin",
+"Amoxicillin–clavulanate (covers Pasteurella multocida, staphylococci, streptococci and anaerobes); doxycycline plus metronidazole if penicillin allergic; review in 24 hours",
+"Cephalexin alone",
+"Ciprofloxacin alone"
+],
+"a": 1,
+"w": [
+"Poor Pasteurella activity.",
+null,
+"Poor Pasteurella activity.",
+"No anaerobic cover."
+],
+"e": "Rosen's describes the high infection rate of cat bites, especially on the hand.",
+"p": [
+"Cat bite: Augmentin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 785–790",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Bite wounds"
+]
+},
+{
+"id": "inf-84",
+"s": "id",
+"t": "Dog bite and Capnocytophaga",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"bites",
+"asplenia",
+"sepsis"
+],
+"q": "An asplenic patient bitten by a dog 3 days ago has septic shock, purpura and DIC. Which organism is likely?",
+"o": [
+"Pasteurella",
+"Capnocytophaga canimorsus: fulminant sepsis in asplenic, alcoholic or immunocompromised hosts; IV piperacillin–tazobactam or meropenem",
+"Staphylococcus aureus",
+"Rabies"
+],
+"a": 1,
+"w": [
+"Causes local infection rather than fulminant sepsis.",
+null,
+"Possible, but the fulminant purpura fits Capnocytophaga.",
+"Not in Australian dogs."
+],
+"e": "Rosen's describes Capnocytophaga infection after dog bites.",
+"p": [
+"Dog bite + no spleen + purpura = Capnocytophaga."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 785–790",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 183 The Immunocompromised Patient, pp 2363, 2365–2367"
+]
+},
+{
+"id": "eye-41",
+"s": "entoph",
+"t": "Ludwig angina",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"oral",
+"airway",
+"infection"
+],
+"q": "A patient with a lower molar abscess has bilateral submandibular swelling, a raised floor of mouth, trismus and muffled voice. What is the priority?",
+"o": [
+"Oral antibiotics and dental follow-up",
+"Airway: early senior anaesthetic/ENT involvement, awake fibreoptic intubation (or tracheostomy) in theatre; IV broad-spectrum antibiotics (e.g. benzylpenicillin + metronidazole, or amoxicillin–clavulanate); CT neck once airway safe",
+"Incise in ED immediately",
+"Steroid alone"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Not before securing the airway.",
+"Adjunct only."
+],
+"e": "Rosen's describes Ludwig angina, which can cause rapid airway obstruction.",
+"p": [
+"Raised floor of mouth = Ludwig angina. Secure the airway."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 70 Oral Medicine, pp 897, 899–900"
+]
+},
+{
+"id": "eye-42",
+"s": "entoph",
+"t": "Odontogenic infection spread",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"oral",
+"deep-neck-infection"
+],
+"q": "Which feature indicates spread of an odontogenic infection beyond the local area?",
+"o": [
+"A tender tooth",
+"Trismus, dysphagia, voice change, floor-of-mouth elevation, neck swelling, systemic toxicity or periorbital involvement; needs CT and IV antibiotics/surgical drainage",
+"Pain on biting",
+"Gingival swelling"
+],
+"a": 1,
+"w": [
+"Local.",
+null,
+"Local.",
+"Local."
+],
+"e": "Rosen's describes deep space spread of dental infections.",
+"p": [
+"Trismus = deep space infection."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 70 Oral Medicine, pp 897–901"
+]
+},
+{
+"id": "eye-43",
+"s": "entoph",
+"t": "Posterior epistaxis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"epistaxis",
+"airway"
+],
+"q": "Bleeding continues from both nostrils and down the pharynx despite anterior packing. The patient is on apixaban. What is the management?",
+"o": [
+"More anterior packing",
+"Posterior epistaxis: posterior balloon (or Foley) tamponade with anterior pack, resuscitation, consider anticoagulant reversal and tranexamic acid, admit with monitoring (hypoxia/bradycardia risk), ENT for endoscopic sphenopalatine artery ligation or embolisation",
+"Discharge with ice",
+"Silver nitrate cautery only"
+],
+"a": 1,
+"w": [
+"Ineffective for posterior bleeding.",
+null,
+"Unsafe.",
+"Ineffective."
+],
+"e": "Rosen's describes posterior epistaxis. Posterior packs are poorly tolerated and require admission.",
+"p": [
+"Bleeding down the throat despite anterior packing = posterior epistaxis. Balloon and admit."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 72 Otolaryngology, pp 936–940"
+]
+},
+{
+"id": "eye-44",
+"s": "entoph",
+"t": "Sudden sensorineural hearing loss",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hearing-loss",
+"ent"
+],
+"q": "A patient woke with unilateral hearing loss. The ear canal and drum are normal; Weber lateralises to the good ear. What is the management?",
+"o": [
+"Reassure; it is wax",
+"Sudden sensorineural hearing loss: urgent audiology and ENT, high-dose oral steroids within 2 weeks (ideally early), and MRI for retrocochlear pathology (vestibular schwannoma)",
+"Antibiotic ear drops",
+"Syringing"
+],
+"a": 1,
+"w": [
+"The canal is normal.",
+null,
+"No infection.",
+"Not indicated."
+],
+"e": "Rosen's discusses sudden hearing loss. Weber lateralises away from a sensorineural loss.",
+"p": [
+"Sudden deafness with a normal drum = steroids and ENT."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 72 Otolaryngology, pp 934–936"
+]
+},
+{
+"id": "rsp-63",
+"s": "resp",
+"t": "Parapneumonic effusion drainage",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pleural",
+"empyema"
+],
+"q": "A patient with pneumonia has a pleural effusion. Pleural fluid pH is 7.05 and glucose low. What is the management?",
+"o": [
+"Antibiotics alone",
+"Complicated parapneumonic effusion/empyema: chest drain (pH <7.2 is an indication), plus antibiotics; intrapleural tPA/DNase if poorly draining (MIST2); thoracic surgery if failing",
+"IV furosemide to reduce the effusion",
+"Repeat aspiration in a month"
+],
+"a": 1,
+"w": [
+"Inadequate.",
+null,
+"This is an exudate from infection, not fluid overload. Diuretics won't clear it.",
+"Delayed."
+],
+"e": "Rosen's describes Light criteria and the indications for drainage.",
+"p": [
+"Pleural pH under 7.2 = drain it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, pp 988–993",
+"Rahman NM et al. Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2). N Engl J Med 2011;365:518–526"
+]
+},
+{
+"id": "rsp-64",
+"s": "resp",
+"t": "Primary spontaneous pneumothorax – conservative care",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pneumothorax",
+"evidence"
+],
+"q": "A 22-year-old has a large primary spontaneous pneumothorax but minimal symptoms. What did an Australian RCT show?",
+"o": [
+"Drain all large pneumothoraces",
+"Conservative management (no intervention) was non-inferior to drainage for 8-week resolution and had fewer adverse events and recurrences (Brown et al., NEJM 2020)",
+"Surgery is first-line",
+"Aspiration is always required"
+],
+"a": 1,
+"w": [
+"Not required in stable patients.",
+null,
+"Only for recurrence or a persistent leak.",
+"Not always."
+],
+"e": "Rosen's discusses pleural disease. Conservative care is an option for stable patients with reliable follow-up.",
+"p": [
+"Big pneumothorax but well: consider leaving it alone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 77 Pleural Disease, pp 988–992, 996",
+"Brown SGA et al. Conservative versus interventional treatment for spontaneous pneumothorax. N Engl J Med 2020;382:405–415"
+]
+},
+{
+"id": "car-83",
+"s": "cardio",
+"t": "Tamponade physiology",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pericardial",
+"tamponade",
+"ultrasound"
+],
+"q": "A patient with malignancy has hypotension, raised JVP and a large pericardial effusion. Which echo finding indicates tamponade?",
+"o": [
+"Effusion size alone",
+"Right atrial systolic collapse and right ventricular diastolic collapse, a plethoric IVC, and respiratory variation in mitral inflow; treat with pericardiocentesis (fluid bolus as a temporising measure; avoid positive pressure ventilation if possible)",
+"Left ventricular hypertrophy",
+"Normal IVC collapse"
+],
+"a": 1,
+"w": [
+"Rate of accumulation matters more than size.",
+null,
+"Irrelevant.",
+"A collapsing IVC argues against tamponade."
+],
+"e": "Rosen's describes tamponade. Intubation can precipitate arrest.",
+"p": [
+"Tamponade is diagnosed from RV diastolic collapse and a fat IVC."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 82 Pericardial and Myocardial Disease, pp 1091–1096"
+]
+},
+{
+"id": "car-84",
+"s": "cardio",
+"t": "Myocarditis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"myocarditis",
+"heart-failure"
+],
+"q": "A 25-year-old with a recent viral illness has chest pain, raised troponin, new heart failure and normal coronaries. What is the management?",
+"o": [
+"Discharge with NSAIDs",
+"Suspect myocarditis: admit, monitoring for arrhythmia, echo and cardiac MRI, supportive heart failure care, avoid exertion for 3–6 months; fulminant cases may need mechanical support",
+"Thrombolysis",
+"Exercise stress test"
+],
+"a": 1,
+"w": [
+"Unsafe. NSAIDs may worsen myocarditis.",
+null,
+"Coronaries are normal.",
+"Contraindicated."
+],
+"e": "Rosen's describes myocarditis. Athletes must avoid competitive sport.",
+"p": [
+"Young + viral illness + troponin + heart failure = myocarditis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 82 Pericardial and Myocardial Disease, pp 1093–1094, 1098–1101"
+]
+}
+]

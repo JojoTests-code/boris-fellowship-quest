@@ -1,0 +1,1387 @@
+[
+{
+"id": "gov-87",
+"s": "gov",
+"t": "Atypical presentations in the elderly",
+"y": "scq",
+"d": "advanced",
+"g": [
+"geriatrics",
+"diagnostic-error"
+],
+"q": "Which statement about older ED patients is correct?",
+"o": [
+"Vital signs are as reliable as in younger adults",
+"Serious illness often presents atypically (falls, delirium, functional decline); normal vital signs may mask shock (beta-blockers, baseline hypertension); have a lower threshold for investigation and admission",
+"Older patients rarely have serious illness",
+"Pain response is exaggerated"
+],
+"a": 1,
+"w": [
+"Beta-blockers, baseline hypertension and reduced chronotropic response make vital signs less reliable, so a 'normal' BP may be relative hypotension.",
+null,
+"Older ED patients have higher rates of serious illness and admission than younger adults, not lower.",
+"Pain perception and reporting are often blunted (e.g. silent MI, painless peritonitis), not exaggerated."
+],
+"e": "Rosen's describes the approach to the elderly patient.",
+"p": [
+"In older patients, 'off legs' can mean anything. Look hard."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 182 The Elder Patient, pp 2353–2355"
+]
+},
+{
+"id": "gov-88",
+"s": "gov",
+"t": "Polypharmacy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"geriatrics",
+"prescribing"
+],
+"q": "Which drug class is most associated with falls and delirium in older people?",
+"o": [
+"Statins and other lipid-lowering agents",
+"Sedative-hypnotics (benzodiazepines, z-drugs), anticholinergics, antipsychotics and opioids (Beers criteria)",
+"Calcium and vitamin D supplements",
+"Proton pump inhibitors and H2 antagonists"
+],
+"a": 1,
+"w": [
+"Statins cause myalgia but are not a major cause of falls or delirium.",
+null,
+"Vitamin D may modestly reduce falls in deficient people. It does not cause them.",
+"PPIs have long-term risks (C. difficile, fractures, hypomagnesaemia) but are not a leading cause of delirium or falls."
+],
+"e": "Rosen's discusses polypharmacy and the Beers criteria.",
+"p": [
+"Benzos in older people cause falls."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 182 The Elder Patient, p 2355",
+"American Geriatrics Society 2023 Updated AGS Beers Criteria. J Am Geriatr Soc 2023;71:2052–2081"
+]
+},
+{
+"id": "gov-89",
+"s": "gov",
+"t": "Functional assessment before discharge",
+"y": "scq",
+"d": "advanced",
+"g": [
+"geriatrics",
+"disposition"
+],
+"q": "An 85-year-old who lives alone is medically ready for discharge after a minor fall. What is essential?",
+"o": [
+"Discharge home with a GP letter, as there is no injury",
+"Functional assessment (mobility, ADLs, cognition), safe home environment and supports, falls risk, and arranging community services or geriatric follow-up",
+"Prescribe sedatives",
+"Admit for 24 hours of observation regardless of function"
+],
+"a": 1,
+"w": [
+"A fall without injury still signals risk. Without a functional and home assessment, re-presentation and injury are common.",
+null,
+"Sedatives increase falls, fractures and delirium in older people.",
+"Routine admission exposes the patient to hospital harms (delirium, deconditioning) when community supports may suffice."
+],
+"e": "Rosen's highlights functional decline and the need for disposition planning.",
+"p": [
+"Can they walk, cope and get help? Check before discharge."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 182 The Elder Patient, pp 2353–2355"
+]
+},
+{
+"id": "gov-90",
+"s": "gov",
+"t": "Cognitive screening in the ED",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"geriatrics",
+"cognition"
+],
+"q": "Why should cognitive impairment be screened for in older ED patients?",
+"o": [
+"Cognitive screening is the GP's job and changes little in the ED",
+"Unrecognised delirium and dementia are common, affect capacity, history reliability, safe discharge and adherence; brief tools (4AT) aid detection",
+"Mainly to document capacity for medicolegal protection",
+"Only when family members raise concerns about memory"
+],
+"a": 1,
+"w": [
+"ED findings change immediate decisions: capacity to consent, reliability of history, and whether discharge home is safe.",
+null,
+"Medicolegal documentation is a by-product. The clinical value is in detecting delirium and planning care.",
+"Families often don't notice early impairment, and hypoactive delirium is easily missed unless it is actively screened for."
+],
+"e": "Rosen's discusses cognitive assessment in elderly patients.",
+"p": [
+"Screen cognition in older patients. It's often missed."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 182 The Elder Patient, pp 2353–2355"
+]
+},
+{
+"id": "gov-91",
+"s": "gov",
+"t": "Advance care planning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"geriatrics",
+"end-of-life"
+],
+"q": "A frail 92-year-old with advanced dementia has pneumonia. Family request 'everything done'. What is the best approach?",
+"o": [
+"Intubate automatically",
+"Explore goals of care and any advance care directive or substitute decision-maker; explain realistic prognosis and burdens of treatment; agree on a treatment plan that may include ceilings of care; involve palliative care",
+"Defer all decisions until the patient's GP can be contacted",
+"Treat with oral antibiotics and discharge back to residential care"
+],
+"a": 1,
+"w": [
+"Automatic escalation may impose burdensome treatment inconsistent with the patient's values and prognosis.",
+null,
+"Decisions are needed now. Use available advance directives and the substitute decision-maker rather than delaying.",
+"May be appropriate after a goals-of-care discussion, but not as a default without exploring wishes."
+],
+"e": "Rosen's discusses end-of-life issues in older patients. Australian law recognises advance care directives.",
+"p": [
+"Ask what the patient would want, not 'do you want everything done?'."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 182 The Elder Patient, pp 2353–2355",
+"Advance Care Planning Australia. National framework (current)"
+]
+},
+{
+"id": "hae-33",
+"s": "haemonc",
+"t": "Febrile neutropenia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"neutropenia",
+"sepsis"
+],
+"q": "A patient 10 days post-chemotherapy has temperature 38.4 °C and neutrophils 0.3 ×10⁹/L. What is the key management?",
+"o": [
+"Await cultures",
+"Empirical IV anti-pseudomonal beta-lactam (e.g. piperacillin–tazobactam) within 60 minutes of presentation after blood cultures; add vancomycin for specific indications; MASCC score for low-risk outpatient management",
+"Oral amoxicillin",
+"Paracetamol only"
+],
+"a": 1,
+"w": [
+"Delays increase mortality.",
+null,
+"Oral amoxicillin lacks anti-pseudomonal and gram-negative cover. Febrile neutropenia needs IV broad-spectrum therapy unless MASCC low-risk criteria are met.",
+"Antipyretics without antibiotics risk rapid progression to septic shock."
+],
+"e": "Rosen's describes the immunocompromised patient. The eviQ guidelines recommend antibiotics within 60 minutes.",
+"p": [
+"Neutropenic fever: antibiotics within the hour."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 183 The Immunocompromised Patient, pp 2358–2360, 2362–2365",
+"eviQ. Immediate management of neutropenic fever (current)"
+]
+},
+{
+"id": "hae-34",
+"s": "haemonc",
+"t": "Asplenic sepsis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"asplenia",
+"sepsis"
+],
+"q": "A patient who had a splenectomy for trauma presents with fever, purpura and hypotension. What is the most likely organism and management?",
+"o": [
+"Viral sepsis (e.g. influenza); supportive care",
+"Overwhelming post-splenectomy infection (S. pneumoniae, N. meningitidis, H. influenzae, Capnocytophaga after dog bites): immediate IV ceftriaxone (± vancomycin), resuscitation; ensure vaccinations and standby antibiotics",
+"Invasive candidiasis; IV fluconazole",
+"Malaria"
+],
+"a": 1,
+"w": [
+"Purpura and shock after splenectomy indicate encapsulated bacterial sepsis until proven otherwise.",
+null,
+"Fungal infection is not the typical early risk of asplenia and would not explain this fulminant picture.",
+"Consider it with travel."
+],
+"e": "Rosen's describes asplenia. OPSI has high mortality.",
+"p": [
+"No spleen + fever = ceftriaxone now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 183 The Immunocompromised Patient, pp 2357–2359, 2363, 2365–2367"
+]
+},
+{
+"id": "hae-35",
+"s": "haemonc",
+"t": "Corticosteroid immunosuppression",
+"y": "scq",
+"d": "advanced",
+"g": [
+"steroids",
+"infection"
+],
+"q": "A patient on long-term prednisolone 30 mg daily has abdominal pain and fever. Which is a pitfall?",
+"o": [
+"Steroids exaggerate abdominal pain, so findings overestimate severity",
+"Steroids blunt fever, peritonism and inflammatory markers (perforation may be masked); have a low threshold for imaging; also consider adrenal suppression (stress-dose steroids)",
+"Steroids make CRP more sensitive for perforation",
+"Steroid-induced diarrhoea is the most likely cause"
+],
+"a": 1,
+"w": [
+"The opposite: steroids mask peritonism.",
+null,
+"Steroids suppress CRP and fever, which makes them less reliable.",
+"Attributing symptoms to steroids risks missing perforation or abscess."
+],
+"e": "Rosen's describes the infectious complications of corticosteroids.",
+"p": [
+"Steroids hide peritonitis. Scan early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 183 The Immunocompromised Patient, pp 2358, 2363–2364, 2366–2367"
+]
+},
+{
+"id": "hae-36",
+"s": "haemonc",
+"t": "Biologics and TB",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"biologics",
+"tb"
+],
+"q": "A patient on infliximab (anti-TNF) has fever and weight loss. Which infection is a particular risk?",
+"o": [
+"Group A streptococcal pharyngitis",
+"Reactivation TB (often extrapulmonary/disseminated), plus fungal (histoplasma) and listeria; screen for latent TB before starting",
+"Seasonal influenza only",
+"Clostridioides difficile colitis"
+],
+"a": 1,
+"w": [
+"Not a characteristic risk of anti-TNF therapy.",
+null,
+"Vaccination is advised, but influenza does not cause weight loss of this kind.",
+"Linked to antibiotics, not specifically anti-TNF agents."
+],
+"e": "Rosen's discusses biologic agents and infection.",
+"p": [
+"Anti-TNF + fever = think TB."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 183 The Immunocompromised Patient, pp 2358, 2360, 2362–2364, 2367"
+]
+},
+{
+"id": "hae-37",
+"s": "haemonc",
+"t": "Opportunistic infection timing",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"immunocompromised",
+"infection"
+],
+"q": "Why does the type of immune defect matter in an immunocompromised patient with fever?",
+"o": [
+"It doesn't: all immunocompromised fevers are treated as neutropenic sepsis",
+"Neutropenia predisposes to bacteria and fungi (Aspergillus), cell-mediated defects (steroids, transplant, HIV) to viruses, PCP, TB, Listeria, Cryptococcus, and humoral/asplenia to encapsulated bacteria, guiding empirical therapy",
+"Only CD4 count matters, regardless of cause",
+"Only the duration of immunosuppression matters"
+],
+"a": 1,
+"w": [
+"Empirical cover differs (e.g. PCP, Listeria, encapsulated organisms) depending on the defect.",
+null,
+"CD4 is relevant to HIV but not to neutropenia, asplenia or humoral defects.",
+"Duration matters, but the type of defect determines the likely pathogens."
+],
+"e": "Rosen's classifies immune defects and their associated infections.",
+"p": [
+"The type of immune defect predicts the bug."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 183 The Immunocompromised Patient, pp 2357–2360, 2362–2365"
+]
+},
+{
+"id": "ren-61",
+"s": "renal",
+"t": "Transplant drug interactions",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"transplant",
+"tacrolimus"
+],
+"q": "A kidney transplant recipient on tacrolimus is prescribed clarithromycin for pneumonia. What is the concern?",
+"o": [
+"No interaction; clarithromycin is preferred in transplant patients",
+"CYP3A4 inhibition raises tacrolimus levels causing nephrotoxicity and neurotoxicity; choose an alternative (e.g. doxycycline) or monitor levels with transplant team input",
+"Lowers tacrolimus",
+"Clarithromycin directly causes graft rejection"
+],
+"a": 1,
+"w": [
+"Macrolides (except azithromycin) strongly inhibit CYP3A4.",
+null,
+"Inducers (rifampicin, phenytoin) lower tacrolimus. Clarithromycin raises it.",
+"Rejection follows low levels (e.g. with inducers), not the high levels caused by inhibitors."
+],
+"e": "Rosen's describes calcineurin inhibitor interactions: azoles, macrolides and diltiazem raise levels, while rifampicin, phenytoin and St John's wort lower them.",
+"p": [
+"Transplant + macrolide = tacrolimus toxicity."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 184 The Solid Organ Transplant Patient, pp 2369–2375"
+]
+},
+{
+"id": "ren-62",
+"s": "renal",
+"t": "Transplant rejection vs infection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"transplant",
+"rejection"
+],
+"q": "A kidney transplant patient 3 months post-op has fever, graft tenderness and rising creatinine. What is the approach?",
+"o": [
+"Treat for rejection only",
+"Consider both rejection and infection (UTI/pyelonephritis, CMV at 1–6 months); cultures, CMV PCR, tacrolimus level, ultrasound with Doppler; contact the transplant team early",
+"Stop immunosuppression",
+"Treat as simple UTI with oral antibiotics and discharge"
+],
+"a": 1,
+"w": [
+"Infection (including CMV) can mimic rejection, and empirical extra immunosuppression could be harmful.",
+null,
+"Stopping immunosuppression risks rejection and graft loss.",
+"Graft tenderness with rising creatinine needs transplant team input and admission."
+],
+"e": "Rosen's describes the timeline of infections after transplantation and the features of rejection.",
+"p": [
+"Sick transplant patient: call the transplant team early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 184 The Solid Organ Transplant Patient, pp 2369–2377"
+]
+},
+{
+"id": "ren-63",
+"s": "renal",
+"t": "CMV after transplant",
+"y": "scq",
+"d": "advanced",
+"g": [
+"transplant",
+"cmv"
+],
+"q": "When does CMV disease most commonly occur after solid organ transplantation?",
+"o": [
+"In the first week post-transplant",
+"1–6 months post-transplant (or after prophylaxis ends): fever, leucopenia, hepatitis, colitis, pneumonitis; treat with ganciclovir/valganciclovir",
+"More than 5 years post-transplant",
+"Only in seronegative donors to seronegative recipients"
+],
+"a": 1,
+"w": [
+"Early infections (under 1 month) are usually nosocomial or donor-derived bacterial infections.",
+null,
+"Late infections are mostly community-acquired, unless immunosuppression is heavy.",
+"The highest risk is a seropositive donor with a seronegative recipient."
+],
+"e": "Rosen's describes CMV in transplant recipients.",
+"p": [
+"1–6 months post-transplant with fever = CMV."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 184 The Solid Organ Transplant Patient, pp 2369–2370, 2372–2374, 2376–2377"
+]
+},
+{
+"id": "psy-80",
+"s": "psych",
+"t": "Opioid agonist treatment initiation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"substance",
+"buprenorphine"
+],
+"q": "A patient with opioid use disorder presents in withdrawal (COWS 14) and wants treatment. What can be offered in the ED?",
+"o": [
+"Symptomatic treatment only, then refer to a GP",
+"Initiate buprenorphine (once in moderate withdrawal), with take-home naloxone and linkage to an opioid treatment program; ED-initiated buprenorphine increases engagement in treatment",
+"Clonidine only",
+"Methadone 100 mg"
+],
+"a": 1,
+"w": [
+"Missed opportunity.",
+null,
+"Inferior.",
+"Dangerous."
+],
+"e": "Rosen's describes substance abuse. D'Onofrio et al. (JAMA 2015) showed ED-initiated buprenorphine improves engagement in treatment.",
+"p": [
+"Opioid withdrawal in the ED: start buprenorphine and give naloxone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 186 Substance Abuse, pp 2395–2399",
+"D'Onofrio G et al. Emergency department-initiated buprenorphine/naloxone treatment for opioid dependence. JAMA 2015;313:1636–1644"
+]
+},
+{
+"id": "psy-81",
+"s": "psych",
+"t": "Methamphetamine-related presentations",
+"y": "scq",
+"d": "advanced",
+"g": [
+"substance",
+"methamphetamine"
+],
+"q": "What is a common medical complication of chronic methamphetamine use?",
+"o": [
+"Bradycardia and heart block",
+"Cardiomyopathy, pulmonary hypertension, stroke, dental disease, psychosis and aortic dissection",
+"Recurrent hypoglycaemia",
+"Chronic hypothermia"
+],
+"a": 1,
+"w": [
+"Methamphetamine causes tachycardia and arrhythmias, not bradycardia.",
+null,
+"Not a typical complication.",
+"Sympathomimetics cause hyperthermia, not hypothermia."
+],
+"e": "Rosen's describes methamphetamine. Australia has high per-capita methamphetamine use.",
+"p": [
+"Young + heart failure + ice = methamphetamine cardiomyopathy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 186 Substance Abuse, pp 2395, 2397–2398"
+]
+},
+{
+"id": "neu-87",
+"s": "neuro",
+"t": "Autonomic dysreflexia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"spinal-cord-injury",
+"hypertension"
+],
+"q": "A patient with T4 complete spinal cord injury has a pounding headache, BP 210/110, flushing above the injury and bradycardia. What is the first action?",
+"o": [
+"IV labetalol immediately",
+"Sit upright, loosen clothing, and look for the noxious stimulus below the level (blocked catheter, bladder distension, faecal impaction, pressure areas); if BP stays high, short-acting antihypertensive (e.g. GTN, nifedipine)",
+"Lie flat",
+"Give IV morphine for the headache and observe"
+],
+"a": 1,
+"w": [
+"Not first.",
+null,
+"Worsens BP.",
+"Ignores the life-threatening hypertension and its trigger. Risks stroke and seizures."
+],
+"e": "Rosen's describes autonomic dysreflexia in spinal cord injury at T6 and above.",
+"p": [
+"Dysreflexia: sit them up, then check the bladder."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 187 Evaluation of the Developmentally or Physically Disabled Patient, pp 2403, 2409–2410, 2412"
+]
+},
+{
+"id": "neu-88",
+"s": "neuro",
+"t": "Baclofen pump withdrawal",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"baclofen",
+"withdrawal"
+],
+"q": "A patient with an intrathecal baclofen pump has fever, rebound spasticity, pruritus and agitation. What is the diagnosis?",
+"o": [
+"Sepsis",
+"Baclofen withdrawal (pump failure/empty/catheter fault): can progress to rhabdomyolysis, seizures and death; high-dose oral baclofen and benzodiazepines; urgent pump interrogation",
+"Serotonin syndrome",
+"Malignant hyperthermia"
+],
+"a": 1,
+"w": [
+"Possible differential.",
+null,
+"Serotonin syndrome mimics it (hyperthermia, rigidity), but the pump history points to withdrawal.",
+"MH follows volatile anaesthetics or suxamethonium."
+],
+"e": "Rosen's discusses devices in disabled patients.",
+"p": [
+"Baclofen pump + spasticity + fever = withdrawal."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 187 Evaluation of the Developmentally or Physically Disabled Patient, pp 2402–2406, 2410–2411"
+]
+},
+{
+"id": "neu-89",
+"s": "neuro",
+"t": "Communication with patients with disabilities",
+"y": "scq",
+"d": "advanced",
+"g": [
+"disability",
+"communication"
+],
+"q": "A non-verbal adult with intellectual disability is brought in agitated. What is best practice?",
+"o": [
+"Sedate immediately",
+"Involve carers and use the patient's communication aids; look for causes of distress (pain, constipation, UTI, dental pain, fractures); avoid diagnostic overshadowing",
+"Ask only the carer",
+"Treat as behavioural and discharge with the carer"
+],
+"a": 1,
+"w": [
+"Not first.",
+null,
+"Carers are essential, but the patient's own communication, and a search for pain, must be included.",
+"Diagnostic overshadowing: attributing distress to the disability misses treatable causes."
+],
+"e": "Rosen's describes evaluation of developmentally disabled patients.",
+"p": [
+"Agitation may be pain. Avoid diagnostic overshadowing."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 187 Evaluation of the Developmentally or Physically Disabled Patient, pp 2401–2407"
+]
+},
+{
+"id": "gov-92",
+"s": "gov",
+"t": "Leaving against medical advice",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"capacity",
+"ama"
+],
+"q": "A patient with chest pain wants to leave before troponin results. What is required?",
+"o": [
+"Allow them to leave; adults can always refuse",
+"Assess capacity (understand, retain, weigh, communicate), explain risks and alternatives, offer partial treatment/follow-up, document, and invite return; if capacity is absent, act in their best interests under duty of care",
+"Restrain them",
+"Call the police"
+],
+"a": 1,
+"w": [
+"True only if they have capacity. They must be informed of the risks, offered alternatives and invited back.",
+null,
+"Only if they lack capacity and are at risk.",
+"Inappropriate."
+],
+"e": "Rosen's describes the difficult patient and leaving against medical advice.",
+"p": [
+"Leaving AMA: check capacity, explain, document, and leave the door open."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 189 The Difficult Patient, pp 2425, 2427"
+]
+},
+{
+"id": "gov-93",
+"s": "gov",
+"t": "De-escalation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"violence",
+"agitation"
+],
+"q": "Which approach is first-line for an agitated, threatening patient?",
+"o": [
+"Immediate restraint",
+"Verbal de-escalation (calm, respectful, offering choices) in a safe environment with staff safety awareness; then pharmacological sedation if needed; restraint as a last resort",
+"Leave the patient alone in a cubicle until calm",
+"Sedate all"
+],
+"a": 1,
+"w": [
+"Last resort.",
+null,
+"Unsafe for the patient and staff, and misses medical causes of agitation.",
+"Sedation without attempting de-escalation risks airway compromise and is not least restrictive."
+],
+"e": "Rosen's describes managing the violent patient.",
+"p": [
+"Talk first. Restraint last."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 189 The Difficult Patient, pp 2424–2425, 2429"
+]
+},
+{
+"id": "gov-94",
+"s": "gov",
+"t": "Physician reactions",
+"y": "scq",
+"d": "advanced",
+"g": [
+"professionalism",
+"wellbeing"
+],
+"q": "Why does Rosen's encourage clinicians to recognise their own negative reactions to 'difficult' patients?",
+"o": [
+"They are irrelevant if the clinician is experienced",
+"Negative emotions increase diagnostic error and poor care; recognising them allows professional responses",
+"So that the patient can be transferred to another clinician",
+"To justify declining non-urgent care"
+],
+"a": 1,
+"w": [
+"Even experienced clinicians make biased decisions under negative emotion.",
+null,
+"Avoiding the patient does not address the bias.",
+"Unethical."
+],
+"e": "Rosen's describes how clinician bias affects care of difficult patients.",
+"p": [
+"Notice the 'heartsink' feeling, then work around it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 189 The Difficult Patient, pp 2422–2425"
+]
+},
+{
+"id": "gov-95",
+"s": "gov",
+"t": "Spinal motion restriction",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ems",
+"spinal",
+"evidence"
+],
+"q": "What is the current approach to prehospital spinal immobilisation?",
+"o": [
+"Rigid backboard for all trauma",
+"Selective spinal motion restriction based on clinical criteria; avoid prolonged rigid backboard use (pressure injury, respiratory compromise); cervical collars are no longer routine in some Australian services",
+"Immobilisation is never indicated",
+"Sandbags and tape without a collar for all patients"
+],
+"a": 1,
+"w": [
+"Harmful.",
+null,
+"Selective motion restriction is still needed for high-risk patients.",
+"Not evidence-based. Sandbags can cause harm if the patient vomits."
+],
+"e": "Rosen's describes EMS spinal immobilisation controversies.",
+"p": [
+"Ditch the backboard. Use selective motion restriction."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 190 Emergency Medical Services: Overview and Ground Transport, pp 2435–2436"
+]
+},
+{
+"id": "gov-96",
+"s": "gov",
+"t": "EMS levels of care",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ems",
+"systems"
+],
+"q": "What is an advantage of tiered EMS response systems?",
+"o": [
+"No advantage over sending a single crew type",
+"Matching resources to acuity (e.g. intensive care paramedics or medical teams for critical cases), improving efficiency and outcomes",
+"Lower cost for every call",
+"Slower responses for low-acuity calls are the main goal"
+],
+"a": 1,
+"w": [
+"Tiering matches skills to acuity.",
+null,
+"Costs may not fall for every call.",
+"The aim is matching resources, not slowing care."
+],
+"e": "Rosen's describes EMS system design.",
+"p": [
+"Send the right team to the right patient."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 190 Emergency Medical Services: Overview and Ground Transport, pp 2433–2439"
+]
+},
+{
+"id": "gov-97",
+"s": "gov",
+"t": "Medical direction of EMS",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ems",
+"governance"
+],
+"q": "What is the role of medical direction in EMS?",
+"o": [
+"Medical direction is optional in Australia",
+"Online (real-time consult) and offline (protocols, education, quality assurance) oversight of paramedic practice",
+"Mainly billing and audit",
+"Dispatch only"
+],
+"a": 1,
+"w": [
+"Ambulance services operate under clinical governance with medical oversight.",
+null,
+"Incomplete.",
+"Incomplete."
+],
+"e": "Rosen's describes medical direction.",
+"p": [
+"Protocols + real-time advice + QA."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 190 Emergency Medical Services: Overview and Ground Transport, pp 2434, 2437–2440"
+]
+},
+{
+"id": "gov-98",
+"s": "gov",
+"t": "Interfacility transfer",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ems",
+"retrieval"
+],
+"q": "A critically ill patient needs transfer from a rural ED. Which is essential?",
+"o": [
+"Transfer immediately without preparation",
+"Stabilise as far as possible, secure airway before transfer if likely to deteriorate, clinician-to-clinician handover, appropriate retrieval team and equipment, documentation and imaging sent",
+"Send with a junior nurse",
+"Transfer by the fastest available vehicle, regardless of crew skill"
+],
+"a": 1,
+"w": [
+"Unsafe.",
+null,
+"Unsafe.",
+"Crew skill and equipment must match the patient's needs."
+],
+"e": "Rosen's describes interfacility transport.",
+"p": [
+"Package well. Secure the airway before you go."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 190 Emergency Medical Services: Overview and Ground Transport, pp 2433–2439"
+]
+},
+{
+"id": "gov-99",
+"s": "gov",
+"t": "Dispatch triage",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ems",
+"dispatch"
+],
+"q": "What is the purpose of a structured dispatch system?",
+"o": [
+"Mainly to reduce call volume",
+"Prioritise calls by acuity, provide pre-arrival instructions (e.g. telephone CPR), and allocate resources",
+"Only to log calls for audit",
+"To delay ambulances until a doctor reviews the call"
+],
+"a": 1,
+"w": [
+"Not the purpose.",
+null,
+"Logging is incidental.",
+"Delays care."
+],
+"e": "Rosen's describes EMS dispatch. Telephone CPR improves survival.",
+"p": [
+"Dispatch saves lives with telephone CPR."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 190 Emergency Medical Services: Overview and Ground Transport, pp 2433–2437"
+]
+},
+{
+"id": "gov-100",
+"s": "gov",
+"t": "Gas expansion at altitude",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"aeromedical",
+"physiology"
+],
+"q": "Why is a pneumothorax a concern in unpressurised air transport?",
+"o": [
+"It isn't a concern in modern aircraft",
+"Boyle's law: gas volume expands as pressure falls, enlarging pneumothoraces, bowel gas, ETT cuffs and air-filled devices; decompress pneumothoraces before flight",
+"Gas volume shrinks at altitude",
+"Only relevant for divers"
+],
+"a": 1,
+"w": [
+"Unpressurised and partially pressurised cabins still expand trapped gas.",
+null,
+"The opposite (Boyle's law).",
+"Relevant to all patients with trapped gas."
+],
+"e": "Rosen's describes aviation physiology.",
+"p": [
+"Gas expands with altitude. Drain the pneumothorax before take-off."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 191 Air Medical Transport, pp 2442–2444, 2446"
+]
+},
+{
+"id": "gov-101",
+"s": "gov",
+"t": "Rotor vs fixed-wing",
+"y": "scq",
+"d": "advanced",
+"g": [
+"aeromedical",
+"retrieval"
+],
+"q": "When is fixed-wing preferred over rotary-wing retrieval?",
+"o": [
+"Short distances",
+"Longer distances (>200–300 km), poor weather, pressurised cabin needed; requires airstrip and ground transfer at each end",
+"Scene responses",
+"Fixed-wing is always preferred"
+],
+"a": 1,
+"w": [
+"Rotary-wing is preferred for short distances.",
+null,
+"Rotary-wing can land at scenes.",
+"No. The choice depends on distance, weather and landing sites."
+],
+"e": "Rosen's describes the choice of aircraft. Australia's RFDS uses fixed-wing aircraft for remote areas.",
+"p": [
+"Long and remote = fixed-wing."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 191 Air Medical Transport, pp 2442–2445, 2447"
+]
+},
+{
+"id": "tra-76",
+"s": "trauma",
+"t": "Care under fire",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"tactical",
+"haemorrhage"
+],
+"q": "In tactical (TCCC) care during an active threat, what is the priority?",
+"o": [
+"Full primary survey",
+"Return fire/take cover, then control massive haemorrhage with a tourniquet (MARCH: Massive haemorrhage, Airway, Respiration, Circulation, Hypothermia/Head)",
+"Intubation",
+"IV access"
+],
+"a": 1,
+"w": [
+"Unsafe during an active threat.",
+null,
+"Airway interventions come after the threat is controlled and the bleeding stopped.",
+"Not a priority under fire."
+],
+"e": "Rosen's describes tactical EMS.",
+"p": [
+"Under fire: tourniquet first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 192 Tactical Emergency Medical Support and Urban Search and Rescue, pp 2449–2453, 2455"
+]
+},
+{
+"id": "tra-77",
+"s": "trauma",
+"t": "Crush syndrome in USAR",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"crush",
+"rhabdomyolysis",
+"disaster"
+],
+"q": "A patient trapped under rubble for 6 hours is about to be extricated. What should be done before release?",
+"o": [
+"Immediate release without preparation",
+"Pre-extrication IV fluids (e.g. 1–1.5 L/h saline), monitor for hyperkalaemia (calcium, salbutamol ready), consider tourniquet if prolonged crush; risk of reperfusion arrhythmia and AKI",
+"Pull out quickly",
+"Give potassium"
+],
+"a": 1,
+"w": [
+"Sudden reperfusion releases potassium and myoglobin, risking cardiac arrest.",
+null,
+"Same risk as above.",
+"Hyperkalaemia is the danger."
+],
+"e": "Rosen's describes crush syndrome in urban search and rescue.",
+"p": [
+"Fluids before you lift the rubble."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 192 Tactical Emergency Medical Support and Urban Search and Rescue, pp 2449, 2451, 2453–2456"
+]
+},
+{
+"id": "tra-78",
+"s": "trauma",
+"t": "Tactical medicine principles",
+"y": "scq",
+"d": "advanced",
+"g": [
+"tactical",
+"ems"
+],
+"q": "What distinguishes tactical EMS from conventional EMS?",
+"o": [
+"Only the equipment differs",
+"Operating in hostile environments, integrating with law enforcement, phased care (direct threat, indirect threat, evacuation), and preventive medicine for the team",
+"It is purely military medicine",
+"Medics are always unarmed and stay at the cold zone"
+],
+"a": 1,
+"w": [
+"Doctrine and phases of care differ too.",
+null,
+"Civilian law enforcement also uses it.",
+"Varies by jurisdiction."
+],
+"e": "Rosen's describes tactical EMS.",
+"p": [
+"Care is phased by the threat."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 192 Tactical Emergency Medical Support and Urban Search and Rescue, pp 2449–2453"
+]
+},
+{
+"id": "tra-79",
+"s": "trauma",
+"t": "USAR medical team",
+"y": "scq",
+"d": "advanced",
+"g": [
+"disaster",
+"usar"
+],
+"q": "What is a key role of the medical component of an urban search and rescue team?",
+"o": [
+"Only treating victims",
+"Caring for both victims (confined-space medicine, crush) and the rescue team (injuries, dehydration, exposures, canine care)",
+"Coordinating media communication",
+"Only treating victims after extrication"
+],
+"a": 1,
+"w": [
+"Incomplete.",
+null,
+"Not a medical role.",
+"Incomplete. Care starts in the confined space and includes the team."
+],
+"e": "Rosen's describes USAR teams.",
+"p": [
+"USAR doctors look after the rescuers too."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 192 Tactical Emergency Medical Support and Urban Search and Rescue, pp 2449, 2451, 2453–2456"
+]
+},
+{
+"id": "tra-80",
+"s": "trauma",
+"t": "Confined space medicine",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"disaster",
+"usar",
+"amputation"
+],
+"q": "When might field amputation be considered in USAR?",
+"o": [
+"Never; it is always deferred to hospital",
+"When the limb cannot be freed and the patient's life is at risk (deteriorating, structural collapse threat), as a last resort with appropriate analgesia/anaesthesia",
+"Routinely",
+"For all crush injuries"
+],
+"a": 1,
+"w": [
+"Sometimes needed to save life.",
+null,
+"Not routine.",
+"Not routine."
+],
+"e": "Rosen's describes confined space medicine.",
+"p": [
+"Field amputation is a last resort to save a life."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 192 Tactical Emergency Medical Support and Urban Search and Rescue, pp 2451, 2453–2456"
+]
+},
+{
+"id": "gov-102",
+"s": "gov",
+"t": "Incident command",
+"y": "scq",
+"d": "advanced",
+"g": [
+"disaster",
+"incident-command"
+],
+"q": "What is a key principle of hospital incident command systems?",
+"o": [
+"Every senior clinician directs their own team independently",
+"A clear chain of command with defined roles (commander, operations, planning, logistics, finance), span of control, and common terminology",
+"Plans are written during the event",
+"Police always lead hospital response"
+],
+"a": 1,
+"w": [
+"Leads to duplication and chaos.",
+null,
+"Plans must be prepared and rehearsed in advance.",
+"Hospitals run their own incident management."
+],
+"e": "Rosen's describes disaster preparedness. Australia uses AIIMS.",
+"p": [
+"Disasters need one commander and clear roles."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2457, 2461–2464"
+]
+},
+{
+"id": "gov-103",
+"s": "gov",
+"t": "Surge capacity",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"disaster",
+"surge"
+],
+"q": "Which measures expand hospital surge capacity during a mass casualty incident?",
+"o": [
+"Continue elective activity to maintain normal flow",
+"The 'four S's': staff (callback), stuff (supplies), space (discharge, cancel elective surgery, alternative care areas) and systems (command, communications)",
+"Only extra beds",
+"Only staff"
+],
+"a": 1,
+"w": [
+"Elective work is cancelled to free capacity.",
+null,
+"Space alone, without staff and supplies, is insufficient.",
+"Staff alone, without space and supplies, is insufficient."
+],
+"e": "Rosen's describes surge capacity.",
+"p": [
+"Staff, stuff, space, systems."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2457, 2461–2464"
+]
+},
+{
+"id": "tox-103",
+"s": "tox",
+"t": "Nerve agent",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"wmd",
+"nerve-agent",
+"atropine"
+],
+"q": "Victims of a sarin attack have miosis, bronchorrhoea and seizures. What is the treatment?",
+"o": [
+"Decontamination only",
+"Decontamination (staff PPE), large doses of atropine titrated to drying secretions, pralidoxime early (before ageing), benzodiazepines for seizures",
+"Naloxone",
+"Flumazenil"
+],
+"a": 1,
+"w": [
+"Decontamination does not reverse the toxicity already present.",
+null,
+"Opioid antagonist, not relevant.",
+"Benzodiazepine antagonist. It would worsen seizures."
+],
+"e": "Rosen's describes nerve agents. Ageing occurs within minutes for soman.",
+"p": [
+"Sarin: atropine, oxime, diazepam."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2476–2478"
+]
+},
+{
+"id": "inf-81",
+"s": "id",
+"t": "Inhalational anthrax",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"wmd",
+"bioterrorism"
+],
+"q": "A postal worker has a flu-like illness then rapid respiratory failure; CXR shows widened mediastinum. What is the diagnosis?",
+"o": [
+"Influenza",
+"Inhalational anthrax: IV combination antibiotics (e.g. ciprofloxacin + meropenem + linezolid), antitoxin, notify public health; not transmitted person to person",
+"Aortic dissection",
+"Pneumonia"
+],
+"a": 1,
+"w": [
+"Influenza does not cause mediastinal widening.",
+null,
+"A mimic, but the flu-like prodrome and occupational exposure suggest anthrax.",
+"Incomplete diagnosis."
+],
+"e": "Rosen's describes biological weapons.",
+"p": [
+"Flu, then a widened mediastinum = anthrax."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2471–2476, 2478"
+]
+},
+{
+"id": "inf-82",
+"s": "id",
+"t": "Smallpox vs varicella",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"wmd",
+"smallpox"
+],
+"q": "Which rash feature suggests smallpox rather than chickenpox?",
+"o": [
+"Lesions at different stages",
+"Lesions all at the same stage, centrifugal (face/extremities, including palms and soles), deep and firm, with severe prodrome; airborne isolation and immediate notification",
+"Itchy truncal lesions",
+"Mild illness"
+],
+"a": 1,
+"w": [
+"Typical of chickenpox.",
+null,
+"Typical of chickenpox.",
+"Smallpox causes severe illness."
+],
+"e": "Rosen's describes smallpox.",
+"p": [
+"Same stage + palms + very unwell = smallpox."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2471–2476, 2478"
+]
+},
+{
+"id": "gov-104",
+"s": "gov",
+"t": "Observation unit selection",
+"y": "scq",
+"d": "advanced",
+"g": [
+"observation",
+"systems"
+],
+"q": "Which patient is suitable for an ED observation unit?",
+"o": [
+"Unstable sepsis",
+"Low-to-intermediate risk with a defined diagnostic or therapeutic plan expected to finish within 24 hours (e.g. chest pain rule-out, asthma, cellulitis, syncope, TIA)",
+"Major trauma",
+"STEMI"
+],
+"a": 1,
+"w": [
+"Needs ICU or ward.",
+null,
+"Needs a trauma service.",
+"Needs reperfusion."
+],
+"e": "Rosen's describes observation medicine.",
+"p": [
+"Obs units: defined plan, under 24 hours."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 195 Observation Medicine and Clinical Decision Units, pp 2481–2487"
+]
+},
+{
+"id": "gov-105",
+"s": "gov",
+"t": "Observation unit outcomes",
+"y": "scq",
+"d": "advanced",
+"g": [
+"observation",
+"evidence"
+],
+"q": "What benefits have protocol-driven observation units demonstrated?",
+"o": [
+"Increased adverse events",
+"Reduced inpatient admissions and length of stay with similar or improved safety and patient satisfaction, and lower costs",
+"No difference in any outcome",
+"Higher mortality"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"Reduced admissions and length of stay have been shown.",
+"Not shown."
+],
+"e": "Rosen's discusses observation outcomes.",
+"p": [
+"Obs units save beds."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 195 Observation Medicine and Clinical Decision Units, pp 2481–2483, 2485–2488"
+]
+},
+{
+"id": "gov-106",
+"s": "gov",
+"t": "Observation protocols",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"observation",
+"quality"
+],
+"q": "What makes an observation unit effective?",
+"o": [
+"Flexible admission without criteria",
+"Clear inclusion/exclusion criteria, protocols with defined endpoints, rapid diagnostics access, and dedicated staff",
+"Allowing stays of several days",
+"Admitting any patient awaiting a ward bed"
+],
+"a": 1,
+"w": [
+"Criteria and protocols are essential.",
+null,
+"Observation units are designed for stays under 24 hours.",
+"Boarding inpatients undermines the unit's function."
+],
+"e": "Rosen's describes observation unit structure.",
+"p": [
+"Criteria + protocols + quick tests."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 195 Observation Medicine and Clinical Decision Units, pp 2481–2488"
+]
+},
+{
+"id": "gov-107",
+"s": "gov",
+"t": "Observation unit failures",
+"y": "scq",
+"d": "advanced",
+"g": [
+"observation",
+"disposition"
+],
+"q": "Which patient group has higher rates of conversion to inpatient admission from observation units?",
+"o": [
+"Young healthy patients",
+"Older patients with multiple comorbidities and those with undifferentiated complaints",
+"Asthma",
+"Renal colic"
+],
+"a": 1,
+"w": [
+"Lower conversion rates.",
+null,
+"Lower conversion rates.",
+"Lower conversion rates."
+],
+"e": "Rosen's discusses observation conversion rates.",
+"p": [
+"Older and complex patients often need admission."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 195 Observation Medicine and Clinical Decision Units, pp 2481–2487"
+]
+},
+{
+"id": "gov-108",
+"s": "gov",
+"t": "Syncope observation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"observation",
+"syncope"
+],
+"q": "A patient with intermediate-risk syncope can be safely managed in an observation unit with which approach?",
+"o": [
+"Admit all intermediate-risk patients to a cardiology ward",
+"Structured protocol including telemetry, repeat troponin, echocardiography if indicated; observation reduces admissions without increasing adverse outcomes",
+"Discharge all with Holter monitoring",
+"CT brain for all"
+],
+"a": 1,
+"w": [
+"Unnecessary for many patients.",
+null,
+"Unsafe for intermediate risk.",
+"Low yield."
+],
+"e": "Rosen's describes syncope observation protocols (SEEDS).",
+"p": [
+"Intermediate-risk syncope: telemetry in the obs unit."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 195 Observation Medicine and Clinical Decision Units, pp 2481–2487",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 15 Syncope, pp 138, 141"
+]
+}
+]

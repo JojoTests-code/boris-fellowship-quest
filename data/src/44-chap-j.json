@@ -1,0 +1,682 @@
+[
+{
+"id": "pae-66",
+"s": "paeds",
+"t": "Delayed cord clamping",
+"y": "scq",
+"d": "advanced",
+"g": [
+"neonate",
+"resuscitation"
+],
+"q": "In a vigorous term or preterm newborn, what is the current recommendation on cord clamping?",
+"o": [
+"Immediate clamping",
+"Delay cord clamping for at least 30–60 seconds in newborns not requiring resuscitation (improves haemoglobin and iron stores, and outcomes in preterm infants)",
+"Clamp only after 10 minutes",
+"Milk the cord in all extremely preterm infants"
+],
+"a": 1,
+"w": [
+"Not recommended for vigorous infants.",
+null,
+"Not recommended.",
+"Cord milking is not recommended below 28 weeks (risk of intraventricular haemorrhage)."
+],
+"e": "Rosen's describes delivery-room care. ANZCOR guidelines recommend delayed clamping.",
+"p": [
+"Vigorous baby: wait at least 60 seconds before clamping."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 11 Neonatal Resuscitation, pp 115, 117",
+"ANZCOR Guideline 13.1 – Introduction to resuscitation of the newborn infant"
+]
+},
+{
+"id": "pae-67",
+"s": "paeds",
+"t": "Febrile infant risk stratification",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"fever",
+"infant",
+"sepsis"
+],
+"q": "A well-appearing 3-week-old has a temperature of 38.3 °C. What is the appropriate management?",
+"o": [
+"Discharge if well-appearing",
+"Full sepsis evaluation (blood culture, urine by catheter/SPA, LP, inflammatory markers ± procalcitonin) and empirical IV antibiotics; under 28 days, well appearance does not exclude serious bacterial infection",
+"Oral amoxicillin and GP review in 24 hours",
+"Observe overnight without tests"
+],
+"a": 1,
+"w": [
+"Unsafe under 28 days.",
+null,
+"Inadequate for an infant under 28 days, who needs IV antibiotics after a full septic screen.",
+"Unsafe."
+],
+"e": "Rosen's describes the febrile infant. Under 28 days, the risk of bacteraemia and meningitis is high. Rules such as PECARN febrile infant and Aussie Step-by-Step apply to older infants.",
+"p": [
+"Febrile neonate = full septic screen and antibiotics."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 166 General Approach to the Pediatric Patient, pp 2090, 2093–2094",
+"Kuppermann N et al. A clinical prediction rule to identify febrile infants 60 days and younger at low risk for serious bacterial infections. JAMA Pediatr 2019;173:342–351"
+]
+},
+{
+"id": "pae-68",
+"s": "paeds",
+"t": "Bronchiolitis evidence",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"bronchiolitis",
+"evidence"
+],
+"q": "Which treatment for bronchiolitis is supported by Australian (PREDICT) guidelines?",
+"o": [
+"Salbutamol, nebulised adrenaline, steroids, hypertonic saline",
+"Supportive care: oxygen if SpO2 <90%, NG or IV fluids if poor feeding, and high-flow nasal cannula as rescue for hypoxia/increased work of breathing failing standard oxygen; avoid bronchodilators, steroids, antibiotics and chest X-ray",
+"Empirical azithromycin",
+"Chest physiotherapy"
+],
+"a": 1,
+"w": [
+"None are supported.",
+null,
+"Bronchiolitis is viral. Antibiotics add harm without benefit.",
+"Not supported."
+],
+"e": "Rosen's discusses bronchiolitis management. The PARIS trial (Franklin, NEJM 2018) showed fewer treatment escalations with HFNC.",
+"p": [
+"Bronchiolitis: oxygen and fluids only. HFNC as rescue."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 169 Pediatric Respiratory Emergencies: Lower Airway Obstruction, pp 2118–2124",
+"O'Brien S et al. Australasian bronchiolitis guideline. J Paediatr Child Health 2019;55:42–53"
+]
+},
+{
+"id": "pae-69",
+"s": "paeds",
+"t": "Severe paediatric asthma",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"asthma",
+"paediatric"
+],
+"q": "A 6-year-old with severe asthma has not responded to continuous salbutamol, ipratropium and steroids. What is the next step?",
+"o": [
+"IV ceftriaxone for presumed infection",
+"IV magnesium sulfate (50 mg/kg over 20 minutes); consider IV salbutamol or aminophylline, HFNC/NIV, and senior/PICU input; intubation is high-risk",
+"Chest physiotherapy",
+"Continue current treatment and reassess in 2 hours"
+],
+"a": 1,
+"w": [
+"Antibiotics don't treat bronchospasm.",
+null,
+"No benefit in acute asthma.",
+"Delay risks deterioration, which is why escalation is needed."
+],
+"e": "Rosen's describes the treatment of severe paediatric asthma. Magnesium reduces admissions.",
+"p": [
+"Refractory kid with asthma: IV magnesium."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 169 Pediatric Respiratory Emergencies: Lower Airway Obstruction, pp 2117–2123",
+"Griffiths B, Kew KM. Intravenous magnesium sulfate for treating children with acute asthma in the emergency department. Cochrane 2016;(4):CD011050"
+]
+},
+{
+"id": "pae-70",
+"s": "paeds",
+"t": "Paediatric community-acquired pneumonia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pneumonia",
+"paediatric"
+],
+"q": "A 3-year-old, fully immunised, with mild pneumonia is well enough for outpatient treatment. What is the first-line antibiotic?",
+"o": [
+"Azithromycin",
+"High-dose oral amoxicillin (e.g. 25 mg/kg twice or three times daily) for 3–5 days (CAP-IT/SAFER trials support short courses)",
+"Ceftriaxone",
+"Ciprofloxacin"
+],
+"a": 1,
+"w": [
+"Atypical cover is not first-line at this age.",
+null,
+"Not needed for mild disease.",
+"Fluoroquinolones are not first-line in children and have poor pneumococcal activity."
+],
+"e": "Rosen's describes paediatric pneumonia. Short courses are non-inferior.",
+"p": [
+"Kid with pneumonia: amoxicillin, short course."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 170 Pediatric Respiratory Emergencies: Disease of the Lungs, pp 2129–2135",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Community-acquired pneumonia in children"
+]
+},
+{
+"id": "pae-71",
+"s": "paeds",
+"t": "Parapneumonic effusion",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pneumonia",
+"empyema"
+],
+"q": "A child with pneumonia has persistent fever after 48 hours of IV antibiotics. X-ray shows a large effusion. What is the management?",
+"o": [
+"Continue oral antibiotics",
+"Ultrasound to characterise; drainage (chest drain with fibrinolytics or VATS) for large or loculated effusions/empyema, with ongoing IV antibiotics",
+"Add oral prednisolone",
+"Switch to oral antibiotics and discharge"
+],
+"a": 1,
+"w": [
+"Insufficient.",
+null,
+"Steroids don't treat empyema.",
+"Unsafe while febrile with a large effusion."
+],
+"e": "Rosen's describes empyema in children. S. pneumoniae and S. aureus are the common causes.",
+"p": [
+"Persistent fever + effusion = drain it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 170 Pediatric Respiratory Emergencies: Disease of the Lungs, pp 2130–2132, 2134–2137"
+]
+},
+{
+"id": "pae-72",
+"s": "paeds",
+"t": "Pertussis in infants",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pertussis",
+"infant"
+],
+"q": "A 6-week-old has paroxysmal cough, apnoea, cyanosis and marked lymphocytosis. What is correct?",
+"o": [
+"Viral; discharge",
+"Pertussis: high risk of apnoea, pulmonary hypertension and death in young infants; admit, macrolide (azithromycin), notify, contact prophylaxis; maternal vaccination in pregnancy prevents it",
+"Asthma",
+"Croup"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Asthma at 6 weeks is not a diagnosis, and asthma does not cause lymphocytosis.",
+"Croup causes a barking cough and stridor, not paroxysms with apnoea."
+],
+"e": "Rosen's describes pertussis. Very high WCC predicts severe disease.",
+"p": [
+"Young infant + apnoea + cough = pertussis. Admit."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 170 Pediatric Respiratory Emergencies: Disease of the Lungs, pp 2129–2130, 2132–2134, 2136, 2138"
+]
+},
+{
+"id": "pae-73",
+"s": "paeds",
+"t": "Cystic fibrosis exacerbation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"cystic-fibrosis",
+"respiratory"
+],
+"q": "A child with cystic fibrosis has worsening cough, sputum and falling FEV1. Which organism must antibiotic cover target?",
+"o": [
+"Strep pneumoniae alone",
+"Pseudomonas aeruginosa (and S. aureus), guided by prior sputum cultures; IV anti-pseudomonal combination therapy, airway clearance, CF team",
+"Mycoplasma pneumoniae",
+"Viral pathogens, so antibiotics are not required"
+],
+"a": 1,
+"w": [
+"Incomplete.",
+null,
+"Not the typical CF pathogen.",
+"Bacterial exacerbations are common. Antibiotics are standard."
+],
+"e": "Rosen's discusses CF. Also consider pneumothorax, haemoptysis and distal intestinal obstruction syndrome.",
+"p": [
+"CF: cover Pseudomonas, guided by previous cultures."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 170 Pediatric Respiratory Emergencies: Disease of the Lungs, pp 2130, 2135, 2137"
+]
+},
+{
+"id": "pae-74",
+"s": "paeds",
+"t": "Gastroenteritis – ondansetron",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gastroenteritis",
+"paediatric"
+],
+"q": "A 2-year-old with gastroenteritis is vomiting and moderately dehydrated. What improves oral rehydration success?",
+"o": [
+"Antimotility agents",
+"Single dose of oral ondansetron (0.15 mg/kg) then oral rehydration solution in small frequent volumes; NG rehydration if oral fails",
+"IV fluids for all",
+"Metoclopramide"
+],
+"a": 1,
+"w": [
+"Contraindicated.",
+null,
+"Not first-line.",
+"Not recommended in children."
+],
+"e": "Rosen's describes paediatric gastroenteritis management. Ondansetron reduces IV fluid use and admissions.",
+"p": [
+"Ondansetron, then ORS, then NG."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 173 Infectious Diarrheal Disease and Dehydration, pp 2188, 2196, 2198–2200, 2204"
+]
+},
+{
+"id": "pae-75",
+"s": "paeds",
+"t": "Hypernatraemic dehydration",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"dehydration",
+"electrolytes"
+],
+"q": "An infant has gastroenteritis and doughy skin. Na⁺ 162 mmol/L. What is the rehydration approach?",
+"o": [
+"Rapid hypotonic fluid",
+"Slow correction over 48 hours (Na fall ≤10–12 mmol/L per day) with isotonic fluid (or NG ORS); rapid correction causes cerebral oedema and seizures",
+"Fluid restriction",
+"Hypertonic saline"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Fluid restriction worsens dehydration.",
+"Hypertonic saline raises the sodium further."
+],
+"e": "Rosen's discusses hypernatraemic dehydration. Clinical signs of dehydration underestimate the deficit.",
+"p": [
+"Hypernatraemia: correct it slowly."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 173 Infectious Diarrheal Disease and Dehydration, pp 2199, 2201–2203"
+]
+},
+{
+"id": "pae-76",
+"s": "paeds",
+"t": "Clinical dehydration assessment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"dehydration",
+"examination"
+],
+"q": "Which clinical signs best predict significant dehydration in children?",
+"o": [
+"Sunken fontanelle alone",
+"Prolonged capillary refill, abnormal skin turgor, and abnormal respiratory pattern (deep/acidotic)",
+"Absent tears alone",
+"Dry mouth"
+],
+"a": 1,
+"w": [
+"Less reliable.",
+null,
+"Less reliable.",
+"Less reliable."
+],
+"e": "Rosen's describes dehydration assessment (Steiner, JAMA 2004).",
+"p": [
+"Cap refill, turgor and breathing are the best signs of dehydration."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 173 Infectious Diarrheal Disease and Dehydration, pp 2196, 2199–2200, 2204",
+"Steiner MJ et al. Is this child dehydrated? JAMA 2004;291:2746–2754"
+]
+},
+{
+"id": "pae-77",
+"s": "paeds",
+"t": "Testicular torsion",
+"y": "scq",
+"d": "advanced",
+"g": [
+"torsion",
+"urology"
+],
+"q": "A 13-year-old has sudden severe scrotal pain and vomiting. The testis is high-riding and the cremasteric reflex is absent. What is the management?",
+"o": [
+"Ultrasound and wait",
+"Immediate urology for surgical exploration (do not delay for ultrasound if high clinical suspicion; manual detorsion as a temporising measure if surgery delayed)",
+"Antibiotics for epididymo-orchitis",
+"Analgesia and discharge"
+],
+"a": 1,
+"w": [
+"Delay reduces salvage.",
+null,
+"Treating torsion as infection risks losing the testis.",
+"Unsafe."
+],
+"e": "Rosen's describes torsion. Salvage falls rapidly after 6 hours.",
+"p": [
+"Torsion: theatre, not the scanner."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2208–2209, 2221, 2223"
+]
+},
+{
+"id": "pae-78",
+"s": "paeds",
+"t": "Paediatric UTI",
+"y": "scq",
+"d": "advanced",
+"g": [
+"uti",
+"paediatric"
+],
+"q": "How should urine be collected in a non-toilet-trained febrile child?",
+"o": [
+"Bag specimen",
+"Clean catch, catheter or suprapubic aspirate (bag specimens are contaminated and only useful if negative)",
+"Urine pad in the nappy",
+"Treat without urine if fever has no source"
+],
+"a": 1,
+"w": [
+"High contamination.",
+null,
+"Contamination rates are similar to bags.",
+"A specimen is needed before antibiotics to confirm UTI."
+],
+"e": "Rosen's describes paediatric UTI. Infants with febrile UTI need treatment and follow-up imaging per local guidelines.",
+"p": [
+"No bag urines."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2205–2208, 2210–2212"
+]
+},
+{
+"id": "pae-79",
+"s": "paeds",
+"t": "Nephrotic syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"nephrotic",
+"paediatric"
+],
+"q": "A 4-year-old has periorbital oedema, heavy proteinuria and low albumin. What complications must be considered?",
+"o": [
+"No significant complications in children",
+"Infection (spontaneous bacterial peritonitis, cellulitis, pneumococcal), thrombosis, hypovolaemia despite oedema, and AKI; treat with prednisolone",
+"Hypertension only",
+"Anaphylaxis"
+],
+"a": 1,
+"w": [
+"Infection, thrombosis and hypovolaemia occur.",
+null,
+"Incomplete.",
+"Periorbital oedema here is due to low albumin, not allergy."
+],
+"e": "Rosen's describes nephrotic syndrome. Minimal change disease is the most common cause and responds to steroids.",
+"p": [
+"Nephrotic child with abdominal pain = SBP until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2215–2218, 2221"
+]
+},
+{
+"id": "pae-80",
+"s": "paeds",
+"t": "Shunt malfunction",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"shunt",
+"neurosurgery"
+],
+"q": "A child with a VP shunt has headache, vomiting and lethargy. What is the evaluation?",
+"o": [
+"Gastroenteritis",
+"Shunt series X-ray (disconnection), CT or rapid MRI (ventricular size compared to baseline), and neurosurgery; shunt tap if infection suspected",
+"LP",
+"Observe and trial oral fluids"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Contraindicated without neurosurgical input.",
+"Shunt obstruction can cause rapid deterioration."
+],
+"e": "Rosen's describes VP shunt complications. Comparison with previous imaging is essential.",
+"p": [
+"Shunt + vomiting = obstruction until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 175 Neurologic Disorders, pp 2224, 2229, 2234, 2243"
+]
+},
+{
+"id": "obs-75",
+"s": "og",
+"t": "Imaging in pregnancy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pregnancy",
+"radiation"
+],
+"q": "A pregnant woman needs CT pulmonary angiography for suspected PE. What is the fetal radiation dose implication?",
+"o": [
+"Terminate the pregnancy",
+"Fetal dose from CTPA is very low (<1 mGy), well below the ~50–100 mGy threshold for deterministic effects; imaging should not be withheld when indicated",
+"Avoid all imaging",
+"Use MRI only"
+],
+"a": 1,
+"w": [
+"The fetal dose is far below any threshold. Termination is never indicated for diagnostic radiation.",
+null,
+"Dangerous.",
+"Not practical for PE."
+],
+"e": "Rosen's describes radiation risk in pregnancy. Abdominal CT doses are higher but still usually under 50 mGy.",
+"p": [
+"Don't withhold needed imaging in pregnancy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2273–2279"
+]
+},
+{
+"id": "obs-76",
+"s": "og",
+"t": "Anti-D prophylaxis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pregnancy",
+"rhesus"
+],
+"q": "A Rh-negative woman at 10 weeks has vaginal bleeding. What is required?",
+"o": [
+"No treatment needed in the first trimester",
+"Anti-D immunoglobulin (250 IU in first trimester) for sensitising events, per Australian guidelines; check blood group and antibody screen",
+"Iron supplements",
+"Prophylactic antibiotics"
+],
+"a": 1,
+"w": [
+"Sensitisation can occur in the first trimester.",
+null,
+"Not relevant to alloimmunisation.",
+"Not indicated."
+],
+"e": "Rosen's describes Rh immunisation. The National Blood Authority anti-D guidelines specify doses.",
+"p": [
+"Rh-negative + bleeding = anti-D."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2276–2278, 2280",
+"National Blood Authority. Prophylactic use of Rh D immunoglobulin in pregnancy care (2021)"
+]
+},
+{
+"id": "obs-77",
+"s": "og",
+"t": "Asthma in pregnancy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pregnancy",
+"asthma"
+],
+"q": "A pregnant woman has a severe asthma exacerbation. Which treatment is correct?",
+"o": [
+"Avoid steroids",
+"Treat as in non-pregnant patients (salbutamol, ipratropium, systemic steroids, magnesium); hypoxia is the greater risk to the fetus; target SpO2 ≥95%",
+"Avoid salbutamol",
+"Wait for obstetrician"
+],
+"a": 1,
+"w": [
+"Harmful.",
+null,
+"Salbutamol is safe and first-line in pregnancy.",
+"Delays treatment. Hypoxia harms the fetus."
+],
+"e": "Rosen's describes asthma in pregnancy. Undertreatment is a common error.",
+"p": [
+"Treat asthma in pregnancy fully."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 179 Chronic Medical Illness during Pregnancy, pp 2300–2301, 2303, 2315"
+]
+},
+{
+"id": "obs-78",
+"s": "og",
+"t": "Thyroid storm in pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pregnancy",
+"thyroid"
+],
+"q": "A pregnant woman at 12 weeks has thyroid storm. What is the preferred thionamide?",
+"o": [
+"Carbimazole",
+"Propylthiouracil in the first trimester (carbimazole/methimazole teratogenic), then switch; plus beta-blocker, steroids, iodine after thionamide",
+"Delay treatment until second trimester",
+"Radioactive iodine"
+],
+"a": 1,
+"w": [
+"Teratogenic in the first trimester.",
+null,
+"Untreated thyroid storm is life-threatening to mother and fetus.",
+"Contraindicated."
+],
+"e": "Rosen's describes thyroid disease in pregnancy.",
+"p": [
+"First trimester: PTU."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 179 Chronic Medical Illness during Pregnancy, pp 2302, 2311–2312, 2315"
+]
+},
+{
+"id": "obs-79",
+"s": "og",
+"t": "Teratogens",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pregnancy",
+"pharmacology"
+],
+"q": "Which medication should be avoided throughout pregnancy because of fetal renal toxicity?",
+"o": [
+"Labetalol",
+"ACE inhibitors and ARBs (fetal renal dysgenesis, oligohydramnios, especially in 2nd and 3rd trimesters)",
+"Nifedipine",
+"Methyldopa"
+],
+"a": 1,
+"w": [
+"Safe.",
+null,
+"Safe.",
+"Safe."
+],
+"e": "Rosen's describes teratogenic drugs. Other examples include warfarin, valproate, isotretinoin and tetracyclines.",
+"p": [
+"No ACE inhibitors in pregnancy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 180 Drug Therapy in Pregnancy, pp 2316–2320, 2322–2323"
+]
+},
+{
+"id": "obs-80",
+"s": "og",
+"t": "Drugs in breastfeeding",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"lactation",
+"pharmacology"
+],
+"q": "A breastfeeding mother needs analgesia. Which opioid is preferred to avoid infant toxicity?",
+"o": [
+"Codeine",
+"Short courses of oxycodone or morphine with monitoring (codeine avoided due to ultra-rapid metabolisers and infant deaths)",
+"Tramadol long term",
+"Pethidine"
+],
+"a": 1,
+"w": [
+"Contraindicated.",
+null,
+"Caution.",
+"Avoid."
+],
+"e": "Rosen's describes drug therapy in lactation. Most drugs are compatible with breastfeeding.",
+"p": [
+"No codeine for breastfeeding mothers."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 180 Drug Therapy in Pregnancy, pp 2316–2322"
+]
+}
+]

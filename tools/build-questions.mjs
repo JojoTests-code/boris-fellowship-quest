@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 const SPEC = ['resus','cardio','resp','neuro','trauma','tox','paeds','og','id','renal','endo','gi','env','msk','entoph','psych','proc','gov','haemonc','derm'];
 const DIFF = ['intermediate','advanced','fellowship'];
-const VERIFIED = '2026-12-20';
+const VERIFIED = '2026-12-24';
 const dir = new URL('../data/src/', import.meta.url);
 const out = [], ids = new Set(), errs = [];
 for (const f of readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {

@@ -1,0 +1,1190 @@
+[
+{
+"id": "tox-66",
+"s": "tox",
+"t": "Staggered paracetamol overdose",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"paracetamol",
+"nac"
+],
+"q": "A patient took multiple supratherapeutic paracetamol doses over 24 hours. The nomogram cannot be applied. When is NAC indicated?",
+"o": [
+"Never without a nomogram",
+"Start NAC if the paracetamol concentration is >20 mg/L or ALT is elevated (>50 U/L), per Australian guidelines; also for ingestion of ≥10 g or ≥200 mg/kg in 24 hours",
+"Only if jaundiced",
+"Wait 24 hours"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Too late.",
+"Dangerous."
+],
+"e": "Rosen's discusses the limitations of the nomogram. The 2020 Australian guidelines include the two-bag NAC regimen and dosing for massive ingestions.",
+"p": [
+"Staggered overdose: treat if the level is over 20 or ALT is raised."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 148 Acetaminophen, pp 1961–1964",
+"Chiew AL et al. Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand. Med J Aust 2020;212:175–183"
+]
+},
+{
+"id": "tox-67",
+"s": "tox",
+"t": "Salicylate intubation danger",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"salicylate",
+"airway"
+],
+"q": "A patient with severe salicylate toxicity (pH 7.30, PaCO2 22) is tiring. What is the key danger with intubation?",
+"o": [
+"None",
+"Loss of compensatory hyperventilation causes rapid acidaemia, increased CNS salicylate and cardiovascular collapse; if intubation unavoidable, bicarbonate bolus beforehand, match high minute ventilation, and arrange urgent haemodialysis",
+"Hypoglycaemia only",
+"Hyperkalaemia only"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Incomplete.",
+"Incomplete."
+],
+"e": "Rosen's describes salicylate toxicity and the hazards of intubation. EXTRIP criteria guide dialysis.",
+"p": [
+"Salicylate: intubation can kill. Match the minute ventilation and call for dialysis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 149 Aspirin and Nonsteroidal Agents, pp 1965–1969"
+]
+},
+{
+"id": "tox-68",
+"s": "tox",
+"t": "NSAID overdose",
+"y": "scq",
+"d": "advanced",
+"g": [
+"nsaid",
+"overdose"
+],
+"q": "Which NSAID in large overdose is particularly associated with seizures and metabolic acidosis?",
+"o": [
+"Ibuprofen at 400 mg/kg is always benign",
+"Mefenamic acid (seizures); massive ibuprofen (>400 mg/kg) can cause coma, metabolic acidosis and renal failure",
+"Naproxen at small doses",
+"Celecoxib"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's discusses NSAID toxicity. Most NSAID overdoses are benign.",
+"p": [
+"Mefenamic acid causes fits."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 149 Aspirin and Nonsteroidal Agents, pp 1967–1969"
+]
+},
+{
+"id": "tox-69",
+"s": "tox",
+"t": "Physostigmine",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"anticholinergic",
+"antidote"
+],
+"q": "A patient with anticholinergic delirium (agitation, mydriasis, dry skin, urinary retention, tachycardia) after a promethazine overdose is not responding to benzodiazepines. What is a treatment option, and what are its precautions?",
+"o": [
+"Haloperidol",
+"Physostigmine (e.g. 0.5–1 mg IV slowly, repeated) to reverse delirium, after ECG review (avoid with QRS widening, e.g. TCA overdose); atropine available for cholinergic excess",
+"Flumazenil",
+"Propofol only"
+],
+"a": 1,
+"w": [
+"Anticholinergic itself.",
+null,
+"Wrong.",
+"Possible but less specific."
+],
+"e": "Rosen's describes physostigmine as both diagnostic and therapeutic in anticholinergic delirium. It is contraindicated in TCA overdose with conduction delay.",
+"p": [
+"Anticholinergic delirium: consider physostigmine, but check the QRS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 150 Anticholinergics, pp 1973–1974"
+]
+},
+{
+"id": "tox-70",
+"s": "tox",
+"t": "Anticholinergic toxidrome",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"anticholinergic",
+"toxidrome"
+],
+"q": "Which finding best distinguishes anticholinergic from sympathomimetic toxicity?",
+"o": [
+"Tachycardia",
+"Dry, flushed skin (anhidrosis) and absent bowel sounds/urinary retention, versus diaphoresis in sympathomimetic toxicity",
+"Mydriasis",
+"Hyperthermia"
+],
+"a": 1,
+"w": [
+"Both.",
+null,
+"Both.",
+"Both."
+],
+"e": "Rosen's describes the anticholinergic toxidrome: red as a beet, dry as a bone, hot as a hare, blind as a bat, mad as a hatter, full as a flask.",
+"p": [
+"Dry skin = anticholinergic. Sweaty = sympathomimetic."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 150 Anticholinergics, pp 1970–1972, 1974"
+]
+},
+{
+"id": "tox-71",
+"s": "tox",
+"t": "Anticholinergic seizures",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anticholinergic",
+"seizure"
+],
+"q": "A patient with anticholinergic toxicity has a seizure. What is first-line treatment?",
+"o": [
+"Phenytoin",
+"Benzodiazepines",
+"Physostigmine alone",
+"Lignocaine"
+],
+"a": 1,
+"w": [
+"Ineffective for toxic seizures.",
+null,
+"Adjunct only.",
+"Wrong."
+],
+"e": "Rosen's describes benzodiazepines as first-line for toxic seizures.",
+"p": [
+"Toxic seizure = benzodiazepine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 150 Anticholinergics, pp 1971–1974"
+]
+},
+{
+"id": "tox-72",
+"s": "tox",
+"t": "Anticholinergic urinary retention",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"anticholinergic",
+"retention"
+],
+"q": "An agitated patient with anticholinergic toxicity has a distended bladder. What should be done?",
+"o": [
+"Ignore",
+"Insert urinary catheter (retention worsens agitation)",
+"Diuretics",
+"Fluid restriction"
+],
+"a": 1,
+"w": [
+"Worsens agitation.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's notes that urinary retention is common and that relieving it reduces agitation.",
+"p": [
+"Agitated anticholinergic patient? Check the bladder."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 150 Anticholinergics, pp 1970–1972, 1974"
+]
+},
+{
+"id": "tox-73",
+"s": "tox",
+"t": "Button battery ingestion",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"caustic",
+"paediatric",
+"battery"
+],
+"q": "A 2-year-old swallowed a button battery 1 hour ago and is asymptomatic. X-ray shows it lodged in the oesophagus (double-ring/halo sign). What is the management?",
+"o": [
+"Observe for passage",
+"Emergency endoscopic removal within 2 hours (risk of oesophageal necrosis, perforation, aortoenteric fistula); give honey (10 mL every 10 minutes, up to 6 doses, if >1 year old and within 12 hours) while awaiting removal",
+"Laxatives",
+"Induce vomiting"
+],
+"a": 1,
+"w": [
+"Dangerous in the oesophagus.",
+null,
+"Wrong.",
+"Contraindicated."
+],
+"e": "Rosen's describes button battery injury. The current generated by the battery causes rapid tissue damage. Honey is a temporising measure.",
+"p": [
+"Battery in the oesophagus: get it out within 2 hours. Honey in the meantime."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 153 Caustics, pp 1996–1998"
+]
+},
+{
+"id": "tox-74",
+"s": "tox",
+"t": "Caustic ingestion – airway",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"caustic",
+"airway"
+],
+"q": "An adult ingested concentrated alkali drain cleaner and has stridor, drooling and voice change. What is the priority?",
+"o": [
+"Neutralise with acid",
+"Early airway control (awake fibreoptic if possible, surgical airway ready); avoid blind intubation; no emesis or charcoal",
+"Dilute with large volumes of water",
+"Charcoal"
+],
+"a": 1,
+"w": [
+"Contraindicated.",
+null,
+"Small sips only, if anything.",
+"Contraindicated."
+],
+"e": "Rosen's describes caustic airway injury.",
+"p": [
+"Caustic + stridor = secure the airway early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 153 Caustics, pp 1996–1998"
+]
+},
+{
+"id": "tox-75",
+"s": "tox",
+"t": "Caustic endoscopy timing",
+"y": "scq",
+"d": "advanced",
+"g": [
+"caustic",
+"endoscopy"
+],
+"q": "When should endoscopy be performed after significant caustic ingestion?",
+"o": [
+"After 1 week",
+"Within 12–24 hours (ideally) to grade injury; avoid 3–21 days (risk of perforation with tissue softening); CT may be used to grade transmural injury",
+"Never",
+"Immediately in all including perforation"
+],
+"a": 1,
+"w": [
+"Risk of perforation.",
+null,
+"Grading guides management.",
+"Contraindicated with perforation."
+],
+"e": "Rosen's describes endoscopic grading. Strictures develop weeks later.",
+"p": [
+"Caustic: scope within 24 hours, not at day 3–21."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 153 Caustics, pp 1994–1997"
+]
+},
+{
+"id": "tox-76",
+"s": "tox",
+"t": "Caustic dilution",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"caustic",
+"first-aid"
+],
+"q": "Which first aid is appropriate after caustic ingestion?",
+"o": [
+"Induce emesis",
+"Rinse mouth, small sips of water or milk only if able to swallow and no airway compromise; avoid neutralisation",
+"Neutralise",
+"Charcoal"
+],
+"a": 1,
+"w": [
+"Re-exposes the oesophagus.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes dilution versus neutralisation.",
+"p": [
+"Don't neutralise caustics."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 153 Caustics, pp 1996–1997"
+]
+},
+{
+"id": "tox-77",
+"s": "tox",
+"t": "NBOMe toxicity",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hallucinogen",
+"sympathomimetic"
+],
+"q": "A teenager took a 'blotter' sold as LSD and has severe agitation, seizures, hyperthermia and tachycardia. What is likely?",
+"o": [
+"Pure LSD",
+"NBOMe (25I-NBOMe) toxicity, a potent serotonergic hallucinogen causing sympathomimetic toxicity, seizures, rhabdomyolysis; benzodiazepines, cooling, supportive care",
+"Cannabis",
+"GHB"
+],
+"a": 1,
+"w": [
+"LSD rarely causes severe toxicity.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes synthetic hallucinogens. NBOMes have caused deaths in Australia.",
+"p": [
+"Blotter + seizures = NBOMe, not LSD."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 156 Hallucinogens, pp 2015, 2017, 2019–2022"
+]
+},
+{
+"id": "tox-78",
+"s": "tox",
+"t": "Synthetic cannabinoids",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hallucinogen",
+"cannabinoid"
+],
+"q": "Which feature distinguishes synthetic cannabinoid toxicity from natural cannabis?",
+"o": [
+"Euphoria only",
+"More severe toxicity: agitation, psychosis, seizures, tachycardia, AKI, and cardiac toxicity; not detected on standard urine drug screens",
+"Sedation only",
+"No toxicity"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes synthetic cannabinoids.",
+"p": [
+"Synthetic cannabis is much nastier, and the drug screen will miss it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 156 Hallucinogens, pp 2015, 2017, 2019–2022"
+]
+},
+{
+"id": "tox-79",
+"s": "tox",
+"t": "Ketamine bladder",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ketamine",
+"chronic"
+],
+"q": "A chronic recreational ketamine user has dysuria, frequency, haematuria and suprapubic pain with sterile urine. What is the diagnosis?",
+"o": [
+"UTI",
+"Ketamine-induced ulcerative cystitis; abstinence is key; urology referral",
+"Bladder cancer",
+"Interstitial nephritis"
+],
+"a": 1,
+"w": [
+"The urine is sterile.",
+null,
+"Exclude it, but think ketamine.",
+"Wrong."
+],
+"e": "Rosen's discusses ketamine toxicity.",
+"p": [
+"Ketamine user with cystitis and sterile urine = ketamine bladder."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 156 Hallucinogens, pp 2017–2020"
+]
+},
+{
+"id": "tox-80",
+"s": "tox",
+"t": "MDMA hyponatraemia",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"mdma",
+"hyponatraemia"
+],
+"q": "A young woman at a music festival is confused and has a seizure after taking MDMA and drinking lots of water. Na⁺ 118. What is the treatment?",
+"o": [
+"Fluid restriction alone",
+"3% hypertonic saline (100 mL bolus, repeated up to 3 times) for severe symptoms; MDMA causes SIADH and polydipsia",
+"Normal saline 2 L",
+"Benzodiazepines only"
+],
+"a": 1,
+"w": [
+"Too slow.",
+null,
+"May worsen it.",
+"Insufficient."
+],
+"e": "Rosen's notes that MDMA causes hyponatraemia. Women are at higher risk.",
+"p": [
+"Festival + MDMA + seizure = check the Na and give hypertonic saline."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 156 Hallucinogens, pp 2015, 2017–2019, 2022"
+]
+},
+{
+"id": "tox-81",
+"s": "tox",
+"t": "Lead poisoning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"heavy-metals",
+"paediatric"
+],
+"q": "A toddler in an old house renovation has abdominal pain, irritability, microcytic anaemia with basophilic stippling, and a blood lead level of 2.5 µmol/L (~50 µg/dL). What is the management?",
+"o": [
+"Iron supplements only",
+"Remove from exposure, notify public health, and chelation (e.g. oral succimer, or IV EDTA/BAL for encephalopathy); X-ray for ingested paint chips",
+"Observe",
+"Vitamin D"
+],
+"a": 1,
+"w": [
+"Incomplete.",
+null,
+"Unsafe.",
+"Wrong."
+],
+"e": "Rosen's describes lead toxicity. The NHMRC recommends investigating blood lead levels above 5 µg/dL.",
+"p": [
+"Old house + anaemia with stippling = lead."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 157 Heavy Metals, pp 2024, 2026–2028, 2030–2031",
+"NHMRC. Information Paper: Evidence on the effects of lead on human health (2015)"
+]
+},
+{
+"id": "tox-82",
+"s": "tox",
+"t": "Arsenic poisoning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"heavy-metals"
+],
+"q": "A patient has severe GI symptoms, QT prolongation, and later develops a painful peripheral neuropathy and Mees lines. What is the likely toxin?",
+"o": [
+"Lead",
+"Arsenic: chelation with dimercaprol (BAL) or DMPS/succimer; supportive care",
+"Mercury",
+"Thallium"
+],
+"a": 1,
+"w": [
+"Wrong pattern.",
+null,
+"Wrong pattern.",
+"Alopecia is prominent."
+],
+"e": "Rosen's describes arsenic poisoning.",
+"p": [
+"Gastroenteritis, then QT prolongation, then neuropathy = arsenic."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 157 Heavy Metals, pp 2028–2030"
+]
+},
+{
+"id": "tox-83",
+"s": "tox",
+"t": "Iron overdose",
+"y": "scq",
+"d": "advanced",
+"g": [
+"iron",
+"overdose"
+],
+"q": "A child ingested 80 mg/kg elemental iron and has vomiting and haematemesis. What is the management?",
+"o": [
+"Charcoal",
+"Supportive care, serum iron at 4–6 h, abdominal X-ray for tablets, whole bowel irrigation if tablets visible; IV desferrioxamine for systemic toxicity (shock, acidosis, serum iron >90 µmol/L)",
+"Ipecac",
+"Observe"
+],
+"a": 1,
+"w": [
+"Iron does not bind charcoal.",
+null,
+"Wrong.",
+"Insufficient."
+],
+"e": "Rosen's describes the stages of iron toxicity. Doses over 60 mg/kg are potentially fatal.",
+"p": [
+"Iron: charcoal is useless. Give desferrioxamine if systemically toxic."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 157 Heavy Metals, pp 2024–2028, 2030–2031"
+]
+},
+{
+"id": "tox-84",
+"s": "tox",
+"t": "Mercury poisoning",
+"y": "scq",
+"d": "advanced",
+"g": [
+"heavy-metals"
+],
+"q": "Which form of mercury causes acrodynia, tremor and neuropsychiatric symptoms after chronic exposure?",
+"o": [
+"Swallowed elemental mercury from a thermometer",
+"Inhaled elemental mercury vapour and organic mercury (methylmercury); swallowed elemental mercury is poorly absorbed",
+"None",
+"Only inorganic salts"
+],
+"a": 1,
+"w": [
+"Poorly absorbed.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes the forms of mercury.",
+"p": [
+"Inhaled mercury vapour is the danger. A swallowed thermometer is not."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 157 Heavy Metals, pp 2028, 2030–2031"
+]
+},
+{
+"id": "tox-85",
+"s": "tox",
+"t": "Hydrocarbon aspiration",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hydrocarbon",
+"pneumonitis"
+],
+"q": "A child swallowed kerosene and coughed. Initial X-ray is clear. What is the management?",
+"o": [
+"Gastric lavage",
+"Observe for at least 6 hours; repeat X-ray; no emesis/lavage/charcoal; supportive care for pneumonitis",
+"Induce vomiting",
+"Steroids"
+],
+"a": 1,
+"w": [
+"Increases aspiration.",
+null,
+"Contraindicated.",
+"Not indicated."
+],
+"e": "Rosen's describes hydrocarbon pneumonitis. Low-viscosity hydrocarbons are aspirated easily.",
+"p": [
+"Kerosene + cough = 6 hours of observation and a repeat film."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 158 Hydrocarbons, pp 2032–2035"
+]
+},
+{
+"id": "tox-86",
+"s": "tox",
+"t": "Sudden sniffing death",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hydrocarbon",
+"arrhythmia"
+],
+"q": "A teenager inhaling butane collapses in VF. What is the mechanism and treatment consideration?",
+"o": [
+"Hypoxia only",
+"Myocardial sensitisation to catecholamines causing arrhythmias ('sudden sniffing death'); standard ALS, with consideration of beta-blockade for recurrent arrhythmias and minimising catecholamines",
+"Hypoglycaemia",
+"Anaphylaxis"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes sudden sniffing death.",
+"p": [
+"Inhalant VF: catecholamines make it worse."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 158 Hydrocarbons, pp 2033–2034"
+]
+},
+{
+"id": "tox-87",
+"s": "tox",
+"t": "Hydrocarbon systemic toxicity",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"hydrocarbon",
+"chronic"
+],
+"q": "Chronic toluene inhalation is associated with which metabolic abnormality?",
+"o": [
+"Metabolic alkalosis",
+"Normal anion gap metabolic acidosis (distal RTA) with severe hypokalaemia",
+"Hypernatraemia",
+"Hypercalcaemia"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes toluene toxicity.",
+"p": [
+"Glue sniffer + weakness = hypokalaemia from RTA."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 158 Hydrocarbons, pp 2032–2035"
+]
+},
+{
+"id": "tox-88",
+"s": "tox",
+"t": "Chronic lithium toxicity",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"lithium",
+"dialysis"
+],
+"q": "An older patient on lithium develops confusion, tremor and ataxia after starting an ACE inhibitor and becoming dehydrated. Level is 2.5 mmol/L. What is the management?",
+"o": [
+"Charcoal",
+"IV fluids (careful with nephrogenic DI), stop lithium and interacting drugs; haemodialysis per EXTRIP (e.g. level >4.0 with impaired renal function, or decreased consciousness/seizures/dysrhythmias regardless of level, or level >5.0)",
+"Diuretics",
+"Observe"
+],
+"a": 1,
+"w": [
+"Lithium does not bind charcoal.",
+null,
+"Wrong.",
+"Insufficient."
+],
+"e": "Rosen's describes acute, acute-on-chronic and chronic lithium toxicity. Chronic toxicity is more neurotoxic at lower levels.",
+"p": [
+"Chronic lithium toxicity is worse at lower levels. Check the EXTRIP criteria."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 160 Lithium, pp 2044–2046",
+"Decker BS et al. Extracorporeal treatment for lithium poisoning: systematic review and recommendations from the EXTRIP workgroup. Clin J Am Soc Nephrol 2015;10:875–887"
+]
+},
+{
+"id": "tox-89",
+"s": "tox",
+"t": "Lithium and nephrogenic DI",
+"y": "scq",
+"d": "advanced",
+"g": [
+"lithium",
+"diabetes-insipidus"
+],
+"q": "A patient on long-term lithium has polyuria and Na⁺ 152. What is the likely cause?",
+"o": [
+"SIADH",
+"Lithium-induced nephrogenic diabetes insipidus; careful fluid management, avoid hypernatraemia; amiloride may help chronically",
+"Primary polydipsia",
+"Cushing's"
+],
+"a": 1,
+"w": [
+"Causes hyponatraemia.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes nephrogenic DI from lithium.",
+"p": [
+"Lithium + polyuria + high sodium = nephrogenic DI."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 160 Lithium, pp 2044–2045"
+]
+},
+{
+"id": "tox-90",
+"s": "tox",
+"t": "Fentanyl and naloxone",
+"y": "scq",
+"d": "advanced",
+"g": [
+"opioids",
+"naloxone"
+],
+"q": "A patient overdosed on illicit fentanyl and is apnoeic. What naloxone dosing approach is appropriate?",
+"o": [
+"Large initial bolus",
+"Ventilate with BVM, then titrate naloxone (e.g. 100–400 µg IV increments) to adequate respiration rather than full arousal; higher doses may be needed for potent synthetics; infusion for long-acting opioids",
+"No naloxone",
+"Flumazenil"
+],
+"a": 1,
+"w": [
+"Precipitates withdrawal.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes naloxone titration.",
+"p": [
+"Naloxone: aim for breathing, not waking."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 162 Opioids, pp 2052–2056"
+]
+},
+{
+"id": "tox-91",
+"s": "tox",
+"t": "Organophosphate poisoning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"organophosphate",
+"atropine"
+],
+"q": "A farmer ingested an organophosphate and has bronchorrhoea, bradycardia and miosis. What is the endpoint of atropine therapy?",
+"o": [
+"Pupil dilation",
+"Drying of bronchial secretions (clear chest on auscultation), HR >80, SBP >80; double the dose every 5 minutes until achieved; pralidoxime is debated",
+"Tachycardia >140",
+"Normal consciousness"
+],
+"a": 1,
+"w": [
+"Not reliable.",
+null,
+"Not a target.",
+"Wrong."
+],
+"e": "Rosen's describes organophosphate toxicity. The Eddleston protocol uses dose doubling. Watch for intermediate syndrome.",
+"p": [
+"Atropine until the chest is dry."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 163 Pesticides, pp 2057–2060, 2064–2065",
+"Eddleston M et al. Management of acute organophosphorus pesticide poisoning. Lancet 2008;371:597–607"
+]
+},
+{
+"id": "tox-92",
+"s": "tox",
+"t": "Paraquat",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pesticide",
+"paraquat"
+],
+"q": "Which management is important in paraquat poisoning?",
+"o": [
+"High-flow oxygen",
+"Avoid supplemental oxygen unless hypoxic (increases lung toxicity); early decontamination; prognosis guided by plasma levels; often fatal",
+"Haemodialysis cures",
+"Antidote"
+],
+"a": 1,
+"w": [
+"Worsens pulmonary fibrosis.",
+null,
+"Wrong.",
+"There is no antidote."
+],
+"e": "Rosen's describes paraquat toxicity.",
+"p": [
+"Paraquat: withhold oxygen unless hypoxic."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 163 Pesticides, pp 2062–2063, 2065"
+]
+},
+{
+"id": "tox-93",
+"s": "tox",
+"t": "Glyphosate",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pesticide",
+"glyphosate"
+],
+"q": "Large ingestions of glyphosate-surfactant herbicide cause which toxicity?",
+"o": [
+"Cholinergic crisis",
+"GI corrosive injury, hypotension, metabolic acidosis, AKI, and pulmonary oedema (surfactant toxicity); supportive care",
+"Anticholinergic syndrome",
+"None"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes glyphosate toxicity.",
+"p": [
+"Roundup: the surfactant causes the toxicity."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 163 Pesticides, pp 2064–2065"
+]
+},
+{
+"id": "tox-94",
+"s": "tox",
+"t": "Superwarfarin",
+"y": "scq",
+"d": "advanced",
+"g": [
+"rodenticide",
+"coagulopathy"
+],
+"q": "A patient deliberately ingested brodifacoum rodenticide. What is the key management?",
+"o": [
+"Single dose vitamin K",
+"Check INR at 24–48 h; if coagulopathic, high-dose oral vitamin K for weeks to months (long half-life), PCC for bleeding",
+"Heparin",
+"Nothing"
+],
+"a": 1,
+"w": [
+"Insufficient.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes superwarfarins. Treatment may be needed for months.",
+"p": [
+"Brodifacoum: vitamin K for months."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 163 Pesticides, p 2057",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1610–1611"
+]
+},
+{
+"id": "tox-95",
+"s": "tox",
+"t": "Amatoxin mushroom poisoning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"mushroom",
+"liver-failure"
+],
+"q": "A forager has profuse diarrhoea 12 hours after eating wild mushrooms near oak trees in Canberra, then improves, then develops rising ALT at 48 hours. What is the diagnosis?",
+"o": [
+"Gastroenteritis",
+"Amanita phalloides (death cap) amatoxin poisoning: aggressive fluids, multi-dose charcoal, silibinin/NAC per toxicology, early liver transplant referral",
+"Psilocybin",
+"Muscarinic mushroom"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes amatoxin poisoning: delayed GI symptoms more than 6 hours after ingestion, then latent improvement, then hepatic failure. Death cap is found in Canberra and Victoria.",
+"p": [
+"Delayed diarrhoea after wild mushrooms = death cap until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 164 Plants, Mushrooms, and Herbal Medications, pp 2074–2075"
+]
+},
+{
+"id": "tox-96",
+"s": "tox",
+"t": "Oleander poisoning",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"plant",
+"digoxin"
+],
+"q": "A patient ingested oleander leaves and has vomiting, bradycardia and hyperkalaemia. What is the treatment?",
+"o": [
+"Calcium",
+"Digoxin-specific antibody fragments (larger doses may be needed for plant cardiac glycosides); atropine for bradycardia",
+"Charcoal only",
+"Atropine only"
+],
+"a": 1,
+"w": [
+"Traditionally avoided.",
+null,
+"Insufficient.",
+"Insufficient."
+],
+"e": "Rosen's describes plant cardiac glycosides. Digoxin assays cross-react only partially.",
+"p": [
+"Oleander = treat like digoxin toxicity."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 164 Plants, Mushrooms, and Herbal Medications, pp 2069–2070, 2073"
+]
+},
+{
+"id": "tox-97",
+"s": "tox",
+"t": "Datura",
+"y": "scq",
+"d": "advanced",
+"g": [
+"plant",
+"anticholinergic"
+],
+"q": "Teenagers drank tea brewed from angel's trumpet flowers and are agitated, flushed and hallucinating. What is the toxidrome?",
+"o": [
+"Cholinergic",
+"Anticholinergic (tropane alkaloids): benzodiazepines, consider physostigmine",
+"Opioid",
+"Sympathomimetic"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Close, but the skin is dry."
+],
+"e": "Rosen's describes anticholinergic plants.",
+"p": [
+"Angel's trumpet tea = anticholinergic syndrome."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 164 Plants, Mushrooms, and Herbal Medications, pp 2066–2068, 2070–2071"
+]
+},
+{
+"id": "tox-98",
+"s": "tox",
+"t": "Herbal drug interactions",
+"y": "scq",
+"d": "advanced",
+"g": [
+"herbal",
+"interactions"
+],
+"q": "A transplant patient taking St John's wort has rejection with low ciclosporin levels. What is the mechanism?",
+"o": [
+"Inhibition of CYP3A4",
+"Induction of CYP3A4 and P-glycoprotein, reducing levels of ciclosporin, tacrolimus, warfarin, OCP and others",
+"No interaction",
+"Increased absorption"
+],
+"a": 1,
+"w": [
+"Opposite effect.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes herbal medications and their interactions.",
+"p": [
+"St John's wort lowers drug levels."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 164 Plants, Mushrooms, and Herbal Medications, pp 2066–2067, 2069–2073"
+]
+},
+{
+"id": "tox-99",
+"s": "tox",
+"t": "Herbal hepatotoxicity",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"herbal",
+"liver"
+],
+"q": "Which herbal or supplement products are associated with hepatotoxicity?",
+"o": [
+"None",
+"Kava, green tea extract, comfrey (pyrrolizidine alkaloids), bodybuilding supplements and some traditional medicines",
+"Vitamin C",
+"Fish oil"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Not at usual doses.",
+"Wrong."
+],
+"e": "Rosen's discusses herbal toxicity.",
+"p": [
+"Ask about supplements in unexplained hepatitis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 164 Plants, Mushrooms, and Herbal Medications, pp 2066–2067, 2069–2073"
+]
+},
+{
+"id": "tox-100",
+"s": "tox",
+"t": "GHB toxicity",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ghb",
+"sedative"
+],
+"q": "A partygoer has GCS 3 with bradycardia, then wakes abruptly 2 hours later. What is typical of GHB?",
+"o": [
+"Long coma",
+"Rapid onset deep coma with abrupt awakening within hours; supportive care (often without intubation if airway maintained); severe withdrawal syndrome in dependent users",
+"Seizures only",
+"Responds to naloxone"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes GHB toxicity. Withdrawal resembles alcohol withdrawal and can be severe.",
+"p": [
+"GHB: deep coma, then wakes up suddenly."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 165 Sedative Hypnotics, pp 2082–2083"
+]
+},
+{
+"id": "tox-101",
+"s": "tox",
+"t": "Flumazenil",
+"y": "scq",
+"d": "advanced",
+"g": [
+"benzodiazepine",
+"antidote"
+],
+"q": "When is flumazenil generally contraindicated?",
+"o": [
+"Pure benzodiazepine sedation reversal",
+"Undifferentiated overdose, benzodiazepine dependence, and co-ingestion of pro-convulsants (e.g. TCAs), because it can precipitate seizures",
+"Paediatric accidental ingestion",
+"Procedural sedation reversal"
+],
+"a": 1,
+"w": [
+"Acceptable.",
+null,
+"May be acceptable.",
+"Acceptable."
+],
+"e": "Rosen's describes the risks of flumazenil.",
+"p": [
+"Flumazenil can cause seizures. Avoid it in mixed overdose."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 165 Sedative Hypnotics, pp 2079–2081, 2083"
+]
+},
+{
+"id": "tox-102",
+"s": "tox",
+"t": "Benzodiazepine withdrawal",
+"y": "scq",
+"d": "advanced",
+"g": [
+"benzodiazepine",
+"withdrawal"
+],
+"q": "A patient on long-term high-dose alprazolam stops abruptly. What is the risk and management?",
+"o": [
+"No risk",
+"Seizures and delirium (like alcohol withdrawal); treat with a long-acting benzodiazepine (e.g. diazepam) and taper slowly",
+"Opioid withdrawal",
+"Psychosis only"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Incomplete."
+],
+"e": "Rosen's describes sedative–hypnotic withdrawal.",
+"p": [
+"Benzo withdrawal can cause fits. Taper with diazepam."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 165 Sedative Hypnotics, pp 2076–2080, 2082–2083"
+]
+}
+]

@@ -1,0 +1,1089 @@
+[
+{
+"id": "gas-73",
+"s": "gi",
+"t": "Stool testing in acute diarrhoea",
+"y": "scq",
+"d": "advanced",
+"g": [
+"diarrhoea",
+"investigation",
+"stewardship"
+],
+"q": "In which adult with acute diarrhoea is stool testing (multiplex PCR/culture) most indicated?",
+"o": [
+"Two days of watery diarrhoea, afebrile, tolerating fluids",
+"Bloody diarrhoea, fever, severe dehydration or sepsis, immunocompromise, recent antibiotics/hospitalisation (C. difficile), symptoms >7 days, food handlers/childcare workers, or suspected outbreak",
+"All patients",
+"Only if vomiting"
+],
+"a": 1,
+"w": [
+"Low yield, and the illness is self-limiting.",
+null,
+"Low yield and costly.",
+"Vomiting is not an indication."
+],
+"e": "Rosen's describes selective testing based on severity, inflammatory features and host factors. Most acute diarrhoea is viral and self-limiting.",
+"p": [
+"Test the bloody, the febrile, the immunocompromised and the recently treated."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, pp 254, 257–259"
+]
+},
+{
+"id": "gas-74",
+"s": "gi",
+"t": "Travellers' diarrhoea treatment",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diarrhoea",
+"travel"
+],
+"q": "A traveller returned from Bali 2 days ago with moderate watery diarrhoea, no blood, no fever. What is appropriate?",
+"o": [
+"IV antibiotics",
+"Oral rehydration; loperamide is acceptable without blood/fever; a single dose of azithromycin may be considered for moderate–severe symptoms (fluoroquinolone resistance is common in South-East Asia)",
+"Ciprofloxacin for 14 days",
+"Metronidazole"
+],
+"a": 1,
+"w": [
+"Not needed.",
+null,
+"Resistance and side effects.",
+"For giardia or amoebiasis only."
+],
+"e": "Rosen's discusses empirical antibiotics in travellers' diarrhoea. Azithromycin is preferred after travel to South and South-East Asia because of Campylobacter quinolone resistance. Persistent symptoms suggest giardia.",
+"p": [
+"Bali belly: ORS, loperamide, and maybe single-dose azithromycin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, pp 259–260",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Travellers' diarrhoea"
+]
+},
+{
+"id": "gas-75",
+"s": "gi",
+"t": "Overflow diarrhoea",
+"y": "scq",
+"d": "advanced",
+"g": [
+"diarrhoea",
+"geriatrics",
+"constipation"
+],
+"q": "A bedbound 85-year-old with dementia has frequent small-volume liquid stools. Abdominal X-ray shows a large faecal load in the rectum. What is the diagnosis and management?",
+"o": [
+"Gastroenteritis; loperamide",
+"Faecal impaction with overflow diarrhoea: digital rectal exam, disimpaction (enemas/manual), then osmotic laxative; avoid antimotility agents",
+"C. difficile; vancomycin",
+"Ischaemic colitis"
+],
+"a": 1,
+"w": [
+"Loperamide worsens impaction.",
+null,
+"Test only if the history suggests it.",
+"Does not fit."
+],
+"e": "Rosen's notes that faecal impaction can present as diarrhoea, especially in older patients. Complications include stercoral ulceration, urinary retention and delirium.",
+"p": [
+"Old, constipated and suddenly 'diarrhoea' = overflow."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, pp 256–257",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 32 Constipation, pp 263–265"
+]
+},
+{
+"id": "gas-76",
+"s": "gi",
+"t": "Antimotility agents",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diarrhoea",
+"pharmacology"
+],
+"q": "When should loperamide be avoided in acute diarrhoea?",
+"o": [
+"Non-bloody watery diarrhoea in an adult",
+"Bloody diarrhoea, high fever or suspected invasive infection (e.g. STEC, Shigella, C. difficile), and in young children",
+"After travel",
+"Never"
+],
+"a": 1,
+"w": [
+"Loperamide is safe and effective here.",
+null,
+"Fine without blood or fever.",
+"There are clear contraindications."
+],
+"e": "Rosen's discusses the role of antimotility agents and their risks in invasive infection, including toxic megacolon and HUS.",
+"p": [
+"No loperamide for blood, fever or small children."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, p 260"
+]
+},
+{
+"id": "gas-77",
+"s": "gi",
+"t": "Constipation red flags",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"constipation",
+"malignancy"
+],
+"q": "Which feature of constipation warrants colonoscopy referral?",
+"o": [
+"Lifelong infrequent stools in a 25-year-old",
+"New-onset change in bowel habit over age 50, rectal bleeding, iron-deficiency anaemia, weight loss, or family history of colorectal cancer",
+"Constipation after starting codeine",
+"Constipation during travel"
+],
+"a": 1,
+"w": [
+"Functional, so low risk.",
+null,
+"Obvious cause.",
+"Situational."
+],
+"e": "Rosen's lists alarm features suggesting colorectal malignancy. Consider obstruction if the patient has vomiting and distension.",
+"p": [
+"Over 50 with new constipation, bleeding or weight loss: refer for colonoscopy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 32 Constipation, pp 261–262"
+]
+},
+{
+"id": "gas-78",
+"s": "gi",
+"t": "Opioid-induced constipation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"constipation",
+"palliative",
+"opioids"
+],
+"q": "A palliative patient on regular oxycodone has 5 days of constipation despite docusate. What is the most appropriate management?",
+"o": [
+"Stop all opioids",
+"Regular stimulant ± osmotic laxative (e.g. senna with macrogol); if refractory, a peripherally acting mu-opioid receptor antagonist (e.g. methylnaltrexone SC, naloxegol); exclude obstruction and impaction",
+"Docusate alone",
+"Loperamide"
+],
+"a": 1,
+"w": [
+"Pain control comes first.",
+null,
+"A stool softener alone is ineffective.",
+"Worsens it."
+],
+"e": "Rosen's describes opioid-induced constipation and peripheral opioid antagonists. Prescribe laxatives with every opioid. Methylnaltrexone is contraindicated in mechanical obstruction.",
+"p": [
+"Every opioid script needs a laxative with it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 32 Constipation, pp 261, 265",
+"Therapeutic Guidelines: Palliative Care. Constipation (eTG complete)"
+]
+},
+{
+"id": "gas-79",
+"s": "gi",
+"t": "Faecal impaction management",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"constipation",
+"procedure"
+],
+"q": "An older patient has a hard faecal mass on rectal exam and is uncomfortable. What is the first-line management?",
+"o": [
+"Oral bisacodyl alone",
+"Rectal therapy first (enema, e.g. phosphate or microlax/mineral oil, and/or manual disimpaction with analgesia), then an oral osmotic regimen to prevent recurrence",
+"Immediate surgery",
+"Opioid analgesia only"
+],
+"a": 1,
+"w": [
+"Oral stimulants with a distal impaction cause cramping pain.",
+null,
+"Not needed.",
+"Worsens it."
+],
+"e": "Rosen's describes clearing the rectum before giving oral therapy. Avoid phosphate enemas in renal impairment (phosphate nephropathy) and use caution in older patients.",
+"p": [
+"Impaction: clear from below first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 32 Constipation, pp 263–265"
+]
+},
+{
+"id": "pae-62",
+"s": "paeds",
+"t": "Hirschsprung disease",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"constipation",
+"neonate",
+"surgery"
+],
+"q": "A 3-week-old has chronic constipation, abdominal distension and passed meconium only on day 3. He now has fever, explosive foul diarrhoea and lethargy. What must be suspected?",
+"o": [
+"Functional constipation",
+"Hirschsprung-associated enterocolitis: resuscitation, IV antibiotics, rectal decompression/washouts, and urgent paediatric surgical referral (rectal biopsy confirms Hirschsprung disease)",
+"Gastroenteritis; oral rehydration",
+"Lactose intolerance"
+],
+"a": 1,
+"w": [
+"Delayed meconium (beyond 48 hours) is a red flag.",
+null,
+"A dangerous misdiagnosis.",
+"Wrong."
+],
+"e": "Rosen's notes that delayed passage of meconium suggests Hirschsprung disease. Enterocolitis is the main cause of death and can occur before or after surgery.",
+"p": [
+"Late meconium + distension + diarrhoea and fever = Hirschsprung enterocolitis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 32 Constipation, p 262",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 172 Gastrointestinal Disorders, pp 2178–2180"
+]
+},
+{
+"id": "gas-80",
+"s": "gi",
+"t": "Secondary causes of constipation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"constipation",
+"metabolic"
+],
+"q": "A 60-year-old with new constipation, polyuria, confusion and abdominal pain has had recent weight loss. Which test is most likely to reveal the cause?",
+"o": [
+"Stool culture",
+"Serum calcium (hypercalcaemia, e.g. malignancy) along with TFTs, glucose and medication review",
+"Lipase",
+"Urine drug screen"
+],
+"a": 1,
+"w": [
+"Irrelevant.",
+null,
+"Pancreatitis is less likely here.",
+"Low yield."
+],
+"e": "Rosen's lists metabolic causes of constipation (hypercalcaemia, hypothyroidism, hypokalaemia, diabetes) and drug causes (opioids, anticholinergics, calcium channel blockers, iron). Bones, stones, groans and moans fits this picture.",
+"p": [
+"Constipation + confusion + polyuria = check the calcium."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 32 Constipation, pp 261–263"
+]
+},
+{
+"id": "obs-59",
+"s": "og",
+"t": "Pregnancy test in pelvic pain",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pelvic-pain",
+"ectopic"
+],
+"q": "What is the first investigation in any woman of reproductive age with acute pelvic or abdominal pain?",
+"o": [
+"Pelvic ultrasound",
+"Urine or serum β-hCG, regardless of reported contraception, sexual activity or menstrual history",
+"CT abdomen",
+"FBC"
+],
+"a": 1,
+"w": [
+"It follows the pregnancy test.",
+null,
+"Pregnancy status comes first.",
+"Non-specific."
+],
+"e": "Rosen's approach to pelvic pain begins with the pregnancy test, because ectopic pregnancy is the critical diagnosis. Histories are unreliable. Rupture can occur at low hCG levels.",
+"p": [
+"Uterus + pain = pregnancy test, every time."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 33 Acute Pelvic Pain in Women, pp 266–268"
+]
+},
+{
+"id": "obs-60",
+"s": "og",
+"t": "Ovarian torsion with normal Doppler",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pelvic-pain",
+"torsion"
+],
+"q": "A 24-year-old has sudden unilateral pelvic pain with vomiting. Ultrasound shows a 6 cm ovarian cyst with preserved arterial Doppler flow. What is the correct interpretation?",
+"o": [
+"Torsion is excluded",
+"Preserved Doppler flow does not exclude torsion (dual blood supply, intermittent torsion); with a compatible history and an enlarged ovary or mass, urgent gynaecology review for diagnostic laparoscopy",
+"Discharge with analgesia",
+"Repeat ultrasound in a week"
+],
+"a": 1,
+"w": [
+"A common and dangerous error.",
+null,
+"Unsafe.",
+"Risks loss of the ovary."
+],
+"e": "Rosen's notes the limitations of ultrasound in torsion. Torsion is a clinical diagnosis confirmed at surgery. Detorsion preserves ovarian function even when the ovary looks dusky.",
+"p": [
+"Normal Doppler doesn't exclude torsion."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 33 Acute Pelvic Pain in Women, pp 268–270"
+]
+},
+{
+"id": "obs-61",
+"s": "og",
+"t": "Ruptured haemorrhagic cyst",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pelvic-pain",
+"haemoperitoneum",
+"anticoagulation"
+],
+"q": "A woman on apixaban has sudden pelvic pain after intercourse. Pregnancy test negative. Ultrasound shows a complex adnexal cyst with a moderate volume of echogenic free fluid. HR 110, BP 105/70. What is appropriate?",
+"o": [
+"Discharge with analgesia",
+"Likely ruptured haemorrhagic (corpus luteum) cyst with haemoperitoneum: IV access, FBC and cross-match, consider anticoagulant reversal if ongoing bleeding/instability, serial assessment, and gynaecology review (surgery if unstable)",
+"Antibiotics for PID",
+"CT abdomen without review"
+],
+"a": 1,
+"w": [
+"Unsafe with tachycardia and haemoperitoneum.",
+null,
+"Not infective.",
+"May be useful, but gynaecology review comes first."
+],
+"e": "Rosen's describes ruptured ovarian cysts as a cause of haemoperitoneum. Anticoagulation increases the risk. Most cases are managed conservatively, but instability needs surgery.",
+"p": [
+"Negative hCG + free fluid + anticoagulated = a bleeding cyst. Watch closely."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 33 Acute Pelvic Pain in Women, pp 268–270"
+]
+},
+{
+"id": "obs-62",
+"s": "og",
+"t": "Acute pelvic pain SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"pelvic-pain",
+"saq"
+],
+"q": "A 26-year-old woman presents with acute lower abdominal pain. (a) List the important differential diagnoses. (b) Outline your initial investigations and when to involve gynaecology urgently.",
+"m": [
+[
+"Pregnancy-related: ectopic, miscarriage, corpus luteum rupture",
+2,
+[
+"ectopic",
+"miscarriage",
+"corpus luteum"
+]
+],
+[
+"Gynaecological: ovarian torsion, ruptured/haemorrhagic cyst, PID/TOA, endometriosis",
+2,
+[
+"torsion",
+"cyst",
+"pid",
+"tubo-ovarian",
+"endometriosis"
+]
+],
+[
+"Non-gynaecological: appendicitis, UTI/pyelonephritis, renal colic, bowel causes",
+1,
+[
+"appendicitis",
+"pyelonephritis",
+"renal colic"
+]
+],
+[
+"β-hCG first; FBC, group and hold if pregnant/unstable; urinalysis; STI NAATs; ultrasound (transvaginal)",
+3,
+[
+"hcg",
+"group",
+"urinalysis",
+"naat",
+"ultrasound"
+]
+],
+[
+"Urgent gynaecology: positive hCG with no IUP and pain/free fluid, haemodynamic instability, suspected torsion",
+2,
+[
+"no iup",
+"unstable",
+"torsion",
+"free fluid"
+]
+]
+],
+"e": "Rosen's approach to pelvic pain prioritises excluding ectopic pregnancy and torsion.",
+"p": [
+"The pregnancy test comes before everything else."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 33 Acute Pelvic Pain in Women, pp 266–271"
+]
+},
+{
+"id": "obs-63",
+"s": "og",
+"t": "Acute heavy menstrual bleeding",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vaginal-bleeding",
+"haemorrhage"
+],
+"q": "A non-pregnant 35-year-old has heavy vaginal bleeding with Hb 85 g/L and is haemodynamically stable. Which medical treatment is appropriate in the ED?",
+"o": [
+"Observation only",
+"Tranexamic acid (e.g. 1 g orally three times daily) and/or high-dose oral progestogen (e.g. norethisterone) or combined oral contraceptive regimen if no contraindications; iron; gynaecology follow-up; transfuse only if indicated",
+"Immediate hysterectomy",
+"Aspirin"
+],
+"a": 1,
+"w": [
+"Treatment reduces bleeding and the need for transfusion.",
+null,
+"Not first-line.",
+"Worsens bleeding."
+],
+"e": "Rosen's discusses hormonal therapy and antifibrinolytics for abnormal uterine bleeding. Unstable bleeding needs IV oestrogen (where available), tamponade (Foley balloon) and urgent gynaecology. Test for pregnancy first.",
+"p": [
+"Heavy period: TXA plus a progestogen, and iron."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 34 Vaginal Bleeding, pp 273, 275, 277"
+]
+},
+{
+"id": "obs-64",
+"s": "og",
+"t": "Postmenopausal bleeding",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"vaginal-bleeding",
+"malignancy"
+],
+"q": "A 62-year-old has new vaginal spotting 10 years after menopause and is otherwise well. What is the key next step?",
+"o": [
+"Reassure; atrophy is common",
+"Arrange urgent gynaecology referral for transvaginal ultrasound (endometrial thickness) and endometrial sampling, as endometrial cancer must be excluded",
+"Start HRT",
+"Antibiotics"
+],
+"a": 1,
+"w": [
+"Cancer must be excluded first.",
+null,
+"Inappropriate.",
+"Not indicated."
+],
+"e": "Rosen's notes that postmenopausal bleeding is malignant until proven otherwise. Endometrial cancer is the most common gynaecological cancer in Australia.",
+"p": [
+"Any postmenopausal bleeding needs gynaecology to exclude cancer."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 34 Vaginal Bleeding, pp 273–275"
+]
+},
+{
+"id": "obs-65",
+"s": "og",
+"t": "Heavy menstrual bleeding in adolescence",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vaginal-bleeding",
+"bleeding-disorders"
+],
+"q": "A 14-year-old has had heavy menstrual bleeding since menarche, requiring transfusion now, with a history of nosebleeds. Which investigation is most important?",
+"o": [
+"Pelvic MRI",
+"Screen for an inherited bleeding disorder (von Willebrand panel, FBC, coagulation, ferritin), ideally before transfusion or hormonal therapy affects results; haematology input",
+"Thyroid ultrasound",
+"No investigation"
+],
+"a": 1,
+"w": [
+"Structural causes are uncommon at this age.",
+null,
+"Not the priority.",
+"Misses a common cause."
+],
+"e": "Rosen's notes that bleeding disorders, especially von Willebrand disease, are a common cause of heavy bleeding in adolescents. VWF levels rise with stress, oestrogen and pregnancy, so repeat testing may be needed.",
+"p": [
+"Teenage flooding from menarche: test for von Willebrand disease."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 34 Vaginal Bleeding, pp 274–275, 277",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 122 Disorders of Hemostasis, pp 1610–1613"
+]
+},
+{
+"id": "obs-66",
+"s": "og",
+"t": "Prepubertal vaginal bleeding",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vaginal-bleeding",
+"child-protection"
+],
+"q": "A 6-year-old girl has vaginal bleeding. What causes must be considered?",
+"o": [
+"Menarche",
+"Vaginal foreign body (commonly toilet paper), trauma including sexual abuse, urethral prolapse, vulvovaginitis (e.g. Group A strep, Shigella), precocious puberty, or tumour; a sensitive examination by an experienced clinician and child protection consideration",
+"Ovulation",
+"Nothing; observe"
+],
+"a": 1,
+"w": [
+"Abnormal at this age.",
+null,
+"Not applicable.",
+"Unsafe."
+],
+"e": "Rosen's lists foreign bodies, trauma and abuse among the causes of vaginal bleeding in children. Examination under anaesthesia may be needed. Follow child protection reporting requirements where abuse is suspected.",
+"p": [
+"Prepubertal bleeding: think foreign body and safeguarding."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 34 Vaginal Bleeding, pp 273–274, 276",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 849–852"
+]
+},
+{
+"id": "obs-67",
+"s": "og",
+"t": "Unstable non-pregnant vaginal haemorrhage",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vaginal-bleeding",
+"shock"
+],
+"q": "A non-pregnant woman with known fibroids has torrential vaginal bleeding with BP 80/50. What ED measures may control bleeding while awaiting gynaecology?",
+"o": [
+"Oral iron",
+"Resuscitation with blood products, IV tranexamic acid, IV oestrogen where available, uterine tamponade with a Foley catheter balloon or vaginal packing, and urgent gynaecology/IR (uterine artery embolisation or surgery)",
+"Ice packs",
+"Analgesia only"
+],
+"a": 1,
+"w": [
+"Not acute therapy.",
+null,
+"Ineffective.",
+"Inadequate."
+],
+"e": "Rosen's describes the approach to unstable vaginal bleeding: resuscitate, give hormonal and antifibrinolytic therapy, tamponade, and get definitive control.",
+"p": [
+"Torrential bleed: blood, TXA, a balloon, and call gynaecology."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 34 Vaginal Bleeding, pp 275–277"
+]
+},
+{
+"id": "msk-63",
+"s": "msk",
+"t": "Imaging in non-specific low back pain",
+"y": "scq",
+"d": "advanced",
+"g": [
+"back-pain",
+"imaging",
+"quality"
+],
+"q": "A 35-year-old has acute low back pain after lifting, without red flags. What does the Australian Low Back Pain Clinical Care Standard recommend?",
+"o": [
+"Lumbar X-ray to exclude fracture",
+"No routine imaging; reassurance, encourage activity, simple analgesia and physical therapies; avoid opioids where possible",
+"MRI within 24 hours",
+"Bed rest for a week"
+],
+"a": 1,
+"w": [
+"Low yield, with radiation and costs.",
+null,
+"Unnecessary without red flags.",
+"Bed rest delays recovery."
+],
+"e": "Rosen's back pain chapter advises imaging selectively, guided by red flags: cancer, infection, fracture, cauda equina, AAA. The ACSQHC standard (2022) addresses overuse of imaging and opioids.",
+"p": [
+"No red flags = no imaging."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 35 Back Pain, pp 278–283",
+"Australian Commission on Safety and Quality in Health Care. Low Back Pain Clinical Care Standard (2022)"
+]
+},
+{
+"id": "msk-64",
+"s": "msk",
+"t": "Opioids for acute back pain – OPAL",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"back-pain",
+"opioids",
+"evidence"
+],
+"q": "What did the Australian OPAL trial show about opioids (oxycodone–naloxone) for acute low back or neck pain?",
+"o": [
+"Opioids were superior to placebo",
+"Opioids were not superior to placebo for pain at 6 weeks, and were associated with more harmful opioid misuse at 1 year",
+"Opioids reduced time to recovery",
+"Opioids should be first-line"
+],
+"a": 1,
+"w": [
+"Not shown.",
+null,
+"Not shown.",
+"Not supported."
+],
+"e": "OPAL (Jones et al., Lancet 2023) adds to the evidence against routine opioids for acute spinal pain. Rosen's discusses analgesia for back pain.",
+"p": [
+"For acute back pain, oxycodone works no better than placebo."
+],
+"r": [
+"Jones CMP et al. Opioid analgesia for acute low back pain and neck pain (the OPAL trial). Lancet 2023;402:304–312",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 35 Back Pain, pp 279–280, 283"
+]
+},
+{
+"id": "msk-65",
+"s": "msk",
+"t": "Back pain – visceral mimics",
+"y": "scq",
+"d": "advanced",
+"g": [
+"back-pain",
+"aaa",
+"red-flags"
+],
+"q": "Which presentation of back pain most needs exclusion of a vascular or visceral cause?",
+"o": [
+"Mechanical pain worse with movement in a 30-year-old",
+"A 70-year-old smoker with sudden severe back or flank pain, hypotension or syncope (AAA), or back pain with fever and urinary symptoms (pyelonephritis), or tearing interscapular pain (dissection)",
+"Chronic pain unchanged for years",
+"Pain after gardening"
+],
+"a": 1,
+"w": [
+"Mechanical.",
+null,
+"Stable chronic pain.",
+"Mechanical."
+],
+"e": "Rosen's lists AAA, dissection, pyelonephritis, pancreatitis, renal colic and retroperitoneal haemorrhage as non-spinal causes of back pain. Older patients with 'renal colic' need their aorta imaged.",
+"p": [
+"Older patient with first-ever 'renal colic': scan the aorta."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 35 Back Pain, pp 278–282, 284"
+]
+},
+{
+"id": "tra-59",
+"s": "trauma",
+"t": "Lethal diamond of trauma",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"haemorrhage",
+"coagulopathy",
+"calcium"
+],
+"q": "During massive transfusion for trauma, ionised calcium is 0.82 mmol/L. Why does this matter?",
+"o": [
+"It is irrelevant",
+"Hypocalcaemia (from citrate in blood products and trauma) worsens coagulopathy and myocardial contractility; together with hypothermia, acidosis and coagulopathy it forms the 'lethal diamond'; replace calcium (e.g. 10 mL 10% calcium chloride) and target iCa >1.1 mmol/L",
+"Give bicarbonate instead",
+"Stop transfusion"
+],
+"a": 1,
+"w": [
+"Associated with mortality.",
+null,
+"Not the treatment.",
+"Dangerous."
+],
+"e": "Rosen's describes the triad of hypothermia, acidosis and coagulopathy in multiple trauma. Current practice adds hypocalcaemia. Monitor iCa during massive transfusion.",
+"p": [
+"Massive transfusion: check the calcium and replace it."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, pp 290–293",
+"National Blood Authority. Patient Blood Management Guidelines Module 1: Critical bleeding/massive transfusion (2011)"
+]
+},
+{
+"id": "tra-60",
+"s": "trauma",
+"t": "Tertiary survey",
+"y": "scq",
+"d": "advanced",
+"g": [
+"missed-injury",
+"trauma-systems"
+],
+"q": "Why is a tertiary survey performed in multiple trauma patients?",
+"o": [
+"It replaces imaging",
+"Missed injuries (often extremity fractures, hand/foot injuries, spinal and abdominal injuries) are common after the primary and secondary surveys; a complete head-to-toe re-examination and review of imaging within 24 hours reduces them",
+"Only for medicolegal reasons",
+"Only for children"
+],
+"a": 1,
+"w": [
+"It complements imaging.",
+null,
+"Clinical benefit.",
+"For all major trauma."
+],
+"e": "Rosen's notes that missed injuries occur in a significant proportion of patients with multiple trauma. Distracting injuries, intubation and intoxication contribute.",
+"p": [
+"Every major trauma patient gets a tertiary survey within 24 hours."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, pp 291, 293–294"
+]
+},
+{
+"id": "pae-63",
+"s": "paeds",
+"t": "Paediatric haemorrhagic shock",
+"y": "scq",
+"d": "advanced",
+"g": [
+"trauma",
+"shock"
+],
+"q": "A 4-year-old after a car crash has HR 160, capillary refill 4 s, cool peripheries, but BP 95/60. What is the correct interpretation and response?",
+"o": [
+"Normal BP means no shock",
+"Compensated haemorrhagic shock (hypotension is a late sign in children): blood (10 mL/kg PRBC, or balanced products) early, avoid large crystalloid volumes, identify the source, paediatric trauma team",
+"Give 60 mL/kg crystalloid",
+"Observe"
+],
+"a": 1,
+"w": [
+"Children maintain BP until about 30–40% of blood volume is lost.",
+null,
+"Excess crystalloid worsens coagulopathy.",
+"Dangerous."
+],
+"e": "Rosen's describes children's physiological reserve and late hypotension. Tachycardia and poor perfusion are the key signs. Current practice favours early blood.",
+"p": [
+"A tachycardic child with cool peripheries is in shock, whatever the BP."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, pp 305–306, 310–311"
+]
+},
+{
+"id": "pae-64",
+"s": "paeds",
+"t": "Handlebar injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"trauma",
+"abdominal"
+],
+"q": "A 9-year-old fell onto a bicycle handlebar 6 hours ago. He has epigastric pain, vomiting and a small circular bruise. Initial FAST is negative. What injury must be suspected?",
+"o": [
+"Muscle strain only",
+"Pancreatic or duodenal injury (including duodenal haematoma), which may have delayed presentation: lipase, CT with IV contrast, admit under surgery",
+"Splenic laceration only",
+"No injury"
+],
+"a": 1,
+"w": [
+"Dangerous assumption.",
+null,
+"Possible, but the vomiting and epigastric focus suggest the duodenum or pancreas.",
+"Unsafe."
+],
+"e": "Rosen's highlights handlebar injuries as a cause of pancreatic, duodenal and bowel injury in children. FAST is insensitive for retroperitoneal injury, and symptoms may develop late.",
+"p": [
+"Handlebar mark + vomiting = check the pancreas and duodenum."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, pp 320–322"
+]
+},
+{
+"id": "tra-61",
+"s": "trauma",
+"t": "Odontoid fracture in the elderly",
+"y": "scq",
+"d": "advanced",
+"g": [
+"c-spine",
+"geriatrics"
+],
+"q": "An 86-year-old fell from standing and hit her forehead. She has high neck pain, no neurological deficit. What is most appropriate?",
+"o": [
+"Canadian C-spine rule says no imaging",
+"CT cervical spine (age ≥65 is a high-risk criterion in the Canadian C-spine rule); odontoid (type II) fractures are common after low-energy falls in older people",
+"Plain X-ray only",
+"Discharge with collar"
+],
+"a": 1,
+"w": [
+"Age 65 or over mandates imaging.",
+null,
+"Insensitive in degenerative spines.",
+"Not without imaging."
+],
+"e": "Rosen's describes the high incidence of upper cervical fractures from low-energy falls in older people. Frailty and osteoporosis increase the risk.",
+"p": [
+"Older person + fall + neck pain = CT the C-spine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, pp 325–328"
+]
+},
+{
+"id": "tra-62",
+"s": "trauma",
+"t": "Anticoagulated older trauma patient",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"geriatrics",
+"anticoagulation",
+"head-injury"
+],
+"q": "A 79-year-old on warfarin (INR 2.8) fell and has a small subdural haematoma on CT, GCS 15. Which management is most appropriate?",
+"o": [
+"No reversal; recheck INR tomorrow",
+"Urgent reversal (4F-PCC plus IV vitamin K), neurosurgical discussion, admission for neurological observation, and review of the anticoagulation indication",
+"FFP only and wait",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Haematoma expansion risk is high.",
+null,
+"Slower and less effective than PCC.",
+"Unsafe."
+],
+"e": "Rosen's notes higher mortality in anticoagulated older trauma patients and the importance of early reversal. Delay increases haematoma expansion.",
+"p": [
+"Bleed on warfarin: PCC and vitamin K now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, pp 325–327, 329"
+]
+},
+{
+"id": "gov-72",
+"s": "gov",
+"t": "Haddon matrix",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"injury-prevention",
+"public-health"
+],
+"q": "The Haddon matrix is used in injury prevention. What does it describe?",
+"o": [
+"A triage tool",
+"A framework crossing phases (pre-event, event, post-event) with factors (host, agent/vehicle, physical environment, social environment) to identify prevention strategies",
+"A burns formula",
+"A trauma score"
+],
+"a": 1,
+"w": [
+"No.",
+null,
+"No.",
+"No."
+],
+"e": "Rosen's injury prevention chapter describes the Haddon matrix and the public health approach to injury. For example, for motor vehicle crashes: pre-event (driver fatigue, road design), event (seatbelts, airbags), post-event (trauma systems).",
+"p": [
+"Haddon: before, during and after, by person, vehicle and environment."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 40 Injury Prevention and Control, pp 330–331, 333"
+]
+},
+{
+"id": "gov-73",
+"s": "gov",
+"t": "ED brief alcohol intervention",
+"y": "scq",
+"d": "advanced",
+"g": [
+"injury-prevention",
+"alcohol"
+],
+"q": "A 22-year-old presents with an alcohol-related assault injury. Which ED intervention has evidence for reducing subsequent alcohol use and injury?",
+"o": [
+"Nothing; the ED is not the place",
+"Screening (e.g. AUDIT-C) and a brief motivational intervention (SBIRT), with referral for those with dependence",
+"Mandatory police notification",
+"Prescribing naltrexone to all"
+],
+"a": 1,
+"w": [
+"Injury presentations are a 'teachable moment'.",
+null,
+"Not routine.",
+"Only for selected patients."
+],
+"e": "Rosen's describes screening, brief intervention and referral in the ED. Evidence suggests reduced drinking and injury recurrence in some populations.",
+"p": [
+"An alcohol-related injury is a teachable moment."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 40 Injury Prevention and Control, pp 333, 335, 337"
+]
+},
+{
+"id": "gov-74",
+"s": "gov",
+"t": "Child drowning prevention",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"injury-prevention",
+"drowning",
+"paediatric"
+],
+"q": "Which intervention has the strongest evidence for preventing toddler drowning in home swimming pools in Australia?",
+"o": [
+"Swimming lessons alone",
+"Four-sided isolation pool fencing with self-closing, self-latching gates, plus active adult supervision",
+"Floatation devices",
+"Pool alarms only"
+],
+"a": 1,
+"w": [
+"Helpful, but not sufficient for toddlers.",
+null,
+"False security.",
+"Inferior."
+],
+"e": "Rosen's injury prevention chapter discusses drowning prevention. Australian legislation mandates pool fencing, and four-sided isolation fencing is the most effective measure.",
+"p": [
+"Pool fence + supervision saves toddlers."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 40 Injury Prevention and Control, pp 330, 334",
+"Royal Life Saving Society – Australia. National Drowning Report (current)"
+]
+},
+{
+"id": "gov-75",
+"s": "gov",
+"t": "Falls prevention in older adults",
+"y": "scq",
+"d": "advanced",
+"g": [
+"injury-prevention",
+"falls",
+"geriatrics"
+],
+"q": "An 80-year-old is discharged after a fall without serious injury. Which ED action best reduces future falls and injury?",
+"o": [
+"None, as no injury was found",
+"Identify risk factors (medications such as sedatives and antihypertensives, orthostasis, vision, gait, home hazards) and refer for multifactorial falls assessment (GP/falls clinic/physiotherapy/OT)",
+"Prescribe a walking stick only",
+"Advise bed rest"
+],
+"a": 1,
+"w": [
+"A missed opportunity. Falls recur.",
+null,
+"Insufficient alone.",
+"Harmful."
+],
+"e": "Rosen's notes that falls are the leading cause of injury in older adults. Multifactorial interventions reduce falls. Consider fracture risk and osteoporosis treatment too.",
+"p": [
+"A fall without injury is a warning. Refer."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 40 Injury Prevention and Control, pp 336–339"
+]
+},
+{
+"id": "gov-76",
+"s": "gov",
+"t": "Child restraints and helmets",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"injury-prevention",
+"paediatric",
+"road-safety"
+],
+"q": "A 3-year-old was a front-seat passenger in an adult seatbelt during a crash. Which injury-prevention counselling point is correct under Australian law?",
+"o": [
+"Children may sit in the front at any age",
+"Children under 4 years must use an approved rear- or forward-facing child restraint (and under 7 may not sit in the front seat unless all rear seats are occupied by younger children); adult belts on small children cause 'seatbelt syndrome' injuries",
+"Lap belts are safest",
+"Restraints are optional for short trips"
+],
+"a": 1,
+"w": [
+"Not lawful.",
+null,
+"Lap belts cause abdominal and spinal injuries.",
+"Not lawful."
+],
+"e": "Rosen's describes the effectiveness of child restraints and helmets. Australian Road Rules set age-based restraint requirements. Seatbelt syndrome is a pattern of Chance fracture plus hollow viscus injury.",
+"p": [
+"Right restraint for age, and keep them in the back seat."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 40 Injury Prevention and Control, pp 331, 333, 336–337",
+"National Transport Commission. Australian Road Rules: rules 266 (children under 7)"
+]
+}
+]

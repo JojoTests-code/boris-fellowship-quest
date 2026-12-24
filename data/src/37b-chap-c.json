@@ -1,0 +1,37 @@
+[
+{
+"id": "obs-68",
+"s": "og",
+"t": "Pelvic pain – PID diagnosis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pelvic-pain",
+"pid",
+"sti"
+],
+"q": "A sexually active 20-year-old has lower abdominal pain with cervical motion tenderness and adnexal tenderness. β-hCG is negative and there is no other cause. What is the appropriate management?",
+"o": [
+"Wait for STI NAAT results before treating",
+"Treat empirically for PID now (minimum clinical criteria met): ceftriaxone plus doxycycline plus metronidazole per Australian guidelines; test for chlamydia/gonorrhoea/M. genitalium; partner notification; admit if severe, pregnant, TOA or failed oral therapy",
+"Ultrasound only and discharge",
+"Remove any IUD immediately in all cases"
+],
+"a": 1,
+"w": [
+"Delay increases the risk of infertility and ectopic pregnancy.",
+null,
+"Inadequate.",
+"Not routinely required."
+],
+"e": "Rosen's notes that PID is a clinical diagnosis with a low threshold for treatment, because missing it has serious sequelae. Consider tubo-ovarian abscess if the patient is very unwell or has a mass.",
+"p": [
+"Cervical motion tenderness + negative hCG = treat for PID now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 33 Acute Pelvic Pain in Women, pp 267–270",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Pelvic inflammatory disease",
+"ASHM. Australian STI Management Guidelines: PID"
+]
+}
+]

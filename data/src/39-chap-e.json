@@ -21,7 +21,7 @@
 "Does not address the restriction.",
 null,
 "May be needed for inhalation injury, but not for restriction.",
-"Worsens barotrauma."
+"PEEP doesn't fix the restrictive eschar. Escharotomy does."
 ],
 "e": "Rosen's describes escharotomy for circumferential burns that restrict ventilation or compromise limb perfusion. Discuss with a burns unit, though it may be needed before transfer.",
 "p": [
@@ -51,10 +51,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Inadequate.",
+"Irrigation alone doesn't neutralise fluoride ions.",
 null,
-"Not effective.",
-"Not used."
+"Steroids don't treat HF burns.",
+"Bicarbonate isn't used for HF."
 ],
 "e": "Rosen's describes how fluoride ions bind calcium and magnesium, causing deep tissue injury and potentially fatal hypocalcaemia and arrhythmias. Pain out of proportion to visible injury is typical. Relief of pain is the endpoint of treatment.",
 "p": [
@@ -86,8 +86,8 @@ null,
 "w": [
 "Delay worsens injury.",
 null,
-"Not the priority.",
-"Contraindicated."
+"Irrigation comes first.",
+"Patching traps the chemical against the eye."
 ],
 "e": "Rosen's notes that alkalis cause liquefactive necrosis and penetrate deeply. Speed of irrigation determines outcome. Limbal ischaemia indicates a poor prognosis.",
 "p": [
@@ -184,7 +184,7 @@ null,
 "Exothermic reactions worsen injury.",
 null,
 "Delays decontamination.",
-"Insufficient."
+"One minute is insufficient. Irrigate copiously."
 ],
 "e": "Rosen's chemical injury chapter emphasises early, prolonged water irrigation, with a few exceptions such as elemental metals.",
 "p": [
@@ -216,7 +216,7 @@ null,
 "Clinicians are often wrong about this, which affects legal proceedings.",
 null,
 "Destroys evidence. Cut around the holes.",
-"Loses evidence."
+"Washing first destroys forensic evidence."
 ],
 "e": "Rosen's forensic chapter recommends objective description, and preserving clothing and projectiles (handled by hand or rubber-tipped instruments, placed in paper bags) with a chain of custody.",
 "p": [
@@ -245,9 +245,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Evidence destroyed.",
+"Metal instruments mark the bullet and break the chain of custody.",
 null,
-"Inappropriate.",
+"The bullet is evidence and goes to police with chain of custody.",
 "Can damage the evidence."
 ],
 "e": "Rosen's describes the evidence handling practices important for criminal proceedings.",
@@ -347,7 +347,7 @@ null,
 "The window is 72 hours.",
 null,
 "It may be indicated depending on risk.",
-"Do not delay."
+"PEP should start as soon as possible. Waiting delays it."
 ],
 "e": "Rosen's describes STI and HIV prophylaxis after sexual assault. ASHM national PEP guidelines direct decisions by exposure type and source risk. Also give hepatitis B vaccination or immunoglobulin, and STI prophylaxis or testing.",
 "p": [
@@ -380,7 +380,7 @@ null,
 "w": [
 "Adults generally decide about reporting, except where mandatory reporting applies.",
 null,
-"Not necessary.",
+"Forensic samples can be stored while she decides about police involvement.",
 "Misses medical care (PEP, emergency contraception, injuries) and the time-sensitive collection of evidence."
 ],
 "e": "Rosen's notes that informed consent and patient autonomy are central. Get specialist sexual assault services involved early.",
@@ -410,10 +410,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Victim-blaming.",
+"Asking why she didn't resist is victim-blaming.",
 null,
-"Not appropriate.",
-"Victim-blaming."
+"Medical care shouldn't wait for police.",
+"Judging intoxication is victim-blaming."
 ],
 "e": "Rosen's discusses the psychological response to sexual assault and the clinician's role in reducing re-traumatisation.",
 "p": [
@@ -442,9 +442,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Asking in front of the partner is dangerous.",
 null,
-"Misses many cases.",
+"Many victims have no visible injuries.",
 "Patients generally find screening acceptable, and many disclose only when asked."
 ],
 "e": "Rosen's discusses screening and the safety of asking. Pregnancy is a high-risk period. In many Australian states, routine antenatal screening is standard.",
@@ -510,7 +510,7 @@ null,
 "Insufficient for future protection orders.",
 null,
 "Undermines her future legal options.",
-"Can imply doubt."
+"'Alleged' can imply doubt. Use the patient's own words."
 ],
 "e": "Rosen's describes documentation that supports protection orders and prosecution.",
 "p": [
@@ -539,7 +539,7 @@ null,
 ],
 "a": 1,
 "w": [
-"False.",
+"Pregnancy often escalates IPV rather than protecting against it.",
 null,
 "False. IPV crosses all demographics.",
 "The abdomen, breasts and genitals are often targeted."
@@ -573,8 +573,8 @@ null,
 "w": [
 "Common accidental injury.",
 null,
-"Consistent history.",
-"Common."
+"A fracture with a consistent mechanism doesn't suggest neglect.",
+"UTIs are common and don't indicate neglect alone."
 ],
 "e": "Rosen's describes physical, psychological, sexual and financial abuse, neglect and self-neglect. Neglect is the most common form.",
 "p": [
@@ -596,7 +596,7 @@ null,
 ],
 "q": "An older patient with mild cognitive impairment says her son controls her bank account, she has no money for food, and he pressures her to sign documents. What is the appropriate ED action?",
 "o": [
-"Not a medical issue",
+"It is a family matter outside the medical role",
 "Recognise likely financial abuse; assess capacity and safety, involve social work, and refer to elder abuse services (e.g. the state elder abuse helpline/Office of the Public Advocate); consider guardianship/administration applications",
 "Ask the son for his view in front of her",
 "Discharge with the son"
@@ -605,8 +605,8 @@ null,
 "w": [
 "It affects her health and safety.",
 null,
-"Unsafe.",
-"Unsafe."
+"Questioning the son in front of her is unsafe.",
+"Discharging her with the possible abuser is unsafe."
 ],
 "e": "Rosen's notes that financial abuse is common and often accompanies other forms. Australian jurisdictions vary in reporting requirements. Aged care has compulsory reporting under the Serious Incident Response Scheme.",
 "p": [
@@ -704,8 +704,8 @@ null,
 "w": [
 "Possible, but not the mechanism here.",
 null,
-"Not likely.",
-"Not indicated."
+"Drowsiness on high-flow oxygen in COPD is hypercapnia until proven otherwise.",
+"Naloxone isn't indicated without opioid exposure."
 ],
 "e": "Rosen's discusses oxygen-induced hypercapnia in COPD. Titrated oxygen reduces mortality (Austin et al., BMJ 2010, a Tasmanian prehospital RCT).",
 "p": [

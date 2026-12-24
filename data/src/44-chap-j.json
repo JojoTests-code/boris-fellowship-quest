@@ -20,7 +20,7 @@
 "w": [
 "Not recommended for vigorous infants.",
 null,
-"Not recommended.",
+"Delayed clamping means 30–60 seconds or more, not 10 minutes. Very long delays risk polycythaemia and hypothermia.",
 "Cord milking is not recommended below 28 weeks (risk of intraventricular haemorrhage)."
 ],
 "e": "Rosen's describes delivery-room care. ANZCOR guidelines recommend delayed clamping.",
@@ -55,7 +55,7 @@ null,
 "Unsafe under 28 days.",
 null,
 "Inadequate for an infant under 28 days, who needs IV antibiotics after a full septic screen.",
-"Unsafe."
+"Neonates under 28 days with fever need a full septic workup and antibiotics."
 ],
 "e": "Rosen's describes the febrile infant. Under 28 days, the risk of bacteraemia and meningitis is high. Rules such as PECARN febrile infant and Aussie Step-by-Step apply to older infants.",
 "p": [
@@ -85,10 +85,10 @@ null,
 ],
 "a": 1,
 "w": [
-"None are supported.",
+"None of these is supported for routine use in bronchiolitis.",
 null,
 "Bronchiolitis is viral. Antibiotics add harm without benefit.",
-"Not supported."
+"Chest physiotherapy isn't supported."
 ],
 "e": "Rosen's discusses bronchiolitis management. The PARIS trial (Franklin, NEJM 2018) showed fewer treatment escalations with HFNC.",
 "p": [
@@ -184,7 +184,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Insufficient.",
+"A large effusion with persistent fever needs drainage, not oral antibiotics.",
 null,
 "Steroids don't treat empyema.",
 "Unsafe while febrile with a large effusion."
@@ -216,7 +216,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Discharging a young infant with pertussis is dangerous because of apnoea risk.",
 null,
 "Asthma at 6 weeks is not a diagnosis, and asthma does not cause lymphocytosis.",
 "Croup causes a barking cough and stridor, not paroxysms with apnoea."
@@ -248,7 +248,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Incomplete.",
+"Covering pneumococcus alone misses Pseudomonas and S. aureus.",
 null,
 "Not the typical CF pathogen.",
 "Bacterial exacerbations are common. Antibiotics are standard."
@@ -280,9 +280,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Contraindicated.",
+"Antimotility agents are contraindicated in children.",
 null,
-"Not first-line.",
+"IV fluids aren't first-line for moderate dehydration.",
 "Not recommended in children."
 ],
 "e": "Rosen's describes paediatric gastroenteritis management. Ondansetron reduces IV fluid use and admissions.",
@@ -312,7 +312,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Rapid hypotonic fluid risks cerebral oedema in hypernatraemia.",
 null,
 "Fluid restriction worsens dehydration.",
 "Hypertonic saline raises the sodium further."
@@ -344,10 +344,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Less reliable.",
+"Less reliable than CRT, turgor and respiratory pattern.",
 null,
-"Less reliable.",
-"Less reliable."
+"Less reliable as a single sign.",
+"A dry mouth is affected by mouth breathing and recent drinking, so it is a poor single predictor."
 ],
 "e": "Rosen's describes dehydration assessment (Steiner, JAMA 2004).",
 "p": [
@@ -380,7 +380,7 @@ null,
 "Delay reduces salvage.",
 null,
 "Treating torsion as infection risks losing the testis.",
-"Unsafe."
+"Torsion needs urgent surgery. Delay loses the testis."
 ],
 "e": "Rosen's describes torsion. Salvage falls rapidly after 6 hours.",
 "p": [
@@ -409,7 +409,7 @@ null,
 ],
 "a": 1,
 "w": [
-"High contamination.",
+"Bag specimens have high contamination rates.",
 null,
 "Contamination rates are similar to bags.",
 "A specimen is needed before antibiotics to confirm UTI."
@@ -443,7 +443,7 @@ null,
 "w": [
 "Infection, thrombosis and hypovolaemia occur.",
 null,
-"Incomplete.",
+"Infection and thrombosis are major risks too, not hypertension alone.",
 "Periorbital oedema here is due to low albumin, not allergy."
 ],
 "e": "Rosen's describes nephrotic syndrome. Minimal change disease is the most common cause and responds to steroids.",
@@ -473,7 +473,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Labelling shunt failure as gastroenteritis is dangerous.",
 null,
 "Contraindicated without neurosurgical input.",
 "Shunt obstruction can cause rapid deterioration."
@@ -507,7 +507,7 @@ null,
 "w": [
 "The fetal dose is far below any threshold. Termination is never indicated for diagnostic radiation.",
 null,
-"Dangerous.",
+"Avoiding imaging when PE is suspected is dangerous.",
 "Not practical for PE."
 ],
 "e": "Rosen's describes radiation risk in pregnancy. Abdominal CT doses are higher but still usually under 50 mGy.",
@@ -540,7 +540,7 @@ null,
 "Sensitisation can occur in the first trimester.",
 null,
 "Not relevant to alloimmunisation.",
-"Not indicated."
+"Antibiotics aren't indicated for threatened miscarriage."
 ],
 "e": "Rosen's describes Rh immunisation. The National Blood Authority anti-D guidelines specify doses.",
 "p": [
@@ -570,7 +570,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Harmful.",
+"Steroids are safe and necessary in pregnancy. Uncontrolled asthma harms the fetus.",
 null,
 "Salbutamol is safe and first-line in pregnancy.",
 "Delays treatment. Hypoxia harms the fetus."
@@ -605,7 +605,7 @@ null,
 "Teratogenic in the first trimester.",
 null,
 "Untreated thyroid storm is life-threatening to mother and fetus.",
-"Contraindicated."
+"Radioactive iodine is contraindicated in pregnancy."
 ],
 "e": "Rosen's describes thyroid disease in pregnancy.",
 "p": [
@@ -634,10 +634,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Safe.",
+"Labetalol is safe in pregnancy.",
 null,
-"Safe.",
-"Safe."
+"Nifedipine is safe in pregnancy.",
+"Methyldopa is safe in pregnancy."
 ],
 "e": "Rosen's describes teratogenic drugs. Other examples include warfarin, valproate, isotretinoin and tetracyclines.",
 "p": [
@@ -666,10 +666,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Contraindicated.",
+"Codeine is contraindicated (ultra-rapid metabolisers cause infant toxicity).",
 null,
-"Caution.",
-"Avoid."
+"Long-term tramadol needs caution.",
+"Pethidine should be avoided."
 ],
 "e": "Rosen's describes drug therapy in lactation. Most drugs are compatible with breastfeeding.",
 "p": [

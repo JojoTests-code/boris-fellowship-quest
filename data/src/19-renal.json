@@ -167,14 +167,14 @@ null,
 ],
 "q": "A chronically hyponatraemic (Na 112) alcoholic patient is being treated. What is the safe correction limit?",
 "o": [
-"No limit",
+"Correct to normal (135) within 24 hours",
 "No more than 8 mmol/L in 24 hours in high-risk patients (malnutrition, alcohol, hypokalaemia, liver disease)",
 "20 mmol/L in 24 h",
 "Correct fully in 6 hours"
 ],
 "a": 1,
 "w": [
-"Osmotic demyelination risk.",
+"A 23 mmol/L rise in a day in a malnourished drinker risks osmotic demyelination.",
 null,
 "Exceeds safe limits. It risks osmotic demyelination in a malnourished patient.",
 "Rapid full correction risks osmotic demyelination."
@@ -1504,14 +1504,14 @@ null,
 "o": [
 "CT KUB for every episode",
 "Point-of-care or formal ultrasound (to look for hydronephrosis), with CT reserved for diagnostic uncertainty, infection, failed analgesia or planned intervention",
-"No follow-up",
+"Repeat non-contrast CT KUB at every presentation",
 "MRI"
 ],
 "a": 1,
 "w": [
 "Radiation exposure accumulates.",
 null,
-"Follow-up is needed.",
+"Recurrent typical colic responding to analgesia doesn't need repeated CT radiation. Ultrasound for hydronephrosis is enough.",
 "MRI is costly and less available. Ultrasound or low-dose CT is preferred."
 ],
 "e": "An ultrasound-first strategy reduces radiation without worse outcomes (Smith-Bindman, NEJM 2014). Low-dose CT KUB is the gold standard when needed. Consider ultrasound first in young and pregnant patients.",

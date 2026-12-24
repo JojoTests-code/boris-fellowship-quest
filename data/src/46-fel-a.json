@@ -187,7 +187,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Outdated teaching.",
+"Outdated. Modern low-pressure cuffed tubes with monitored pressure are safe and reduce tube changes and leak.",
 null,
 "Stenosis risk relates to excessive pressure, which is controlled by monitoring.",
 "Oversizing risks airway trauma."
@@ -248,14 +248,14 @@ null,
 "Continue ventilation alone",
 "Start chest compressions at a 3:1 ratio with ventilation (90 compressions + 30 breaths/min), increase oxygen to 100%, consider intubation, and prepare adrenaline (10–30 microg/kg IV via UVC) if HR stays below 60",
 "Adrenaline via ETT immediately without compressions",
-"Sodium bicarbonate"
+"Sodium bicarbonate 2 mmol/kg via UVC"
 ],
 "a": 1,
 "w": [
 "HR below 60 despite adequate ventilation needs compressions.",
 null,
 "IV adrenaline is preferred, and compressions must start first.",
-"Not routine."
+"Bicarbonate isn't part of the routine newborn algorithm. Ventilation, compressions and adrenaline come first."
 ],
 "e": "Rosen's describes neonatal resuscitation. The ratio differs from paediatric CPR because neonatal arrest is almost always respiratory.",
 "p": [
@@ -288,7 +288,7 @@ null,
 "w": [
 "Lactate is often normal early. A normal level does not exclude ischaemia.",
 null,
-"Insensitive.",
+"A plain film is normal in most early mesenteric ischaemia and delays CTA.",
 "Irrelevant to the likely diagnosis."
 ],
 "e": "Rosen's highlights mesenteric ischaemia as a dangerous diagnosis in older patients, with pain out of proportion to the examination. Mortality rises with delay.",
@@ -347,14 +347,14 @@ null,
 "o": [
 "Norovirus only",
 "Opportunistic organisms: Cryptosporidium, Microsporidia, Cystoisospora, CMV colitis, MAC, plus usual bacteria and C. difficile; stool PCR/ova and cysts, CMV testing, possibly colonoscopy; ART is key to resolution",
-"Only Salmonella",
+"Salmonella and Campylobacter only",
 "No testing; start loperamide"
 ],
 "a": 1,
 "w": [
 "Norovirus is acute, not chronic.",
 null,
-"Too narrow.",
+"These cause acute diarrhoea. Chronic diarrhoea at a CD4 of 30 needs opportunistic organisms sought.",
 "Misses treatable causes."
 ],
 "e": "Rosen's describes chronic diarrhoea in the immunocompromised.",
@@ -420,8 +420,8 @@ null,
 "w": [
 "Unnecessary radiation, with a cancer risk.",
 null,
-"No role.",
-"Not practical."
+"Skull films miss intracranial injury and have no place in the PECARN or PREDICT pathways.",
+"MRI usually needs sedation and isn't indicated in a very-low-risk child."
 ],
 "e": "Rosen's describes paediatric head injury and radiation risk. PECARN (Kuppermann 2009) and the Australasian PREDICT validation support it. Frontal haematomas are lower risk than parietal or occipital ones.",
 "p": [
@@ -447,14 +447,14 @@ null,
 "Discharge if neurologically stable",
 "Child protection notification; skeletal survey, ophthalmology (retinal haemorrhages), bloods (FBC, coagulation, LFT, lipase), and sibling assessment; admit",
 "Repeat CT in a week",
-"MRI only"
+"MRI brain, then discharge if no new bleeding"
 ],
 "a": 1,
 "w": [
 "Unsafe. The history doesn't fit the injury.",
 null,
 "Misses the abuse work-up.",
-"Incomplete."
+"Imaging alone misses the abuse work-up (skeletal survey, eyes, siblings) and leaves the child at risk."
 ],
 "e": "Rosen's describes inflicted injury in paediatric trauma. A history inconsistent with developmental stage (a 4-month-old rarely rolls far) is a red flag.",
 "p": [
@@ -479,15 +479,15 @@ null,
 "o": [
 "CT first, then ophthalmology in the morning",
 "Immediate lateral canthotomy and inferior cantholysis in the ED (within about 90–120 minutes of vision loss), then imaging",
-"Topical timolol only",
-"Ice packs"
+"Topical timolol and IV acetazolamide only",
+"Ice packs and head elevation, then review"
 ],
 "a": 1,
 "w": [
 "Delay causes permanent blindness.",
 null,
-"Insufficient.",
-"Insufficient."
+"IOP-lowering drugs are adjuncts. They don't decompress the orbit, and vision is lost within about 2 hours.",
+"Conservative measures don't relieve orbital compartment pressure."
 ],
 "e": "Rosen's describes retrobulbar haemorrhage. It is a clinical diagnosis, and canthotomy should not wait for CT.",
 "p": [
@@ -511,14 +511,14 @@ null,
 "o": [
 "Outpatient review in 2 weeks",
 "Urgent maxillofacial/ophthalmic surgery (within 24–48 hours) to release entrapped muscle; the oculocardiac reflex can cause bradycardia and syncope",
-"Steroids only",
+"Oral steroids and review in 2 weeks",
 "Discharge with nose-blowing precautions"
 ],
 "a": 1,
 "w": [
 "Muscle ischaemia causes permanent diplopia.",
 null,
-"Not sufficient.",
+"Steroids may reduce swelling but don't free an entrapped muscle, which becomes ischaemic.",
 "Unsafe with entrapment."
 ],
 "e": "Rosen's describes orbital blowout fractures and entrapment. Children's elastic bones produce trapdoor fractures.",
@@ -550,8 +550,8 @@ null,
 "w": [
 "CT misses bowel injury, and free fluid is a warning sign.",
 null,
-"Too late.",
-"Unsafe."
+"Bowel injury can declare itself within hours as peritonitis or sepsis.",
+"Free fluid without solid organ injury needs admission and serial examination."
 ],
 "e": "Rosen's describes seatbelt injuries: hollow viscus injury and Chance fractures. CT sensitivity for bowel injury is limited.",
 "p": [
@@ -583,7 +583,7 @@ null,
 "w": [
 "Unstable patients should not go to CT.",
 null,
-"Delay.",
+"A non-responder with a positive FAST is bleeding into the abdomen. Repeat scanning only delays haemorrhage control.",
 "Unnecessary when FAST is positive."
 ],
 "e": "Rosen's describes FAST in unstable patients. A positive FAST in a non-responder means theatre.",
@@ -615,8 +615,8 @@ null,
 "w": [
 "The innocent appearance hides extensive tracking. Delay increases amputation.",
 null,
-"Insufficient.",
-"Contraindicated."
+"Elevation doesn't remove the injected paint, which causes ongoing chemical necrosis.",
+"Steroid injection adds pressure and has no role."
 ],
 "e": "Rosen's describes high-pressure injection injuries. Outcome depends on the material and the time to debridement.",
 "p": [
@@ -640,15 +640,15 @@ null,
 "o": [
 "Oral antibiotics and review",
 "Kanavel signs: IV antibiotics (anti-staphylococcal ± streptococcal cover), elevation, and urgent hand surgery for sheath irrigation",
-"Steroid injection",
+"Steroid injection into the tendon sheath",
 "Incision over the finger pulp in ED"
 ],
 "a": 1,
 "w": [
-"Inadequate.",
+"Pyogenic tenosynovitis needs IV antibiotics and usually surgical washout.",
 null,
-"Contraindicated.",
-"Wrong procedure."
+"Injecting steroid into an infected sheath worsens infection.",
+"A pulp incision drains a felon, not the flexor sheath."
 ],
 "e": "Rosen's describes flexor tenosynovitis and the Kanavel signs. Delay risks tendon necrosis.",
 "p": [
@@ -710,9 +710,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Low risk.",
+"Clean, early-closed scalp wounds have a low infection rate. Prophylaxis gives no benefit.",
 null,
-"Low risk.",
+"Simple, clean lacerations don't benefit from prophylaxis.",
 "Low risk, as the face has a good blood supply."
 ],
 "e": "Rosen's describes the limited role of prophylactic antibiotics in simple wounds and the risk factors for infection.",
@@ -777,7 +777,7 @@ null,
 "Dangerous with multiple magnets.",
 null,
 "Can promote attraction across loops.",
-"Too late."
+"Magnets attract across loops within hours to days, causing perforation. A week is far too late."
 ],
 "e": "Rosen's describes magnet ingestion. A single magnet may pass, but multiple magnets (or a magnet plus metal) need retrieval.",
 "p": [
@@ -809,7 +809,7 @@ null,
 "Poor Pasteurella activity.",
 null,
 "Poor Pasteurella activity.",
-"No anaerobic cover."
+"Ciprofloxacin has no reliable anaerobic or streptococcal cover."
 ],
 "e": "Rosen's describes the high infection rate of cat bites, especially on the hand.",
 "p": [
@@ -874,10 +874,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Ludwig angina can obstruct the airway within hours. It needs admission and airway planning.",
 null,
 "Not before securing the airway.",
-"Adjunct only."
+"Steroids may reduce oedema but don't replace airway management and antibiotics."
 ],
 "e": "Rosen's describes Ludwig angina, which can cause rapid airway obstruction.",
 "p": [
@@ -906,10 +906,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Local.",
+"Localised to the tooth.",
 null,
-"Local.",
-"Local."
+"Localised dental pain.",
+"Localised to the gum."
 ],
 "e": "Rosen's describes deep space spread of dental infections.",
 "p": [
@@ -940,8 +940,8 @@ null,
 "w": [
 "Ineffective for posterior bleeding.",
 null,
-"Unsafe.",
-"Ineffective."
+"Ongoing posterior bleeding in an anticoagulated patient is life-threatening.",
+"Cautery is for an anterior bleeding point. It can't reach a posterior source."
 ],
 "e": "Rosen's describes posterior epistaxis. Posterior packs are poorly tolerated and require admission.",
 "p": [
@@ -972,8 +972,8 @@ null,
 "w": [
 "The canal is normal.",
 null,
-"No infection.",
-"Not indicated."
+"The canal and drum are normal, so there's no external or middle ear infection.",
+"There's no wax. Syringing delays treatment."
 ],
 "e": "Rosen's discusses sudden hearing loss. Weber lateralises away from a sensorineural loss.",
 "p": [
@@ -1002,10 +1002,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Inadequate.",
+"A pH below 7.2 predicts failure of antibiotics alone. Drainage is needed.",
 null,
 "This is an exudate from infection, not fluid overload. Diuretics won't clear it.",
-"Delayed."
+"Delay lets the collection organise into fibrinous empyema that needs surgery."
 ],
 "e": "Rosen's describes Light criteria and the indications for drainage.",
 "p": [
@@ -1038,7 +1038,7 @@ null,
 "Not required in stable patients.",
 null,
 "Only for recurrence or a persistent leak.",
-"Not always."
+"Brown et al. showed that stable patients can be managed without intervention."
 ],
 "e": "Rosen's discusses pleural disease. Conservative care is an option for stable patients with reliable follow-up.",
 "p": [
@@ -1064,14 +1064,14 @@ null,
 "o": [
 "Effusion size alone",
 "Right atrial systolic collapse and right ventricular diastolic collapse, a plethoric IVC, and respiratory variation in mitral inflow; treat with pericardiocentesis (fluid bolus as a temporising measure; avoid positive pressure ventilation if possible)",
-"Left ventricular hypertrophy",
+"Concentric left ventricular hypertrophy",
 "Normal IVC collapse"
 ],
 "a": 1,
 "w": [
 "Rate of accumulation matters more than size.",
 null,
-"Irrelevant.",
+"LVH doesn't indicate tamponade physiology.",
 "A collapsing IVC argues against tamponade."
 ],
 "e": "Rosen's describes tamponade. Intubation can precipitate arrest.",
@@ -1104,7 +1104,7 @@ null,
 "Unsafe. NSAIDs may worsen myocarditis.",
 null,
 "Coronaries are normal.",
-"Contraindicated."
+"Exertion in acute myocarditis can precipitate fatal arrhythmia."
 ],
 "e": "Rosen's describes myocarditis. Athletes must avoid competitive sport.",
 "p": [

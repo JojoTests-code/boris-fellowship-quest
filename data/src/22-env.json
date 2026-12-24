@@ -44,14 +44,14 @@ null,
 "o": [
 "Temperature-correct and aim for corrected pH 7.40",
 "Use uncorrected values (alpha-stat), aiming for uncorrected pH about 7.40 and PaCO2 about 40 mmHg",
-"Ignore the gas",
+"Correct the values to 28 °C (pH-stat) and target those",
 "Hyperventilate to pH 7.6"
 ],
 "a": 1,
 "w": [
 "Rosen's notes that targeting corrected values reduces cerebral and coronary flow and increases VF.",
 null,
-"Gas is still useful.",
+"In ED rewarming, alpha-stat (uncorrected values at 37 °C) is used. pH-stat correction isn't standard.",
 "Excess alkalosis is harmful."
 ],
 "e": "Analysers warm the sample to 37 °C. The alpha-stat approach uses uncorrected values, which keeps the intracellular pH offset normal and protects the myocardium.",
@@ -141,14 +141,14 @@ null,
 "To prevent shivering",
 "Rough movement and upright posture can precipitate VF and hypotension; peripheral rewarming can worsen core afterdrop",
 "To preserve warmth only",
-"It doesn't matter"
+"To allow faster transport by stretcher"
 ],
 "a": 1,
 "w": [
 "Shivering is usually absent below about 32 °C.",
 null,
 "The main reason is to avoid triggering VF in an irritable cold myocardium.",
-"Rough handling can precipitate VF."
+"Handling gently is about avoiding VF in an irritable cold myocardium, not logistics."
 ],
 "e": "The cold myocardium is irritable. Rosen's describes core temperature afterdrop: cold blood from the periphery returning to the core, worsened by rewarming the extremities first. Rewarm the trunk first and avoid thawing frostbite before core temperature is stabilised.",
 "p": [
@@ -517,7 +517,7 @@ null,
 "o": [
 "Fly immediately",
 "Wait at least 18 hours after repetitive dives (12 hours after a single no-decompression dive), longer after DCI treatment",
-"No restrictions",
+"Flying is safe once any symptoms resolve",
 "Wait 2 hours"
 ],
 "a": 1,
@@ -998,14 +998,14 @@ null,
 "Decide whether to give antivenom",
 "Swab of the bite site may help choose the antivenom type in an envenomed patient where the snake is unknown; it doesn't diagnose envenomation",
 "Test urine to diagnose envenomation",
-"Not useful at all"
+"It is a reliable test to diagnose envenomation"
 ],
 "a": 1,
 "w": [
 "A positive SVDK doesn't mean envenomation; a negative doesn't exclude it.",
 null,
 "The SVDK isn't used to diagnose envenomation. Clinical and laboratory features decide that.",
-"It has a limited role."
+"A positive SVDK shows venom presence, not clinical envenomation. Decisions rely on clinical and laboratory findings."
 ],
 "e": "Antivenom is given for evidence of envenomation (clinical or lab: coagulopathy, neurotoxicity, myotoxicity), not because of SVDK results. Many centres use polyvalent or regional antivenom combinations. Serial bloods: INR, aPTT, fibrinogen, CK, FBC, creatinine. Repeat 1 h after bandage removal, then 6 h and 12 h.",
 "p": [
@@ -1159,14 +1159,14 @@ null,
 ],
 "q": "An adult had generalised urticaria and wheeze after a bee sting, settled with IM adrenaline. What should happen on discharge?",
 "o": [
-"No follow-up needed",
+"No follow-up; single reactions rarely recur",
 "Adrenaline autoinjector prescription and training, ASCIA action plan, and referral to an allergist/immunologist for venom immunotherapy assessment",
 "Oral antihistamines only",
 "Avoid all insects"
 ],
 "a": 1,
 "w": [
-"High risk of recurrence.",
+"Systemic sting reactions recur in many patients. Venom immunotherapy referral is indicated.",
 null,
 "Antihistamines alone don't prevent fatal anaphylaxis. An autoinjector and action plan are needed.",
 "Impractical; doesn't treat risk."

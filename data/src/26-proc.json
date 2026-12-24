@@ -12,7 +12,7 @@
 "o": [
 "Yes: must wait 6 hours",
 "Not necessarily: recent food intake isn't a reason to delay sedation in most ED patients; consider aspiration risk factors and depth of sedation",
-"Never sedate",
+"Yes; delay until 6 hours of fasting",
 "Intubate"
 ],
 "a": 1,
@@ -109,14 +109,14 @@ null,
 "It measures oxygenation",
 "It detects hypoventilation and apnoea earlier than pulse oximetry, especially with supplemental oxygen",
 "It measures depth of sedation",
-"It isn't useful"
+"It confirms adequate sedation depth"
 ],
 "a": 1,
 "w": [
 "Capnography measures ventilation. SpO2 measures oxygenation.",
 null,
 "It doesn't measure sedation depth.",
-"It detects apnoea before desaturation."
+"Capnography reflects ventilation, not depth of sedation."
 ],
 "e": "Rosen's describes capnography for detecting respiratory depression. A loss of waveform means apnoea or obstruction; rising ETCO2 means hypoventilation. Desaturation is a late sign, especially with supplemental oxygen.",
 "p": [
@@ -172,7 +172,7 @@ null,
 "Tolerating a full meal",
 "Return to baseline mental status and stable vital signs, with a responsible adult to accompany them and written instructions",
 "Overnight observation",
-"Normal blood tests"
+"Normal blood glucose and electrolytes"
 ],
 "a": 1,
 "w": [
@@ -584,14 +584,14 @@ null,
 "Scalpel-bougie cricothyroidotomy",
 "Needle (cannula) cricothyroidotomy with oxygenation; ENT for surgical tracheostomy",
 "Nasal intubation",
-"No FONA"
+"Scalpel–bougie–tube surgical cricothyroidotomy as in adults"
 ],
 "a": 1,
 "w": [
 "The cricothyroid membrane is tiny in young children; adult scalpel technique is used in older children.",
 null,
 "Nasal intubation isn't a rescue technique in CICO.",
-"FONA may be needed in CICO."
+"A small child's cricothyroid membrane is tiny. Surgical cric is usually avoided under about 8–12 years."
 ],
 "e": "Rosen's describes percutaneous transtracheal ventilation. Paediatric CICO is rare; use institutional guidelines.",
 "p": [
@@ -709,14 +709,14 @@ null,
 "Drain everything",
 "Limit to about 1–1.5 L at one time, and stop if chest pain, cough or hypoxia develop",
 "Always under general anaesthesia",
-"No ultrasound"
+"Remove as much fluid as possible in one sitting"
 ],
 "a": 1,
 "w": [
 "Risk of re-expansion oedema.",
 null,
 "Thoracentesis is done under local anaesthetic, ideally with ultrasound guidance.",
-"Ultrasound guidance reduces complications."
+"Removing large volumes at once risks re-expansion pulmonary oedema."
 ],
 "e": "Rosen's describes thoracentesis. Ultrasound guidance reduces pneumothorax. Send fluid for Light's criteria.",
 "p": [
@@ -741,14 +741,14 @@ null,
 "It uses less energy",
 "Delivering the shock on the R wave avoids the T wave (R-on-T), which could induce VF",
 "It's faster",
-"It isn't important"
+"It allows a lower energy setting"
 ],
 "a": 1,
 "w": [
 "Energy is a separate setting.",
 null,
 "Synchronisation isn't faster.",
-"Unsynchronised shocks risk VF."
+"Synchronisation times the shock to avoid the T wave. It doesn't change the energy required."
 ],
 "e": "Rosen's describes synchronised cardioversion. Many defibrillators default to unsynchronised mode after each shock: re-select sync. Pulseless VT and VF need unsynchronised shocks.",
 "p": [
@@ -833,14 +833,14 @@ null,
 "o": [
 "Landmark technique",
 "Real-time ultrasound guidance, full sterile precautions, confirming venous placement before dilation, and never losing control of the guidewire",
-"No checklist",
+"Landmark technique by an experienced operator",
 "Insertion without Trendelenburg"
 ],
 "a": 1,
 "w": [
 "Higher complication rate.",
 null,
-"Checklists reduce infection.",
+"Even experienced operators have more complications with landmarks than with real-time ultrasound.",
 "Trendelenburg reduces air embolism risk."
 ],
 "e": "Rosen's describes central venous access. Confirm with ultrasound or manometry before dilation, and with CXR (for IJ/subclavian) after.",
@@ -1149,14 +1149,14 @@ null,
 "Always go through cellulitis to the joint",
 "Avoid passing the needle through overlying cellulitis (risk of seeding the joint); use a superolateral or superomedial approach with the knee extended",
 "Never use local anaesthetic",
-"No sterile technique"
+"Insert through the area of most swelling"
 ],
 "a": 1,
 "w": [
 "Seeds infection into the joint.",
 null,
 "Local anaesthetic should be used.",
-"Sterile technique is essential."
+"The approach site is chosen by anatomy, avoiding cellulitis, not by where the swelling is greatest."
 ],
 "e": "Rosen's describes arthrocentesis and synovial fluid analysis. Send for cell count, Gram stain, culture and crystals.",
 "p": [

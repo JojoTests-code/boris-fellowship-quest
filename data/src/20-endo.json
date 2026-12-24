@@ -140,14 +140,14 @@ null,
 "Insulin raises potassium",
 "Total body potassium is depleted (urinary losses); insulin and correction of acidosis shift potassium into cells",
 "Fluids raise potassium",
-"It isn't needed"
+"Only if the initial potassium is below 3.5"
 ],
 "a": 1,
 "w": [
 "Insulin lowers potassium.",
 null,
 "Fluids dilute potassium. Insulin drives it into cells.",
-"Total body potassium is depleted, and insulin unmasks hypokalaemia."
+"Total body potassium is depleted even when serum K is normal or high. Insulin will drive it into cells."
 ],
 "e": "Rosen's: despite a normal or high initial potassium, there is a total deficit of several hundred millimoles. Potassium falls quickly with insulin. Start replacement when potassium is in the upper half of normal, and delay insulin if potassium is under 3.3–3.5.",
 "p": [
@@ -266,14 +266,14 @@ null,
 "Start high-dose insulin immediately",
 "Begin with IV 0.9% saline alone; add low-dose insulin (0.05 units/kg/h) only when glucose stops falling with fluids (or if ketotic); aim for a gradual fall in osmolality",
 "Use hypotonic fluids first",
-"No fluid"
+"Start insulin at 0.1 units/kg/h immediately, before fluids"
 ],
 "a": 1,
 "w": [
 "Rapid glucose falls cause shifts in osmolality and fluid.",
 null,
 "May cause too rapid an osmolality drop.",
-"HHS involves profound dehydration (often 8–12 L deficit). Fluid is the main treatment."
+"In HHS, early insulin before fluids drops glucose and osmolality too fast. Fluids alone lower glucose first."
 ],
 "e": "The JBDS HHS guideline: saline alone lowers glucose. Aim for glucose to fall 4–6 mmol/L/h and sodium by no more than 10 mmol/L in 24 hours. Rapid correction risks cerebral oedema and osmotic demyelination. Sodium may rise initially as glucose falls; that's acceptable if osmolality falls.",
 "p": [
@@ -553,14 +553,14 @@ null,
 "Iodine is slow-acting",
 "Iodine given first can provide substrate for new hormone synthesis and worsen thyrotoxicosis",
 "Iodine causes hypotension",
-"No reason"
+"Iodine is given first because it acts faster"
 ],
 "a": 1,
 "w": [
 "Iodine acts quickly. The issue is substrate for new hormone.",
 null,
 "Iodine doesn't cause hypotension.",
-"Giving iodine first may fuel new hormone synthesis."
+"Iodine given first can provide substrate for new hormone synthesis (Jod-Basedow effect)."
 ],
 "e": "Rosen's treatment sequence:\n1. Beta-blockade (propranolol; esmolol infusion if needed).\n2. Block synthesis (PTU 600–1000 mg load, or methimazole/carbimazole).\n3. Block release with iodine at least 1 hour later.\n4. Hydrocortisone (100 mg IV 8-hourly) to reduce T4-to-T3 conversion and treat relative adrenal insufficiency.\nAlso: supportive cooling, and treat the precipitant. PTU also blocks peripheral conversion.",
 "p": [
@@ -773,14 +773,14 @@ null,
 "Stop the prednisolone",
 "Give stress-dose hydrocortisone (e.g. 100 mg IV at induction, then 50 mg 6-hourly or an infusion) and continue until recovered",
 "Halve the dose",
-"No change"
+"Continue the usual 10 mg oral dose only"
 ],
 "a": 1,
 "w": [
 "Risk of adrenal crisis.",
 null,
 "Reducing steroids during surgical stress risks adrenal crisis.",
-"Inadequate cover for major stress."
+"The usual dose doesn't cover the stress of surgery. Suppressed adrenals can't mount a cortisol response."
 ],
 "e": "Long-term steroids (5 mg or more prednisolone for over 3–4 weeks) suppress the HPA axis. Stress dosing prevents adrenal crisis. Educate the patient on sick-day rules (double doses with fever) and emergency injection kits.",
 "p": [

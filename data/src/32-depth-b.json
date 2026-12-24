@@ -885,14 +885,14 @@ null,
 "Only after 30 minutes of failed CPR",
 "Start preparing immediately and perform it by about 4 minutes after arrest if no ROSC, aiming for delivery by 5 minutes, primarily to improve maternal resuscitation",
 "Only if fetal heart is present on ultrasound",
-"Never in the ED"
+"Only once the patient reaches the operating theatre"
 ],
 "a": 1,
 "w": [
 "Hysterotomy aims for delivery within about 5 minutes of arrest. 30 minutes is far too late.",
 null,
 "Do not delay for fetal assessment. The main purpose is maternal benefit.",
-"Performed in the ED/at the resus location."
+"Transfer wastes critical minutes. Do it where the arrest is happening."
 ],
 "e": "Relieving aortocaval compression improves the effectiveness of maternal CPR. The '4-minute rule' applies when the uterus is at or above the umbilicus (about 20 weeks or more). Use a scalpel, a vertical midline incision, and don't move the patient.",
 "p": [

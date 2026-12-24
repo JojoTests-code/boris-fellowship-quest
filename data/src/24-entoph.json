@@ -202,14 +202,14 @@ null,
 ],
 "q": "A patient has shingles in the V1 distribution with vesicles on the tip of the nose. Why does this matter?",
 "o": [
-"It doesn't",
+"It predicts post-herpetic neuralgia",
 "Hutchinson's sign: nasociliary nerve involvement predicts eye involvement; start oral antivirals and arrange ophthalmology review",
 "Indicates meningitis",
 "Indicates bacterial superinfection"
 ],
 "a": 1,
 "w": [
-"Hutchinson's sign predicts ocular involvement.",
+"Hutchinson's sign predicts eye involvement (nasociliary branch), not neuralgia risk.",
 null,
 "Doesn't indicate meningitis.",
 "Doesn't indicate superinfection."
@@ -1036,14 +1036,14 @@ null,
 ],
 "q": "A 10-year-old Aboriginal child in remote Northern Territory has sore throat. What is recommended?",
 "o": [
-"No antibiotics; viral",
+"No antibiotics unless a rapid strep test is positive",
 "Treat empirically for Group A strep (e.g. benzathine penicillin G IM or oral penicillin for 10 days) to prevent acute rheumatic fever",
 "Clinic review in 1 week",
 "Azithromycin 1 day"
 ],
 "a": 1,
 "w": [
-"Unsafe in high-risk populations.",
+"In high-risk communities, empirical treatment is recommended to prevent rheumatic fever.",
 null,
 "Waiting delays treatment needed to prevent rheumatic fever.",
 "Penicillin is first-line."

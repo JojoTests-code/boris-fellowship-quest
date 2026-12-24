@@ -106,14 +106,14 @@ null,
 ],
 "q": "What is the key safety point when antidepressants are started in people under 25?",
 "o": [
-"No monitoring needed",
+"Routine review at 3 months is sufficient",
 "Increased risk of suicidal thoughts early in treatment: close follow-up and safety planning",
 "They work within 24 hours",
 "Always combine with benzodiazepines"
 ],
 "a": 1,
 "w": [
-"Close monitoring is needed early in treatment.",
+"Suicidality risk is highest in the first weeks. Earlier review is needed.",
 null,
 "Antidepressants take weeks to work.",
 "Routine benzodiazepine co-prescription isn't recommended."

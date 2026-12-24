@@ -51,7 +51,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not needed.",
+"Mild–moderate travellers' diarrhoea without dysentery doesn't need IV antibiotics.",
 null,
 "Resistance and side effects.",
 "For giardia or amoebiasis only."
@@ -88,7 +88,7 @@ null,
 "Loperamide worsens impaction.",
 null,
 "Test only if the history suggests it.",
-"Does not fit."
+"Ischaemic colitis causes pain with bloody diarrhoea. Overflow from impaction is more likely here."
 ],
 "e": "Rosen's notes that faecal impaction can present as diarrhoea, especially in older patients. Complications include stercoral ulceration, urinary retention and delirium.",
 "p": [
@@ -152,8 +152,8 @@ null,
 "w": [
 "Functional, so low risk.",
 null,
-"Obvious cause.",
-"Situational."
+"Opioid-induced constipation has an obvious cause and doesn't need colonoscopy.",
+"Travel-related constipation is situational and resolves."
 ],
 "e": "Rosen's lists alarm features suggesting colorectal malignancy. Consider obstruction if the patient has vomiting and distension.",
 "p": [
@@ -186,7 +186,7 @@ null,
 "Pain control comes first.",
 null,
 "A stool softener alone is ineffective.",
-"Worsens it."
+"Loperamide is an antidiarrhoeal and worsens constipation."
 ],
 "e": "Rosen's describes opioid-induced constipation and peripheral opioid antagonists. Prescribe laxatives with every opioid. Methylnaltrexone is contraindicated in mechanical obstruction.",
 "p": [
@@ -218,8 +218,8 @@ null,
 "w": [
 "Oral stimulants with a distal impaction cause cramping pain.",
 null,
-"Not needed.",
-"Worsens it."
+"Faecal impaction rarely needs surgery.",
+"Opioids worsen constipation."
 ],
 "e": "Rosen's describes clearing the rectum before giving oral therapy. Avoid phosphate enemas in renal impairment (phosphate nephropathy) and use caution in older patients.",
 "p": [
@@ -282,10 +282,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Irrelevant.",
+"Stool culture doesn't explain polyuria, confusion and constipation.",
 null,
 "Pancreatitis is less likely here.",
-"Low yield."
+"Low yield. Hypercalcaemia explains the whole picture."
 ],
 "e": "Rosen's lists metabolic causes of constipation (hypercalcaemia, hypothyroidism, hypokalaemia, diabetes) and drug causes (opioids, anticholinergics, calcium channel blockers, iron). Bones, stones, groans and moans fits this picture.",
 "p": [
@@ -317,7 +317,7 @@ null,
 "It follows the pregnancy test.",
 null,
 "Pregnancy status comes first.",
-"Non-specific."
+"FBC is non-specific. Pregnancy status changes the differential and imaging."
 ],
 "e": "Rosen's approach to pelvic pain begins with the pregnancy test, because ectopic pregnancy is the critical diagnosis. Histories are unreliable. Rupture can occur at low hCG levels.",
 "p": [
@@ -348,7 +348,7 @@ null,
 "w": [
 "A common and dangerous error.",
 null,
-"Unsafe.",
+"Doppler flow doesn't exclude torsion. Delay risks losing the ovary.",
 "Risks loss of the ovary."
 ],
 "e": "Rosen's notes the limitations of ultrasound in torsion. Torsion is a clinical diagnosis confirmed at surgery. Detorsion preserves ovarian function even when the ovary looks dusky.",
@@ -381,7 +381,7 @@ null,
 "w": [
 "Unsafe with tachycardia and haemoperitoneum.",
 null,
-"Not infective.",
+"No infection features. The haemoperitoneum is from a ruptured cyst.",
 "May be useful, but gynaecology review comes first."
 ],
 "e": "Rosen's describes ruptured ovarian cysts as a cause of haemoperitoneum. Anticoagulation increases the risk. Most cases are managed conservatively, but instability needs surgery.",
@@ -484,8 +484,8 @@ null,
 "w": [
 "Treatment reduces bleeding and the need for transfusion.",
 null,
-"Not first-line.",
-"Worsens bleeding."
+"Hysterectomy isn't first-line in a stable patient.",
+"Aspirin increases bleeding."
 ],
 "e": "Rosen's discusses hormonal therapy and antifibrinolytics for abnormal uterine bleeding. Unstable bleeding needs IV oestrogen (where available), tamponade (Foley balloon) and urgent gynaecology. Test for pregnancy first.",
 "p": [
@@ -516,7 +516,7 @@ null,
 "w": [
 "Cancer must be excluded first.",
 null,
-"Inappropriate.",
+"HRT is inappropriate before excluding endometrial cancer.",
 "Infection is an uncommon cause. Endometrial cancer must be excluded."
 ],
 "e": "Rosen's notes that postmenopausal bleeding is malignant until proven otherwise. Endometrial cancer is the most common gynaecological cancer in Australia.",
@@ -548,7 +548,7 @@ null,
 "w": [
 "Structural causes are uncommon at this age.",
 null,
-"Not the priority.",
+"Thyroid disease may cause menorrhagia, but a bleeding disorder is more likely with this history.",
 "Bleeding needing transfusion is never normal. Up to 20% of these girls have a bleeding disorder."
 ],
 "e": "Rosen's notes that bleeding disorders, especially von Willebrand disease, are a common cause of heavy bleeding in adolescents. VWF levels rise with stress, oestrogen and pregnancy, so repeat testing may be needed.",
@@ -581,7 +581,7 @@ null,
 "w": [
 "Abnormal at this age.",
 null,
-"Not applicable.",
+"A 6-year-old girl doesn't ovulate. Bleeding needs evaluation for foreign body, trauma, abuse or precocious puberty.",
 "Menarche at 6 is precocious and needs investigation in any case. Foreign body and abuse must be considered."
 ],
 "e": "Rosen's lists foreign bodies, trauma and abuse among the causes of vaginal bleeding in children. Examination under anaesthesia may be needed. Follow child protection reporting requirements where abuse is suspected.",
@@ -612,10 +612,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not acute therapy.",
+"Oral iron doesn't stop acute haemorrhage.",
 null,
-"Ineffective.",
-"Inadequate."
+"Ice packs don't control uterine bleeding.",
+"Haemorrhagic shock needs active haemostasis and resuscitation."
 ],
 "e": "Rosen's describes the approach to unstable vaginal bleeding: resuscitate, give hormonal and antifibrinolytic therapy, tamponade, and get definitive control.",
 "p": [
@@ -679,10 +679,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"OPAL found no benefit over placebo.",
 null,
-"Not shown.",
-"Not supported."
+"Recovery time wasn't improved.",
+"Opioids shouldn't be first-line for acute low back pain."
 ],
 "e": "OPAL (Jones et al., Lancet 2023) adds to the evidence against routine opioids for acute spinal pain. Rosen's discusses analgesia for back pain.",
 "p": [
@@ -713,10 +713,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Mechanical.",
+"Mechanical pain in a young person is low risk.",
 null,
 "Stable chronic pain.",
-"Mechanical."
+"Pain after exertion is typically mechanical."
 ],
 "e": "Rosen's lists AAA, dissection, pyelonephritis, pancreatitis, renal colic and retroperitoneal haemorrhage as non-spinal causes of back pain. Older patients with 'renal colic' need their aorta imaged.",
 "p": [
@@ -739,17 +739,17 @@ null,
 ],
 "q": "During massive transfusion for trauma, ionised calcium is 0.82 mmol/L. Why does this matter?",
 "o": [
-"It is irrelevant",
+"It only matters if the ECG shows a long QT",
 "Hypocalcaemia (from citrate in blood products and trauma) worsens coagulopathy and myocardial contractility; together with hypothermia, acidosis and coagulopathy it forms the 'lethal diamond'; replace calcium (e.g. 10 mL 10% calcium chloride) and target iCa >1.1 mmol/L",
 "Give bicarbonate instead",
 "Stop transfusion"
 ],
 "a": 1,
 "w": [
-"Associated with mortality.",
+"Low ionised calcium impairs coagulation and contractility before ECG changes appear, and is linked to mortality.",
 null,
-"Not the treatment.",
-"Dangerous."
+"Bicarbonate doesn't correct ionised hypocalcaemia.",
+"Stopping transfusion in haemorrhage is dangerous."
 ],
 "e": "Rosen's describes the triad of hypothermia, acidosis and coagulopathy in multiple trauma. Current practice adds hypocalcaemia. Monitor iCa during massive transfusion.",
 "p": [
@@ -781,7 +781,7 @@ null,
 "w": [
 "It complements imaging.",
 null,
-"Clinical benefit.",
+"The tertiary survey has clinical benefit. It reduces missed injuries.",
 "For all major trauma."
 ],
 "e": "Rosen's notes that missed injuries occur in a significant proportion of patients with multiple trauma. Distracting injuries, intubation and intoxication contribute.",
@@ -965,7 +965,7 @@ null,
 ],
 "q": "A 22-year-old presents with an alcohol-related assault injury. Which ED intervention has evidence for reducing subsequent alcohol use and injury?",
 "o": [
-"Nothing; the ED is not the place",
+"No intervention; refer to the GP only",
 "Screening (e.g. AUDIT-C) and a brief motivational intervention (SBIRT), with referral for those with dependence",
 "Mandatory police notification",
 "Prescribing naltrexone to all"
@@ -974,7 +974,7 @@ null,
 "w": [
 "Injury presentations are a 'teachable moment'.",
 null,
-"Not routine.",
+"Police notification isn't routine and doesn't reduce harmful drinking.",
 "Only for selected patients."
 ],
 "e": "Rosen's describes screening, brief intervention and referral in the ED. Evidence suggests reduced drinking and injury recurrence in some populations.",
@@ -1007,8 +1007,8 @@ null,
 "w": [
 "Helpful, but not sufficient for toddlers.",
 null,
-"False security.",
-"Inferior."
+"Floatation devices give false security and don't replace barriers.",
+"Alarms alone are inferior to four-sided fencing."
 ],
 "e": "Rosen's injury prevention chapter discusses drowning prevention. Australian legislation mandates pool fencing, and four-sided isolation fencing is the most effective measure.",
 "p": [
@@ -1041,8 +1041,8 @@ null,
 "w": [
 "A missed opportunity. Falls recur.",
 null,
-"Insufficient alone.",
-"Harmful."
+"A walking aid alone is insufficient. Multifactorial assessment is needed.",
+"Bed rest causes deconditioning and increases falls."
 ],
 "e": "Rosen's notes that falls are the leading cause of injury in older adults. Multifactorial interventions reduce falls. Consider fracture risk and osteoporosis treatment too.",
 "p": [
@@ -1072,10 +1072,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not lawful.",
+"Australian road rules restrict young children from front seats.",
 null,
 "Lap belts cause abdominal and spinal injuries.",
-"Not lawful."
+"Restraint laws apply to every trip."
 ],
 "e": "Rosen's describes the effectiveness of child restraints and helmets. Australian Road Rules set age-based restraint requirements. Seatbelt syndrome is a pattern of Chance fracture plus hollow viscus injury.",
 "p": [

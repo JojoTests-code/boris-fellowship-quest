@@ -437,10 +437,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Missed opportunity.",
+"A missed opportunity. Starting buprenorphine in ED improves engagement in treatment.",
 null,
-"Inferior.",
-"Dangerous."
+"Clonidine alone is inferior to buprenorphine.",
+"A 100 mg methadone starting dose is dangerous."
 ],
 "e": "Rosen's describes substance abuse. D'Onofrio et al. (JAMA 2015) showed ED-initiated buprenorphine improves engagement in treatment.",
 "p": [
@@ -502,9 +502,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Not first.",
+"IV labetalol isn't first. Sit up and remove the stimulus first.",
 null,
-"Worsens BP.",
+"Lying flat worsens BP.",
 "Ignores the life-threatening hypertension and its trigger. Risks stroke and seizures."
 ],
 "e": "Rosen's describes autonomic dysreflexia in spinal cord injury at T6 and above.",
@@ -566,7 +566,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not first.",
+"Sedation isn't first. Look for pain and medical causes.",
 null,
 "Carers are essential, but the patient's own communication, and a search for pain, must be included.",
 "Diagnostic overshadowing: attributing distress to the disability misses treatable causes."
@@ -601,7 +601,7 @@ null,
 "True only if they have capacity. They must be informed of the risks, offered alternatives and invited back.",
 null,
 "Only if they lack capacity and are at risk.",
-"Inappropriate."
+"Police involvement isn't appropriate for a competent adult who wants to leave."
 ],
 "e": "Rosen's describes the difficult patient and leaving against medical advice.",
 "p": [
@@ -630,7 +630,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Last resort.",
+"Restraint is a last resort.",
 null,
 "Unsafe for the patient and staff, and misses medical causes of agitation.",
 "Sedation without attempting de-escalation risks airway compromise and is not least restrictive."
@@ -665,7 +665,7 @@ null,
 "Even experienced clinicians make biased decisions under negative emotion.",
 null,
 "Avoiding the patient does not address the bias.",
-"Unethical."
+"Declining care because of negative feelings is unethical."
 ],
 "e": "Rosen's describes how clinician bias affects care of difficult patients.",
 "p": [
@@ -695,7 +695,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Harmful.",
+"Rigid backboards for all trauma cause harm (pressure injury, aspiration, pain).",
 null,
 "Selective motion restriction is still needed for high-risk patients.",
 "Not evidence-based. Sandbags can cause harm if the patient vomits."
@@ -761,8 +761,8 @@ null,
 "w": [
 "Ambulance services operate under clinical governance with medical oversight.",
 null,
-"Incomplete.",
-"Incomplete."
+"Medical direction covers far more than billing and audit.",
+"Medical direction covers far more than dispatch."
 ],
 "e": "Rosen's describes medical direction.",
 "p": [
@@ -791,9 +791,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Unsafe.",
+"Transferring without preparation is unsafe.",
 null,
-"Unsafe.",
+"Critically ill patients need appropriately skilled escorts.",
 "Crew skill and equipment must match the patient's needs."
 ],
 "e": "Rosen's describes interfacility transport.",
@@ -823,10 +823,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not the purpose.",
+"Reducing call volume isn't the purpose.",
 null,
 "Logging is incidental.",
-"Delays care."
+"Delaying ambulances for doctor review delays care."
 ],
 "e": "Rosen's describes EMS dispatch. Telephone CPR improves survival.",
 "p": [
@@ -954,7 +954,7 @@ null,
 "w": [
 "Sudden reperfusion releases potassium and myoglobin, risking cardiac arrest.",
 null,
-"Same risk as above.",
+"Rapid extrication without preparation risks reperfusion hyperkalaemia and arrest.",
 "Hyperkalaemia is the danger."
 ],
 "e": "Rosen's describes crush syndrome in urban search and rescue.",
@@ -1016,9 +1016,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Incomplete.",
+"The team also cares for the rescuers.",
 null,
-"Not a medical role.",
+"Media communication isn't a medical role.",
 "Incomplete. Care starts in the confined space and includes the team."
 ],
 "e": "Rosen's describes USAR teams.",
@@ -1051,8 +1051,8 @@ null,
 "w": [
 "Sometimes needed to save life.",
 null,
-"Not routine.",
-"Not routine."
+"Field amputation isn't routine.",
+"Field amputation isn't used for all crush injuries."
 ],
 "e": "Rosen's describes confined space medicine.",
 "p": [
@@ -1242,10 +1242,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Needs ICU or ward.",
+"Unstable sepsis needs ICU or ward care.",
 null,
 "Needs a trauma service.",
-"Needs reperfusion."
+"STEMI needs reperfusion."
 ],
 "e": "Rosen's describes observation medicine.",
 "p": [
@@ -1274,10 +1274,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"Increased adverse events weren't shown.",
 null,
 "Reduced admissions and length of stay have been shown.",
-"Not shown."
+"Higher mortality wasn't shown."
 ],
 "e": "Rosen's discusses observation outcomes.",
 "p": [
@@ -1373,7 +1373,7 @@ null,
 "Unnecessary for many patients.",
 null,
 "Unsafe for intermediate risk.",
-"Low yield."
+"Routine CT brain is low yield in syncope."
 ],
 "e": "Rosen's describes syncope observation protocols (SEEDS).",
 "p": [

@@ -54,8 +54,8 @@ null,
 "w": [
 "Supplemental oxygen delays desaturation for minutes after apnoea starts.",
 null,
-"Late and indirect.",
-"A late sign."
+"Hypotension from propofol is separate from ventilation, and BP is measured only intermittently.",
+"ECG changes (bradycardia, arrhythmia) come late, after significant hypoxia."
 ],
 "e": "Capnography detects apnoea and hypoventilation before desaturation, especially when oxygen is given. Rosen's describes capnography in non-intubated patients. Australian standards (ANZCA PS09) include capnography for moderate and deep sedation.",
 "p": [
@@ -119,7 +119,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not in shock.",
+"Oscillometric NIBP is unreliable in vasoconstricted, hypotensive patients. An arterial line is more accurate.",
 null,
 "Discrepancies are clinically significant.",
 "MAP is the most reliable arterial-line value."
@@ -154,7 +154,7 @@ null,
 "Fever matters, but less than hypotension and hypoxia.",
 null,
 "Mild hyperglycaemia matters less.",
-"Not independently."
+"Tachycardia isn't independently linked to TBI mortality the way hypotension and hypoxia are."
 ],
 "e": "A single episode of hypotension or hypoxia after TBI substantially raises mortality (Chesnut et al.). Brain resuscitation means maintaining oxygenation, perfusion pressure and normocapnia, and avoiding hyperthermia and hypo- or hyperglycaemia. Rosen's covers these priorities.",
 "p": [
@@ -177,7 +177,7 @@ null,
 ],
 "q": "After ROSC, an intubated patient has PaO2 380 mmHg and PaCO2 26 mmHg. What adjustment is most appropriate for brain protection?",
 "o": [
-"None; hyperoxia and hypocapnia are protective",
+"No change; high PaO2 and low PaCO2 protect the brain after arrest",
 "Reduce FiO2 (target SpO2 92–98%) and reduce minute ventilation to normocapnia (PaCO2 35–45 mmHg), as hypocapnia causes cerebral vasoconstriction and hyperoxia is associated with harm",
 "Increase the rate further",
 "Give bicarbonate"
@@ -187,7 +187,7 @@ null,
 "Both are associated with worse neurological outcome.",
 null,
 "Worsens cerebral ischaemia.",
-"Not indicated."
+"Bicarbonate doesn't correct the ventilator settings and isn't indicated."
 ],
 "e": "Rosen's describes the harm of hyperventilation and hypocapnia from cerebral vasoconstriction. Observational data associate post-arrest hyperoxia with worse outcomes. ANZCOR recommends normoxia and normocapnia.",
 "p": [
@@ -254,7 +254,7 @@ null,
 "Dangerous assumption.",
 null,
 "Not applicable to older people.",
-"Illogical."
+"Antipyretics lower temperature. They don't reveal infection, and they delay diagnosis."
 ],
 "e": "Rosen's notes the reduced febrile response in elderly patients and the higher risk that fever represents serious infection. Assess for pneumonia, urosepsis, intra-abdominal infection and skin and soft tissue infection.",
 "p": [
@@ -317,7 +317,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Imaging can follow.",
+"Imaging can follow. Cultures before antibiotics are the priority in suspected endocarditis.",
 null,
 "Insufficient sensitivity.",
 "Misses the likely diagnosis."
@@ -352,7 +352,7 @@ null,
 "No sensory level or upper motor neurone signs.",
 null,
 "Not quick, and not the first test.",
-"Not first-line."
+"LP may help with GBS later, but potassium is the immediate test for acute proximal weakness with areflexia."
 ],
 "e": "Rosen's approach to weakness separates true motor weakness from fatigue and starts with treatable metabolic causes (K⁺, Ca²⁺, Mg²⁺, PO4³⁻, glucose). Thyrotoxic periodic paralysis is more common in Asian men. Replace potassium cautiously because of rebound hyperkalaemia, and consider a non-selective beta-blocker.",
 "p": [
@@ -418,7 +418,7 @@ null,
 "Many serious illnesses present this way.",
 null,
 "Low yield without focal signs.",
-"Not first."
+"Psychiatric review is premature. 'Weakness' in older people often hides sepsis, ACS or electrolyte disorders."
 ],
 "e": "Rosen's notes that 'weakness' in older patients is often a non-specific presentation of systemic illness, such as sepsis, MI, metabolic derangement or drug effects. A structured screen and a functional assessment before discharge are essential.",
 "p": [
@@ -519,10 +519,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Incorrect.",
+"Anaemia doesn't raise saturation.",
 null,
 "Only one cause of cyanosis.",
-"Not the mechanism."
+"The mechanism is the absolute deoxyhaemoglobin threshold, not vasodilation."
 ],
 "e": "Rosen's explains that cyanosis depends on the absolute amount of reduced haemoglobin. Polycythaemic patients look cyanotic at milder hypoxaemia, and anaemic patients may not look cyanotic at all. Rely on measured saturation and ABG.",
 "p": [
@@ -551,10 +551,10 @@ null,
 ],
 "a": 1,
 "w": [
-"PaO2 is very high.",
+"A very high PaO2 on ABG excludes a gas-exchange problem like PE.",
 null,
 "CO gives a normal-looking SpO2.",
-"Does not fit."
+"Pneumothorax would cause a low PaO2 and abnormal chest signs."
 ],
 "e": "A high PaO2 with low SpO2 (a saturation gap) and cyanosis unresponsive to oxygen suggests a dyshaemoglobinaemia. Rosen's describes acquired methaemoglobinaemia from oxidant drugs such as local anaesthetics, dapsone and nitrites, and its treatment with methylene blue.",
 "p": [
@@ -617,9 +617,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Incomplete.",
+"The score includes clinical, ECG, troponin and diagnosis variables, not just demographics.",
 null,
-"Used for PE.",
+"The Wells score is for VTE probability, not syncope risk.",
 "Orthostatic vitals have poor predictive value."
 ],
 "e": "The CSRS (Thiruganasambandamoorthy et al.) stratifies 30-day serious outcomes into very low to very high risk. Rosen's describes decision rules for syncope and their limitations. Use them to support clinical judgement, not replace it.",
@@ -654,7 +654,7 @@ null,
 "Exertional syncope is a red flag.",
 null,
 "Potentially dangerous before structural assessment.",
-"Inappropriate."
+"Exertional syncope with a family history of sudden death needs urgent cardiac work-up, not an outpatient tilt test."
 ],
 "e": "Syncope during exertion (as opposed to after it), a family history of sudden death and an abnormal ECG suggest a structural or electrical cause: HCM, ARVC, coronary anomalies, channelopathies. Rosen's lists exertional syncope among the high-risk features.",
 "p": [
@@ -686,7 +686,7 @@ null,
 "Common in convulsive syncope.",
 null,
 "Typical of vasovagal syncope.",
-"Typical of syncope."
+"Rapid reorientation favours syncope, not seizure."
 ],
 "e": "Rosen's notes that brief myoclonus occurs in up to 90% of syncopal episodes. Lateral tongue biting and prolonged confusion favour seizure. Incontinence discriminates poorly. A witness account is key.",
 "p": [
@@ -782,7 +782,7 @@ null,
 "No response would suggest brainstem dysfunction.",
 null,
 "In psychogenic unresponsiveness, cold calorics cause nystagmus with a fast phase away (COWS), because the cortex is intact.",
-"Both eyes moved."
+"Both eyes moved conjugately, so a CN VI palsy isn't shown."
 ],
 "e": "Rosen's explains how oculocephalic and caloric testing assess brainstem integrity in coma. Tonic deviation towards the cold ear without nystagmus means the brainstem is intact but the cortex is not correcting. Nystagmus suggests an awake patient.",
 "p": [
@@ -811,9 +811,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Dementia pattern.",
+"A slow, steady decline with normal attention suggests dementia, not delirium.",
 null,
-"Not sufficient.",
+"Hallucinations alone don't meet CAM criteria.",
 "Not sufficient. Hypoactive delirium is common."
 ],
 "e": "Rosen's highlights inattention as the cardinal feature of delirium. Brief tools such as the CAM, bCAM and 4AT make the diagnosis quick in the ED. Delirium is a medical emergency with high mortality.",
@@ -880,8 +880,8 @@ null,
 "w": [
 "Treats the symptom, not the cause.",
 null,
-"Worsens delirium.",
-"Worsens it."
+"Benzodiazepines worsen delirium in older people.",
+"Amitriptyline is strongly anticholinergic. Increasing it worsens confusion."
 ],
 "e": "Rosen's lists medications, especially anticholinergics, sedatives and opioids, as common reversible causes of confusion. Anticholinergic burden scales help identify the culprits.",
 "p": [
@@ -912,7 +912,7 @@ null,
 "w": [
 "Indicated selectively.",
 null,
-"Not routine.",
+"EEG isn't a first-line test in acute confusion.",
 "Low yield, and it delays care."
 ],
 "e": "Hypoglycaemia is common, easily reversible and can mimic stroke, delirium, intoxication or psychosis. Rosen's emphasises checking glucose early in the confused patient.",
@@ -1019,7 +1019,7 @@ null,
 "w": [
 "Typical of epileptic seizures.",
 null,
-"Favours epilepsy.",
+"Lateral tongue biting is specific for epileptic seizures.",
 "Favours epilepsy, though it is non-specific."
 ],
 "e": "Rosen's discusses psychogenic seizures and the risk of iatrogenic harm (intubation, toxic doses of benzodiazepines). Some patients have both. Video EEG is definitive. Avoid escalating sedation when features strongly suggest PNES, and keep the patient safe.",
@@ -1053,7 +1053,7 @@ null,
 "Inferior to magnesium for eclampsia.",
 null,
 "Not first-line for eclampsia.",
-"Not first-line."
+"Propofol isn't first-line for eclampsia."
 ],
 "e": "Rosen's notes that seizures after 20 weeks' gestation are eclampsia until proven otherwise, even with only mildly raised BP. Magnesium is superior to phenytoin and diazepam (Eclampsia Trial). Control BP and arrange delivery planning.",
 "p": [
@@ -1109,14 +1109,14 @@ null,
 ],
 "q": "A 35-year-old has a first unprovoked generalised seizure and has returned to baseline with a normal neurological exam. Which ED workup is appropriate?",
 "o": [
-"Nothing; discharge",
+"No investigations if back to baseline; discharge",
 "Glucose, electrolytes (Na, Ca, Mg), pregnancy test, ECG; neuroimaging (CT in ED, or arranged MRI if fully recovered with reliable follow-up); EEG and neurology follow-up; driving advice",
 "LP for everyone",
 "Start valproate routinely"
 ],
 "a": 1,
 "w": [
-"Misses treatable causes.",
+"A first seizure needs glucose, electrolytes, pregnancy test, ECG and imaging consideration.",
 null,
 "Only if infection or SAH is suspected.",
 "Not routine after a single unprovoked seizure."
@@ -1227,7 +1227,7 @@ null,
 "Patients describe dizziness inconsistently, so symptom quality is unreliable.",
 null,
 "CT is insensitive for posterior circulation stroke.",
-"Not diagnostic."
+"Empirical antivertigo drugs don't diagnose the cause and may mask central signs."
 ],
 "e": "The timing-and-triggers approach (TiTrATE, Newman-Toker) outperforms symptom-quality approaches. Rosen's describes episodic and continuous presentations. Acute continuous vertigo needs HINTS. Triggered episodic vertigo needs positional testing.",
 "p": [
@@ -1326,8 +1326,8 @@ null,
 "w": [
 "Misses clustering and the environmental link.",
 null,
-"Wrong diagnosis.",
-"Not first-line."
+"Symptoms in several household members that improve outside point to an environmental toxin, not migraine.",
+"CT isn't first-line. Co-oximetry gives the diagnosis."
 ],
 "e": "Rosen's lists CO poisoning as an important secondary cause of headache, especially with clustered household cases. Advise against returning until the appliance has been checked.",
 "p": [
@@ -1360,7 +1360,7 @@ null,
 "w": [
 "Not with immunosuppression and raised opening pressure.",
 null,
-"Not appropriate.",
+"New headache with confusion at a CD4 of 40 needs LP for cryptococcus.",
 "Possible, but the subacute course and immunosuppression suggest cryptococcus."
 ],
 "e": "Rosen's highlights opportunistic CNS infections as a cause of headache in immunocompromised patients. Raised ICP drives mortality in cryptococcal meningitis, and serial LPs are lifesaving. Starting ART early worsens survival (COAT trial).",
@@ -1426,7 +1426,7 @@ null,
 "Pupils are spared in myasthenia.",
 null,
 "Normal in myasthenia.",
-"Usually normal."
+"Visual acuity is usually normal and doesn't help diagnose myasthenia."
 ],
 "e": "Myasthenia never affects the pupil and can mimic any ocular motor palsy. Rosen's describes fatigability. Check bulbar and respiratory involvement, and send acetylcholine receptor antibodies. Avoid drugs that worsen myasthenia, such as aminoglycosides, fluoroquinolones and magnesium.",
 "p": [

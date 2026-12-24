@@ -53,7 +53,7 @@ null,
 "Precipitates and worsens megacolon.",
 null,
 "Risk of perforation.",
-"Inadequate."
+"Toxic megacolon needs IV steroids and surgical review."
 ],
 "e": "Rosen's describes toxic megacolon as a complication of colitis.",
 "p": [
@@ -82,10 +82,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Inadequate.",
+"Necrotising infection needs IV antibiotics and emergency debridement.",
 null,
 "Delay increases mortality.",
-"Dangerous."
+"Fournier gangrene progresses rapidly. Mortality rises with every hour of delay."
 ],
 "e": "Rosen's describes Fournier gangrene. Surgical debridement is the definitive treatment.",
 "p": [
@@ -114,7 +114,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Insufficient.",
+"Topical steroids may soothe but don't relieve the thrombosis. Early excision gives faster relief.",
 null,
 "For internal haemorrhoids only. Banding an external one is very painful.",
 "Higher recurrence than excision."
@@ -180,8 +180,8 @@ null,
 "w": [
 "Not indicated with gradual onset and increased flow.",
 null,
-"Needs treatment.",
-"Wrong spectrum."
+"Untreated epididymitis risks abscess and infertility, and partners need treatment.",
+"Vancomycin doesn't cover chlamydia or gonorrhoea."
 ],
 "e": "Rosen's describes epididymitis and distinguishes it from torsion.",
 "p": [
@@ -211,7 +211,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"ESETT found similar efficacy across the three agents.",
 null,
 "Not for all patients.",
 "Third-line, with intubation."
@@ -310,8 +310,8 @@ null,
 "w": [
 "A sensory level with retention is a neurological emergency.",
 null,
-"Inadequate dose.",
-"Incomplete."
+"Low-dose oral steroids are inadequate. High-dose IV methylprednisolone is used.",
+"Rehabilitation matters, but acute myelitis needs diagnosis and immunotherapy first."
 ],
 "e": "Rosen's describes transverse myelitis. Compression must be excluded first.",
 "p": [
@@ -375,8 +375,8 @@ null,
 "w": [
 "Delays treatment unnecessarily.",
 null,
-"Herniation risk.",
-"Applies to adults."
+"CT is indicated when signs suggest raised ICP or a mass, because of herniation risk.",
+"The criteria apply to adults."
 ],
 "e": "Rosen's describes CT before LP (Hasbun, NEJM 2001).",
 "p": [
@@ -408,8 +408,8 @@ null,
 "w": [
 "Dangerous: it causes hypoxaemia and misses PE.",
 null,
-"Premature.",
-"Premature."
+"Sedating and discharging a possible PE is dangerous.",
+"Psychiatric referral is premature before medical causes are excluded."
 ],
 "e": "Rosen's warns against diagnosing anxiety before organic causes are excluded.",
 "p": [
@@ -438,10 +438,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Dependence risk.",
+"Discharge benzodiazepine scripts risk dependence and overdose.",
 null,
 "Occasionally appropriate.",
-"Unnecessary."
+"High-dose IV benzodiazepines aren't needed for anxiety and risk respiratory depression."
 ],
 "e": "Rosen's describes anxiety treatment.",
 "p": [
@@ -472,8 +472,8 @@ null,
 "w": [
 "Size doesn't discriminate.",
 null,
-"Not helpful.",
-"Non-specific."
+"X-ray doesn't differentiate septic from aseptic bursitis.",
+"CRP is non-specific and may be normal."
 ],
 "e": "Rosen's describes the aspiration of bursitis.",
 "p": [
@@ -502,10 +502,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"Long-term outcomes were worse with steroid injection.",
 null,
 "There is a short-term effect.",
-"Not compared."
+"Surgery wasn't compared in the trial."
 ],
 "e": "Rosen's describes tendinopathy. The Australian RCT (Coombes) showed long-term harm from steroid injection.",
 "p": [
@@ -564,14 +564,14 @@ null,
 "No action unless she develops a rash",
 "Zoster immunoglobulin (or post-exposure valaciclovir as an alternative where VZIG unavailable) within 10 days of exposure; if varicella develops, oral aciclovir/valaciclovir within 24 hours of rash, and IV if pneumonia",
 "Live vaccine",
-"Termination"
+"Oral aciclovir started immediately for 7 days, without VZIG"
 ],
 "a": 1,
 "w": [
 "Post-exposure prophylaxis must be given before the rash appears to work.",
 null,
 "Contraindicated in pregnancy.",
-"Inappropriate."
+"Post-exposure antivirals are an alternative only when VZIG is unavailable, and are usually started at day 7–10."
 ],
 "e": "Rosen's describes varicella. The Australian Immunisation Handbook guides use of VZIG.",
 "p": [
@@ -603,8 +603,8 @@ null,
 "w": [
 "With 3 of 4 Kocher criteria the probability is high. NSAIDs would mask fever and delay aspiration.",
 null,
-"Dangerous.",
-"Insufficient."
+"A high-probability septic hip needs same-day aspiration.",
+"X-ray is often normal early and doesn't exclude septic arthritis."
 ],
 "e": "Rosen's describes the Kocher criteria (fever, non-weight-bearing, ESR above 40, WCC above 12). CRP above 20 adds predictive value.",
 "p": [
@@ -634,10 +634,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Recommended.",
+"Blood cultures should be taken.",
 null,
-"Recommended.",
-"Fine."
+"Inflammatory markers help assessment.",
+"Analgesia is appropriate."
 ],
 "e": "Rosen's describes prosthetic joint infection. Culture yield drops after antibiotics.",
 "p": [
@@ -669,7 +669,7 @@ null,
 "The 'coma cocktail' approach is outdated.",
 null,
 "Rarely changes management.",
-"Rarely indicated."
+"Lavage is rarely indicated and has risks."
 ],
 "e": "Rosen's describes the general approach to poisoning. Australian toxicology services emphasise risk assessment.",
 "p": [
@@ -699,10 +699,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not routinely.",
+"Charcoal isn't routine. Benefit falls quickly with time.",
 null,
-"These don't bind.",
-"Aspiration risk."
+"Iron, lithium, alcohols and caustics aren't adsorbed by charcoal.",
+"Charcoal without airway protection risks aspiration pneumonitis."
 ],
 "e": "Rosen's describes charcoal and its limitations.",
 "p": [
@@ -734,7 +734,7 @@ null,
 "Doesn't treat cyanide, and transfer delays care.",
 null,
 "Nitrites cause methaemoglobinaemia, which worsens oxygen delivery in CO poisoning.",
-"Wrong toxin."
+"Methylene blue treats methaemoglobinaemia, not cyanide."
 ],
 "e": "Rosen's describes cyanide in smoke inhalation. Hydroxocobalamin is safe and turns urine red.",
 "p": [
@@ -765,7 +765,7 @@ null,
 "w": [
 "Normobaric oxygen suffices.",
 null,
-"Not justified.",
+"HBOT for all is not justified, and transfer carries risks.",
 "Some benefit is suggested."
 ],
 "e": "Rosen's describes hyperbaric oxygen in CO poisoning.",
@@ -861,10 +861,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Misses HUS.",
+"Discharge misses HUS, which can cause anuric renal failure.",
 null,
 "Doesn't explain the renal failure.",
-"Incomplete."
+"Sepsis alone doesn't explain the triad after bloody diarrhoea."
 ],
 "e": "Rosen's describes HUS in children.",
 "p": [
@@ -893,7 +893,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Incomplete.",
+"A UTI may coexist but doesn't explain the bladder outlet obstruction.",
 null,
 "A hydrocele causes scrotal swelling, not obstruction or renal impairment.",
 "Physiological in neonates."
@@ -927,7 +927,7 @@ null,
 "w": [
 "Delaying hysterotomy reduces the chance of maternal survival.",
 null,
-"Do not wait.",
+"The ED team must start the hysterotomy if obstetrics isn't present by 4 minutes.",
 "Defibrillation is safe in pregnancy."
 ],
 "e": "Rosen's describes perimortem caesarean. A uterus at or above the umbilicus (20 weeks or more) causes aortocaval compression.",
@@ -991,10 +991,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Teratogenic.",
+"Warfarin is teratogenic in the first trimester and causes fetal bleeding later.",
 null,
-"Avoid.",
-"Inadequate."
+"DOACs cross the placenta and lack pregnancy safety data.",
+"Aspirin doesn't treat VTE."
 ],
 "e": "Rosen's describes anticoagulation in pregnancy.",
 "p": [
@@ -1017,17 +1017,17 @@ null,
 ],
 "q": "A woman of childbearing age with epilepsy is on sodium valproate. What advice is correct?",
 "o": [
-"Valproate is safe",
+"Valproate is safe in pregnancy at low doses",
 "Valproate carries the highest teratogenic risk (neural tube defects, neurodevelopmental impairment); specialist review to switch to lamotrigine or levetiracetam where possible, high-dose folic acid, effective contraception; do not stop abruptly",
 "Stop all antiepileptics immediately when pregnant",
-"Folate is not needed"
+"Folic acid is unnecessary if the dose is stable"
 ],
 "a": 1,
 "w": [
-"False.",
+"Valproate carries dose-related teratogenic and neurodevelopmental risk.",
 null,
 "Risks status epilepticus.",
-"False."
+"High-dose folic acid is recommended before conception."
 ],
 "e": "Rosen's describes antiepileptic drugs in pregnancy. The TGA restricts valproate in women of childbearing potential.",
 "p": [
@@ -1059,8 +1059,8 @@ null,
 "w": [
 "Oral absorption is poor and the dose is inadequate.",
 null,
-"Delay.",
-"Inadequate."
+"Thiamine must be given immediately. MRI doesn't change initial treatment.",
+"A single low IM dose is inadequate for Wernicke encephalopathy."
 ],
 "e": "Rosen's describes Wernicke encephalopathy. Australian guidelines recommend high-dose parenteral thiamine.",
 "p": [
@@ -1091,7 +1091,7 @@ null,
 "w": [
 "Not needed. Dextrose and fluids suppress ketogenesis.",
 null,
-"Not routine.",
+"Bicarbonate is rarely needed. Dextrose and fluids clear the ketoacidosis.",
 "Only if toxic alcohols are suspected."
 ],
 "e": "Rosen's describes alcoholic ketoacidosis.",
@@ -1117,14 +1117,14 @@ null,
 "Haloperidol alone",
 "Benzodiazepines titrated to symptoms (e.g. diazepam 10–20 mg, symptom-triggered using a scale), thiamine, electrolytes; escalate to ICU for delirium tremens/refractory cases (phenobarbital adjunct)",
 "Beta-blockers alone",
-"Alcohol"
+"Oral ethanol to prevent withdrawal"
 ],
 "a": 1,
 "w": [
 "Lowers the seizure threshold. Adjunct only.",
 null,
-"Masks signs.",
-"Not appropriate."
+"Beta-blockers mask signs and don't prevent seizures or DTs.",
+"Ethanol isn't an appropriate treatment for withdrawal."
 ],
 "e": "Rosen's describes alcohol withdrawal and delirium tremens.",
 "p": [
@@ -1155,7 +1155,7 @@ null,
 "w": [
 "Not routinely needed.",
 null,
-"Unnecessary.",
+"Two negative hs-troponins with a non-ischaemic ECG rule out MI. Delayed testing adds no value.",
 "Without evidence of ACS, DAPT adds bleeding risk without benefit."
 ],
 "e": "Rosen's describes chest pain observation units. hs-troponin pathways have reduced the need for them.",
@@ -1219,8 +1219,8 @@ null,
 "w": [
 "Suggests hypovolaemia or distributive shock.",
 null,
-"Tamponade.",
-"Cardiogenic shock."
+"This describes tamponade.",
+"This describes cardiogenic shock."
 ],
 "e": "Rosen's describes point-of-care ultrasound in shock (the RUSH protocol).",
 "p": [

@@ -21,7 +21,7 @@
 "Immunoglobulin is also needed for a tetanus-prone wound with uncertain vaccination.",
 null,
 "Cleaning does not remove the risk from a soil-contaminated puncture in a person who may never have been immunised.",
-"Insufficient."
+"Antibiotics don't neutralise tetanus toxin or provide immunity. Vaccine and TIG are needed."
 ],
 "e": "Rosen's describes tetanus prevention. The Australian Immunisation Handbook gives the wound management table. Older people are often under-immunised.",
 "p": [
@@ -86,8 +86,8 @@ null,
 "w": [
 "Australian bat lyssavirus is a rabies-like fatal infection.",
 null,
-"Insufficient.",
-"Do not delay."
+"Antibiotics don't prevent lyssavirus. Rabies vaccine and HRIG are needed.",
+"Delaying PEP risks fatal infection. Start now and stop if the bat tests negative."
 ],
 "e": "Rosen's describes rabies post-exposure prophylaxis. In Australia, ABLV is managed the same way. Death is almost certain once symptoms begin.",
 "p": [
@@ -181,7 +181,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Insufficient.",
+"One dose is insufficient. The immunocompetent schedule is four doses plus HRIG.",
 null,
 "That is the schedule for previously vaccinated people.",
 "The fifth dose is reserved for immunocompromised patients."
@@ -280,8 +280,8 @@ null,
 "w": [
 "For uncomplicated malaria.",
 null,
-"Resistance.",
-"Do not delay."
+"Chloroquine resistance is widespread in P. falciparum.",
+"Severe malaria needs IV artesunate immediately."
 ],
 "e": "Rosen's describes falciparum malaria. Severe malaria needs IV artesunate.",
 "p": [
@@ -343,10 +343,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Ineffective.",
+"Amoxicillin doesn't treat rickettsial infection.",
 null,
 "Rickettsial infections can be severe. Doxycycline shortens illness.",
-"Not first-line."
+"Ciprofloxacin isn't first-line for rickettsia."
 ],
 "e": "Rosen's describes rickettsial diseases and doxycycline. Queensland tick typhus is caused by Rickettsia australis.",
 "p": [
@@ -376,10 +376,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not the first step.",
+"LP isn't the first step. Look for the tick.",
 null,
-"Not first.",
-"Not first."
+"MRI isn't first. A tick search is quick and diagnostic.",
+"Nerve conduction studies aren't first."
 ],
 "e": "Rosen's describes tick paralysis. In Australia, Ixodes holocyclus causes paralysis that may worsen after removal. Monitor respiratory function.",
 "p": [
@@ -443,7 +443,7 @@ null,
 "Presentation changes markedly with low CD4.",
 null,
 "HIV greatly increases the risk of active TB.",
-"More common."
+"TB is more common with HIV."
 ],
 "e": "Rosen's discusses TB in HIV.",
 "p": [
@@ -474,7 +474,7 @@ null,
 "w": [
 "Low glucose and cranial nerve palsies argue against a viral cause.",
 null,
-"Insufficient.",
+"Ceftriaxone doesn't treat TB meningitis.",
 "HSV typically has normal glucose and a temporal lobe picture."
 ],
 "e": "Rosen's describes extrapulmonary TB, including meningitis. Delay worsens outcome.",
@@ -506,8 +506,8 @@ null,
 "w": [
 "A positive probe-to-bone test makes osteomyelitis likely.",
 null,
-"Not consistent.",
-"Not normal."
+"A gouty tophus doesn't probe to bone through an ulcer.",
+"A probe-to-bone ulcer is never a normal finding."
 ],
 "e": "Rosen's describes the probe-to-bone test in diabetic foot osteomyelitis.",
 "p": [
@@ -536,9 +536,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Worsens injury.",
+"Rubbing causes mechanical damage.",
 null,
-"Risk of burns.",
+"Dry heat risks burns to insensate tissue.",
 "Refreezing is worse."
 ],
 "e": "Rosen's describes frostbite management. Iloprost and tPA reduce amputation rates. Demarcation takes weeks.",
@@ -570,8 +570,8 @@ null,
 "w": [
 "Not for haemorrhagic blisters.",
 null,
-"Not best practice.",
-"Not standard."
+"Leaving everything untreated isn't best practice for clear blisters.",
+"Silver dressings aren't standard for all blisters."
 ],
 "e": "Rosen's describes blister management in frostbite.",
 "p": [
@@ -600,9 +600,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Not useful early.",
+"X-ray isn't useful early for tissue viability.",
 null,
-"Not useful.",
+"CT doesn't assess viability.",
 "Early perfusion imaging predicts tissue loss and guides thrombolysis."
 ],
 "e": "Rosen's discusses imaging in frostbite.",
@@ -666,7 +666,7 @@ null,
 "w": [
 "Prevention, not treatment.",
 null,
-"Not indicated.",
+"HAPE isn't volume overload. Diuretics risk hypovolaemia.",
 "HAPE is non-infective. Descent and oxygen are key."
 ],
 "e": "Rosen's describes HAPE. Descent is definitive. Phosphodiesterase inhibitors are an alternative.",
@@ -698,8 +698,8 @@ null,
 "w": [
 "HACE can progress to coma and death without descent.",
 null,
-"Insufficient.",
-"Dangerous."
+"Ibuprofen alone doesn't treat HACE.",
+"Staying at altitude with HACE is dangerous."
 ],
 "e": "Rosen's describes HACE. Ataxia is a key sign.",
 "p": [
@@ -729,9 +729,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Premature.",
+"Premature. Hypothermia protects the brain. 'Not dead until warm and dead.'",
 null,
-"Premature.",
+"Premature. Continue resuscitation while rewarming.",
 "Surfactant has no established role in drowning resuscitation."
 ],
 "e": "Rosen's describes drowning prognosis, which is better in cold water.",
@@ -764,8 +764,8 @@ null,
 "w": [
 "Does not estimate the dose.",
 null,
-"Not useful.",
-"Not specific."
+"TFTs don't estimate acute radiation dose.",
+"Electrolytes aren't specific."
 ],
 "e": "Rosen's describes acute radiation syndrome and dose estimation. Vomiting within 1 hour suggests a high dose.",
 "p": [
@@ -796,7 +796,7 @@ null,
 "w": [
 "Delays life-saving care.",
 null,
-"Dangerous.",
+"Leaving a patient outside delays life-saving care.",
 "Only for radioiodine exposure."
 ],
 "e": "Rosen's describes radiation decontamination.",
@@ -860,8 +860,8 @@ null,
 "w": [
 "PPE prevents contamination but does not stop penetrating radiation.",
 null,
-"Incomplete.",
-"Incomplete."
+"Lead aprons alone are incomplete.",
+"Distance alone is incomplete. Time and shielding matter too."
 ],
 "e": "Rosen's describes the principles of radiation protection.",
 "p": [
@@ -892,7 +892,7 @@ null,
 "w": [
 "That describes much lower doses.",
 null,
-"Not certain.",
+"Not certain death. 4 Gy is around the LD50/60, and treatment improves survival.",
 "Whole-body exposure causes haematopoietic syndrome."
 ],
 "e": "Rosen's describes dose–response in acute radiation syndrome.",

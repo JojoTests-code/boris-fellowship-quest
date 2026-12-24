@@ -18,10 +18,10 @@
 ],
 "a": 1,
 "w": [
-"Worsens the cycle.",
+"Escalating codeine perpetuates medication-overuse headache.",
 null,
 "Not indicated with a stable pattern and normal exam.",
-"Not appropriate."
+"Benzodiazepines don't treat MOH and add dependence risk."
 ],
 "e": "Regular use of simple analgesics on 15 or more days a month, or of combination analgesics or opioids on 10 or more days, perpetuates headache. Rosen's discusses rebound or analgesic-overuse headache. Opioids for primary headache in the ED are associated with return visits.",
 "p": [
@@ -86,7 +86,7 @@ null,
 "w": [
 "The speed and purulence are atypical for viral conjunctivitis.",
 null,
-"Not purulent.",
+"Allergic conjunctivitis causes itch and watery discharge, not hyperacute purulence.",
 "Inadequate, as there is a risk of corneal perforation."
 ],
 "e": "Gonococcal conjunctivitis progresses rapidly and can perforate the cornea. Treatment is systemic. Rosen's ophthalmology chapter describes gonococcal ocular infection. Also test for chlamydia and other STIs.",
@@ -186,8 +186,8 @@ null,
 "w": [
 "Misses a notifiable, potentially lethal toxin-mediated illness.",
 null,
-"Inadequate.",
-"Inappropriate."
+"Steroids don't neutralise diphtheria toxin.",
+"Surgery isn't a treatment for diphtheria."
 ],
 "e": "Rosen's describes the adherent pseudomembrane of diphtheria and its toxin-mediated myocarditis and neuropathy. The antitoxin is obtained through public health. Diphtheria (including cutaneous disease) has occurred in Australia, especially in northern communities.",
 "p": [
@@ -250,9 +250,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Risky.",
+"Splenic rupture risk is greatest in the first 3–4 weeks.",
 null,
-"Excessive.",
+"A year is far longer than the risk period.",
 "Clinical examination misses splenomegaly."
 ],
 "e": "Splenic rupture in mononucleosis is rare but mostly occurs within 3–4 weeks and can happen spontaneously. Rosen's discusses mononucleosis and splenic involvement. Also avoid amoxicillin, which causes a rash.",
@@ -309,17 +309,17 @@ null,
 ],
 "q": "A patient reports 'coughing blood' after a nosebleed overnight. How should true haemoptysis be distinguished from pseudo-haemoptysis?",
 "o": [
-"Not necessary",
+"No distinction is needed; CT chest for all",
 "Look for upper airway/nasopharyngeal (posterior epistaxis) or GI sources: haematemesis is often dark, acidic, with food; haemoptysis is bright red, frothy, alkaline and mixed with sputum; examine the nose and oropharynx",
 "Always bronchoscopy",
 "CT chest for all"
 ],
 "a": 1,
 "w": [
-"Determines management.",
+"Confirming a pulmonary source avoids unnecessary CT and misdirected management.",
 null,
 "Not as a first step.",
-"Not always needed."
+"CT isn't needed for everyone. Identify an upper airway source first."
 ],
 "e": "Rosen's discusses distinguishing haemoptysis from bleeding of nasopharyngeal or GI origin. Posterior epistaxis can drain backwards and be coughed up.",
 "p": [
@@ -349,10 +349,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Insufficient alone.",
+"CXR alone is insufficient to localise the bleeding site.",
 null,
-"Not used.",
-"Not localising."
+"V/Q doesn't localise bronchial bleeding.",
+"Echo doesn't localise pulmonary haemorrhage."
 ],
 "e": "Rosen's describes CT and angiography in evaluating haemoptysis. Most massive haemoptysis comes from bronchial arteries. Bronchial artery embolisation is first-line definitive therapy. Position the patient bleeding side down, and use a single-lumen tube into the non-bleeding main bronchus if needed.",
 "p": [
@@ -449,7 +449,7 @@ null,
 "No evidence of fluid overload.",
 null,
 "Does not explain the paradoxical movement.",
-"Not appropriate."
+"Paradoxical abdominal movement is a physical sign of diaphragmatic weakness, not anxiety."
 ],
 "e": "Rosen's lists orthopnoea from diaphragmatic paralysis among the non-cardiac causes of orthopnoea. Paradoxical inward abdominal movement on inspiration is characteristic. NIV improves symptoms and survival in MND, and goals of care should guide decisions about intubation.",
 "p": [
@@ -480,7 +480,7 @@ null,
 "w": [
 "D-dimer alone is not validated for every risk level.",
 null,
-"Insensitive.",
+"Mediastinal widening is absent in many dissections.",
 "Does not exclude dissection."
 ],
 "e": "ADD-RS covers high-risk conditions (Marfan syndrome, aortic disease), pain features (abrupt, severe, tearing) and examination findings (pulse deficit, BP differential, focal neurology, new murmur, hypotension). Rosen's chest pain chapter stresses considering dissection in all chest pain. The ADvISED study (Nazerian et al.) supports this combined strategy.",
@@ -515,7 +515,7 @@ null,
 "ST elevation with rising troponin in this setting needs angiography.",
 null,
 "A differential, but angiography is needed.",
-"Dangerous."
+"ST elevation with troponin rise is an MI until proven otherwise."
 ],
 "e": "SCAD is a leading cause of MI in young women, and in peripartum women in particular. It is associated with fibromuscular dysplasia. Rosen's notes that atypical and young presentations of ACS are under-recognised. Fibrinolysis can extend a dissection.",
 "p": [
@@ -548,7 +548,7 @@ null,
 "Typical presentations are more common in this group.",
 null,
 "Not a recognised group.",
-"Not specifically."
+"Smoking increases ACS risk but doesn't specifically cause atypical presentations."
 ],
 "e": "Rosen's discusses atypical presentations and the risk of missed MI in older patients, women and diabetics. Get an ECG early for any of these symptoms in at-risk groups.",
 "p": [
@@ -716,7 +716,7 @@ null,
 "Cholecystitis is typically painful, and gallbladder stones usually shrink a fibrotic gallbladder.",
 null,
 "No obstructive picture.",
-"No obstruction."
+"Gilbert causes mild unconjugated hyperbilirubinaemia without pale stools or dilated ducts."
 ],
 "e": "Rosen's notes that painless jaundice with weight loss suggests malignancy. Look for cholangitis, which needs urgent decompression, and coagulopathy from vitamin K malabsorption.",
 "p": [
@@ -772,7 +772,7 @@ null,
 ],
 "q": "A 5-week-old breastfed infant is still jaundiced with pale stools and dark urine. What is the key test and why is timing important?",
 "o": [
-"None; breast milk jaundice",
+"No test needed; breast milk jaundice",
 "Fractionated (conjugated) bilirubin: conjugated hyperbilirubinaemia is always pathological; biliary atresia must be identified quickly because a Kasai portoenterostomy before about 60 days improves outcome",
 "Repeat in 3 months",
 "Phototherapy"
@@ -781,7 +781,7 @@ null,
 "w": [
 "Breast milk jaundice is unconjugated, with normal stools.",
 null,
-"Dangerous delay.",
+"Biliary atresia outcomes depend on surgery (Kasai) before about 60 days.",
 "Ineffective for conjugated jaundice."
 ],
 "e": "Prolonged jaundice beyond 2–3 weeks needs fractionated bilirubin. Rosen's discusses jaundice in infants. Pale stools are a red flag.",
@@ -813,7 +813,7 @@ null,
 "w": [
 "Wrong mechanism, and harmful.",
 null,
-"Not primary.",
+"The alkalosis here follows vomiting. Primary hyperaldosteronism causes hypertension and isn't triggered by vomiting.",
 "Not first-line in volume depletion."
 ],
 "e": "Gastric losses cause hypochloraemic, hypokalaemic metabolic alkalosis. Rosen's covers the electrolyte consequences of vomiting. This is a chloride-responsive alkalosis (urine Cl <20 mmol/L).",
@@ -846,8 +846,8 @@ null,
 "w": [
 "Typical of gastroenteritis.",
 null,
-"Benign.",
-"Benign."
+"Vomiting after overeating is usually benign.",
+"Motion sickness is benign."
 ],
 "e": "Rosen's stresses that vomiting can be the presenting feature of DKA, MI, raised intracranial pressure, pregnancy, testicular or ovarian torsion, toxicity (digoxin, lithium) and sepsis. 'Gastro' without diarrhoea should prompt a wider search.",
 "p": [
@@ -877,7 +877,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not supported.",
+"Trials and reviews haven't shown superiority of any antiemetic over placebo or each other.",
 null,
 "It is commonly used.",
 "Fluids help, but they are not always enough."
@@ -910,9 +910,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Worsens it.",
+"More metoclopramide worsens akathisia.",
 null,
-"Not allergic.",
+"The reaction is extrapyramidal, not allergic.",
 "Check glucose, but this fits akathisia."
 ],
 "e": "Rosen's notes that akathisia follows dopamine antagonists. Slowing the infusion reduces its incidence (Parlak et al.). Patients may abscond or become distressed. Recognising it lets you reassure and treat.",

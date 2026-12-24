@@ -174,14 +174,14 @@ null,
 "o": [
 "Platelet transfusion",
 "Haematology review; treatment with corticosteroids (± IVIG) is typical at this count; platelets reserved for life-threatening bleeding",
-"No treatment ever",
+"Platelet transfusion to above 50",
 "Splenectomy today"
 ],
 "a": 1,
 "w": [
 "Transfused platelets are rapidly destroyed; use only for severe bleeding.",
 null,
-"Treatment is usually needed at this level.",
+"Transfused platelets are rapidly destroyed in ITP. Reserve them for life-threatening bleeding.",
 "Splenectomy is a later option for chronic refractory ITP, not emergency first-line."
 ],
 "e": "ITP is a diagnosis of exclusion: check the film (exclude TTP, leukaemia), HIV and HCV, medications. Rosen's describes ITP. Avoid antiplatelets and NSAIDs.",

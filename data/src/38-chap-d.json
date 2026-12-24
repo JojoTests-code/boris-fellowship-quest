@@ -54,7 +54,7 @@ null,
 "w": [
 "Misses delayed airway and vascular injury, and the IPV risk.",
 null,
-"Insensitive.",
+"Soft-tissue films are insensitive. CTA is needed for vascular injury.",
 "Vascular injury can present late with stroke."
 ],
 "e": "Rosen's discusses strangulation and hanging injuries: laryngotracheal injury, vascular injury, hypoxic brain injury. Non-fatal strangulation is a criminal offence in all Australian states.",
@@ -85,7 +85,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Risky.",
+"Blind techniques risk creating a false passage.",
 null,
 "Not when the injury involves the larynx itself.",
 "Inadequate and risky."
@@ -151,8 +151,8 @@ null,
 "w": [
 "Does not detect leakage.",
 null,
-"Insensitive.",
-"Outdated."
+"Ultrasound can't exclude bladder rupture.",
+"IVP is outdated and insensitive for bladder injury."
 ],
 "e": "Rosen's describes cystography for bladder injury and the distinction between intraperitoneal and extraperitoneal rupture. Intraperitoneal rupture can cause urinary ascites and pseudo-renal failure.",
 "p": [
@@ -216,8 +216,8 @@ null,
 "w": [
 "Conservative management increases complications (curvature, erectile dysfunction).",
 null,
-"Insufficient.",
-"Too late."
+"Penile fracture needs urgent surgery.",
+"Delay worsens erectile outcome."
 ],
 "e": "Rosen's describes penile fracture as a surgical emergency. Concomitant urethral injury occurs in a minority.",
 "p": [
@@ -248,8 +248,8 @@ null,
 "w": [
 "Palpable pulses do not exclude arterial injury.",
 null,
-"Not the test.",
-"Not first."
+"MRI isn't the screening test.",
+"Venography doesn't assess arterial injury."
 ],
 "e": "Rosen's describes the API, and its sensitivity and specificity, in screening for arterial injury after penetrating limb trauma. An API of 0.9 or more has a high negative predictive value.",
 "p": [
@@ -282,7 +282,7 @@ null,
 "Intimal injury can thrombose later.",
 null,
 "Does not address the vascular risk.",
-"Unsafe."
+"Popliteal artery injury can occur despite pulses."
 ],
 "e": "Rosen's notes the high rate of popliteal artery injury with knee dislocations, including those that reduce spontaneously. Amputation rates rise sharply after 8 hours of ischaemia.",
 "p": [
@@ -345,10 +345,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Soft sign.",
+"A small stable haematoma is a soft sign.",
 null,
-"Soft sign.",
-"Soft sign."
+"Nerve injury is a soft sign.",
+"Proximity alone is a soft sign."
 ],
 "e": "Rosen's distinguishes hard signs (exploration or CTA in theatre) from soft signs (further imaging).",
 "p": [
@@ -379,7 +379,7 @@ null,
 "w": [
 "Reduces supination and flexion strength.",
 null,
-"Not indicated.",
+"Steroid injection is inappropriate for an acute tendon rupture.",
 "By 6 weeks, retraction makes repair difficult."
 ],
 "e": "Rosen's describes distal biceps rupture and the need for early referral. The hook test is sensitive. MRI or ultrasound confirms the diagnosis.",
@@ -412,7 +412,7 @@ null,
 "Anterior dislocation causes a prominence, not a hollow.",
 null,
 "The site is different.",
-"Does not fit."
+"A rib fracture doesn't cause dysphagia with a hollow at the sternoclavicular joint."
 ],
 "e": "Rosen's describes posterior SC dislocation as rare but potentially life-threatening. Look for dyspnoea, dysphagia, venous congestion or pulse deficit.",
 "p": [
@@ -444,7 +444,7 @@ null,
 "w": [
 "Insensitive, and misses the diagnosis.",
 null,
-"Dangerous delay.",
+"Discharging suspected spinal epidural abscess is dangerous.",
 "Contraindicated, and of little use."
 ],
 "e": "Rosen's notes that the classic triad (back pain, fever, neurological deficit) is often incomplete. Diagnosis before deficit develops determines outcome. Risk factors include IVDU, diabetes and recent procedures.",
@@ -477,8 +477,8 @@ null,
 "w": [
 "A normal residual volume does not exclude early cauda equina.",
 null,
-"Insensitive.",
-"Too late."
+"Plain films can't show cauda equina compression.",
+"Cauda equina needs emergency MRI."
 ],
 "e": "Rosen's describes cauda equina red flags. Incomplete cauda equina (before painless retention) has a better outcome, so act on early symptoms.",
 "p": [
@@ -507,10 +507,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Discharging suspected spinal cord compression is dangerous.",
 null,
-"Not acute therapy.",
-"Inadequate."
+"Bisphosphonates aren't acute therapy for cord compression.",
+"Bed rest doesn't treat compression."
 ],
 "e": "Rosen's lists malignancy as a red flag in back pain. Ambulatory status at diagnosis predicts outcome. Pain that is worse lying down, or thoracic pain, suggests metastases.",
 "p": [
@@ -542,8 +542,8 @@ null,
 "w": [
 "Ineffective, and can widen the fracture.",
 null,
-"Wrong level.",
-"Wrong level."
+"A binder at the abdomen doesn't close the pelvic ring.",
+"A binder at the thighs doesn't close the pelvic ring."
 ],
 "e": "Rosen's describes pelvic binding. A binder reduces pelvic volume and stabilises clot. Placement at the trochanters is key.",
 "p": [
@@ -576,7 +576,7 @@ null,
 "FAST negative suggests no intra-abdominal haemorrhage, and laparotomy may decompress the pelvic haematoma.",
 null,
 "Unstable patients should not go to CT.",
-"Harmful."
+"Crystalloid dilutes clotting factors and worsens coagulopathy."
 ],
 "e": "Rosen's discusses angiography and embolisation. Most pelvic bleeding is venous, and packing is effective. Systems should have a protocol.",
 "p": [

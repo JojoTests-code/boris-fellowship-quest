@@ -55,7 +55,7 @@ null,
 "Compressions can dislodge the cannula and are not first-line if the pump is working.",
 null,
 "Only for VF or VT with poor perfusion.",
-"Not appropriate."
+"Pulselessness is normal with a continuous-flow LVAD. Adrenaline without assessing perfusion and device function may be harmful."
 ],
 "e": "Rosen's describes the assessment of patients with ventricular assist devices. Common complications are bleeding (anticoagulation, acquired von Willebrand), driveline infection, pump thrombosis (haemolysis, high power), RV failure, arrhythmias and stroke.",
 "p": [
@@ -87,7 +87,7 @@ null,
 "Many patients are euvolaemic, and nitrates act faster.",
 null,
 "Associated with harm.",
-"Harmful."
+"SCAPE is fluid redistribution, often with euvolaemia. Fluids worsen pulmonary oedema."
 ],
 "e": "Rosen's describes vasodilator therapy and NIV in acute heart failure with hypertension. Afterload reduction relieves pulmonary oedema rapidly. Avoid nitrates with recent PDE5 inhibitor use or severe aortic stenosis.",
 "p": [
@@ -120,7 +120,7 @@ null,
 "Worsens hypotension.",
 null,
 "Worsens pulmonary oedema, unless there is RV infarction with low filling pressures.",
-"Harmful."
+"Beta-blockers worsen cardiogenic shock by reducing contractility."
 ],
 "e": "Rosen's discusses inotropes and vasopressors in cardiogenic shock. Early revascularisation improves survival (SHOCK trial).",
 "p": [
@@ -153,7 +153,7 @@ null,
 "Many conditions raise it.",
 null,
 "Renal failure raises it.",
-"It does not."
+"BNP doesn't replace echo, which defines structure and function."
 ],
 "e": "Rosen's discusses BNP and NT-proBNP. Age-adjusted NT-proBNP cut-offs are used. Use them to support the diagnosis together with clinical assessment and lung ultrasound.",
 "p": [
@@ -214,10 +214,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Harmful.",
+"Rapid IV lowering in asymptomatic hypertension risks hypoperfusion and stroke.",
 null,
-"Unnecessary.",
-"Not indicated."
+"There's no end-organ damage, so ICU isn't needed.",
+"There are no neurological symptoms to justify CT."
 ],
 "e": "Rosen's notes that 'hypertensive urgency' without end-organ damage does not need emergent treatment.",
 "p": [
@@ -282,8 +282,8 @@ null,
 "w": [
 "Vasodilation without beta-blockade causes reflex tachycardia and raises shear stress (dP/dt).",
 null,
-"Not indicated.",
-"Contraindicated."
+"Fluids raise shear stress.",
+"Anticoagulation in dissection risks catastrophic bleeding."
 ],
 "e": "Rosen's describes anti-impulse therapy in dissection. Type A needs emergency surgery. Uncomplicated type B is managed medically or with TEVAR.",
 "p": [
@@ -314,7 +314,7 @@ null,
 "w": [
 "Usually managed medically.",
 null,
-"Not all.",
+"Uncomplicated type B is managed medically.",
 "Complicated type B may need intervention, but every type A needs surgery."
 ],
 "e": "Rosen's describes the Stanford and DeBakey classifications. Untreated type A dissection has a mortality of roughly 1–2% per hour early on.",
@@ -344,10 +344,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Insensitive.",
+"CXR is insensitive for dissection.",
 null,
 "Not appropriate for an unstable patient.",
-"Does not image."
+"D-dimer doesn't image the aorta."
 ],
 "e": "Rosen's discusses the sensitivity of CT, TEE and MRI. TTE can detect complications, but a negative TTE does not exclude dissection.",
 "p": [
@@ -370,7 +370,7 @@ null,
 ],
 "q": "A patient with chest pain has inferior ST elevation, a new diastolic murmur and a 30 mmHg arm BP difference. What should be considered before antithrombotic therapy?",
 "o": [
-"Nothing; give fibrinolytics",
+"Inferior STEMI; give fibrinolysis",
 "Type A dissection involving the right coronary artery: urgent CT angiography/echo before anticoagulation, antiplatelets or fibrinolysis",
 "Pericarditis",
 "PE"
@@ -380,7 +380,7 @@ null,
 "Fibrinolysis in dissection is often fatal.",
 null,
 "Does not explain the murmur and BP difference.",
-"Less likely."
+"PE doesn't cause a new diastolic murmur or arm BP difference."
 ],
 "e": "Rosen's notes that dissection can cause ACS (usually inferior, through RCA involvement), stroke, limb ischaemia or paraplegia. Look for features of dissection in every STEMI.",
 "p": [
@@ -410,10 +410,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Worsens bleeding.",
+"Aggressive crystalloid raises BP and dilutes clotting factors, worsening bleeding.",
 null,
 "Unstable patients go to theatre. CT only if stable.",
-"Not first-line."
+"Vasopressors aren't first-line. Blood and theatre are."
 ],
 "e": "Rosen's describes permissive hypotension in ruptured AAA. EVAR is increasingly used. Mortality is high.",
 "p": [
@@ -443,10 +443,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"A herald bleed with a graft history may precede exsanguination.",
 null,
 "May coexist, but don't anchor on it.",
-"Less likely."
+"Varices don't fit a graft history with a herald bleed."
 ],
 "e": "Rosen's describes aortoenteric fistula and graft complications. Endoscopy may miss it.",
 "p": [
@@ -475,10 +475,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Too slow.",
+"Acute limb ischaemia with sensory loss needs urgent revascularisation.",
 null,
-"Insufficient.",
-"Worsens ischaemia."
+"Aspirin alone doesn't prevent clot propagation.",
+"Elevation reduces perfusion."
 ],
 "e": "Rosen's describes the six Ps and embolic and thrombotic causes. Revascularisation within hours preserves the limb. Look for reperfusion injury and compartment syndrome afterwards.",
 "p": [
@@ -510,7 +510,7 @@ null,
 "No fever or cellulitic margin, and the DVT explains the findings.",
 null,
 "Can develop, but the underlying cause is venous.",
-"Chronic, not acute."
+"Lymphoedema is chronic and doesn't cause acute cyanosis."
 ],
 "e": "Rosen's describes phlegmasia as a limb-threatening complication of DVT. Screen for malignancy.",
 "p": [
@@ -607,7 +607,7 @@ null,
 "CT is acceptable if needed, but MRI is preferred.",
 null,
 "Perforation increases fetal loss.",
-"Not helpful."
+"Plain films have no role in appendicitis."
 ],
 "e": "Rosen's notes that the appendix moves upwards in later pregnancy and that perforation markedly increases fetal loss. Have a low threshold for surgical consultation.",
 "p": [
@@ -636,10 +636,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Non-inferior.",
+"CODA showed non-inferiority on quality of life.",
 null,
 "Shared decision-making is needed.",
-"Not shown."
+"No mortality difference was seen."
 ],
 "e": "CODA (NEJM 2020) supports antibiotics as an option for uncomplicated appendicitis. Rosen's discusses non-operative management.",
 "p": [
@@ -669,10 +669,10 @@ null,
 ],
 "a": 1,
 "w": [
-"It is not rare.",
+"Appendicitis is common in older people.",
 null,
 "Perforation rates are high.",
-"Not generally."
+"Antibiotic-only treatment isn't standard in older patients."
 ],
 "e": "Rosen's notes higher perforation rates and mortality in elderly patients.",
 "p": [
@@ -703,7 +703,7 @@ null,
 "w": [
 "May increase toxin release and HUS.",
 null,
-"Avoid.",
+"Antimotility agents increase HUS risk in STEC infection.",
 "HUS develops 5–10 days later and needs monitoring."
 ],
 "e": "Rosen's describes the association between STEC and HUS. Fluids may protect the kidneys.",
@@ -735,8 +735,8 @@ null,
 "w": [
 "No longer preferred, especially for severe disease.",
 null,
-"Contraindicated.",
-"Not sufficient."
+"Antimotility agents risk toxic megacolon in C. difficile.",
+"Probiotics don't treat severe CDI."
 ],
 "e": "Rosen's describes C. difficile infection. WCC over 15 or creatinine over 133 µmol/L defines severe disease. Use contact precautions and soap-and-water hand hygiene, because alcohol does not kill spores.",
 "p": [
@@ -864,9 +864,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Painful vesicles.",
+"HSV ulcers are painful vesicles, not a painless chancre.",
 null,
-"Painful ulcers.",
+"Chancroid ulcers are painful.",
 "Doesn't fit the sequence of chancre then rash."
 ],
 "e": "Rosen's describes the stages of syphilis. There is an ongoing outbreak in Australia, including congenital syphilis, so screen in pregnancy.",
@@ -900,7 +900,7 @@ null,
 "Possible differential.",
 null,
 "Not acute with pustules and tenosynovitis.",
-"Not in Australia."
+"Lyme disease isn't acquired in Australia."
 ],
 "e": "Rosen's describes the arthritis–dermatitis syndrome of gonococcal infection.",
 "p": [
@@ -965,8 +965,8 @@ null,
 "w": [
 "Too early, and the presentation doesn't fit.",
 null,
-"A differential.",
-"A differential."
+"Appendicitis is a differential but less likely with a known fibroid and localised uterine pain.",
+"Ovarian torsion is a differential but less likely."
 ],
 "e": "Rosen's describes leiomyoma complications, including degeneration in pregnancy.",
 "p": [

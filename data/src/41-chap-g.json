@@ -18,9 +18,9 @@
 ],
 "a": 1,
 "w": [
-"Present in both.",
+"Mouth drooping occurs in both.",
 null,
-"Present in both.",
+"Drooling occurs in both.",
 "Can occur in both, depending on the site."
 ],
 "e": "Rosen's describes how to distinguish facial nerve lesions. Treat Bell palsy with prednisolone within 72 hours (± antivirals for severe palsy) and protect the eye. Look for Ramsay Hunt vesicles in the ear and for other cranial neuropathies.",
@@ -51,7 +51,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Misses the zoster.",
+"Treating as Bell palsy misses zoster, which needs an antiviral.",
 null,
 "Does not explain the palsy.",
 "Cholesteatoma causes chronic discharge and conductive hearing loss, not acute vesicles."
@@ -83,10 +83,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Ineffective.",
+"Opioids are ineffective for trigeminal neuralgia.",
 null,
 "Normal dental and neurological findings with brief electric-shock pain point to neuralgia.",
-"Ineffective."
+"Triptans don't treat trigeminal neuralgia."
 ],
 "e": "Rosen's describes trigeminal neuralgia and carbamazepine. Bilateral symptoms or sensory loss suggest a secondary cause.",
 "p": [
@@ -212,7 +212,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Wrong level.",
+"Brachial plexus injury causes wider deficits.",
 null,
 "Median lesions cause thenar weakness and lateral palm numbness, not wrist drop.",
 "Would affect triceps."
@@ -244,10 +244,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Ulnar.",
+"Little finger numbness suggests ulnar neuropathy.",
 null,
-"Radial.",
-"Not typical."
+"Wrist drop suggests radial neuropathy.",
+"Shoulder pain isn't typical of carpal tunnel."
 ],
 "e": "Rosen's describes median nerve entrapment.",
 "p": [
@@ -342,9 +342,9 @@ null,
 ],
 "a": 1,
 "w": [
-"For GBS.",
+"IVIG treats GBS, which is ascending.",
 null,
-"Ineffective.",
+"Pyridostigmine doesn't reverse botulism.",
 "Steroids do not neutralise botulinum toxin."
 ],
 "e": "Rosen's describes botulism: descending paralysis, normal sensation and mental state, dilated pupils. In infants, honey is the classic source.",
@@ -409,7 +409,7 @@ null,
 "QT, dystonia and respiratory status need monitoring.",
 null,
 "They are first-line in many agitated psychotic presentations.",
-"IM is often used."
+"IM is often used for safety in agitated patients."
 ],
 "e": "Rosen's describes antipsychotic use in thought disorders. DORM II (Australia) supports droperidol IM for agitation, with a low incidence of QT problems.",
 "p": [
@@ -442,8 +442,8 @@ null,
 "w": [
 "The blues are mild and self-limiting.",
 null,
-"Unsafe.",
-"Unsafe."
+"Postpartum psychosis is an emergency.",
+"An SSRI doesn't treat psychosis."
 ],
 "e": "Rosen's describes postpartum mood disorders. A history of bipolar disorder is the strongest risk factor.",
 "p": [
@@ -473,7 +473,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not supported.",
+"These tools have poor predictive value.",
 null,
 "No tool should replace clinical assessment.",
 "Their use is discouraged, not mandated."
@@ -506,10 +506,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Premature.",
+"Premature before medical mimics are excluded.",
 null,
-"Dependence risk.",
-"Not indicated."
+"Regular benzodiazepines risk dependence.",
+"No neurological indication."
 ],
 "e": "Rosen's notes that panic is a diagnosis of exclusion in the ED, particularly for first presentations and older patients.",
 "p": [
@@ -539,7 +539,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not supported.",
+"Debriefing may worsen outcomes.",
 null,
 "May worsen outcomes.",
 "Many people develop PTSD. Early information and referral help."
@@ -572,10 +572,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Harmful.",
+"Telling them nothing is wrong is harmful.",
 null,
 "Harmful and incorrect.",
-"Missed opportunity."
+"Follow-up improves outcomes."
 ],
 "e": "Rosen's discusses conversion disorder. Modern practice uses positive signs (Hoover's sign, hip abductor sign) and transparent explanation.",
 "p": [
@@ -604,10 +604,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Harm and cost.",
+"Repeat tests cause harm and cost.",
 null,
-"Unethical.",
-"Harmful."
+"Refusing care is unethical.",
+"Opioids are harmful here."
 ],
 "e": "Rosen's describes somatisation and the risk of iatrogenic harm. These patients still get organic illness.",
 "p": [
@@ -631,14 +631,14 @@ null,
 "o": [
 "Over-investigation",
 "Premature closure: organic disease (e.g. stroke, MS, myasthenia, GBS, spinal cord lesions) may present atypically or coexist with functional symptoms; diagnosis should rely on positive features and appropriate exclusion",
-"It is never a pitfall",
+"Over-investigating patients with prior functional diagnoses",
 "Functional symptoms always resolve"
 ],
 "a": 1,
 "w": [
 "A consideration, but not the main pitfall.",
 null,
-"Misdiagnosis is a well-documented pitfall.",
+"Over-investigation has costs, but the main documented pitfall is missing organic disease.",
 "Many persist without treatment."
 ],
 "e": "Rosen's highlights the risk of misdiagnosis in conversion disorder.",
@@ -734,7 +734,7 @@ null,
 "Should be excluded, but consider factitious disorder.",
 null,
 "Misses the diagnosis and its risks.",
-"Unhelpful."
+"Direct accusation damages engagement and rarely helps."
 ],
 "e": "Rosen's notes that factitious disorder is more common among healthcare workers. Self-injection causes polymicrobial abscesses.",
 "p": [
@@ -765,8 +765,8 @@ null,
 "w": [
 "Long flexors can still plantarflex.",
 null,
-"Not diagnostic.",
-"For ligaments."
+"Plain films don't show tendon rupture.",
+"The anterior drawer tests ankle ligaments, not the Achilles."
 ],
 "e": "Rosen's describes Achilles rupture and the Thompson test. It is often missed. Fluoroquinolones and steroids increase the risk.",
 "p": [
@@ -797,8 +797,8 @@ null,
 "w": [
 "Contraindicated if infection is suspected.",
 null,
-"Inadequate.",
-"Inadequate."
+"Rest alone doesn't treat septic bursitis.",
+"NSAIDs alone don't treat infection."
 ],
 "e": "Rosen's describes septic bursitis of the olecranon and prepatellar bursae. S. aureus is the usual organism.",
 "p": [
@@ -859,7 +859,7 @@ null,
 ],
 "a": 1,
 "w": [
-"No trauma.",
+"There's no trauma, and the test points to de Quervain's.",
 null,
 "Causes median nerve paraesthesia, not radial-side tenosynovitis.",
 "Gout is unlikely in a new mother with a positive Finkelstein test."
@@ -891,10 +891,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Risks blindness.",
+"Waiting for biopsy risks blindness. Steroids don't affect the biopsy within 1–2 weeks.",
 null,
-"Inadequate.",
-"Inadequate."
+"NSAIDs don't treat GCA.",
+"CT doesn't diagnose GCA."
 ],
 "e": "Rosen's describes GCA. Biopsy remains positive for weeks after starting steroids. Visual loss is often irreversible.",
 "p": [
@@ -956,7 +956,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Incomplete.",
+"Pneumonia doesn't explain haematuria and renal failure.",
 null,
 "PE does not cause sinusitis or haematuria.",
 "Possible, but does not explain the renal findings."
@@ -1022,7 +1022,7 @@ null,
 "w": [
 "Histamine-directed therapy is ineffective.",
 null,
-"Ineffective.",
+"Steroids don't reverse bradykinin-mediated angioedema.",
 "No urticaria or hypotension."
 ],
 "e": "Rosen's discusses bradykinin-mediated angioedema, which can occur after years of ACE inhibitor treatment.",
@@ -1052,10 +1052,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not the mechanism.",
+"Atropine doesn't counter beta-blockade in anaphylaxis.",
 null,
-"Insufficient.",
-"Insufficient."
+"Antihistamines don't treat refractory shock.",
+"Steroids act too slowly."
 ],
 "e": "Rosen's notes that beta-blocked patients may be resistant to adrenaline and that glucagon helps. Glucagon causes vomiting, so protect the airway.",
 "p": [
@@ -1087,7 +1087,7 @@ null,
 "Risks a biphasic reaction.",
 null,
 "Normal tryptase does not exclude it, especially with food triggers.",
-"Not all patients."
+"Observation length is individualised. Most patients don't need 24 hours."
 ],
 "e": "Rosen's discusses biphasic reactions and tryptase. ASCIA guidelines give observation durations.",
 "p": [
@@ -1117,9 +1117,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Unproven.",
+"Alkalinisation is unproven. Treat the hyperkalaemia urgently.",
 null,
-"Harmful.",
+"Fluid restriction worsens AKI.",
 "Calcium can deposit in muscle. Treat only symptomatic hypocalcaemia or hyperkalaemia."
 ],
 "e": "Rosen's describes the complications of rhabdomyolysis: hyperkalaemia, hypocalcaemia, AKI, compartment syndrome and DIC.",
@@ -1152,7 +1152,7 @@ null,
 "Not a typical cause.",
 null,
 "Not a typical cause.",
-"Rare."
+"Hyperthyroidism alone rarely causes rhabdomyolysis."
 ],
 "e": "Rosen's lists the causes of rhabdomyolysis. Consider an inherited myopathy in recurrent exertional cases.",
 "p": [

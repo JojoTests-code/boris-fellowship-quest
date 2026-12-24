@@ -553,14 +553,14 @@ null,
 "o": [
 "Disciplinary action",
 "Console the person and fix the system; accountability is reserved for reckless behaviour",
-"Ignore it",
+"Formal disciplinary review of the nurse",
 "Report to police"
 ],
 "a": 1,
 "w": [
 "Punishing honest errors stops reporting.",
 null,
-"Ignoring it misses the chance to fix a latent system hazard that will recur.",
+"System-induced slips aren't culpable. Discipline discourages reporting and leaves the hazard in place.",
 "A system-induced slip isn't reckless or criminal conduct."
 ],
 "e": "Just culture distinguishes human error (console), at-risk behaviour (coach) and reckless behaviour (sanction). Encourage incident reporting.",
@@ -842,7 +842,7 @@ null,
 ],
 "q": "A patient has a first unprovoked seizure. What driving advice applies in Australia?",
 "o": [
-"No restriction",
+"Can drive if he feels well and has no further seizures",
 "Shouldn't drive a private vehicle for a minimum period (generally 6 months) per Austroads 'Assessing Fitness to Drive'; longer for commercial licences; document advice",
 "Drive only locally",
 "Drive only in daytime"
@@ -1073,7 +1073,7 @@ null,
 "w": [
 "Subdurals of different ages in an infant need a full abuse evaluation and child protection.",
 null,
-"Incomplete.",
+"MRI helps date the bleeds but doesn't replace the skeletal survey, eye examination and child protection referral.",
 "Mandatory reporting applies, and siblings may be at risk."
 ],
 "e": "Rosen's describes abusive head trauma: subdural haematoma, retinal haemorrhages and fractures. Presentations may be non-specific (vomiting, irritability, lethargy).",
@@ -1105,7 +1105,7 @@ null,
 "Falls can follow neglect but aren't abuse in themselves.",
 null,
 "Dementia is a risk factor for abuse, not a form of it.",
-"Ageing isn't abuse."
+"Ageing is a risk factor for abuse, not a form of it."
 ],
 "e": "Rosen's describes elder abuse types and warning signs: unexplained injuries, delays in seeking care, poor hygiene, pressure sores, dehydration, inconsistent stories. Most abusers are family members. In Australia, aged care providers have mandatory reporting (Serious Incident Response Scheme).",
 "p": [
@@ -1126,14 +1126,14 @@ null,
 ],
 "q": "A patient with a gunshot wound needs resuscitation. What should be done regarding forensic evidence?",
 "o": [
-"Ignore it",
+"Cut through the bullet holes to remove clothing quickly",
 "Prioritise care, but cut clothing around (not through) bullet holes, bag clothes separately in paper, describe wounds rather than labelling entry/exit, and maintain chain of custody",
 "Wash all wounds",
 "Throw away clothing"
 ],
 "a": 1,
 "w": [
-"Evidence may be lost.",
+"Cutting through holes destroys evidence of range and trajectory.",
 null,
 "Scrubbing wounds before documentation destroys gunshot residue and wound characteristics.",
 "Clothing should be bagged separately in paper bags for police."
@@ -1191,7 +1191,7 @@ null,
 "o": [
 "Bring them straight into resus",
 "Decontaminate outside the ED (remove clothing: most decontamination), staff in appropriate PPE, and life-saving interventions as needed",
-"No decontamination",
+"Bring them straight into resus and decontaminate later",
 "Wash with bleach full strength"
 ],
 "a": 1,

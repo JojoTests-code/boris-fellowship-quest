@@ -1,0 +1,589 @@
+[
+{
+"id": "tra-63",
+"s": "trauma",
+"t": "Penetrating neck – no-zone approach",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"neck",
+"penetrating",
+"imaging"
+],
+"q": "A stable patient has a stab wound breaching platysma in the anterior triangle. No hard signs. What is the current preferred approach?",
+"o": [
+"Mandatory neck exploration for any platysmal breach",
+"'No-zone' approach: hard signs (expanding/pulsatile haematoma, active bleeding, airway compromise, bruit/thrill, shock, air bubbling) → operating theatre; stable patients without hard signs → CT angiography of the neck to direct management",
+"Discharge if no bleeding",
+"Probe the wound in ED to assess depth"
+],
+"a": 1,
+"w": [
+"Leads to many negative explorations.",
+null,
+"Unsafe once the platysma is breached.",
+"Probing can dislodge clot."
+],
+"e": "Rosen's describes the traditional zone-based management and the move to selective, CTA-guided management in stable patients. Hard signs mandate surgery.",
+"p": [
+"Neck stab: hard signs go to theatre, stable patients get CTA. Never probe."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 422–423, 425, 428, 430"
+]
+},
+{
+"id": "tra-64",
+"s": "trauma",
+"t": "Near-hanging and strangulation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"neck",
+"strangulation",
+"vascular"
+],
+"q": "A patient who survived non-fatal strangulation by a partner has neck pain, petechiae above the ligature mark and hoarseness, but is now well. What is important?",
+"o": [
+"Discharge with analgesia",
+"Recognise high risk: assess airway (laryngeal injury, delayed oedema), consider CT angiography of the neck for carotid/vertebral dissection, observe, and address IPV (non-fatal strangulation strongly predicts future homicide); document carefully",
+"Only a soft-tissue X-ray",
+"No imaging if GCS 15"
+],
+"a": 1,
+"w": [
+"Misses delayed airway and vascular injury, and the IPV risk.",
+null,
+"Insensitive.",
+"Vascular injury can present late with stroke."
+],
+"e": "Rosen's discusses strangulation and hanging injuries: laryngotracheal injury, vascular injury, hypoxic brain injury. Non-fatal strangulation is a criminal offence in all Australian states.",
+"p": [
+"Strangulation: image the vessels, watch the airway, ask about safety."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 426–430",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 875–876"
+]
+},
+{
+"id": "tra-65",
+"s": "trauma",
+"t": "Laryngotracheal injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"neck",
+"airway"
+],
+"q": "After a direct blow to the anterior neck, a patient has hoarseness, subcutaneous emphysema and pain on phonation. What is the safest airway plan if intervention is needed?",
+"o": [
+"Blind nasal intubation",
+"Awake fibreoptic (or careful video) intubation in theatre with surgical airway set-up and ENT/anaesthesia; avoid blind passage that may create a false passage or complete transection; tracheostomy below the injury may be required",
+"Cricothyroidotomy in all cases",
+"Laryngeal mask airway"
+],
+"a": 1,
+"w": [
+"Risky.",
+null,
+"Not when the injury involves the larynx itself.",
+"Inadequate and risky."
+],
+"e": "Rosen's notes that laryngotracheal injury may have subtle signs and that the airway can deteriorate rapidly. Get CT once the airway is secure.",
+"p": [
+"Hoarse with surgical emphysema after a neck blow: plan the airway with the experts."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 421–422, 424, 426"
+]
+},
+{
+"id": "tra-66",
+"s": "trauma",
+"t": "Urethral injury – catheter",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gu",
+"pelvic-fracture"
+],
+"q": "A male with a pelvic fracture has blood at the urethral meatus and a high-riding prostate. What should be done before urinary catheterisation?",
+"o": [
+"Insert a catheter gently",
+"Retrograde urethrogram to exclude urethral injury; if present, urology (suprapubic catheter)",
+"CT abdomen only",
+"Ignore it"
+],
+"a": 1,
+"w": [
+"Risks converting a partial tear into a complete transection.",
+null,
+"Does not assess the urethra.",
+"Dangerous."
+],
+"e": "Rosen's describes the signs of posterior urethral injury and retrograde urethrography. One gentle attempt by an experienced clinician is sometimes acceptable, but follow local practice.",
+"p": [
+"Blood at the meatus: urethrogram before catheter."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 479–481"
+]
+},
+{
+"id": "tra-67",
+"s": "trauma",
+"t": "Bladder rupture",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"gu",
+"bladder"
+],
+"q": "A patient with a pelvic fracture and gross haematuria needs evaluation of the bladder. What is the investigation of choice and how is management determined?",
+"o": [
+"Non-contrast CT",
+"CT cystography (retrograde filling with ≥300 mL dilute contrast; passive filling from IV contrast is inadequate); extraperitoneal rupture is usually managed with catheter drainage, while intraperitoneal rupture requires surgical repair",
+"Ultrasound only",
+"IVP"
+],
+"a": 1,
+"w": [
+"Does not detect leakage.",
+null,
+"Insensitive.",
+"Outdated."
+],
+"e": "Rosen's describes cystography for bladder injury and the distinction between intraperitoneal and extraperitoneal rupture. Intraperitoneal rupture can cause urinary ascites and pseudo-renal failure.",
+"p": [
+"Pelvic fracture + gross haematuria = CT cystogram."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 482–485"
+]
+},
+{
+"id": "tra-68",
+"s": "trauma",
+"t": "Renal trauma grading",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"gu",
+"kidney",
+"non-operative"
+],
+"q": "A haemodynamically stable patient has a grade IV renal laceration with contrast extravasation on CT. What is the most likely management?",
+"o": [
+"Nephrectomy",
+"Non-operative management in a trauma centre with angioembolisation if active bleeding, serial Hb, and urology input; surgery for haemodynamic instability",
+"Discharge",
+"Retrograde pyelogram only"
+],
+"a": 1,
+"w": [
+"Most renal injuries are managed non-operatively, even high-grade ones.",
+null,
+"Unsafe.",
+"Not the definitive approach."
+],
+"e": "Rosen's discusses renal trauma imaging and management. The trend is strongly towards non-operative and IR-based management of most injuries in stable patients.",
+"p": [
+"Stable renal laceration: angioembolise rather than operate."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 479–481, 483, 485–486"
+]
+},
+{
+"id": "tra-69",
+"s": "trauma",
+"t": "Penile fracture",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gu",
+"emergency"
+],
+"q": "During intercourse a man felt a 'snap', followed by rapid detumescence and an 'aubergine' deformity of the penis. What is the management?",
+"o": [
+"Ice and discharge",
+"Urgent urological surgical repair of the tunica albuginea (and assessment for urethral injury, e.g. blood at meatus or inability to void)",
+"Oral NSAIDs",
+"Ultrasound in 2 weeks"
+],
+"a": 1,
+"w": [
+"Conservative management increases complications (curvature, erectile dysfunction).",
+null,
+"Insufficient.",
+"Too late."
+],
+"e": "Rosen's describes penile fracture as a surgical emergency. Concomitant urethral injury occurs in a minority.",
+"p": [
+"Snap + aubergine = surgery today."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 496–498"
+]
+},
+{
+"id": "tra-70",
+"s": "trauma",
+"t": "Arterial pressure index",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vascular",
+"extremity"
+],
+"q": "After a gunshot wound to the thigh, the patient has palpable pedal pulses and no hard signs. What screening test is recommended?",
+"o": [
+"No testing needed with palpable pulses",
+"Arterial pressure index (injured limb systolic/brachial systolic); API <0.9 warrants CT angiography",
+"MRI",
+"Venography"
+],
+"a": 1,
+"w": [
+"Palpable pulses do not exclude arterial injury.",
+null,
+"Not the test.",
+"Not first."
+],
+"e": "Rosen's describes the API, and its sensitivity and specificity, in screening for arterial injury after penetrating limb trauma. An API of 0.9 or more has a high negative predictive value.",
+"p": [
+"Palpable pulses aren't enough. Measure the API."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 500, 502–505"
+]
+},
+{
+"id": "tra-71",
+"s": "trauma",
+"t": "Knee dislocation – popliteal artery",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vascular",
+"knee",
+"orthopaedic"
+],
+"q": "A knee dislocation reduced spontaneously before arrival. Pedal pulses are present. What is required?",
+"o": [
+"Nothing; pulses present",
+"Assessment for popliteal artery injury regardless of pulses: serial examination plus API (ABI); CT angiography if API <0.9 or any abnormal finding; vascular surgery if ischaemic (revascularisation within 6–8 hours)",
+"MRI only",
+"Discharge in a splint"
+],
+"a": 1,
+"w": [
+"Intimal injury can thrombose later.",
+null,
+"Does not address the vascular risk.",
+"Unsafe."
+],
+"e": "Rosen's notes the high rate of popliteal artery injury with knee dislocations, including those that reduce spontaneously. Amputation rates rise sharply after 8 hours of ischaemia.",
+"p": [
+"Any knee dislocation, even if reduced: check the ABI."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 500, 502–503, 508–509",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 57 Knee and Lower Leg, pp 703–705"
+]
+},
+{
+"id": "tra-72",
+"s": "trauma",
+"t": "Extremity tourniquet",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vascular",
+"haemorrhage",
+"prehospital"
+],
+"q": "A patient has life-threatening arterial bleeding from a forearm amputation that is not controlled by direct pressure. What is correct about tourniquet use?",
+"o": [
+"Tourniquets are contraindicated in civilian trauma",
+"Apply a commercial tourniquet proximal to the wound, tightened until bleeding stops and distal pulse is absent; note the time; risks of ischaemia are low if under 2 hours; do not loosen intermittently",
+"Apply loosely to allow venous return",
+"Use only after 30 minutes of pressure"
+],
+"a": 1,
+"w": [
+"Evidence from military and civilian practice supports their use.",
+null,
+"Venous tourniquets worsen bleeding.",
+"Delays haemorrhage control."
+],
+"e": "Rosen's discusses tourniquets in vascular extremity injury. Haemorrhage is the leading cause of preventable trauma death.",
+"p": [
+"Bleeding limb: tourniquet early, tight, and timed."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 505–506"
+]
+},
+{
+"id": "tra-73",
+"s": "trauma",
+"t": "Hard signs of vascular injury",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"vascular",
+"extremity"
+],
+"q": "Which is a 'hard sign' of extremity arterial injury requiring immediate surgical exploration?",
+"o": [
+"Small stable haematoma",
+"Pulsatile bleeding, expanding haematoma, palpable thrill or audible bruit, absent distal pulses, or signs of distal ischaemia",
+"Adjacent nerve injury",
+"Proximity of wound to vessel"
+],
+"a": 1,
+"w": [
+"Soft sign.",
+null,
+"Soft sign.",
+"Soft sign."
+],
+"e": "Rosen's distinguishes hard signs (exploration or CTA in theatre) from soft signs (further imaging).",
+"p": [
+"Hard signs mean surgery."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 508–509"
+]
+},
+{
+"id": "msk-66",
+"s": "msk",
+"t": "Distal biceps tendon rupture",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"elbow",
+"tendon"
+],
+"q": "A 45-year-old felt a pop in the antecubital fossa while lifting, with weakness of supination and a positive hook test. What is appropriate?",
+"o": [
+"Conservative management only",
+"Likely distal biceps tendon rupture: early orthopaedic referral (ideally repair within 2–3 weeks for active patients), as delayed repair is harder and supination strength is lost",
+"Steroid injection",
+"No follow-up"
+],
+"a": 1,
+"w": [
+"Reduces supination and flexion strength.",
+null,
+"Not indicated.",
+"Risks a missed repair window."
+],
+"e": "Rosen's describes distal biceps rupture and the need for early referral. The hook test is sensitive. MRI or ultrasound confirms the diagnosis.",
+"p": [
+"Pop in the elbow crease + weak supination = distal biceps. Refer early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 52 Humerus and Elbow, pp 597, 616–617"
+]
+},
+{
+"id": "msk-67",
+"s": "msk",
+"t": "Posterior sternoclavicular dislocation",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"shoulder",
+"mediastinum"
+],
+"q": "After a heavy blow to the shoulder, a rugby player has medial clavicle pain, dysphagia and a hollow at the sternoclavicular joint. What is the concern and management?",
+"o": [
+"Anterior SC dislocation; sling only",
+"Posterior sternoclavicular dislocation threatening mediastinal structures (great vessels, trachea, oesophagus): CT with contrast, and reduction in theatre with cardiothoracic surgery available",
+"AC joint sprain",
+"Rib fracture"
+],
+"a": 1,
+"w": [
+"Anterior dislocation causes a prominence, not a hollow.",
+null,
+"The site is different.",
+"Does not fit."
+],
+"e": "Rosen's describes posterior SC dislocation as rare but potentially life-threatening. Look for dyspnoea, dysphagia, venous congestion or pulse deficit.",
+"p": [
+"Hollow at the SC joint + dysphagia = posterior dislocation. CT and theatre."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 53 Shoulder, pp 618–619, 624, 628–629"
+]
+},
+{
+"id": "msk-68",
+"s": "msk",
+"t": "Spinal epidural abscess",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"back-pain",
+"infection",
+"spinal"
+],
+"q": "A 50-year-old injecting drug user has severe thoracic back pain and fever. Neurological exam is normal, CRP 180. What is the next step?",
+"o": [
+"Plain X-ray and analgesia",
+"Urgent MRI of the whole spine with gadolinium, blood cultures, and early neurosurgical/spinal input; empirical anti-staphylococcal antibiotics after cultures (do not delay if neurological deficit or sepsis)",
+"Discharge with follow-up",
+"LP"
+],
+"a": 1,
+"w": [
+"Insensitive, and misses the diagnosis.",
+null,
+"Dangerous delay.",
+"Contraindicated, and of little use."
+],
+"e": "Rosen's notes that the classic triad (back pain, fever, neurological deficit) is often incomplete. Diagnosis before deficit develops determines outcome. Risk factors include IVDU, diabetes and recent procedures.",
+"p": [
+"Back pain + fever + risk factor = MRI the whole spine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 54 Musculoskeletal Back Pain, pp 644, 647–648, 650–651"
+]
+},
+{
+"id": "msk-69",
+"s": "msk",
+"t": "Cauda equina syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"back-pain",
+"spinal",
+"neurosurgery"
+],
+"q": "A 40-year-old with sciatica develops new perineal numbness and urinary hesitancy. What is the most appropriate investigation?",
+"o": [
+"Bladder scan and discharge if residual is normal",
+"Urgent MRI lumbosacral spine (with bladder scan for post-void residual); urgent spinal surgical referral for decompression",
+"Plain X-ray",
+"Outpatient MRI in 6 weeks"
+],
+"a": 1,
+"w": [
+"A normal residual volume does not exclude early cauda equina.",
+null,
+"Insensitive.",
+"Too late."
+],
+"e": "Rosen's describes cauda equina red flags. Incomplete cauda equina (before painless retention) has a better outcome, so act on early symptoms.",
+"p": [
+"Saddle numbness = MRI tonight."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 54 Musculoskeletal Back Pain, pp 643–645, 647, 649–650"
+]
+},
+{
+"id": "msk-70",
+"s": "msk",
+"t": "Metastatic spinal cord compression",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"back-pain",
+"oncology"
+],
+"q": "A man with prostate cancer has 2 weeks of worsening thoracic back pain, now with leg weakness. What is the immediate management?",
+"o": [
+"Analgesia and outpatient review",
+"High-dose dexamethasone (e.g. 16 mg), urgent whole-spine MRI, and urgent oncology/spinal surgery/radiation oncology referral",
+"Bisphosphonates only",
+"Bed rest"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"Not acute therapy.",
+"Inadequate."
+],
+"e": "Rosen's lists malignancy as a red flag in back pain. Ambulatory status at diagnosis predicts outcome. Pain that is worse lying down, or thoracic pain, suggests metastases.",
+"p": [
+"Cancer + back pain + weakness = steroids and MRI now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 54 Musculoskeletal Back Pain, pp 644–645, 647–650",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1627–1628"
+]
+},
+{
+"id": "tra-74",
+"s": "trauma",
+"t": "Pelvic binder placement",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pelvis",
+"haemorrhage"
+],
+"q": "Where should a pelvic binder be placed in suspected unstable pelvic fracture?",
+"o": [
+"Around the iliac crests",
+"Centred over the greater trochanters (not the iliac crests), with legs internally rotated and knees/ankles bound",
+"Around the lower abdomen",
+"Around the thighs"
+],
+"a": 1,
+"w": [
+"Ineffective, and can widen the fracture.",
+null,
+"Wrong level.",
+"Wrong level."
+],
+"e": "Rosen's describes pelvic binding. A binder reduces pelvic volume and stabilises clot. Placement at the trochanters is key.",
+"p": [
+"Bind at the trochanters, not the crests."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 668–669"
+]
+},
+{
+"id": "tra-75",
+"s": "trauma",
+"t": "Haemorrhage control in pelvic fracture",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pelvis",
+"ir",
+"resuscitation"
+],
+"q": "A patient with an unstable pelvic fracture remains hypotensive despite a binder and blood products. FAST is negative. What are the options for haemorrhage control?",
+"o": [
+"Laparotomy",
+"Angioembolisation (arterial bleeding) and/or preperitoneal pelvic packing with external fixation (venous/bony bleeding), chosen by institutional resources; REBOA as a bridge in some centres",
+"Wait for CT",
+"More crystalloid"
+],
+"a": 1,
+"w": [
+"FAST negative suggests no intra-abdominal haemorrhage, and laparotomy may decompress the pelvic haematoma.",
+null,
+"Unstable patients should not go to CT.",
+"Harmful."
+],
+"e": "Rosen's discusses angiography and embolisation. Most pelvic bleeding is venous, and packing is effective. Systems should have a protocol.",
+"p": [
+"Pelvis bleeding and FAST negative: IR or packing, not laparotomy."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 656, 665, 667–670"
+]
+}
+]

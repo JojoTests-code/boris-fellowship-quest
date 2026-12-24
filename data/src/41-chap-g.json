@@ -1,0 +1,1197 @@
+[
+{
+"id": "neu-76",
+"s": "neuro",
+"t": "Bell palsy vs central facial palsy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"facial-nerve",
+"stroke"
+],
+"q": "Which finding distinguishes a peripheral (Bell) facial palsy from a central (upper motor neurone) lesion?",
+"o": [
+"Drooping of the mouth",
+"Forehead involvement (inability to wrinkle the forehead on the affected side) in peripheral palsy; central lesions spare the forehead due to bilateral cortical innervation",
+"Drooling",
+"Taste loss alone"
+],
+"a": 1,
+"w": [
+"Present in both.",
+null,
+"Present in both.",
+"Can occur in both, depending on the site."
+],
+"e": "Rosen's describes how to distinguish facial nerve lesions. Treat Bell palsy with prednisolone within 72 hours (± antivirals for severe palsy) and protect the eye. Look for Ramsay Hunt vesicles in the ear and for other cranial neuropathies.",
+"p": [
+"Forehead spared = central. Think stroke."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 105 Brain and Cranial Nerve Disorders, pp 1410–1413, 1416–1417",
+"Sullivan FM et al. Early treatment with prednisolone or acyclovir in Bell's palsy. N Engl J Med 2007;357:1598–1607"
+]
+},
+{
+"id": "neu-77",
+"s": "neuro",
+"t": "Ramsay Hunt syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"facial-nerve",
+"zoster"
+],
+"q": "A patient has facial palsy with ear pain, vesicles in the external auditory canal and hearing loss. What is the diagnosis and treatment?",
+"o": [
+"Bell palsy; steroid alone",
+"Ramsay Hunt syndrome (herpes zoster oticus): oral antiviral (valaciclovir/famciclovir) plus prednisolone, eye protection, ENT follow-up; worse prognosis than Bell palsy",
+"Otitis externa",
+"Cholesteatoma"
+],
+"a": 1,
+"w": [
+"Misses the zoster.",
+null,
+"Does not explain the palsy.",
+"Wrong."
+],
+"e": "Rosen's describes Ramsay Hunt syndrome.",
+"p": [
+"Ear vesicles + facial palsy = Ramsay Hunt. Give antivirals."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 105 Brain and Cranial Nerve Disorders, pp 1410–1413"
+]
+},
+{
+"id": "neu-78",
+"s": "neuro",
+"t": "Trigeminal neuralgia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"cranial-nerve",
+"pain"
+],
+"q": "A 60-year-old has paroxysms of electric-shock facial pain triggered by chewing and touching the cheek, lasting seconds. Neurological examination is normal. What is the first-line treatment?",
+"o": [
+"Opioids",
+"Carbamazepine (check for HLA-B*1502 in at-risk Asian ancestry); MRI to exclude secondary causes (MS, tumour), especially if under 40 or abnormal examination",
+"Antibiotics",
+"Triptans"
+],
+"a": 1,
+"w": [
+"Ineffective.",
+null,
+"Wrong.",
+"Ineffective."
+],
+"e": "Rosen's describes trigeminal neuralgia and carbamazepine. Bilateral symptoms or sensory loss suggest a secondary cause.",
+"p": [
+"Electric face pain on chewing: carbamazepine."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 105 Brain and Cranial Nerve Disorders, pp 1409, 1411, 1416–1417"
+]
+},
+{
+"id": "neu-79",
+"s": "neuro",
+"t": "Cerebral venous sinus thrombosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"headache",
+"cvst",
+"pregnancy"
+],
+"q": "A postpartum woman has progressive headache, seizure and papilloedema. CT shows a haemorrhagic infarct not in an arterial territory. What is the diagnosis and treatment?",
+"o": [
+"Haemorrhagic stroke; no anticoagulation",
+"Cerebral venous sinus thrombosis: CT/MR venography; anticoagulation with heparin even with haemorrhagic infarction; manage seizures and ICP; neurology/neurosurgery",
+"Eclampsia only",
+"Migraine"
+],
+"a": 1,
+"w": [
+"Anticoagulation is still indicated.",
+null,
+"Exclude it, but the imaging fits CVST.",
+"Wrong."
+],
+"e": "Rosen's describes CVST. Risk factors include the puerperium, the oral contraceptive pill, thrombophilia and dehydration. Venous haemorrhage is not a contraindication to heparin.",
+"p": [
+"Haemorrhage outside an arterial territory: think venous sinus thrombosis. Heparin anyway."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 105 Brain and Cranial Nerve Disorders, pp 1409, 1414, 1417"
+]
+},
+{
+"id": "neu-80",
+"s": "neuro",
+"t": "GBS variants",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"gbs",
+"peripheral-nerve"
+],
+"q": "A patient has ophthalmoplegia, ataxia and areflexia after a diarrhoeal illness. Limb strength is normal. What is the diagnosis?",
+"o": [
+"Brainstem stroke",
+"Miller Fisher syndrome (GBS variant, anti-GQ1b antibodies): monitor for progression to bulbar/respiratory weakness; IVIG or plasma exchange",
+"Wernicke encephalopathy",
+"Botulism"
+],
+"a": 1,
+"w": [
+"Areflexia argues against it.",
+null,
+"A differential, but areflexia and the preceding infection fit Miller Fisher.",
+"Descending paralysis with pupillary involvement."
+],
+"e": "Rosen's describes GBS and its variants. Campylobacter is a common trigger. Check for autonomic instability.",
+"p": [
+"Ophthalmoplegia + ataxia + areflexia = Miller Fisher."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 107 Peripheral Nerve Disorders, pp 1428–1431"
+]
+},
+{
+"id": "neu-81",
+"s": "neuro",
+"t": "Foot drop",
+"y": "scq",
+"d": "advanced",
+"g": [
+"peripheral-nerve",
+"mononeuropathy"
+],
+"q": "A patient who sat cross-legged for a long time has foot drop with weak ankle dorsiflexion and eversion but normal inversion, and numbness over the dorsum of the foot. What is the lesion?",
+"o": [
+"L5 radiculopathy",
+"Common peroneal (fibular) nerve compression at the fibular head",
+"Sciatic nerve injury",
+"Stroke"
+],
+"a": 1,
+"w": [
+"L5 also weakens inversion (tibialis posterior) and causes back pain.",
+null,
+"Would also affect plantar flexion.",
+"Upper motor neurone signs would be present."
+],
+"e": "Rosen's describes compressive neuropathies. Preserved inversion distinguishes peroneal palsy from L5 radiculopathy. Most recover after the pressure is removed.",
+"p": [
+"Foot drop with normal inversion = peroneal nerve."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 107 Peripheral Nerve Disorders, pp 1433–1434, 1436–1438"
+]
+},
+{
+"id": "neu-82",
+"s": "neuro",
+"t": "Radial nerve palsy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"peripheral-nerve",
+"mononeuropathy"
+],
+"q": "After falling asleep drunk with his arm over a chair, a man has wrist drop with numbness over the first dorsal web space. Triceps is spared. Where is the lesion?",
+"o": [
+"Brachial plexus",
+"Radial nerve at the spiral groove of the humerus ('Saturday night palsy')",
+"Median nerve",
+"C7 radiculopathy"
+],
+"a": 1,
+"w": [
+"Wrong level.",
+null,
+"Wrong nerve.",
+"Would affect triceps."
+],
+"e": "Rosen's describes radial neuropathy at the spiral groove. Splint the wrist in extension. Most recover.",
+"p": [
+"Saturday night palsy: spiral groove, triceps spared."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 107 Peripheral Nerve Disorders, pp 1433–1434, 1436–1437"
+]
+},
+{
+"id": "neu-83",
+"s": "neuro",
+"t": "Carpal tunnel",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"peripheral-nerve",
+"mononeuropathy"
+],
+"q": "Which feature suggests carpal tunnel syndrome?",
+"o": [
+"Numbness of the little finger",
+"Nocturnal paraesthesia in the thumb, index and middle fingers, relieved by shaking the hand, with thenar weakness in advanced cases; associated with pregnancy, hypothyroidism, diabetes and RA",
+"Wrist drop",
+"Shoulder pain"
+],
+"a": 1,
+"w": [
+"Ulnar.",
+null,
+"Radial.",
+"Not typical."
+],
+"e": "Rosen's describes median nerve entrapment.",
+"p": [
+"Shakes the hand at night = carpal tunnel."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 107 Peripheral Nerve Disorders, pp 1430, 1433–1437"
+]
+},
+{
+"id": "neu-84",
+"s": "neuro",
+"t": "Vasculitic and infectious neuropathy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"peripheral-nerve",
+"vasculitis"
+],
+"q": "A patient has sequential painful mononeuropathies (left foot drop, then right wrist drop) over weeks, with weight loss and raised ESR. What is the likely diagnosis?",
+"o": [
+"Diabetic neuropathy",
+"Mononeuritis multiplex, often from vasculitis (e.g. polyarteritis nodosa, ANCA vasculitis) or other causes (diabetes, HIV, leprosy, Lyme); urgent rheumatology and nerve conduction; may need steroids",
+"Carpal tunnel",
+"Malingering"
+],
+"a": 1,
+"w": [
+"Usually symmetric and length-dependent.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's discusses neuropathies associated with systemic disease.",
+"p": [
+"Sequential mononeuropathies = mononeuritis multiplex. Think vasculitis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 107 Peripheral Nerve Disorders, pp 1430–1433, 1437–1439",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 118 Systemic Lupus Erythematosus and the Vasculitides, pp 1536–1538"
+]
+},
+{
+"id": "neu-85",
+"s": "neuro",
+"t": "Myasthenic vs cholinergic crisis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"myasthenia",
+"crisis"
+],
+"q": "A patient with myasthenia on high-dose pyridostigmine has worsening weakness, bradycardia, miosis, sweating and salivation. What is the most likely diagnosis and management?",
+"o": [
+"Myasthenic crisis; give more pyridostigmine",
+"Possible cholinergic crisis: withhold anticholinesterases, support the airway (intubate if FVC falls), atropine for muscarinic effects; distinguish from myasthenic crisis, which is more common",
+"Botulism",
+"Hypoglycaemia"
+],
+"a": 1,
+"w": [
+"Worsens cholinergic crisis.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes both crises. Muscarinic signs suggest cholinergic excess. In any crisis, secure the airway first, and avoid drugs that worsen myasthenia.",
+"p": [
+"Weak + wet + small pupils on pyridostigmine = cholinergic crisis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 108 Neuromuscular Disorders, pp 1442–1444"
+]
+},
+{
+"id": "neu-86",
+"s": "neuro",
+"t": "Botulism",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"botulism",
+"neuromuscular",
+"public-health"
+],
+"q": "An injecting drug user has descending symmetric weakness starting with diplopia, dysphagia and dilated pupils, with an abscess at the injection site. What is the management?",
+"o": [
+"IVIG",
+"Wound botulism: botulinum antitoxin (via public health) without waiting for confirmation, airway/respiratory monitoring (FVC), wound debridement and penicillin/metronidazole; notify",
+"Pyridostigmine",
+"Steroids"
+],
+"a": 1,
+"w": [
+"For GBS.",
+null,
+"Ineffective.",
+"Wrong."
+],
+"e": "Rosen's describes botulism: descending paralysis, normal sensation and mental state, dilated pupils. In infants, honey is the classic source.",
+"p": [
+"Descending paralysis + fixed pupils = botulism. Get antitoxin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 108 Neuromuscular Disorders, pp 1441–1442, 1444–1446"
+]
+},
+{
+"id": "psy-68",
+"s": "psych",
+"t": "Medical causes of first-episode psychosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"psychosis",
+"organic"
+],
+"q": "A 45-year-old with no psychiatric history presents with acute visual hallucinations, fluctuating attention and disorientation. What is the most appropriate interpretation?",
+"o": [
+"Primary schizophrenia",
+"Features suggest an organic cause (late onset, visual hallucinations, fluctuating cognition, abnormal vital signs): delirium, encephalitis (including autoimmune anti-NMDA receptor), drugs/withdrawal, metabolic, endocrine (thyroid), CNS lesion; investigate medically",
+"Malingering",
+"Mania"
+],
+"a": 1,
+"w": [
+"Onset at 45 with visual hallucinations and confusion suggests an organic cause.",
+null,
+"Wrong.",
+"Possible, but does not fit."
+],
+"e": "Rosen's lists the features favouring organic psychosis: age over 40 at first onset, visual or tactile hallucinations, disorientation, abnormal vital signs, and no psychiatric history.",
+"p": [
+"New psychosis after 40 with visual hallucinations: look for a medical cause."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 110 Thought Disorders, pp 1461–1463, 1465"
+]
+},
+{
+"id": "psy-69",
+"s": "psych",
+"t": "Antipsychotic choice in acute agitation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"psychosis",
+"sedation"
+],
+"q": "Which consideration is most important when giving droperidol or haloperidol to an agitated patient?",
+"o": [
+"No monitoring needed",
+"Check for risks of QT prolongation and torsades (ECG when feasible), extrapyramidal reactions (dystonia, akathisia), NMS, and Parkinson disease/Lewy body dementia where antipsychotics should be avoided",
+"They are contraindicated in all psychosis",
+"Always use IV"
+],
+"a": 1,
+"w": [
+"Monitoring is needed.",
+null,
+"Wrong.",
+"IM is often used."
+],
+"e": "Rosen's describes antipsychotic use in thought disorders. DORM II (Australia) supports droperidol IM for agitation, with a low incidence of QT problems.",
+"p": [
+"Antipsychotics: think about the QT, dystonia and Parkinson's."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 110 Thought Disorders, pp 1463–1465",
+"Calver L et al. The safety and effectiveness of droperidol for sedation of acute behavioral disturbance in the emergency department (DORM II). Ann Emerg Med 2015;66:230–238"
+]
+},
+{
+"id": "psy-70",
+"s": "psych",
+"t": "Postpartum psychosis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"mood",
+"postpartum",
+"perinatal"
+],
+"q": "A woman 10 days postpartum has insomnia, confusion, rapidly fluctuating mood and delusions about her baby. What is the appropriate management?",
+"o": [
+"Postnatal 'blues'; reassure",
+"Postpartum psychosis is a psychiatric emergency (risk of suicide/infanticide): exclude organic causes (infection, thyroid, eclampsia), ensure safety of mother and infant, urgent psychiatric admission (mother–baby unit where possible)",
+"Discharge with GP follow-up",
+"Start SSRI and discharge"
+],
+"a": 1,
+"w": [
+"The blues are mild and self-limiting.",
+null,
+"Unsafe.",
+"Unsafe."
+],
+"e": "Rosen's describes postpartum mood disorders. A history of bipolar disorder is the strongest risk factor.",
+"p": [
+"Postpartum psychosis is an emergency. Keep mother and baby safe."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 111 Mood Disorders, pp 1466, 1470",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 181 Labor and Delivery and Their Complications, p 2350"
+]
+},
+{
+"id": "psy-71",
+"s": "psych",
+"t": "Suicide risk assessment",
+"y": "scq",
+"d": "advanced",
+"g": [
+"mood",
+"suicide"
+],
+"q": "What is the current view of suicide risk stratification tools (e.g. SAD PERSONS) in the ED?",
+"o": [
+"They accurately predict suicide and guide disposition",
+"They have poor predictive value and should not determine disposition alone; use a comprehensive psychosocial assessment, formulation and safety planning with collateral history",
+"They replace clinical judgement",
+"They should be used in all patients only for medicolegal reasons"
+],
+"a": 1,
+"w": [
+"Not supported.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's discusses suicide risk factors. Current Australian guidance (NICE, RANZCP) discourages relying on risk scales. Focus on needs, means restriction and follow-up.",
+"p": [
+"Risk scales don't predict suicide. Assess the person."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 111 Mood Disorders, pp 1466–1470, 1472–1473",
+"NICE NG225. Self-harm: assessment, management and preventing recurrence (2022)"
+]
+},
+{
+"id": "psy-72",
+"s": "psych",
+"t": "Panic disorder vs medical mimic",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anxiety",
+"panic"
+],
+"q": "A 35-year-old has recurrent episodes of palpitations, dyspnoea and fear of dying. Which approach is best?",
+"o": [
+"Diagnose panic and discharge",
+"Exclude medical mimics appropriate to the presentation (ECG for arrhythmias such as SVT/WPW, thyroid, hypoglycaemia, PE, asthma, phaeochromocytoma, substance use/withdrawal), then diagnose panic disorder and arrange treatment (CBT, SSRI)",
+"Prescribe regular benzodiazepines",
+"CT brain"
+],
+"a": 1,
+"w": [
+"Premature.",
+null,
+"Dependence risk.",
+"Not indicated."
+],
+"e": "Rosen's notes that panic is a diagnosis of exclusion in the ED, particularly for first presentations and older patients.",
+"p": [
+"Panic attack? Check the ECG first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 112 Anxiety Disorders, pp 1474–1478"
+]
+},
+{
+"id": "psy-73",
+"s": "psych",
+"t": "PTSD in the ED",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anxiety",
+"ptsd",
+"trauma"
+],
+"q": "A patient with a recent assault has nightmares, hypervigilance and avoidance. What is appropriate ED management?",
+"o": [
+"Psychological debriefing for all trauma survivors",
+"Avoid routine single-session debriefing (may worsen outcomes); provide information, screen for risk, and refer for trauma-focused psychological therapy if symptoms persist beyond a month",
+"Benzodiazepines long-term",
+"No action"
+],
+"a": 1,
+"w": [
+"Not supported.",
+null,
+"May worsen outcomes.",
+"Missed opportunity."
+],
+"e": "Rosen's discusses PTSD. Phoenix Australia guidelines recommend against routine debriefing.",
+"p": [
+"No routine debriefing. Refer if symptoms persist."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 112 Anxiety Disorders, p 1479",
+"Phoenix Australia. Australian Guidelines for the Prevention and Treatment of Acute Stress Disorder, PTSD and Complex PTSD (2020)"
+]
+},
+{
+"id": "psy-74",
+"s": "psych",
+"t": "Functional neurological disorder",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"functional",
+"neurology"
+],
+"q": "A patient has sudden leg paralysis. Hoover's sign is positive and MRI is normal. How should this be explained to the patient?",
+"o": [
+"Tell them nothing is wrong",
+"Explain that this is a real and common condition (functional neurological disorder) with positive signs; it is not 'made up'; refer to neurology/physiotherapy; prognosis improves with early explanation",
+"Accuse them of faking",
+"Discharge without follow-up"
+],
+"a": 1,
+"w": [
+"Harmful.",
+null,
+"Harmful and incorrect.",
+"Missed opportunity."
+],
+"e": "Rosen's discusses conversion disorder. Modern practice uses positive signs (Hoover's sign, hip abductor sign) and transparent explanation.",
+"p": [
+"Functional is real. Explain it and refer."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 113 Somatoform Disorders, pp 1481–1486"
+]
+},
+{
+"id": "psy-75",
+"s": "psych",
+"t": "Somatic symptom disorder",
+"y": "scq",
+"d": "advanced",
+"g": [
+"functional",
+"frequent-attenders"
+],
+"q": "A patient attends the ED weekly with multiple unexplained symptoms despite extensive negative investigations. Which approach is most helpful?",
+"o": [
+"Repeat the same investigations each visit",
+"Acknowledge symptoms, avoid unnecessary tests while assessing for new red flags, coordinate a care plan with the GP (single point of care), and address psychological factors",
+"Refuse to see the patient",
+"Prescribe opioids"
+],
+"a": 1,
+"w": [
+"Harm and cost.",
+null,
+"Unethical.",
+"Harmful."
+],
+"e": "Rosen's describes somatisation and the risk of iatrogenic harm. These patients still get organic illness.",
+"p": [
+"Frequent flyers get sick too. Use a shared care plan."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 113 Somatoform Disorders, pp 1481–1486"
+]
+},
+{
+"id": "psy-76",
+"s": "psych",
+"t": "Conversion vs organic disease",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"functional",
+"diagnostic-error"
+],
+"q": "What is the main pitfall in diagnosing functional (conversion) symptoms in the ED?",
+"o": [
+"Over-investigation",
+"Premature closure: organic disease (e.g. stroke, MS, myasthenia, GBS, spinal cord lesions) may present atypically or coexist with functional symptoms; diagnosis should rely on positive features and appropriate exclusion",
+"It is never a pitfall",
+"Functional symptoms always resolve"
+],
+"a": 1,
+"w": [
+"A consideration, but not the main pitfall.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's highlights the risk of misdiagnosis in conversion disorder.",
+"p": [
+"Functional symptoms can coexist with organic disease."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 113 Somatoform Disorders, pp 1481–1484"
+]
+},
+{
+"id": "psy-77",
+"s": "psych",
+"t": "Factitious disorder imposed on another",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"factitious",
+"child-protection"
+],
+"q": "A child has recurrent unexplained hypoglycaemia only when with one parent; insulin level is high and C-peptide is low. What is suspected?",
+"o": [
+"Insulinoma",
+"Exogenous insulin administration (factitious disorder imposed on another / medical child abuse): child protection referral, ensure safety, documentation",
+"Sulfonylurea use",
+"Congenital hyperinsulinism"
+],
+"a": 1,
+"w": [
+"C-peptide would be high.",
+null,
+"C-peptide would be high.",
+"C-peptide would be high."
+],
+"e": "Rosen's describes Munchausen syndrome by proxy. Symptoms that occur only in the presence of one carer are a red flag.",
+"p": [
+"High insulin + low C-peptide = insulin given from outside."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 114 Factitious Disorders and Malingering, pp 1487–1490"
+]
+},
+{
+"id": "psy-78",
+"s": "psych",
+"t": "Malingering vs factitious disorder",
+"y": "scq",
+"d": "advanced",
+"g": [
+"factitious",
+"malingering"
+],
+"q": "What distinguishes malingering from factitious disorder?",
+"o": [
+"Nothing",
+"Malingering involves feigning illness for external gain (e.g. compensation, drugs, avoiding legal action); factitious disorder involves feigning for the sick role without obvious external incentive",
+"Malingering is a psychiatric disorder",
+"Factitious disorder is always conscious and for money"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Malingering is not a mental disorder.",
+"Wrong."
+],
+"e": "Rosen's describes these entities. Both involve conscious production of symptoms, but the motivation differs.",
+"p": [
+"Malingering is for gain. Factitious disorder is for the sick role."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 114 Factitious Disorders and Malingering, pp 1487–1491"
+]
+},
+{
+"id": "psy-79",
+"s": "psych",
+"t": "Factitious disorder in adults",
+"y": "scq",
+"d": "advanced",
+"g": [
+"factitious"
+],
+"q": "A healthcare worker has recurrent polymicrobial skin abscesses and unexplained hypoglycaemia. What should be considered?",
+"o": [
+"Immunodeficiency only",
+"Factitious disorder: careful documentation, involve psychiatry, avoid confrontation without team planning, minimise iatrogenic harm while excluding organic disease",
+"Discharge",
+"Accuse the patient"
+],
+"a": 1,
+"w": [
+"Should be excluded, but consider factitious disorder.",
+null,
+"Unsafe.",
+"Unhelpful."
+],
+"e": "Rosen's notes that factitious disorder is more common among healthcare workers. Self-injection causes polymicrobial abscesses.",
+"p": [
+"Polymicrobial abscesses in a healthcare worker = consider factitious disorder."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 114 Factitious Disorders and Malingering, pp 1487–1491"
+]
+},
+{
+"id": "msk-71",
+"s": "msk",
+"t": "Achilles tendon rupture",
+"y": "scq",
+"d": "advanced",
+"g": [
+"tendon",
+"ankle"
+],
+"q": "A 40-year-old felt a kick to the back of the heel playing squash and can still walk. Which test confirms Achilles rupture?",
+"o": [
+"Ability to plantarflex",
+"Simmonds–Thompson test: squeezing the calf with the patient prone fails to produce plantarflexion; also a palpable gap and increased resting dorsiflexion (Matles test)",
+"X-ray",
+"Ankle drawer"
+],
+"a": 1,
+"w": [
+"Long flexors can still plantarflex.",
+null,
+"Not diagnostic.",
+"For ligaments."
+],
+"e": "Rosen's describes Achilles rupture and the Thompson test. It is often missed. Fluoroquinolones and steroids increase the risk.",
+"p": [
+"Can walk, kicked in the heel: do the Thompson test."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1518–1519, 1522–1523, 1525"
+]
+},
+{
+"id": "msk-72",
+"s": "msk",
+"t": "Septic bursitis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"bursitis",
+"infection"
+],
+"q": "A plumber has a swollen, warm, red prepatellar bursa with cellulitis and fever. What is the management?",
+"o": [
+"Steroid injection",
+"Aspirate for Gram stain, culture and crystals (avoid going through cellulitic skin where possible); anti-staphylococcal antibiotics; drainage if not improving",
+"Rest only",
+"NSAIDs alone"
+],
+"a": 1,
+"w": [
+"Contraindicated if infection is suspected.",
+null,
+"Inadequate.",
+"Inadequate."
+],
+"e": "Rosen's describes septic bursitis of the olecranon and prepatellar bursae. S. aureus is the usual organism.",
+"p": [
+"Hot bursa: aspirate it, and no steroids."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1519, 1523–1526"
+]
+},
+{
+"id": "msk-73",
+"s": "msk",
+"t": "Fluoroquinolone tendinopathy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"tendon",
+"adverse-drug-reaction"
+],
+"q": "A 75-year-old on prednisolone was started on ciprofloxacin and now has bilateral heel pain. What is the concern?",
+"o": [
+"Gout",
+"Fluoroquinolone-associated tendinopathy/rupture (risk increased by age, corticosteroids, renal failure): stop the fluoroquinolone, offload, and assess for rupture",
+"Plantar fasciitis",
+"DVT"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's notes the association between fluoroquinolones and tendon rupture.",
+"p": [
+"Old + steroids + cipro + heel pain = tendon at risk."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1518–1519, 1522, 1525"
+]
+},
+{
+"id": "msk-74",
+"s": "msk",
+"t": "De Quervain tenosynovitis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"tendon",
+"wrist"
+],
+"q": "A new mother has radial wrist pain worse with lifting her baby. Finkelstein's test is positive. What is the diagnosis?",
+"o": [
+"Scaphoid fracture",
+"De Quervain tenosynovitis (APL/EPB in the first dorsal compartment): splint (thumb spica), NSAIDs, and consider steroid injection",
+"Carpal tunnel",
+"Gout"
+],
+"a": 1,
+"w": [
+"No trauma.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes de Quervain tenosynovitis.",
+"p": [
+"New mum + radial wrist pain = de Quervain."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1519, 1521, 1523"
+]
+},
+{
+"id": "msk-75",
+"s": "msk",
+"t": "Giant cell arteritis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vasculitis",
+"vision"
+],
+"q": "A 72-year-old has new headache, jaw claudication and transient visual loss. ESR is 90. What is the immediate management?",
+"o": [
+"Await temporal artery biopsy",
+"Start high-dose glucocorticoids immediately (IV methylprednisolone if visual symptoms), then arrange biopsy or ultrasound within 1–2 weeks and rheumatology/ophthalmology review",
+"NSAIDs",
+"CT brain only"
+],
+"a": 1,
+"w": [
+"Risks blindness.",
+null,
+"Inadequate.",
+"Inadequate."
+],
+"e": "Rosen's describes GCA. Biopsy remains positive for weeks after starting steroids. Visual loss is often irreversible.",
+"p": [
+"GCA: steroids first, biopsy later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 118 Systemic Lupus Erythematosus and the Vasculitides, pp 1534–1535"
+]
+},
+{
+"id": "msk-76",
+"s": "msk",
+"t": "SLE flare and infection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sle",
+"immunosuppressed"
+],
+"q": "A patient with SLE on prednisolone and mycophenolate has fever, pleuritic chest pain and confusion. What is the most important principle?",
+"o": [
+"Assume a lupus flare and increase steroids",
+"Infection is a leading cause of death in SLE and can mimic a flare: culture and start empirical antibiotics; consider PE, pericarditis, CNS lupus, and antiphospholipid syndrome; low complement and rising dsDNA suggest flare, while high CRP suggests infection",
+"Stop all immunosuppression permanently",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Dangerous if the cause is infection.",
+null,
+"Wrong.",
+"Unsafe."
+],
+"e": "Rosen's discusses the complications of SLE. CRP is often normal in flares but raised in infection.",
+"p": [
+"Febrile lupus patient: treat as infection first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 118 Systemic Lupus Erythematosus and the Vasculitides, pp 1527–1533"
+]
+},
+{
+"id": "msk-77",
+"s": "msk",
+"t": "ANCA vasculitis – pulmonary–renal syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vasculitis",
+"haemoptysis",
+"aki"
+],
+"q": "A patient has haemoptysis, sinusitis, haematuria and rising creatinine. What is the diagnosis and urgent management?",
+"o": [
+"Pneumonia; antibiotics",
+"Pulmonary–renal syndrome (granulomatosis with polyangiitis or anti-GBM disease): ANCA, anti-GBM, urinalysis; urgent rheumatology/renal; high-dose steroids, cyclophosphamide/rituximab, plasma exchange in selected patients",
+"PE",
+"TB"
+],
+"a": 1,
+"w": [
+"Incomplete.",
+null,
+"Wrong.",
+"Possible, but does not explain the renal findings."
+],
+"e": "Rosen's describes GPA (Wegener's). Diffuse alveolar haemorrhage can be fatal.",
+"p": [
+"Haemoptysis + haematuria = pulmonary–renal syndrome."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 118 Systemic Lupus Erythematosus and the Vasculitides, pp 1534, 1536–1538, 1542"
+]
+},
+{
+"id": "pae-65",
+"s": "paeds",
+"t": "IgA vasculitis (HSP)",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vasculitis",
+"paediatric"
+],
+"q": "A 6-year-old has palpable purpura on the buttocks and legs, arthralgia and colicky abdominal pain. Platelets are normal. What complications must be monitored?",
+"o": [
+"None",
+"Intussusception (ileoileal), renal involvement (haematuria, proteinuria, hypertension, nephritis), and testicular involvement; serial urinalysis and BP for months",
+"ITP",
+"Leukaemia"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Platelets would be low.",
+"Unlikely with a normal FBC."
+],
+"e": "Rosen's describes Henoch–Schönlein purpura (IgA vasculitis). Most cases resolve, but renal follow-up is essential.",
+"p": [
+"HSP: check the urine for months, and watch for intussusception."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 118 Systemic Lupus Erythematosus and the Vasculitides, pp 1527, 1531, 1534, 1536, 1538–1539"
+]
+},
+{
+"id": "res-72",
+"s": "resus",
+"t": "ACE-inhibitor angioedema",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"angioedema",
+"airway"
+],
+"q": "A patient on ramipril has tongue and lip swelling without urticaria or itch. Adrenaline has no effect. What is correct?",
+"o": [
+"Give more adrenaline and antihistamine; discharge",
+"Bradykinin-mediated angioedema: early airway assessment (nasendoscopy), prepare for difficult airway (awake fibreoptic), stop ACE inhibitor permanently; icatibant or C1 esterase inhibitor/FFP are options, with limited evidence for ACE-I angioedema",
+"Steroids alone will reverse it",
+"It is anaphylaxis"
+],
+"a": 1,
+"w": [
+"Histamine-directed therapy is ineffective.",
+null,
+"Ineffective.",
+"No urticaria or hypotension."
+],
+"e": "Rosen's discusses bradykinin-mediated angioedema, which can occur after years of ACE inhibitor treatment.",
+"p": [
+"Angioedema without urticaria on an ACE inhibitor: bradykinin. Watch the airway."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 119 Allergy, Hypersensitivity, Angioedema, and Anaphylaxis, pp 1544, 1551, 1553, 1556–1557"
+]
+},
+{
+"id": "res-73",
+"s": "resus",
+"t": "Anaphylaxis on beta-blockers",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"anaphylaxis",
+"pharmacology"
+],
+"q": "A patient on metoprolol has anaphylaxis with refractory hypotension despite multiple IM adrenaline doses and an adrenaline infusion. What is the additional treatment?",
+"o": [
+"Atropine only",
+"Glucagon IV (bypasses beta-receptors, 1–5 mg over 5 minutes then infusion), plus fluids and vasopressors",
+"More antihistamine",
+"Steroids alone"
+],
+"a": 1,
+"w": [
+"Not the mechanism.",
+null,
+"Insufficient.",
+"Insufficient."
+],
+"e": "Rosen's notes that beta-blocked patients may be resistant to adrenaline and that glucagon helps. Glucagon causes vomiting, so protect the airway.",
+"p": [
+"Anaphylaxis on a beta-blocker: try glucagon."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 119 Allergy, Hypersensitivity, Angioedema, and Anaphylaxis, pp 1544, 1554–1555, 1557"
+]
+},
+{
+"id": "res-74",
+"s": "resus",
+"t": "Tryptase and observation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anaphylaxis",
+"disposition"
+],
+"q": "Which is correct regarding observation and testing after anaphylaxis?",
+"o": [
+"Discharge immediately after symptom resolution",
+"Measure serum tryptase (ideally 1–2 hours after onset) to support the diagnosis; observe for at least 4 hours (longer if severe, multiple adrenaline doses, or risk factors); provide an adrenaline autoinjector, action plan and allergy referral",
+"Tryptase excludes anaphylaxis if normal",
+"Observation for 24 hours for all"
+],
+"a": 1,
+"w": [
+"Risks a biphasic reaction.",
+null,
+"Normal tryptase does not exclude it, especially with food triggers.",
+"Not all patients."
+],
+"e": "Rosen's discusses biphasic reactions and tryptase. ASCIA guidelines give observation durations.",
+"p": [
+"After anaphylaxis: tryptase, observation, an autoinjector and a plan."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 119 Allergy, Hypersensitivity, Angioedema, and Anaphylaxis, pp 1550–1551, 1555, 1557",
+"ASCIA. Acute management of anaphylaxis guidelines (current)"
+]
+},
+{
+"id": "ren-58",
+"s": "renal",
+"t": "Rhabdomyolysis management",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"rhabdomyolysis",
+"aki"
+],
+"q": "A patient found down for 24 hours has CK 85,000 U/L, K⁺ 6.8, creatinine rising. What is the most important management?",
+"o": [
+"Bicarbonate infusion to alkalinise urine as the main therapy",
+"Treat hyperkalaemia urgently (calcium, insulin–glucose), aggressive IV crystalloid to urine output ~200–300 mL/h, monitor for compartment syndrome; bicarbonate/mannitol have no proven benefit; dialysis for refractory hyperkalaemia, acidosis or fluid overload",
+"Fluid restriction",
+"Calcium supplementation for asymptomatic hypocalcaemia"
+],
+"a": 1,
+"w": [
+"Unproven.",
+null,
+"Harmful.",
+"Calcium can deposit in muscle. Treat only symptomatic hypocalcaemia or hyperkalaemia."
+],
+"e": "Rosen's describes the complications of rhabdomyolysis: hyperkalaemia, hypocalcaemia, AKI, compartment syndrome and DIC.",
+"p": [
+"Rhabdo: fluids, potassium control, and check the compartments."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 127 Rhabdomyolysis, pp 1667–1668, 1671–1675"
+]
+},
+{
+"id": "ren-59",
+"s": "renal",
+"t": "Causes of rhabdomyolysis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"rhabdomyolysis",
+"toxicology"
+],
+"q": "Which combination is a recognised cause of rhabdomyolysis?",
+"o": [
+"Paracetamol overdose",
+"Statins (especially with interacting drugs such as clarithromycin, fibrates, cyclosporin), exertion (especially in heat), crush/immobilisation, seizures, sympathomimetics, hyperthermia syndromes, and viral myositis",
+"Hypercalcaemia",
+"Hyperthyroidism alone"
+],
+"a": 1,
+"w": [
+"Not a typical cause.",
+null,
+"Not a typical cause.",
+"Rare."
+],
+"e": "Rosen's lists the causes of rhabdomyolysis. Consider an inherited myopathy in recurrent exertional cases.",
+"p": [
+"Statins + macrolide = muscle breakdown."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 127 Rhabdomyolysis, pp 1667, 1670"
+]
+},
+{
+"id": "ren-60",
+"s": "renal",
+"t": "Myoglobinuria dipstick",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"rhabdomyolysis",
+"investigation"
+],
+"q": "In suspected rhabdomyolysis, a urine dipstick is strongly positive for blood but microscopy shows no red cells. What does this indicate?",
+"o": [
+"Lab error",
+"Myoglobinuria (dipstick detects haem pigment); confirm with CK",
+"Glomerulonephritis",
+"UTI"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Red cells and casts would be seen.",
+"Wrong."
+],
+"e": "Rosen's describes this classic finding.",
+"p": [
+"Dipstick blood with no red cells = myoglobin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 127 Rhabdomyolysis, pp 1667–1668, 1670–1672"
+]
+}
+]

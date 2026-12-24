@@ -77,32 +77,37 @@ export function feedbackPick(kind, lines, q) {
     if (generic.length) return { line: pick(generic), react: R(special) };
   }
   const line = pick(lines);
-  return { line, react: stickerFor(line) };
+  return { line, react: xmasSwap(kind, line) || stickerFor(line) };
 }
+// Christmas week (20-26 Dec): most answers get a Christmas sticker instead, but only where the usual
+// sticker is a plain reaction (a tick, a party, a sulk), so the picture still matches the words.
+export const xmasWeek = (d = new Date()) => d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
+const XMAS_GOOD = new Set(['halo-tick', 'devil-tick', 'cat-tick', 'book-party', 'party-cat', 'heart', 'angel', 'cat-hug', 'you-did-it', 'rope-climb']);
+const XMAS = { correct: ['xmas-tick', 'xmas-party', 'xmas-tick'], improved: ['xmas-trophy'], wrong: ['xmas-cross', 'xmas-cry', 'xmas-grumpy-lights'],
+  partial: ['xmas-confused'], rewrong: ['xmas-grumpy-lights', 'xmas-cry'] };
+function xmasSwap(kind, line) {
+  if (!xmasWeek() || !XMAS[kind] || Math.random() > 0.7) return null;
+  const [usual, generic] = LINE_REACT[line] || [];
+  return XMAS_GOOD.has(usual) || generic ? R(pick(XMAS[kind])) : null;
+}
+// Results screen stickers in Christmas week.
+export const xmasResult = pct => pick(pct >= .75 ? ['xmas-party', 'xmas-trophy', 'xmas-tick'] : pct >= .5 ? ['xmas-confused', 'xmas-cocoa-mug'] : ['xmas-cry', 'xmas-cross', 'xmas-grumpy-lights']);
 export const reaction = (kind, line) => stickerFor(line);
 
 // Stickers for every other line (dashboard, questions you've missed before, paeds, results, screens).
 // art(line) returns the image for a line, or null when the line has no sticker of its own.
 const LINE_ART = {
-  // Christmas week dashboard lines
-  "Santa checks his list twice. The chick checks your mistakes queue.": 'checklist',
-  "Mister, the only thing getting stuffed this week is your brain. With pharmacology.": 'brain-gym',
-  "Ho ho ho. Now do some questions. 🔪": 'sharpen',
-  "Naughty or nice depends entirely on today's challenge.": 'judge',
-  "All I want for Christmas is you… passing the fellowship. ❤️": 'heart',
-  "The chick asked Santa for one thing: a FACEM. Don't let Santa down.": 'foam-finger',
-  "'Tis the season to be studying. Fa la la la la. 🔪": 'reading',
-  "Christmas movies can wait. Toxic alcohols can't.": 'popcorn',
-  "It's Christmas Eve. Santa is working tonight. So are you, mister.": 'sleeves',
-  "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists.": 'party-cat',
-  "Merry Christmas, mister. ❤️ The chick put the knife down. Mostly.": 'angel',
-  "Merry Christmas. Eat well, rest, and maybe answer one question. For the chick.": 'teddy',
-  "Merry Christmas, Boris. The chick is proud of you. Now go have fun.": 'wave-heart',
-  "Boxing Day. Box up the leftovers and open the question bank.": 'boxing',
-  "Food coma? A few questions will wake the brain up, mister.": 'couch',
-  "It's Christmas. Even the chick is taking the day off. Mostly. 🎄": 'sleepy-tea',
+  // Christmas week dashboard lines (Christmas stickers, plus the clapping one for "across the ocean")
+  "Naughty or nice depends entirely on today's challenge.": 'xmas-detective',
+  "All I want for Christmas is you… passing the fellowship. ❤️": 'xmas-present',
+  "'Tis the season to be studying. Fa la la la la. 🔪": 'xmas-tree',
+  "It's Christmas Eve. Santa is working tonight. So are you, mister.": 'xmas-gift-box',
+  "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists.": 'xmas-gingerbread',
+  "Merry Christmas. Eat well, rest, and maybe answer one question. For the chick.": 'xmas-cocoa-mug',
+  "It's Christmas. Even the chick is taking the day off. Mostly. 🎄": 'xmas-stocking-nap',
   "Merry Christmas from across the ocean, mister. ❤️": 'clap-lithuania',
-  "Boxing Day sales are on. So is the question bank. 50% off your excuses.": 'money',
+  "Boxing Day. Box up the leftovers and open the question bank.": 'boxing',
+  "Food coma? A few questions will wake the brain up, mister.": 'xmas-sweater',
   // dashboard: no questions / procrastination
   'Zero questions answered. Zero. The exam costs 7,000 USD to retake. Time to call grandma or start studying.': 'grandma',
   'So. Are we studying today, or are we just admiring the dashboard?': 'popcorn',
@@ -449,30 +454,19 @@ export function chickMessage(ctx) {
   // Christmas week (20-26 Dec). Christmas Day outranks almost everything; the rest mix in with the usual lines.
   const now = new Date(), mo = now.getMonth() + 1, dd = now.getDate();
   if (mo === 12 && dd >= 20 && dd <= 23) c.push([5.5, [
-    "Santa checks his list twice. The chick checks your mistakes queue.",
-    "Mister, the only thing getting stuffed this week is your brain. With pharmacology.",
-    "Ho ho ho. Now do some questions. 🔪",
     "Naughty or nice depends entirely on today's challenge.",
     "All I want for Christmas is you… passing the fellowship. ❤️",
-    "The chick asked Santa for one thing: a FACEM. Don't let Santa down.",
-    "'Tis the season to be studying. Fa la la la la. 🔪",
-    "Christmas movies can wait. Toxic alcohols can't."], 'love']);
+    "'Tis the season to be studying. Fa la la la la. 🔪"], 'love']);
   if (mo === 12 && dd === 24) c.push([7, [
     "It's Christmas Eve. Santa is working tonight. So are you, mister.",
-    "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists.",
-    "Santa checks his list twice. The chick checks your mistakes queue.",
-    "All I want for Christmas is you… passing the fellowship. ❤️",
-    "The chick asked Santa for one thing: a FACEM. Don't let Santa down."], 'love']);
+    "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists."], 'love']);
   if (mo === 12 && dd === 25) c.push([9, [
-    "Merry Christmas, mister. ❤️ The chick put the knife down. Mostly.",
     "Merry Christmas. Eat well, rest, and maybe answer one question. For the chick.",
-    "Merry Christmas, Boris. The chick is proud of you. Now go have fun.",
     "It's Christmas. Even the chick is taking the day off. Mostly. 🎄",
     "Merry Christmas from across the ocean, mister. ❤️"], 'love']);
   if (mo === 12 && dd === 26) c.push([7, [
     "Boxing Day. Box up the leftovers and open the question bank.",
-    "Food coma? A few questions will wake the brain up, mister.",
-    "Boxing Day sales are on. So is the question bank. 50% off your excuses."], 'suspicious']);
+    "Food coma? A few questions will wake the brain up, mister."], 'suspicious']);
   // Exam countdown
   const e = ctx.exam, days = e === 1 ? '1 day' : `${e} days`;
   if (e === 0) c.push([10, ['It\'s exam day. Breathe. You know more than you think. Go get it, mister. ❤️'], 'love']);

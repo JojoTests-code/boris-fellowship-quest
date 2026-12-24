@@ -1,4 +1,4 @@
-import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, forDaily, chickMessage, reaction, feedbackPick, art, moodArt, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
+import { SPECIALTIES, SPEC, FORMATS, DIFFS, DIFF, COUNTS, TIMERS, RAPID_SECONDS, CHICK, Q, MILESTONES, pick, forDaily, chickMessage, reaction, feedbackPick, art, moodArt, xmasWeek, xmasResult, ACHIEVEMENTS, ACH, ACH_GROUPS } from './content.js';
 import { Store } from './store.js';
 import * as E from './engine.js';
 import { parseImport } from './importer.js';
@@ -316,7 +316,7 @@ function feedback(q, it, s) {
   const prevBad = it.prev && it.prev.wrong > 0;
   const kind = r === 'correct' ? (prevBad ? 'improved' : 'correct') : r === 'partial' ? 'partial' : (prevBad ? 'rewrong' : 'wrong');
   if (!it.quip) { const f = feedbackPick(kind, Q[kind], q); it.quip = f.line; it.react = f.react; }
-  if (!/toddler|laptop-nap/.test(it.react || '')) it.react = reaction(kind, it.quip);
+  if (!/toddler|laptop-nap|xmas-/.test(it.react || '')) it.react = reaction(kind, it.quip);
   const line = it.quip;
   const head = { correct: 'Correct', wrong: it.choice == null && q.type === 'scq' ? 'No answer (time ran out)' : 'Incorrect', partial: 'Partially correct' }[r];
   const ans = q.type === 'scq' ? `<p><b>Correct answer:</b> ${LETTERS[(it.order || []).indexOf(q.answer)] || ''}. ${esc(q.options[q.answer])}</p>` : `<p><b>Score:</b> ${Math.round(it.score * q.maxMarks * 10) / 10} / ${q.maxMarks} (${pct(it.score)})</p>`;
@@ -377,7 +377,7 @@ function checkMilestones() {
   const hit = MILESTONES.find(m => !(p.milestones || []).includes(m.key) && m.test(d));
   if (!hit) return;
   p.milestones = [...(p.milestones || []), hit.key]; store.touch('profile');
-  celebrate(`${sticker(pick(['book-party', 'party-cat', 'slow-clap']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
+  celebrate(`${sticker(pick(xmasWeek() ? ['xmas-party', 'xmas-trophy'] : ['book-party', 'party-cat', 'slow-clap']))}<h2>${esc(hit.title)}</h2><p>${esc(hit.text)}</p><button class="btn" data-m="ok">Back to work</button>`);
 }
 
 // ---------- achievements --------------------------------------------------------------------------
@@ -485,6 +485,7 @@ function vResults() {
   if (!view.line && view.best && s.mode === 'clock') view.line = view.best.record && view.best.n ? `${view.best.n} correct in three minutes. New record. Fast AND right. Who knew.` : !view.best.n ? 'Three minutes. Zero correct. The clock won, mister.' : `${view.best.n} correct in three minutes. Your best is ${view.best.prev}. The clock is laughing.`;
   if (!view.line) view.line = line;
   const perfectRun = sm.total > 0 && sm.correct === sm.total;
+  if (!view.sticker && xmasWeek() && !speed(s) && (Q.resHigh.includes(view.line) || Q.resMid.includes(view.line) || Q.resLow.includes(view.line))) view.sticker = xmasResult(sm.pct).replace(/^img\/react-|\.webp$/g, '');
   if (!view.sticker) view.sticker = (art(view.line) || '').replace(/^img\/react-|\.webp$/g, '') || (perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail']));
   const perfect = sm.total > 0 && sm.correct === sm.total;
   const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct, mode: s.mode, spec: sessionSpecs(s) } : null;

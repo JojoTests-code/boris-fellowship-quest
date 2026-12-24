@@ -63,6 +63,15 @@ const LINE_REACT = {
   'Correct now. Your past self is embarrassed, as they should be.': ['devil-tick'],
   'Finally! The chick can put the knife down.': ['cat-hug'],
   'Hot. We love a redemption arc.': ['angel'],
+  // New Year week answer lines
+  "Starting the year strong. Suspicious.": ['detective'],
+  [`That's the energy we're bringing into ${new Date().getMonth() === 11 ? new Date().getFullYear() + 1 : new Date().getFullYear()}.`]: ['sunglasses'],
+  "You're getting there, mister. Keep going.": ['rope-climb'],
+  "Look at you, learning things and everything. ❤️": ['book-party'],
+  "New year, same mistakes. We should probably work on that.": ['head-knock'],
+  "Mister. We literally just started the year.": ['calendar'],
+  "Not the fresh start I had in mind.": ['fire-sulk'],
+  "The chick's resolution was to be more patient. You're making it difficult.": ['rage-aura'],
   // Christmas week answer lines
   "A Christmas miracle! Correct.": ['xmas-trophy'],
   "Correct. Consider this your tiny festive applause.": ['xmas-party'],
@@ -76,6 +85,7 @@ const stickerFor = line => R((LINE_REACT[line] || ['heart'])[0]);
 // and 12–5am misses may get the laptop nap, but only with a generic line so the picture never contradicts the words.
 export function feedbackPick(kind, lines, q) {
   if (xmasWeek() && XMAS_LINES[kind]) lines = [...lines, ...XMAS_LINES[kind], ...XMAS_LINES[kind]];
+  if (nyWeek() && NY_LINES[kind]) lines = [...lines, ...NY_LINES[kind], ...NY_LINES[kind]];
   const good = kind === 'correct' || kind === 'improved';
   let special = null;
   if (!good && q?.specialty === 'paeds') special = 'toddler';
@@ -92,6 +102,13 @@ export function feedbackPick(kind, lines, q) {
 const XMAS_LINES = {
   correct: ['A Christmas miracle! Correct.', 'Correct. Consider this your tiny festive applause.', 'Ho ho ho. Someone has been paying attention.'],
   wrong: ["Santa saw that. He's disappointed, mister.", 'Coal. Straight into the stocking.', "I asked Santa for better answers. He said that's your responsibility."],
+};
+// New Year week: 31 Dec to 7 Jan. NY_YEAR is the year being welcomed.
+export const nyWeek = (d = new Date()) => (d.getMonth() === 11 && d.getDate() === 31) || (d.getMonth() === 0 && d.getDate() <= 7);
+const _d = new Date(), NY_YEAR = _d.getMonth() === 11 ? _d.getFullYear() + 1 : _d.getFullYear();
+const NY_LINES = {
+  correct: ['Starting the year strong. Suspicious.', `That's the energy we're bringing into ${NY_YEAR}.`, "You're getting there, mister. Keep going.", 'Look at you, learning things and everything. ❤️'],
+  wrong: ['New year, same mistakes. We should probably work on that.', 'Mister. We literally just started the year.', 'Not the fresh start I had in mind.', "The chick's resolution was to be more patient. You're making it difficult."],
 };
 export const xmasWeek = (d = new Date()) => d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
 const XMAS_KEEP = new Set(['Hot. Next.']); // these keep their usual sticker in Christmas week
@@ -113,6 +130,17 @@ export const reaction = (kind, line) => stickerFor(line);
 // Stickers for every other line (dashboard, questions you've missed before, paeds, results, screens).
 // art(line) returns the image for a line, or null when the line has no sticker of its own.
 const LINE_ART = {
+  // New Year week dashboard lines
+  "New year, new me? Let's start with five questions.": 'cards',
+  "New year, new me? Let's start with ten questions.": 'cards',
+  "Your resolution was to study more. The chick has screenshots.": 'cabinet',
+  "Another year, another opportunity to develop a normal sleep schedule. Or pass your exam. One thing at a time.": 'laptop-nap',
+  "There you are. Shall we make this year count?": 'door-wait',
+  "New year, mister. I have a feeling this one's going to be yours. ❤️": 'wave-heart',
+  "Another year closer to becoming the doctor you've worked so hard to be.": 'grad-cap',
+  "The chick believes in you. Obviously. Let's get to work.": 'foam-finger',
+  "Look at that streak! Small steps, big things.": 'stepping-stones',
+  "Big dreams require lots of little steps. Here's another one.": 'rope-climb',
   // Christmas week dashboard lines (Christmas stickers, plus the clapping one for "across the ocean")
   "The chick is wearing a hat. You could at least open a question.": 'xmas-grumpy-lights',
   "Christmas Eve study session? Bold. I respect it.": 'xmas-gift-box',
@@ -505,6 +533,19 @@ export function chickMessage(ctx) {
   if (xw && ctx.streak >= 3) c.push([6, ["Your progress is looking suspiciously festive."], 'love']);
   if (xw && ctx.mastered > 0) c.push([5, ["Another topic mastered. That's one more present from the chick."], 'love']);
   if (xw && ctx.dailyDone) c.push([6, ["A Christmas star earned. Don't spend it all in one place."], 'love']);
+  // New Year week (31 Dec to 7 Jan)
+  if ((mo === 12 && dd === 31) || (mo === 1 && dd <= 7)) {
+    c.push([6, [
+      `New year, new me? Let's start with ${ctx.dailyN === 10 ? 'ten' : 'five'} questions.`,
+      "Your resolution was to study more. The chick has screenshots.",
+    "Another year, another opportunity to develop a normal sleep schedule. Or pass your exam. One thing at a time.",
+    "There you are. Shall we make this year count?",
+    "New year, mister. I have a feeling this one's going to be yours. ❤️",
+    "Another year closer to becoming the doctor you've worked so hard to be.",
+    "The chick believes in you. Obviously. Let's get to work."], 'love']);
+    if (ctx.streak >= 3) c.push([6, ["Look at that streak! Small steps, big things."], 'love']);
+    if (ctx.studiedToday) c.push([5.5, ["Big dreams require lots of little steps. Here's another one."], 'love']);
+  }
   if (mo === 12 && dd === 24) c.push([7, [
     "It's Christmas Eve. Santa is working tonight. So are you, mister.",
     "Christmas Eve. Do a few questions, then go and enjoy yourself. The chick insists.",

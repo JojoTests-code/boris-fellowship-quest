@@ -1,0 +1,979 @@
+[
+{
+"id": "car-65",
+"s": "cardio",
+"t": "Magnet on an ICD",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"devices",
+"icd",
+"pacemaker"
+],
+"q": "A patient with an ICD is receiving repeated shocks for sinus tachycardia (inappropriate shocks) while awake and distressed. What is the effect of placing a magnet over the device?",
+"o": [
+"It converts the ICD to asynchronous pacing",
+"It suspends tachyarrhythmia detection and therapy (shocks) while in place, but usually does not affect bradycardia pacing; the patient must be monitored with external defibrillation available",
+"It permanently disables the device",
+"It has no effect"
+],
+"a": 1,
+"w": [
+"That is the effect on pacemakers, not ICDs, for most manufacturers.",
+null,
+"Removing the magnet restores function.",
+"Wrong."
+],
+"e": "Rosen's describes magnet responses: on a pacemaker, asynchronous pacing; on an ICD, suspension of shock therapy. Arrange interrogation of the device and treat the cause of the tachycardia. Electrical storm needs antiarrhythmics and sedation.",
+"p": [
+"Magnet on an ICD = no shocks (pacing is unchanged)."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 80 Implantable Cardiac Devices, pp 1065, 1068, 1070, 1072–1074"
+]
+},
+{
+"id": "car-66",
+"s": "cardio",
+"t": "LVAD patient in the ED",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"devices",
+"lvad",
+"heart-failure"
+],
+"q": "A patient with a continuous-flow LVAD is drowsy with no palpable pulse. What is the correct initial assessment?",
+"o": [
+"Start CPR immediately",
+"Pulselessness is expected; assess perfusion (mental state, skin, capillary refill), auscultate for a pump hum, check controller alarms, measure MAP by Doppler (target ~70–90 mmHg), and contact the VAD team; chest compressions only if no pump function and no perfusion, per local protocol",
+"Defibrillate",
+"Give adrenaline 1 mg"
+],
+"a": 1,
+"w": [
+"Compressions can dislodge the cannula and are not first-line if the pump is working.",
+null,
+"Only for VF or VT with poor perfusion.",
+"Not appropriate."
+],
+"e": "Rosen's describes the assessment of patients with ventricular assist devices. Common complications are bleeding (anticoagulation, acquired von Willebrand), driveline infection, pump thrombosis (haemolysis, high power), RV failure, arrhythmias and stroke.",
+"p": [
+"LVAD: no pulse is normal. Listen for the hum and call the VAD team."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 80 Implantable Cardiac Devices, pp 1073–1074"
+]
+},
+{
+"id": "car-67",
+"s": "cardio",
+"t": "High-dose nitrates in SCAPE",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"heart-failure",
+"pulmonary-oedema"
+],
+"q": "A hypertensive patient (BP 210/120) has sympathetic crashing acute pulmonary oedema (SCAPE). What is the most effective initial therapy?",
+"o": [
+"Furosemide 80 mg IV alone",
+"High-dose nitroglycerin (sublingual then IV infusion with boluses, rapidly titrated) plus CPAP/NIV; diuretics are secondary",
+"Morphine",
+"IV fluids"
+],
+"a": 1,
+"w": [
+"Many patients are euvolaemic, and nitrates act faster.",
+null,
+"Associated with harm.",
+"Harmful."
+],
+"e": "Rosen's describes vasodilator therapy and NIV in acute heart failure with hypertension. Afterload reduction relieves pulmonary oedema rapidly. Avoid nitrates with recent PDE5 inhibitor use or severe aortic stenosis.",
+"p": [
+"SCAPE: high-dose GTN + CPAP. Furosemide comes later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1077, 1082–1085, 1087–1088"
+]
+},
+{
+"id": "car-68",
+"s": "cardio",
+"t": "Cardiogenic shock",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"heart-failure",
+"shock",
+"inotropes"
+],
+"q": "A patient with acute MI has BP 75/45, cool peripheries, lactate 6, and pulmonary oedema. What is the initial management?",
+"o": [
+"Furosemide and GTN",
+"Urgent revascularisation (PCI) plus vasopressor (noradrenaline) to restore MAP, with inotrope (e.g. dobutamine/milrinone) for low output; cautious ventilation; consider mechanical circulatory support",
+"Fluid boluses 2 L",
+"Beta-blocker"
+],
+"a": 1,
+"w": [
+"Worsens hypotension.",
+null,
+"Worsens pulmonary oedema, unless there is RV infarction with low filling pressures.",
+"Harmful."
+],
+"e": "Rosen's discusses inotropes and vasopressors in cardiogenic shock. Early revascularisation improves survival (SHOCK trial).",
+"p": [
+"Cardiogenic shock: open the artery and support the pressure."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1076–1078, 1080, 1082–1083",
+"Hochman JS et al. Early revascularization in acute myocardial infarction complicated by cardiogenic shock (SHOCK). N Engl J Med 1999;341:625–634"
+]
+},
+{
+"id": "car-69",
+"s": "cardio",
+"t": "BNP in dyspnoea",
+"y": "scq",
+"d": "advanced",
+"g": [
+"heart-failure",
+"biomarkers"
+],
+"q": "How should natriuretic peptides be interpreted in an acutely dyspnoeic patient?",
+"o": [
+"High BNP confirms heart failure regardless of context",
+"Low BNP/NT-proBNP has high negative predictive value for acute heart failure; levels are raised by age, renal failure, PE, sepsis, AF, and lowered by obesity",
+"BNP is unaffected by renal function",
+"BNP replaces echocardiography"
+],
+"a": 1,
+"w": [
+"Many conditions raise it.",
+null,
+"Renal failure raises it.",
+"It does not."
+],
+"e": "Rosen's discusses BNP and NT-proBNP. Age-adjusted NT-proBNP cut-offs are used. Use them to support the diagnosis together with clinical assessment and lung ultrasound.",
+"p": [
+"A low BNP argues against heart failure. A high BNP needs context."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1075, 1078–1079, 1083, 1085–1086"
+]
+},
+{
+"id": "car-70",
+"s": "cardio",
+"t": "Hypertensive emergency – BP targets",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hypertension",
+"emergency"
+],
+"q": "A patient has BP 230/130 with papilloedema, confusion and AKI (hypertensive encephalopathy). What is the BP target?",
+"o": [
+"Normalise BP within 1 hour",
+"Reduce MAP by no more than about 20–25% in the first hour with a titratable IV agent (e.g. labetalol, nicardipine, clevidipine, GTN), then towards 160/100 over the next 2–6 hours",
+"No treatment",
+"Oral amlodipine"
+],
+"a": 1,
+"w": [
+"Risks cerebral, renal and coronary ischaemia because autoregulation has shifted.",
+null,
+"Dangerous.",
+"Too slow and not titratable."
+],
+"e": "Rosen's describes the controlled lowering of BP in hypertensive emergency. Exceptions: aortic dissection (rapid lowering to SBP under 120), and stroke and pre-eclampsia, which have specific targets.",
+"p": [
+"Hypertensive emergency: 25% in the first hour, slowly after that."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1115–1118, 1120–1121"
+]
+},
+{
+"id": "car-71",
+"s": "cardio",
+"t": "Asymptomatic severe hypertension",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hypertension",
+"disposition"
+],
+"q": "An asymptomatic patient has BP 190/110 on repeated measurement, with normal examination and urinalysis. What is appropriate?",
+"o": [
+"IV labetalol to normalise BP",
+"No acute IV lowering; start or adjust oral therapy and arrange GP follow-up within days; rapid lowering offers no benefit and may cause harm",
+"Admit to ICU",
+"CT brain"
+],
+"a": 1,
+"w": [
+"Harmful.",
+null,
+"Unnecessary.",
+"Not indicated."
+],
+"e": "Rosen's notes that 'hypertensive urgency' without end-organ damage does not need emergent treatment.",
+"p": [
+"High BP without end-organ damage: oral treatment and follow-up."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1117–1118, 1122–1123"
+]
+},
+{
+"id": "car-72",
+"s": "cardio",
+"t": "Sympathomimetic hypertension",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"hypertension",
+"toxicology",
+"cocaine"
+],
+"q": "A patient with cocaine toxicity has BP 220/120, HR 140 and chest pain. What is first-line treatment?",
+"o": [
+"Unopposed beta-blocker (e.g. metoprolol)",
+"Benzodiazepines, then vasodilators (GTN, phentolamine, calcium channel blocker) if hypertension persists; avoid pure beta-blockers",
+"Haloperidol",
+"Physical restraint alone"
+],
+"a": 1,
+"w": [
+"Theoretical risk of unopposed alpha stimulation. Labetalol is debated.",
+null,
+"Lowers the seizure threshold and worsens hyperthermia.",
+"Increases hyperthermia and death."
+],
+"e": "Rosen's describes treating sympathomimetic hypertension and phaeochromocytoma with alpha-blockade and benzodiazepines.",
+"p": [
+"Cocaine hypertension: benzos first, then vasodilators."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1120, 1122",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 154 Cocaine and Other Sympathomimetics, pp 2000, 2003"
+]
+},
+{
+"id": "car-73",
+"s": "cardio",
+"t": "Anti-impulse therapy in dissection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"dissection",
+"pharmacology"
+],
+"q": "A patient with type B aortic dissection has HR 105 and BP 175/100. What is the correct order of therapy?",
+"o": [
+"Vasodilator first (e.g. GTN or nitroprusside)",
+"Beta-blockade first (e.g. IV esmolol or labetalol) to HR <60, then a vasodilator if SBP remains >120 mmHg; adequate analgesia",
+"Fluids",
+"Heparin"
+],
+"a": 1,
+"w": [
+"Vasodilation without beta-blockade causes reflex tachycardia and raises shear stress (dP/dt).",
+null,
+"Not indicated.",
+"Contraindicated."
+],
+"e": "Rosen's describes anti-impulse therapy in dissection. Type A needs emergency surgery. Uncomplicated type B is managed medically or with TEVAR.",
+"p": [
+"Dissection: beta-blocker first, then vasodilator."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, pp 1125–1128"
+]
+},
+{
+"id": "car-74",
+"s": "cardio",
+"t": "Stanford classification",
+"y": "scq",
+"d": "advanced",
+"g": [
+"dissection",
+"surgery"
+],
+"q": "Which dissection requires emergency cardiothoracic surgery?",
+"o": [
+"Isolated descending aorta (type B) without complications",
+"Stanford type A (ascending aorta involvement), due to risks of rupture, tamponade, coronary involvement and aortic regurgitation",
+"All dissections",
+"None"
+],
+"a": 1,
+"w": [
+"Usually managed medically.",
+null,
+"Not all.",
+"Wrong."
+],
+"e": "Rosen's describes the Stanford and DeBakey classifications. Untreated type A dissection has a mortality of roughly 1–2% per hour early on.",
+"p": [
+"Type A goes to theatre. Type B is usually medical."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, pp 1125–1128"
+]
+},
+{
+"id": "car-75",
+"s": "cardio",
+"t": "Imaging in suspected dissection",
+"y": "scq",
+"d": "advanced",
+"g": [
+"dissection",
+"imaging"
+],
+"q": "An unstable patient with suspected dissection cannot leave the resuscitation bay. Which bedside imaging is most useful?",
+"o": [
+"Chest X-ray",
+"Bedside transthoracic echo (pericardial effusion, aortic root dilatation, intimal flap, AR) with transoesophageal echo in theatre/ICU; CT angiography when stable",
+"MRI",
+"D-dimer"
+],
+"a": 1,
+"w": [
+"Insensitive.",
+null,
+"Not appropriate for an unstable patient.",
+"Does not image."
+],
+"e": "Rosen's discusses the sensitivity of CT, TEE and MRI. TTE can detect complications, but a negative TTE does not exclude dissection.",
+"p": [
+"Unstable: bedside echo. Stable: CTA."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, pp 1125–1128"
+]
+},
+{
+"id": "car-76",
+"s": "cardio",
+"t": "Dissection mimicking ACS",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"dissection",
+"acs",
+"diagnostic-error"
+],
+"q": "A patient with chest pain has inferior ST elevation, a new diastolic murmur and a 30 mmHg arm BP difference. What should be considered before antithrombotic therapy?",
+"o": [
+"Nothing; give fibrinolytics",
+"Type A dissection involving the right coronary artery: urgent CT angiography/echo before anticoagulation, antiplatelets or fibrinolysis",
+"Pericarditis",
+"PE"
+],
+"a": 1,
+"w": [
+"Fibrinolysis in dissection is often fatal.",
+null,
+"Does not explain the murmur and BP difference.",
+"Less likely."
+],
+"e": "Rosen's notes that dissection can cause ACS (usually inferior, through RCA involvement), stroke, limb ischaemia or paraplegia. Look for features of dissection in every STEMI.",
+"p": [
+"STEMI + AR murmur + BP difference = dissection. No lysis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, pp 1125–1128",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, pp 1020–1021"
+]
+},
+{
+"id": "car-77",
+"s": "cardio",
+"t": "Permissive hypotension in ruptured AAA",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"aaa",
+"resuscitation"
+],
+"q": "A patient with ruptured AAA has BP 85/50, is alert. What is the appropriate resuscitation strategy?",
+"o": [
+"Aggressive crystalloid to SBP 120",
+"Permissive hypotension (e.g. SBP 70–90 mmHg if mentating) with blood products rather than crystalloid, and immediate transfer to theatre/endovascular suite",
+"Wait for CT",
+"Vasopressors"
+],
+"a": 1,
+"w": [
+"Worsens bleeding.",
+null,
+"Unstable patients go to theatre. CT only if stable.",
+"Not first-line."
+],
+"e": "Rosen's describes permissive hypotension in ruptured AAA. EVAR is increasingly used. Mortality is high.",
+"p": [
+"Ruptured AAA: low BP is OK. Get them to theatre."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1130–1134, 1137"
+]
+},
+{
+"id": "car-78",
+"s": "cardio",
+"t": "Aortoenteric fistula",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"aaa",
+"gi-bleed",
+"graft"
+],
+"q": "A patient with a previous open AAA repair has a small 'herald' haematemesis that has stopped. What diagnosis must be considered?",
+"o": [
+"Mallory–Weiss tear; discharge",
+"Aortoenteric fistula (usually third/fourth part of duodenum): urgent CT angiography and vascular surgery; the herald bleed precedes massive haemorrhage",
+"Peptic ulcer; PPI",
+"Oesophageal varices"
+],
+"a": 1,
+"w": [
+"Dangerous.",
+null,
+"May coexist, but don't anchor on it.",
+"Less likely."
+],
+"e": "Rosen's describes aortoenteric fistula and graft complications. Endoscopy may miss it.",
+"p": [
+"GI bleed + aortic graft = aortoenteric fistula."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1131, 1134–1137"
+]
+},
+{
+"id": "car-79",
+"s": "cardio",
+"t": "Acute limb ischaemia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vascular",
+"ischaemia"
+],
+"q": "A patient with AF has a sudden cold, pale, pulseless leg with sensory loss and mild weakness. What is the initial management?",
+"o": [
+"Outpatient vascular review",
+"IV unfractionated heparin bolus and infusion, analgesia, and emergency vascular surgery (embolectomy/thrombolysis); sensory/motor deficit indicates threatened limb (Rutherford IIb)",
+"Aspirin only",
+"Elevation"
+],
+"a": 1,
+"w": [
+"Too slow.",
+null,
+"Insufficient.",
+"Worsens ischaemia."
+],
+"e": "Rosen's describes the six Ps and embolic and thrombotic causes. Revascularisation within hours preserves the limb. Look for reperfusion injury and compartment syndrome afterwards.",
+"p": [
+"Cold, pulseless leg: heparin and a vascular surgeon now."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1138–1141, 1143"
+]
+},
+{
+"id": "car-80",
+"s": "cardio",
+"t": "Phlegmasia cerulea dolens",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"vascular",
+"dvt"
+],
+"q": "A patient with extensive iliofemoral DVT has a massively swollen, painful, blue leg with weakening distal pulses. What is the diagnosis and management?",
+"o": [
+"Cellulitis; antibiotics",
+"Phlegmasia cerulea dolens (venous gangrene risk): anticoagulation, elevation, and urgent vascular review for catheter-directed thrombolysis/thrombectomy",
+"Compartment syndrome only",
+"Lymphoedema"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Can develop, but the underlying cause is venous.",
+"Wrong."
+],
+"e": "Rosen's describes phlegmasia as a limb-threatening complication of DVT. Screen for malignancy.",
+"p": [
+"Blue swollen leg after DVT = phlegmasia. It threatens the limb."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1143, 1145–1146"
+]
+},
+{
+"id": "car-81",
+"s": "cardio",
+"t": "Thoracic outlet and subclavian steal",
+"y": "scq",
+"d": "advanced",
+"g": [
+"vascular",
+"upper-limb"
+],
+"q": "A young swimmer has acute arm swelling, cyanosis and venous distension of the dominant arm after vigorous training. What is the likely diagnosis?",
+"o": [
+"Cellulitis",
+"Effort thrombosis (Paget–Schroetter syndrome, venous thoracic outlet): Doppler ultrasound, anticoagulation, and vascular referral for thrombolysis/decompression",
+"Raynaud phenomenon",
+"Lymphangitis"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Episodic colour change, not persistent swelling.",
+"Wrong."
+],
+"e": "Rosen's describes thoracic outlet syndromes. Venous TOS presents with acute DVT of the subclavian or axillary vein.",
+"p": [
+"Young athlete + swollen arm = effort thrombosis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1138, 1140, 1142–1145"
+]
+},
+{
+"id": "car-82",
+"s": "cardio",
+"t": "Claudication vs critical limb ischaemia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"vascular",
+"pvd"
+],
+"q": "Which finding indicates chronic limb-threatening ischaemia rather than stable claudication?",
+"o": [
+"Calf pain after 200 m walking, relieved by rest",
+"Rest pain (often at night, relieved by dependency), non-healing ulcers, or gangrene; ABI typically <0.4",
+"Normal ABI",
+"Bilateral ankle swelling"
+],
+"a": 1,
+"w": [
+"Stable claudication.",
+null,
+"Excludes it, unless the vessels are non-compressible.",
+"Suggests venous or cardiac causes."
+],
+"e": "Rosen's discusses the ABI and the spectrum of peripheral arterial disease. Critical ischaemia needs urgent vascular referral.",
+"p": [
+"Rest pain or ulcers = limb at risk."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1140–1141, 1144–1145, 1147"
+]
+},
+{
+"id": "gas-81",
+"s": "gi",
+"t": "Appendicitis in pregnancy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"appendicitis",
+"pregnancy",
+"imaging"
+],
+"q": "A woman at 26 weeks' gestation has right-sided abdominal pain and fever. Ultrasound is non-diagnostic. What is the best next imaging?",
+"o": [
+"CT with contrast without hesitation",
+"MRI abdomen without gadolinium (high sensitivity/specificity, no radiation); CT may be used if MRI unavailable and the diagnosis is uncertain",
+"Observe for 48 hours",
+"Plain X-ray"
+],
+"a": 1,
+"w": [
+"CT is acceptable if needed, but MRI is preferred.",
+null,
+"Perforation increases fetal loss.",
+"Not helpful."
+],
+"e": "Rosen's notes that the appendix moves upwards in later pregnancy and that perforation markedly increases fetal loss. Have a low threshold for surgical consultation.",
+"p": [
+"Pregnant with possible appendicitis: MRI."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 93 Acute Appendicitis, pp 1226–1227, 1230–1232"
+]
+},
+{
+"id": "gas-82",
+"s": "gi",
+"t": "Antibiotics vs appendicectomy",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"appendicitis",
+"evidence"
+],
+"q": "What did the CODA trial show about antibiotic treatment of uncomplicated appendicitis?",
+"o": [
+"Antibiotics were inferior on quality of life",
+"Antibiotics were non-inferior to appendicectomy on 30-day health status; about 3 in 10 patients had appendicectomy by 90 days, with higher risk if an appendicolith was present",
+"Antibiotics should be first-line for all",
+"Antibiotics increased mortality"
+],
+"a": 1,
+"w": [
+"Non-inferior.",
+null,
+"Shared decision-making is needed.",
+"Not shown."
+],
+"e": "CODA (NEJM 2020) supports antibiotics as an option for uncomplicated appendicitis. Rosen's discusses non-operative management.",
+"p": [
+"Uncomplicated appendicitis: antibiotics are an option. An appendicolith makes failure more likely."
+],
+"r": [
+"CODA Collaborative. A randomized trial comparing antibiotics with appendectomy for appendicitis. N Engl J Med 2020;383:1907–1919",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 93 Acute Appendicitis, pp 1227, 1230–1232"
+]
+},
+{
+"id": "gas-83",
+"s": "gi",
+"t": "Appendicitis in the elderly",
+"y": "scq",
+"d": "advanced",
+"g": [
+"appendicitis",
+"geriatrics"
+],
+"q": "Why is appendicitis in older patients particularly dangerous?",
+"o": [
+"It is rare",
+"Atypical presentations (less fever, less localised tenderness, normal WCC) lead to delayed diagnosis and high perforation rates; have a low threshold for CT",
+"It never perforates",
+"It responds to antibiotics only"
+],
+"a": 1,
+"w": [
+"It is not rare.",
+null,
+"Perforation rates are high.",
+"Not generally."
+],
+"e": "Rosen's notes higher perforation rates and mortality in elderly patients.",
+"p": [
+"Old + right iliac fossa pain = CT early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 93 Acute Appendicitis, pp 1229, 1231"
+]
+},
+{
+"id": "gas-84",
+"s": "gi",
+"t": "STEC and antibiotics",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"gastroenteritis",
+"hus"
+],
+"q": "A child has bloody diarrhoea after a farm visit; stool PCR detects Shiga toxin-producing E. coli. What is correct?",
+"o": [
+"Start ciprofloxacin",
+"Avoid antibiotics and antimotility agents (may increase HUS risk); monitor FBC, film, creatinine for HUS (haemolysis, thrombocytopaenia, AKI); IV fluids; notify public health",
+"Give loperamide",
+"Discharge without follow-up"
+],
+"a": 1,
+"w": [
+"May increase toxin release and HUS.",
+null,
+"Avoid.",
+"HUS develops 5–10 days later and needs monitoring."
+],
+"e": "Rosen's describes the association between STEC and HUS. Fluids may protect the kidneys.",
+"p": [
+"STEC: no antibiotics, no loperamide. Watch for HUS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1234–1235, 1237, 1239–1240, 1256"
+]
+},
+{
+"id": "gas-85",
+"s": "gi",
+"t": "C. difficile infection",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gastroenteritis",
+"c-difficile"
+],
+"q": "A patient on antibiotics for pneumonia develops profuse diarrhoea, WCC 22, creatinine rise. C. difficile toxin positive. What is first-line therapy?",
+"o": [
+"Metronidazole",
+"Oral vancomycin (or fidaxomicin) for severe infection; stop the inciting antibiotic if possible; fulminant disease (hypotension, ileus, megacolon) needs high-dose oral/NG vancomycin + IV metronidazole and surgical review",
+"Loperamide",
+"Probiotics alone"
+],
+"a": 1,
+"w": [
+"No longer preferred, especially for severe disease.",
+null,
+"Contraindicated.",
+"Not sufficient."
+],
+"e": "Rosen's describes C. difficile infection. WCC over 15 or creatinine over 133 µmol/L defines severe disease. Use contact precautions and soap-and-water hand hygiene, because alcohol does not kill spores.",
+"p": [
+"Severe C. diff: oral vancomycin. Wash hands with soap."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1235, 1243, 1248–1249, 1255–1256",
+"Therapeutic Guidelines: Antibiotic (eTG complete). Clostridioides difficile infection"
+]
+},
+{
+"id": "gas-86",
+"s": "gi",
+"t": "Seafood poisoning",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gastroenteritis",
+"toxins",
+"envenomation"
+],
+"q": "After eating reef fish in Queensland, a patient has diarrhoea followed by perioral paraesthesia and temperature reversal (cold feels hot). What is the diagnosis?",
+"o": [
+"Scombroid",
+"Ciguatera poisoning (ciguatoxin): supportive care; symptoms may persist for weeks; avoid alcohol and fish; mannitol has unproven benefit",
+"Botulism",
+"Norovirus"
+],
+"a": 1,
+"w": [
+"Scombroid causes flushing and histamine symptoms soon after eating fish.",
+null,
+"Descending paralysis.",
+"No neurological features."
+],
+"e": "Rosen's describes seafood-related illnesses: ciguatera, scombroid, and shellfish poisoning (paralytic, neurotoxic, amnesic). Ciguatera is endemic in Queensland.",
+"p": [
+"Hot feels cold after reef fish = ciguatera."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1234–1235, 1237, 1239–1240, 1243"
+]
+},
+{
+"id": "gas-87",
+"s": "gi",
+"t": "Norovirus outbreak",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"gastroenteritis",
+"infection-control"
+],
+"q": "An outbreak of vomiting and diarrhoea occurs among aged care residents, with onset 12–48 hours after exposure. What is most likely?",
+"o": [
+"Salmonella",
+"Norovirus: highly contagious, environmentally hardy; contact and droplet precautions, cohorting, soap-and-water hand hygiene and bleach cleaning; notify public health",
+"Giardia",
+"Cholera"
+],
+"a": 1,
+"w": [
+"Less typical for an institutional outbreak.",
+null,
+"Wrong.",
+"Wrong."
+],
+"e": "Rosen's describes norovirus as the most common cause of epidemic gastroenteritis.",
+"p": [
+"Aged care outbreak = norovirus. Bleach and soap."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1249, 1258"
+]
+},
+{
+"id": "gas-88",
+"s": "gi",
+"t": "Perianal abscess",
+"y": "scq",
+"d": "advanced",
+"g": [
+"anorectal",
+"abscess"
+],
+"q": "A diabetic patient has severe perianal pain and fever with minimal external swelling, but tenderness on DRE. What is likely and what is the management?",
+"o": [
+"Haemorrhoids; topical cream",
+"Deep (ischiorectal/intersphincteric/supralevator) abscess: CT/MRI if unclear, surgical drainage in theatre, antibiotics if systemic illness/diabetes/immunocompromise; watch for Fournier gangrene",
+"Fissure; GTN ointment",
+"Discharge"
+],
+"a": 1,
+"w": [
+"Wrong.",
+null,
+"Wrong.",
+"Unsafe."
+],
+"e": "Rosen's describes perirectal abscesses. Deep abscesses may have few external signs. Diabetes increases the risk of necrotising infection.",
+"p": [
+"Severe anal pain + fever + not much to see = deep abscess."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 96 Disorders of the Anorectum, pp 1276–1278, 1281–1283"
+]
+},
+{
+"id": "inf-64",
+"s": "id",
+"t": "Syphilis",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sti",
+"syphilis",
+"public-health"
+],
+"q": "A man has a painless, indurated genital ulcer and later a non-itchy rash on the palms and soles. What is the diagnosis and treatment?",
+"o": [
+"Herpes; aciclovir",
+"Syphilis (primary chancre then secondary): treponemal and non-treponemal serology; benzathine benzylpenicillin 2.4 million units IM; notify, partner tracing, HIV test; warn of Jarisch–Herxheimer reaction",
+"Chancroid",
+"Fixed drug eruption"
+],
+"a": 1,
+"w": [
+"Painful vesicles.",
+null,
+"Painful ulcers.",
+"Wrong."
+],
+"e": "Rosen's describes the stages of syphilis. There is an ongoing outbreak in Australia, including congenital syphilis, so screen in pregnancy.",
+"p": [
+"Painless ulcer, then a palm rash = syphilis. Penicillin."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1312–1313, 1315–1318",
+"ASHM. Australian STI Management Guidelines: Syphilis"
+]
+},
+{
+"id": "inf-65",
+"s": "id",
+"t": "Disseminated gonococcal infection",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"sti",
+"septic-arthritis"
+],
+"q": "A young woman has fever, migratory polyarthralgia, tenosynovitis of the wrist and a few pustular skin lesions on the extremities. What is the diagnosis?",
+"o": [
+"Reactive arthritis",
+"Disseminated gonococcal infection: blood cultures, NAATs from genital/pharyngeal/rectal sites, joint aspiration if effusion; IV ceftriaxone",
+"Rheumatoid arthritis",
+"Lyme disease"
+],
+"a": 1,
+"w": [
+"Possible differential.",
+null,
+"Wrong.",
+"Not in Australia."
+],
+"e": "Rosen's describes the arthritis–dermatitis syndrome of gonococcal infection.",
+"p": [
+"Tenosynovitis + pustules + polyarthralgia = DGI."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1312, 1321",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 116 Arthritis, pp 1504–1507"
+]
+},
+{
+"id": "obs-73",
+"s": "og",
+"t": "Ovarian hyperstimulation syndrome",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"gynae",
+"ivf"
+],
+"q": "A woman undergoing IVF has abdominal distension, nausea, dyspnoea and oliguria. Ultrasound shows enlarged ovaries and ascites. Hct 0.48. What is the diagnosis and key management?",
+"o": [
+"Ovarian torsion; laparoscopy",
+"Severe ovarian hyperstimulation syndrome: admit, fluid balance, thromboprophylaxis (high VTE risk), paracentesis for tense ascites, avoid pelvic examination; contact fertility unit",
+"PID; antibiotics",
+"Ectopic pregnancy"
+],
+"a": 1,
+"w": [
+"May complicate OHSS, but this is the syndrome itself.",
+null,
+"Wrong.",
+"Possible, so check the hCG, but this is OHSS."
+],
+"e": "Rosen's mentions OHSS. Haemoconcentration, AKI and thrombosis are the main dangers. Enlarged ovaries also raise the risk of torsion.",
+"p": [
+"IVF + ascites + haemoconcentration = OHSS. Give thromboprophylaxis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 100 Selected Gynecologic Disorders, pp 1355–1356, 1359"
+]
+},
+{
+"id": "obs-74",
+"s": "og",
+"t": "Fibroid degeneration",
+"y": "scq",
+"d": "advanced",
+"g": [
+"gynae",
+"fibroids",
+"pregnancy"
+],
+"q": "A pregnant woman at 18 weeks with known fibroids has acute localised uterine pain, low-grade fever and a tender mass. Ultrasound shows a fibroid with cystic change. What is likely?",
+"o": [
+"Placental abruption",
+"Red (carneous) degeneration of a fibroid: analgesia (paracetamol, opioids; avoid NSAIDs in later pregnancy), obstetric review",
+"Appendicitis",
+"Ovarian torsion"
+],
+"a": 1,
+"w": [
+"Too early, and the presentation doesn't fit.",
+null,
+"A differential.",
+"A differential."
+],
+"e": "Rosen's describes leiomyoma complications, including degeneration in pregnancy.",
+"p": [
+"Pregnant with fibroids and focal pain = red degeneration."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 100 Selected Gynecologic Disorders, pp 1361–1363"
+]
+}
+]

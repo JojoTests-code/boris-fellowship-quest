@@ -86,8 +86,9 @@ const stickerFor = line => R((LINE_REACT[line] || ['heart'])[0]);
 // Pick a feedback line and its matching sticker. A missed paeds question gets the crying toddler,
 // and 12–5am misses may get the laptop nap, but only with a generic line so the picture never contradicts the words.
 export function feedbackPick(kind, lines, q) {
-  if (xmasWeek() && XMAS_LINES[kind]) lines = [...lines, ...XMAS_LINES[kind], ...XMAS_LINES[kind]];
-  if (nyWeek() && NY_LINES[kind]) lines = [...lines, ...NY_LINES[kind], ...NY_LINES[kind]];
+  // Holiday answer lines are limited time, so they take 70% of answers while they last.
+  const holiday = xmasWeek() ? XMAS_LINES[kind] : nyWeek() ? NY_LINES[kind] : null;
+  if (holiday && Math.random() < SEASONAL_SHARE) lines = holiday;
   const good = kind === 'correct' || kind === 'improved';
   let special = null;
   if (!good && q?.specialty === 'paeds') special = 'toddler';
@@ -119,7 +120,7 @@ const XMAS_GOOD = new Set(['halo-tick', 'devil-tick', 'cat-tick', 'book-party', 
 const XMAS = { correct: [null, 'xmas-party', null], improved: ['xmas-trophy'], wrong: ['xmas-cross', 'xmas-cry', 'xmas-grumpy-lights'],
   partial: ['xmas-confused'], rewrong: ['xmas-grumpy-lights', 'xmas-cry'] };
 function xmasSwap(kind, line) {
-  if (!xmasWeek() || !XMAS[kind] || Math.random() > 0.7) return null;
+  if (!xmasWeek() || !XMAS[kind]) return null;
   if (XMAS_KEEP.has(line)) return null;
   const [usual, generic] = LINE_REACT[line] || [];
   const x = XMAS_GOOD.has(usual) || generic ? pick(XMAS[kind]) : null;
@@ -518,7 +519,9 @@ export function chickMessage(ctx) {
     '7,000 USD is a lot of bubble tea in Tokyo. Pass the first time.',
     'You could be playing Genshin. Instead, you\'re here. Character development.',
     'Japan isn\'t going anywhere. The exam date is, though.'], 'suspicious']);
-  // Christmas week (20-26 Dec). Christmas Day outranks almost everything; the rest mix in with the usual lines.
+  // Christmas week (20-26 Dec) and New Year week (31 Dec to 7 Jan). These pools are marked seasonal so chooseLine
+  // shows them most of the time while they last.
+  const s0 = c.length;
   const now = new Date(), mo = now.getMonth() + 1, dd = now.getDate();
   const xw = mo === 12 && dd >= 20 && dd <= 26;
   if (mo === 12 && dd >= 20 && dd <= 23) c.push([5.5, [
@@ -571,6 +574,7 @@ export function chickMessage(ctx) {
     "Boxing Day. Box up the leftovers and open the question bank.",
     "Food coma? A few questions will wake the brain up, mister.",
     "Back to work. Santa can't sit your fellowship exam for you."], 'suspicious']);
+  for (let i = s0; i < c.length; i++) c[i][3] = true;
   // Exam countdown
   const e = ctx.exam, days = e === 1 ? '1 day' : `${e} days`;
   if (e === 0) c.push([10, ['It\'s exam day. Breathe. You know more than you think. Go get it, mister. ❤️'], 'love']);
@@ -588,10 +592,18 @@ export function chickMessage(ctx) {
   return chooseLine(c, ctx.recent || []);
 }
 
-// Picks one line across all pools. Each line's chance drops by about a third for every point its pool sits below the
-// most relevant pool, so urgent situations still win, but every line gets its turn. Lines shown
-// recently (ctx.recent, newest first) are skipped while there are others to choose from.
+export const SEASONAL_SHARE = 0.7;
 function chooseLine(c, recent) {
+  // Holiday lines are limited time, so while any apply they get 70% of dashboard opens.
+  const seasonal = c.filter(x => x[3]), regular = c.filter(x => !x[3]);
+  // Christmas Day (weight 9) takes 90%.
+  const share = Math.max(...seasonal.map(x => x[0]), 0) >= 9 ? 0.9 : SEASONAL_SHARE;
+  if (seasonal.length && regular.length) return pickFrom(Math.random() < share ? seasonal : regular, recent);
+  return pickFrom(c, recent);
+}
+// Within a group, each line's chance drops by about a third for every point its pool sits below the group's most
+// relevant pool, and lines shown recently (newest first) are skipped while there are others to choose from.
+function pickFrom(c, recent) {
   const top = Math.max(...c.map(x => x[0]));
   const all = c.filter(x => x[0] >= top - 3).flatMap(([w, lines, mood]) => lines.map(text => ({ text, mood, w: 1.6 ** (w - top) })));
   const seen = new Set(recent);

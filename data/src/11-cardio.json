@@ -888,14 +888,14 @@ null,
 "o": [
 "Prednisolone 1 mg/kg",
 "High-dose NSAID (e.g. ibuprofen 600 mg three times daily) plus colchicine for 3 months, with gastric protection",
-"Antibiotics",
+"IV benzylpenicillin for presumed bacterial pericarditis",
 "Warfarin"
 ],
 "a": 1,
 "w": [
 "Steroids increase recurrence; they are reserved for specific causes or contraindications to NSAIDs.",
 null,
-"Antibiotics only for purulent bacterial pericarditis.",
+"Purulent pericarditis is rare, presents toxic with effusion, and needs drainage. A viral prodrome with typical pain needs NSAID plus colchicine.",
 "Anticoagulation risks haemopericardium."
 ],
 "e": "Colchicine plus an NSAID (or aspirin) reduces recurrence by about half (COPE, ICAP trials). Rosen's notes colchicine is effective for recurrence. High-risk features needing admission: fever over 38 °C, subacute onset, large effusion or tamponade, failure of NSAIDs at 1 week, myopericarditis, immunosuppression, trauma, or oral anticoagulation.",
@@ -1417,14 +1417,14 @@ null,
 ],
 "q": "A pain-free patient has deep symmetrical T-wave inversion in V2–V3 after an episode of chest pain yesterday. Troponin is mildly raised. What is the main risk?",
 "o": [
-"None: T inversion is benign",
+"Benign persistent juvenile T-wave pattern; discharge",
 "Critical proximal LAD stenosis with a high risk of anterior MI; avoid stress testing and arrange early angiography",
 "Left ventricular hypertrophy",
 "Pulmonary embolism is likely"
 ],
 "a": 1,
 "w": [
-"Wellens pattern after chest pain indicates high-risk LAD disease.",
+"Juvenile T-wave inversion is confined to V1–V3 in young people without symptoms. After chest pain, deep symmetrical V2–V3 inversion is Wellens until proven otherwise.",
 null,
 "LVH gives strain pattern with high voltages, not this.",
 "PE can cause anterior T inversion, but with this history the LAD is the concern."

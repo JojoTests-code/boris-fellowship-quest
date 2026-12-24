@@ -434,14 +434,14 @@ null,
 "o": [
 "Aspirin",
 "Anticoagulation (LMWH or UFH), even if there is venous haemorrhage",
-"Steroids",
+"High-dose IV methylprednisolone to reduce cerebral oedema",
 "Thrombolysis for all"
 ],
 "a": 1,
 "w": [
 "Antiplatelets aren't the treatment.",
 null,
-"Steroids aren't recommended.",
+"Steroids don't treat venous sinus thrombosis and may worsen outcome (ISCVT). Anticoagulation is the treatment, even with venous haemorrhage.",
 "Endovascular therapy is reserved for deterioration despite anticoagulation."
 ],
 "e": "CVST risk factors: oral contraceptives, pregnancy and puerperium, thrombophilia, dehydration, infection, malignancy. Presentation is often subacute: headache, raised ICP, seizures, focal deficits. CT venography or MR venography confirms. Anticoagulation is first-line even with haemorrhagic venous infarction. Rosen's lists CVST among serious secondary headaches.",
@@ -532,14 +532,14 @@ null,
 "o": [
 "Prednisolone (e.g. 50–60 mg daily for 10 days, or tapering) started within 72 hours, plus eye care",
 "Antivirals alone",
-"No treatment",
+"Aciclovir alone, without steroids",
 "Urgent CT for all"
 ],
 "a": 0,
 "w": [
 null,
 "Antivirals alone are ineffective; they may be added in severe cases with steroids.",
-"Steroids improve recovery.",
+"Antivirals alone don't improve recovery. Steroids within 72 hours do (Sullivan, NEJM 2007), with or without an antiviral.",
 "Imaging isn't needed for typical Bell's palsy."
 ],
 "e": "Bell's palsy: acute unilateral lower motor neurone facial weakness involving the forehead. Steroids within 72 hours improve complete recovery (Sullivan 2007). Eye protection (lubricants, taping at night) prevents corneal injury. Forehead sparing suggests an upper motor neurone (central) lesion. Vesicles in the ear canal suggest Ramsay Hunt syndrome (VZV), treated with steroids and antivirals (Rosen's).",
@@ -566,14 +566,14 @@ null,
 "Reassure: diabetic microvascular palsy",
 "Urgent CTA (or MRA) for a posterior communicating artery aneurysm",
 "Outpatient ophthalmology",
-"Steroids"
+"Diabetic third-nerve palsy; HbA1c and outpatient review"
 ],
 "a": 1,
 "w": [
 "Microvascular (ischaemic) palsies usually spare the pupil.",
 null,
 "An aneurysm can rupture: it's an emergency.",
-"Steroids don't help."
+"Microvascular palsies usually spare the pupil. A dilated pupil with sudden headache means compression by a PComm aneurysm until imaging excludes it."
 ],
 "e": "Pupillomotor fibres run on the outside of CN III and are compressed early by an aneurysm (classically posterior communicating artery). Pupil-involving third nerve palsy, especially with headache, needs urgent vascular imaging. Pupil-sparing palsy in older patients with vascular risk factors is often microvascular, but imaging is still often advised. Rosen's covers the diplopia approach.",
 "p": [
@@ -630,14 +630,14 @@ null,
 "Outpatient MRI next week",
 "High-dose dexamethasone (e.g. 8–16 mg IV), urgent MRI of the whole spine, and urgent oncology/radiation oncology and spinal surgery referral",
 "Analgesia and physiotherapy",
-"Bed rest only"
+"Analgesia, bed rest and outpatient MRI"
 ],
 "a": 1,
 "w": [
 "Delay worsens outcome: neurological status at treatment predicts final function.",
 null,
 "Weakness with a sensory level is an emergency.",
-"Inadequate."
+"Neurological signs in a patient with cancer mean MSCC. Delay to MRI and treatment worsens ambulatory outcome."
 ],
 "e": "Malignant spinal cord compression is an oncological emergency; ambulatory status at diagnosis is the strongest predictor of outcome. Give steroids, arrange urgent whole-spine MRI, and decide on surgery or radiotherapy. Back pain in a cancer patient warrants a low threshold for MRI.",
 "p": [
@@ -693,14 +693,14 @@ null,
 "SpO2",
 "Forced vital capacity (and negative inspiratory force); intubate if FVC falls to about 15–20 mL/kg or there's bulbar failure",
 "Arterial PaO2",
-"Respiratory rate alone"
+"Respiratory rate and SpO2 trend"
 ],
 "a": 1,
 "w": [
 "Oxygen saturation stays normal until late.",
 null,
 "PaO2 falls late; hypercapnia is also late.",
-"RR is non-specific."
+"Saturation stays normal until late in neuromuscular failure, and RR is non-specific. FVC and NIF detect impending failure."
 ],
 "e": "Neuromuscular respiratory failure is insidious: patients maintain saturation until sudden collapse. Rosen's recommends frequent FVC measurements (normal 60–70 mL/kg). The '20/30/40 rule' (FVC under 20 mL/kg, NIF weaker than −30 cmH2O, MEP under 40) predicts need for ventilation. Treat crisis with IVIG or plasma exchange, steroids under specialist guidance, and avoid precipitants (aminoglycosides, magnesium, fluoroquinolones, beta-blockers). Avoid suxamethonium (unpredictable) and use reduced-dose rocuronium.",
 "p": [
@@ -725,14 +725,14 @@ null,
 "Pull the tick off with tweezers immediately",
 "Kill the tick in situ (freeze with an ether-containing spray), then remove; observe closely as weakness can worsen for 24–48 hours after removal; support breathing",
 "Give antibiotics",
-"IVIG"
+"IVIG for presumed Guillain–Barré syndrome"
 ],
 "a": 1,
 "w": [
 "Squeezing a live Ixodes holocyclus tick may inject more toxin and allergen.",
 null,
 "Antibiotics don't treat neurotoxin.",
-"IVIG isn't used."
+"An attached tick with ascending paralysis is tick paralysis. Removing (killing) the tick is curative. IVIG has no role."
 ],
 "e": "Ixodes holocyclus (Australian paralysis tick) toxin causes ascending paralysis, ataxia, and sometimes ophthalmoplegia or focal facial weakness. Rosen's lists tick paralysis in the differential of GBS. In Australia, unlike North America, weakness may worsen for 24–48 hours after removal, so observe and support. Freeze-dry the tick in situ (ASCIA advice), which also reduces allergic reactions. Search the whole body, especially scalp and ears.",
 "p": [
@@ -757,14 +757,14 @@ null,
 "o": [
 "Antibiotics only",
 "IV aciclovir 10 mg/kg every 8 hours (with meningitis cover until excluded)",
-"Steroids",
+"IV dexamethasone and await MRI before antivirals",
 "Oral valaciclovir"
 ],
 "a": 1,
 "w": [
 "Antibiotics don't treat HSV.",
 null,
-"Steroids aren't routine for HSV encephalitis.",
+"Delaying aciclovir in suspected HSV encephalitis increases mortality and morbidity. Steroids aren't routine.",
 "Oral antivirals are inadequate for encephalitis."
 ],
 "e": "HSV encephalitis is the commonest sporadic fatal encephalitis. Untreated mortality is 60–70%, and aciclovir has greatly reduced this (Rosen's). Clues: fever, confusion, personality change, seizures, temporal lobe involvement on MRI or EEG. CSF shows lymphocytes and red cells; HSV PCR confirms. Start aciclovir empirically; adjust dose for renal function and keep the patient hydrated.",
@@ -798,7 +798,7 @@ null,
 "No indication for CT; do the LP.",
 null,
 "Routine CT delays LP and antibiotics.",
-"No CT indication."
+"Photophobia alone in an alert, immunocompetent patient without focal signs isn't an indication for CT before LP."
 ],
 "e": "Indications for CT before LP: reduced or decreasing consciousness (GCS under 13 or a falling GCS), focal deficit, papilloedema, new seizure, immunocompromise, known CNS lesion, signs of raised ICP. Rosen's includes a decision flowchart. Never delay antibiotics (and dexamethasone) for imaging: take blood cultures and give treatment first.",
 "p": [
@@ -858,10 +858,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Undercounts.",
+"E2 + V2 + M4 = 8. 7 would mean abnormal flexion (M3).",
 null,
-"Overcounts.",
-"Undercounts."
+"9 would need eyes opening to voice (E3) or words (V3).",
+"6 would need extension (M2) or no eye opening."
 ],
 "e": "GCS: Eyes (4 spontaneous, 3 to voice, 2 to pain, 1 none); Verbal (5 oriented, 4 confused, 3 inappropriate words, 2 incomprehensible sounds, 1 none); Motor (6 obeys, 5 localises, 4 withdraws, 3 abnormal flexion, 2 extension, 1 none). Here E2 V2 M4 = 8. Report components, not just the total. A GCS of 8 or less traditionally prompts airway protection, but airway decisions depend on the clinical situation.",
 "p": [

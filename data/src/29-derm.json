@@ -185,7 +185,7 @@ null,
 "Ignores eosinophilia, facial oedema and organ involvement.",
 null,
 "Urticarial wheals are transient. This is a multisystem reaction.",
-"No target lesions."
+"EM has target lesions and usually follows HSV, not a drug started weeks earlier."
 ],
 "e": "DRESS typically starts 2–8 weeks after the drug, which is later than most drug eruptions. Common culprits include allopurinol, aromatic anticonvulsants, sulfonamides, vancomycin and abacavir. Facial oedema, eosinophilia and visceral involvement (liver, kidney, lung, heart) are characteristic, and the RegiSCAR score supports the diagnosis. Stop the drug, and record it as an allergy for the patient. Most patients with significant organ involvement need systemic steroids. The illness can relapse during steroid taper, and HHV-6 reactivation is described. Mortality is around 5–10%, mostly from liver failure.",
 "p": [
@@ -440,7 +440,7 @@ null,
 ],
 "q": "A 70-year-old with psoriasis has red, scaling skin over >90% of the body after stopping oral steroids prescribed elsewhere. Temperature 35.4 °C, HR 115. Which complications must be anticipated?",
 "o": [
-"None; it is a skin-only condition",
+"Mainly cosmetic; topical emollients and outpatient dermatology",
 "Hypothermia and heat loss, high-output cardiac state, fluid and protein loss, electrolyte disturbance, and secondary infection or sepsis",
 "Only pruritus",
 "Isolated hypercalcaemia"
@@ -450,7 +450,7 @@ null,
 "Dangerous misconception.",
 null,
 "Underestimates risk.",
-"Not characteristic."
+"Hypercalcaemia isn't characteristic of erythroderma."
 ],
 "e": "Erythroderma (exfoliative dermatitis) means erythema over 90% or more of the body surface. Causes include psoriasis (classically flaring after steroid withdrawal), eczema, drug eruptions and cutaneous T-cell lymphoma. Widespread skin vasodilatation causes heat loss, increased cardiac output and fluid and protein loss, and the broken barrier invites infection. Rosen's advises admission for generalised erythema and exfoliation because of skin breakdown and secondary infection. Manage like a burn: warm environment, fluids, emollients, and avoid stopping steroids abruptly.",
 "p": [
@@ -482,8 +482,8 @@ null,
 "w": [
 "Antibiotics must not be delayed for tests.",
 null,
-"Unsafe.",
-"Unsafe."
+"Suspected meningococcal disease needs immediate IV antibiotics.",
+"A delay is dangerous. Meningococcal sepsis can kill within hours."
 ],
 "e": "Fever with a petechial or purpuric rash is meningococcaemia until proven otherwise. Rosen's notes that some viral exanthems, such as echovirus 9, can mimic it, but you cannot safely tell them apart at the bedside. Give antibiotics within minutes. Purpura fulminans with shock needs aggressive resuscitation. Close contacts need clearance antibiotics, arranged through public health.",
 "p": [

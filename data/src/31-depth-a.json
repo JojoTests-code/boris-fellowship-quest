@@ -89,7 +89,7 @@ null,
 "w": [
 "Does not correct the splanchnic vasodilatation and worsens ascites.",
 null,
-"Harmful.",
+"Diuretics worsen renal perfusion in hepatorenal syndrome.",
 "Reserved for transplant candidates as a bridge, or for standard dialysis indications."
 ],
 "e": "HRS-AKI is a diagnosis of exclusion. It requires a lack of response to volume expansion with albumin and the absence of shock, nephrotoxins or parenchymal disease. Terlipressin plus albumin improves renal function (CONFIRM), but watch for respiratory failure and ischaemic complications. Rosen's notes that rising creatinine in liver disease may herald HRS and needs admission. Transplant is the definitive treatment.",
@@ -123,7 +123,7 @@ null,
 "A self-limited herald bleed often precedes exsanguination.",
 null,
 "Not useful, and it delays definitive care.",
-"Dangerous."
+"A herald bleed after aortic graft surgery can precede fatal haemorrhage. It needs urgent CTA."
 ],
 "e": "An aortic graft plus GI bleeding means aortoenteric fistula until proven otherwise. The fistula usually involves the third or fourth part of the duodenum. Rosen's describes the herald bleed that precedes catastrophic haemorrhage. CTA may show ectopic gas, loss of the fat plane or contrast extravasation. Endoscopy can miss distal duodenal lesions. Cross-match and alert vascular surgery.",
 "p": [
@@ -704,7 +704,7 @@ null,
 ],
 "a": 1,
 "w": [
-"CTPA is negative.",
+"CTPA is negative, and the timing after a long-bone fracture with confusion and petechiae suggests fat embolism.",
 null,
 "Possible but less likely given the timing and triad.",
 "Does not explain the hypoxia and petechiae."
@@ -840,7 +840,7 @@ null,
 "w": [
 "An apical oblique can help, but a single AP-type view is insufficient. Check for bilateral injury.",
 null,
-"Not relevant.",
+"The injury is at the shoulder.",
 "Not indicated without neck signs."
 ],
 "e": "Posterior dislocations are frequently missed on AP films alone. Seizures and electrocution are classic causes, and dislocations can be bilateral. Associated fractures change reduction safety: a large reverse Hill–Sachs lesion may need operative management. Rosen's covers the radiographic clues.",
@@ -1144,7 +1144,7 @@ null,
 "w": [
 "Confidentiality is not absolute.",
 null,
-"Negligent.",
+"Failing to act on a credible, specific threat breaches the duty to protect a third party.",
 "Too slow for an imminent threat."
 ],
 "e": "Australian privacy law (Privacy Act 1988 APP 6, 'permitted general situation') and the Medical Board code allow disclosure without consent when it is necessary to lessen or prevent a serious threat to an individual's life, health or safety. Disclose only what is necessary, to the appropriate people. Rosen's discusses the duty to warn in the context of suicide and violence.",
@@ -1282,7 +1282,7 @@ null,
 "Prolonged stays cause harm.",
 null,
 "Unsafe and probably unlawful.",
-"Unsafe."
+"An involuntary patient needs a safe, supervised environment. The waiting room puts him and others at risk."
 ],
 "e": "ACEM's 'The Long Wait' report showed people with mental health presentations wait much longer in Australian EDs than others, with associated harms including restraint, agitation and absconding. Emergency physicians have a duty to escalate and advocate. Treatment should not stop while the patient waits.",
 "p": [
@@ -1315,7 +1315,7 @@ null,
 "Lithium is not absorbed by charcoal.",
 null,
 "Inadequate in neurotoxic chronic toxicity with renal impairment.",
-"Not definitive."
+"SPS binds lithium poorly and slowly. Dialysis is the definitive treatment for severe toxicity."
 ],
 "e": "Chronic lithium toxicity causes neurotoxicity at lower levels than acute poisoning. Rosen's describes the precipitants: ACE inhibitors, diuretics, NSAIDs and dehydration. EXTRIP criteria guide dialysis. Here, confusion plus renal impairment with a slow expected clearance supports haemodialysis. Give IV saline meanwhile.",
 "p": [
@@ -1378,10 +1378,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Typical of NMS.",
+"Typical of NMS from dopamine blockade, not serotonin toxicity.",
 null,
 "Can occur in both, but is more marked in NMS.",
-"Typical of NMS."
+"Bradykinesia suggests NMS or parkinsonism, not serotonin toxicity."
 ],
 "e": "Serotonin toxicity (Hunter criteria) develops quickly after a serotonergic drug, with clonus and hyperreflexia. NMS develops over days with bradyreflexia and lead-pipe rigidity. Rosen's contrasts the two. Treatment for serotonin toxicity is cyproheptadine and benzodiazepines. NMS needs supportive care ± bromocriptine or dantrolene.",
 "p": [

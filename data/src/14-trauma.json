@@ -1,371 +1,1514 @@
 [
-{"id":"tra-09","s":"trauma","t":"Canadian C-spine Rule","y":"scq","d":"intermediate","g":["spine","decision-rules"],
-"q":"A 45-year-old was rear-ended at low speed and walked at the scene. She has delayed-onset neck pain, no midline tenderness, and can rotate her neck 45° left and right. Using the Canadian C-spine Rule, what is the imaging decision?",
-"o":["CT cervical spine","No imaging required","Flexion–extension X-rays","MRI"],
-"a":1,
-"w":["She has no high-risk factor, has low-risk factors permitting assessment, and can rotate 45° both ways.",null,"Flexion–extension films are not part of the acute assessment.","MRI isn't indicated."],
-"e":"Canadian C-spine Rule (Stiell, Rosen's describes it): high-risk factors (age 65 or over, dangerous mechanism, paraesthesias in extremities) mandate imaging. If none, check for a low-risk factor allowing range-of-motion assessment (simple rear-end crash, sitting in ED, ambulatory at any time, delayed onset of neck pain, no midline tenderness). If present and the patient can actively rotate 45° left and right, no imaging is needed. The CCR was more sensitive and specific than NEXUS in the head-to-head study.",
-"p":["CCR doesn't apply to GCS under 15, unstable vital signs, age under 16, or acute paralysis."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, pp 402–403","Stiell IG et al. The Canadian C-Spine Rule versus the NEXUS low-risk criteria. NEJM 2003"]},
-
-{"id":"tra-10","s":"trauma","t":"NEXUS criteria","y":"scq","d":"intermediate","g":["spine","decision-rules"],
-"q":"Which of these is NOT one of the NEXUS low-risk criteria for clearing the cervical spine without imaging?",
-"o":["No posterior midline cervical tenderness","No focal neurological deficit","Normal level of alertness and no intoxication","Age under 65"],
-"a":3,
-"w":["This is a NEXUS criterion.","This is a NEXUS criterion.","These are NEXUS criteria.",null],
-"e":"NEXUS low-risk criteria: no midline tenderness, no focal neurological deficit, normal alertness, no intoxication, no painful distracting injury. Age isn't a NEXUS criterion, though it's a high-risk factor in the Canadian C-spine Rule. NEXUS has lower specificity in elderly patients. Rosen's describes both rules.",
-"p":["Older patients can fracture C1–C2 from a simple fall: keep a low threshold for CT."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, p 402","Hoffman JR et al. Validity of a set of clinical criteria to rule out injury to the cervical spine (NEXUS). NEJM 2000"]},
-
-{"id":"tra-11","s":"trauma","t":"Spinal shock vs neurogenic shock","y":"scq","d":"advanced","g":["spine","shock"],
-"q":"Which statement correctly distinguishes spinal shock from neurogenic shock?",
-"o":["They are the same thing","Spinal shock is temporary loss of reflexes and tone below a cord injury; neurogenic shock is hypotension with bradycardia from loss of sympathetic tone (injury above T6)","Neurogenic shock causes tachycardia","Spinal shock causes hypotension only"],
-"a":1,
-"w":["They're distinct concepts that often coexist.",null,"Loss of cardiac sympathetic supply (T1–T4) causes bradycardia.","Spinal shock is a neurological, not a haemodynamic, state."],
-"e":"Spinal shock (Rosen's: transient reflex depression below the injury) causes flaccidity and areflexia, and it can mask the extent of injury until it resolves (bulbocavernosus reflex returns). Neurogenic shock is distributive: hypotension, bradycardia, warm peripheries. Always exclude haemorrhage first in hypotensive trauma patients. Treat neurogenic shock with fluid, vasopressors (noradrenaline), and atropine or pacing for bradycardia.",
-"p":["Hypotension with tachycardia in a spinal-injured patient means bleeding until proven otherwise."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, p 398"]},
-
-{"id":"tra-12","s":"trauma","t":"SCIWORA in children","y":"scq","d":"advanced","g":["paediatric","spine"],
-"q":"An 8-year-old pedestrian has transient bilateral arm paraesthesia after being struck by a car. Plain films and CT of the cervical spine are normal. What is the next step?",
-"o":["Discharge, as imaging is normal","Keep immobilised and arrange MRI of the cervical spine (spinal cord injury without radiographic abnormality is possible)","Flexion–extension films in ED","Remove the collar and observe walking"],
-"a":1,
-"w":["Normal CT doesn't exclude a cord injury in children.",null,"Flexion–extension views are not used acutely.","Neurological symptoms mean the collar stays until MRI."],
-"e":"Children's cervical spines are elastic: ligaments and the cord can be injured without fracture (SCIWORA, described in Rosen's). Even transient neurological symptoms warrant MRI. Delayed neurological deterioration can occur up to days later.",
-"p":["Children under 8 tend to injure the upper cervical spine (C1–C3) because of a relatively large head and fulcrum height."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, p 306"]},
-
-{"id":"tra-13","s":"trauma","t":"Flail chest","y":"scq","d":"intermediate","g":["thoracic"],
-"q":"A 60-year-old with a left flail segment after a car crash is hypoxic (SpO2 89% on 15 L). What causes most of the respiratory compromise?",
-"o":["Paradoxical movement of the flail segment","Underlying pulmonary contusion and pain-limited ventilation","Diaphragmatic rupture","Tension pneumothorax in all cases"],
-"a":1,
-"w":["Paradoxical movement looks dramatic but contributes less than the underlying lung injury.",null,"Diaphragmatic rupture is a separate injury.","Possible, but not the main mechanism."],
-"e":"Flail chest (Rosen's: about 5% of chest wall injuries) is two or more adjacent ribs fractured in two or more places. Hypoxia is mainly due to pulmonary contusion and splinting from pain. Management: oxygen, excellent analgesia (regional techniques such as erector spinae or epidural blocks), physiotherapy, judicious fluids, NIV in selected patients, and intubation for failure. Surgical rib fixation may reduce ventilator days.",
-"p":["Contusions blossom over 24–48 hours: early X-ray may underestimate."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 431–434"]},
-
-{"id":"tra-14","s":"trauma","t":"Massive haemothorax","y":"scq","d":"intermediate","g":["thoracic"],
-"q":"After inserting an intercostal catheter for a stab wound to the right chest, 1700 mL of blood drains immediately. What is the next step?",
-"o":["Clamp the drain","Activate massive transfusion and arrange urgent thoracotomy","Insert a second drain","Observe for 6 hours"],
-"a":1,
-"w":["Clamping doesn't stop the bleeding and risks tamponade or a tension haemothorax.",null,"A second drain doesn't address the source.","Delay is dangerous."],
-"e":"Indications for thoracotomy after a haemothorax (Rosen's): immediate drainage of more than 1500 mL, or ongoing loss of more than about 200 mL/h for 2–4 hours, or persistent instability. Use a large-bore drain and consider autotransfusion. Resuscitate with blood products.",
-"p":["Mark the drain level and record hourly output."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, p 440"]},
-
-{"id":"tra-15","s":"trauma","t":"Resuscitative thoracotomy indications","y":"scq","d":"fellowship","g":["thoracic","cardiac-arrest"],
-"q":"In which patient is emergency department resuscitative thoracotomy most likely to be successful?",
-"o":["Blunt trauma with asystole and no signs of life for 15 minutes","Penetrating chest wound with loss of signs of life within the last 10 minutes (e.g. suspected tamponade)","Isolated severe head injury in arrest","Elderly fall with arrest and no output for 30 minutes"],
-"a":1,
-"w":["Blunt trauma with prolonged arrest has near-zero survival.",null,"Head injury arrest isn't helped by thoracotomy.","Prolonged arrest after blunt trauma is futile."],
-"e":"Survival after ED thoracotomy is best for penetrating cardiac wounds with tamponade and recent loss of signs of life (about 15% or more for stab wounds), and very poor in blunt trauma (around 1–2%). Guidelines suggest thoracotomy for penetrating trauma with CPR under 15 minutes, and for blunt trauma with CPR under 10 minutes. Goals: release tamponade, control cardiac or thoracic haemorrhage, cross-clamp the aorta, and massage the heart directly. Clamshell is the usual approach.",
-"p":["Traumatic arrest priorities: control haemorrhage, oxygenate, decompress both chests, release tamponade."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 440, 444","Seamon MJ et al. EAST practice management guideline for emergency department thoracotomy. J Trauma Acute Care Surg 2015"]},
-
-{"id":"tra-16","s":"trauma","t":"Blunt aortic injury","y":"scq","d":"advanced","g":["thoracic","aorta"],
-"q":"After a high-speed head-on collision, a driver's chest X-ray shows a widened mediastinum and loss of the aortic knob. He is haemodynamically stable. What is the most appropriate next step?",
-"o":["Reassure; X-ray signs are non-specific","CT angiography of the chest; control HR (under about 100) and SBP (about 100–120) while arranging cardiothoracic/vascular review","Immediate thoracotomy","Aortography is the only test"],
-"a":1,
-"w":["Although non-specific, these signs with a high-energy mechanism need CT.",null,"Stable patients get imaging first.","CTA has replaced conventional angiography as the initial test."],
-"e":"Blunt aortic injury typically occurs at the isthmus (just distal to the left subclavian) after rapid deceleration. Rosen's notes mediastinal widening has limited specificity. CT angiography is the test of choice. Anti-impulse therapy (beta-blockade) reduces rupture risk while awaiting repair, usually endovascular (TEVAR). Treat haemorrhage elsewhere first.",
-"p":["A normal chest X-ray doesn't exclude aortic injury after a major deceleration mechanism."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 451–455"]},
-
-{"id":"tra-17","s":"trauma","t":"Blunt cardiac injury","y":"scq","d":"intermediate","g":["thoracic"],
-"q":"A driver has sternal pain after hitting the steering wheel. He is stable. Which screening approach is recommended for blunt cardiac injury?",
-"o":["Echocardiogram for all","ECG and troponin; if both are normal, BCI is effectively excluded","CT coronary angiography","No investigation needed"],
-"a":1,
-"w":["Echo is for haemodynamic instability or abnormal screening.",null,"CTCA isn't indicated.","Screening is needed after significant anterior chest trauma."],
-"e":"Blunt cardiac injury ranges from asymptomatic contusion to free wall rupture. Rosen's notes myocardial contusion occurs in a small percentage of chest injuries. A normal ECG and normal troponin have a high negative predictive value (EAST guideline). An abnormal ECG (arrhythmia, conduction block, ST changes) warrants admission with monitoring.",
-"p":["Isolated sternal fracture doesn't predict BCI on its own."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, p 433","Clancy K et al. EAST guideline: screening for blunt cardiac injury. J Trauma Acute Care Surg 2012"]},
-
-{"id":"tra-18","s":"trauma","t":"Diaphragmatic injury","y":"scq","d":"advanced","g":["thoracic","abdominal"],
-"q":"A patient with a left thoracoabdominal stab wound is stable, with normal chest X-ray and FAST. What is the main concern?",
-"o":["None: imaging is normal","Occult diaphragmatic injury; diagnostic laparoscopy is often recommended because CT can miss small tears","Splenic rupture only","Rib fracture"],
-"a":1,
-"w":["Small diaphragmatic tears are often invisible on X-ray and CT.",null,"Possible, but FAST is negative and the concern is the diaphragm.","Not the main concern."],
-"e":"Left thoracoabdominal penetrating wounds (below the nipple anteriorly, scapular tip posteriorly) carry a significant risk of diaphragmatic injury. Small tears may not be seen on imaging, and untreated they can lead to delayed herniation and strangulation years later. Diagnostic laparoscopy is the most reliable test in stable patients. The liver protects the right side somewhat.",
-"p":["Left-sided injuries are more often diagnosed and more dangerous later."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma; Ch 46 Abdominal Trauma"]},
-
-{"id":"tra-19","s":"trauma","t":"Seatbelt sign","y":"scq","d":"intermediate","g":["abdominal"],
-"q":"A restrained back-seat passenger has a lap-belt abrasion across the lower abdomen and back pain. What injuries should be suspected?",
-"o":["Splenic injury only","Hollow viscus (small bowel, mesentery) injury and a flexion-distraction (Chance) fracture of the lumbar spine","Pelvic fracture only","None"],
-"a":1,
-"w":["The seatbelt sign suggests bowel and spine injury.",null,"Pelvic injury isn't the typical pattern.","The seatbelt sign significantly increases intra-abdominal injury risk."],
-"e":"The seatbelt sign (Rosen's) is associated with intestinal and mesenteric injury and lumbar flexion-distraction (Chance) fractures. CT may initially miss bowel injury: findings include free fluid without solid organ injury, bowel wall thickening and mesenteric stranding. Serial examination or laparoscopy may be needed.",
-"p":["Free fluid without solid organ injury on CT in a male: think bowel injury."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 459–461"]},
-
-{"id":"tra-20","s":"trauma","t":"FAST in unstable blunt trauma","y":"scq","d":"intermediate","g":["abdominal","ultrasound"],
-"q":"A hypotensive patient after a motorbike crash has free fluid in Morison's pouch on FAST and doesn't respond to blood. What is the next step?",
-"o":["CT abdomen","Laparotomy (haemorrhage control)","Repeat FAST in 30 minutes","Diagnostic peritoneal lavage"],
-"a":1,
-"w":["Unstable patients shouldn't go to CT.",null,"Repeating delays definitive care.","DPL adds nothing when FAST is positive."],
-"e":"In unstable blunt trauma, a positive FAST identifies the abdomen as the source of haemorrhage, so go to theatre for laparotomy (or angioembolisation in hybrid settings). FAST detects about 200 mL of free fluid or more, but a negative FAST doesn't exclude injury, especially retroperitoneal or hollow viscus.",
-"p":["Unstable plus negative FAST: look elsewhere (chest, pelvis, long bones, external) and repeat."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 463, 467; Ch 196 Emergency Ultrasound"]},
-
-{"id":"tra-21","s":"trauma","t":"Splenic injury management","y":"scq","d":"intermediate","g":["abdominal"],
-"q":"A haemodynamically stable 25-year-old has a grade III splenic laceration with a contrast blush on CT. What is the best management?",
-"o":["Splenectomy for all","Angioembolisation with non-operative management in a monitored setting","Discharge","Observation without any intervention"],
-"a":1,
-"w":["Most stable splenic injuries are managed without surgery.",null,"Admission is required.","A contrast blush indicates active bleeding: embolisation improves success of non-operative management."],
-"e":"Non-operative management is standard for haemodynamically stable solid organ injury. A contrast blush, high-grade injury or haemoperitoneum increase the failure risk: angioembolisation reduces this. Instability or peritonitis mandate surgery. After splenectomy or major embolisation, vaccinate against encapsulated organisms.",
-"p":["Left shoulder tip pain (Kehr's sign) suggests splenic injury."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 459, 465"]},
-
-{"id":"tra-22","s":"trauma","t":"Urethral injury","y":"scq","d":"intermediate","g":["genitourinary"],
-"q":"A man with a pelvic fracture has blood at the urethral meatus. What should be done before inserting a urinary catheter?",
-"o":["Insert a catheter gently","Retrograde urethrogram (or urology consult); avoid blind catheterisation; suprapubic catheter if needed","Give antibiotics and catheterise","Insert a three-way catheter"],
-"a":1,
-"w":["Blind catheterisation can convert a partial tear into a complete one.",null,"Antibiotics don't make catheterisation safe.","A larger catheter increases the risk."],
-"e":"Blood at the meatus, a high-riding prostate, perineal haematoma or inability to void suggest posterior urethral injury in pelvic fractures. Rosen's notes gross haematuria or blood at the meatus identifies nearly all significant lower urinary tract injuries. Do a retrograde urethrogram first. Bladder rupture is diagnosed with CT cystography.",
-"p":["Don't force a catheter in pelvic trauma."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 479–480"]},
-
-{"id":"tra-23","s":"trauma","t":"Bladder rupture","y":"scq","d":"advanced","g":["genitourinary"],
-"q":"CT cystography after a pelvic fracture shows contrast extravasating around the bladder into the perivesical space but not into the peritoneum. What is the usual management?",
-"o":["Emergency laparotomy","Catheter drainage (urethral or suprapubic) for about 10–14 days","No treatment","Nephrostomy"],
-"a":1,
-"w":["Intraperitoneal rupture needs surgery; extraperitoneal is usually conservative.",null,"Drainage is required.","Nephrostomy is for upper tract obstruction."],
-"e":"Extraperitoneal bladder rupture (most common, associated with pelvic fractures) is usually managed with catheter drainage. Intraperitoneal rupture (dome, from a blow to a full bladder) requires surgical repair. Plain CT without retrograde distension can miss bladder rupture; use CT cystography.",
-"p":["Intraperitoneal urine causes a rising creatinine from peritoneal reabsorption."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, p 485"]},
-
-{"id":"tra-24","s":"trauma","t":"Peripheral vascular injury","y":"scq","d":"intermediate","g":["vascular"],
-"q":"A patient has a gunshot wound to the thigh with a pulsatile haematoma and absent distal pulses. What is the management?",
-"o":["CT angiography first","Direct surgical exploration (hard signs of arterial injury); control haemorrhage with pressure or tourniquet","Ankle–brachial index then observe","Doppler only"],
-"a":1,
-"w":["Hard signs generally go straight to surgery, though CTA may help in some settings.",null,"ABI is for soft signs.","Hard signs need intervention."],
-"e":"Hard signs of arterial injury (Rosen's): pulsatile bleeding, expanding haematoma, absent pulses, bruit or thrill, distal ischaemia. These need operative exploration. Soft signs (small stable haematoma, adjacent nerve injury, proximity, history of bleeding) are assessed with ABI (under 0.9 abnormal) and CTA. Use tourniquets for life-threatening limb bleeding.",
-"p":["Record the time a tourniquet is applied."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 504, 508"]},
-
-{"id":"tra-25","s":"trauma","t":"Le Fort fractures","y":"scq","d":"intermediate","g":["facial"],
-"q":"After a facial impact, grasping the upper incisors moves the entire midface including the nasal bones, but not the zygomas. What fracture is this?",
-"o":["Le Fort I","Le Fort II","Le Fort III","Isolated nasal fracture"],
-"a":1,
-"w":["Le Fort I moves the maxillary alveolus and palate only.",null,"Le Fort III (craniofacial dissociation) moves the entire face including the zygomas.","Nasal fractures don't cause maxillary mobility."],
-"e":"Le Fort I: horizontal fracture above the teeth, mobile palate. Le Fort II: pyramidal, involving the nasal bridge and medial orbits, mobile maxilla and nose. Le Fort III: craniofacial dissociation through the zygomatic arches and orbits. Rosen's describes the test of grasping the incisors. Associated risks: airway compromise, CSF leak, ocular injury.",
-"p":["Avoid nasal tubes in midface fractures with possible cribriform plate injury."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, p 372"]},
-
-{"id":"tra-26","s":"trauma","t":"Retrobulbar haemorrhage","y":"scq","d":"advanced","g":["facial","ophthalmology"],
-"q":"After facial trauma, a patient has a tense, proptotic eye, reduced visual acuity, an RAPD and intraocular pressure of 50 mmHg. What is the treatment?",
-"o":["Topical timolol only and wait for ophthalmology","Immediate lateral canthotomy and cantholysis","CT first, then decide","IV mannitol only"],
-"a":1,
-"w":["Medical therapy alone is inadequate for orbital compartment syndrome.",null,"Imaging delays sight-saving treatment; this is a clinical diagnosis.","Adjunct only."],
-"e":"Orbital compartment syndrome from retrobulbar haemorrhage threatens the optic nerve within about 90–120 minutes. Rosen's notes a large retrobulbar haematoma may cause exophthalmos. Lateral canthotomy and inferior cantholysis decompress the orbit. Indications: decreased vision, proptosis, RAPD, raised IOP, ophthalmoplegia.",
-"p":["Unconscious patient with a tense, proptotic eye: don't wait for vision testing."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, p 372; Ch 71 Ophthalmology"]},
-
-{"id":"tra-27","s":"trauma","t":"Penetrating neck injury","y":"scq","d":"advanced","g":["neck"],
-"q":"A stable patient has a stab wound penetrating platysma in zone II of the neck, with no hard signs. What is the current recommended approach?",
-"o":["Mandatory surgical exploration for all zone II injuries","'No-zone' approach: CT angiography of the neck to guide management, with surgery for hard signs","Discharge","Probe the wound in ED"],
-"a":1,
-"w":["Mandatory exploration has been replaced by selective management.",null,"Penetration of platysma needs evaluation.","Probing can dislodge clot and cause bleeding."],
-"e":"Traditionally neck zones (I: clavicle to cricoid; II: cricoid to angle of mandible; III: above the angle) guided management, with mandatory exploration of zone II. Rosen's describes zones I and III as more surgically challenging. Modern practice uses a 'no-zone' approach: hard signs go to theatre; others get CTA. Hard signs: active bleeding, expanding haematoma, bruit, air bubbling, stridor, haematemesis, neurological deficit.",
-"p":["Never probe a neck wound in the ED."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 421–425"]},
-
-{"id":"tra-28","s":"trauma","t":"Extradural haematoma","y":"scq","d":"intermediate","g":["head-injury"],
-"q":"A young man hit on the temple is briefly knocked out, recovers, then 2 hours later becomes drowsy with a dilated right pupil. What is the likely diagnosis?",
-"o":["Acute subdural haematoma","Extradural (epidural) haematoma from middle meningeal artery injury","Diffuse axonal injury","Concussion only"],
-"a":1,
-"w":["SDH is usually from bridging veins, with less lucid intervals; possible but less classic.",null,"DAI causes immediate coma without a lucid interval.","Pupillary change indicates mass effect."],
-"e":"Extradural haematoma classically follows temporal bone fracture with middle meningeal artery tear. A lucid interval occurs in a minority (Rosen's notes mental status may not be completely normal during it). CT shows a lens-shaped (biconvex) collection. Urgent evacuation gives excellent outcomes if done before herniation.",
-"p":["Uncal herniation: ipsilateral dilated pupil, contralateral hemiparesis."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, p 363"]},
-
-{"id":"tra-29","s":"trauma","t":"Raised ICP – osmotherapy","y":"scq","d":"advanced","g":["head-injury"],
-"q":"A patient with severe TBI shows signs of herniation (unilateral fixed dilated pupil, extensor posturing) while awaiting neurosurgery. Which temporising measure is appropriate?",
-"o":["Restrict fluids and lower BP","Hyperosmolar therapy (e.g. 3% saline 250 mL or mannitol 0.25–1 g/kg), head-up 30°, and brief controlled hyperventilation (PaCO2 about 30–35 mmHg) as a bridge to surgery","Prophylactic hyperventilation to PaCO2 25 for 24 hours","Steroids"],
-"a":1,
-"w":["Hypotension worsens secondary brain injury.",null,"Prolonged hyperventilation causes cerebral ischaemia.","Steroids increase mortality in TBI (CRASH trial)."],
-"e":"Rosen's algorithm includes hyperventilation, mannitol (0.25–1.0 g/kg) and hypertonic saline for deterioration. Avoid hypotension (SBP under 100–110) and hypoxia. Brief hyperventilation is only a bridge. Definitive management is surgical decompression.",
-"p":["Hypertonic saline is useful in hypotensive patients, as it doesn't cause diuresis."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, pp 344, 349","Brain Trauma Foundation. Guidelines for the management of severe TBI, 4th ed (2016)"]},
-
-{"id":"tra-30","s":"trauma","t":"Cushing reflex","y":"scq","d":"intermediate","g":["head-injury"],
-"q":"What does the Cushing reflex consist of, and what does it indicate?",
-"o":["Tachycardia, hypotension: haemorrhage","Hypertension, bradycardia and irregular respirations: raised ICP with impending herniation","Hypotension and bradycardia: spinal injury","Fever and tachycardia: infection"],
-"a":1,
-"w":["This is hypovolaemia.",null,"This describes neurogenic shock.","This is sepsis or SIRS."],
-"e":"The Cushing reflex (Rosen's) is a late sign of raised ICP: rising BP (to maintain cerebral perfusion), reflex bradycardia, and irregular breathing. It indicates brainstem compression. Act immediately: osmotherapy and urgent neurosurgery.",
-"p":["Don't treat Cushing hypertension with antihypertensives: treat the ICP."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, p 344"]},
-
-{"id":"tra-31","s":"trauma","t":"Geriatric head injury on anticoagulants","y":"scq","d":"intermediate","g":["geriatric","head-injury"],
-"q":"An 82-year-old on apixaban falls and hits her head. GCS 15, no LOC, normal examination. What is the most appropriate management?",
-"o":["Discharge with head injury advice","CT brain (anticoagulation is an indication regardless of symptoms)","Repeat GCS in 4 hours, no CT","Reverse apixaban empirically"],
-"a":1,
-"w":["Anticoagulated older patients have higher rates of intracranial bleeding, even when well.",null,"CT is recommended.","Reversal only if bleeding is confirmed or there are signs of deterioration."],
-"e":"Older age and anticoagulation increase the risk of intracranial haemorrhage after even minor head injury. Rosen's notes geriatric patients are more likely to be anticoagulated. Australian guidelines recommend CT for anticoagulated head-injured patients. Some centres also observe or rescan selected patients, as delayed haemorrhage is uncommon but described.",
-"p":["Many falls in older people are caused by syncope: ask why they fell."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, pp 325, 328","NSW Agency for Clinical Innovation. Initial management of closed head injury in adults, 2nd ed (2011)"]},
-
-{"id":"tra-32","s":"trauma","t":"Rib fractures in the elderly","y":"scq","d":"intermediate","g":["geriatric","thoracic"],
-"q":"A 79-year-old has three right rib fractures after a fall. She's comfortable at rest but can't cough effectively. What is the main risk and response?",
-"o":["Low risk: discharge with paracetamol","High risk of pneumonia, respiratory failure and death; admit, optimise analgesia (including regional blocks), physiotherapy and incentive spirometry","Rib fixation for all","Strapping the chest"],
-"a":1,
-"w":["Older patients have high morbidity with rib fractures.",null,"Fixation is for selected cases (flail chest).","Strapping reduces ventilation and increases pneumonia."],
-"e":"In older people, each additional rib fracture increases mortality and pneumonia risk. Rosen's notes most elderly rib fractures follow falls. Aggressive multimodal analgesia (paracetamol, opioids, regional blocks such as serratus anterior or erector spinae plane blocks), physiotherapy, and early recognition of deterioration reduce complications. Scores such as STUMBL help predict risk.",
-"p":["A poor cough is a warning sign: escalate analgesia."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, p 328","Battle C et al. STUMBL score for blunt chest wall trauma. Crit Care 2014"]},
-
-{"id":"tra-33","s":"trauma","t":"Trauma in pregnancy – positioning","y":"scq","d":"intermediate","g":["pregnancy"],
-"q":"A woman at 30 weeks' gestation is hypotensive after a car crash, lying supine on a spinal board. What simple manoeuvre may improve her BP?",
-"o":["Trendelenburg","Manual left uterine displacement or tilting the board 15–30° to the left","Lie her flat","Raise the legs only"],
-"a":1,
-"w":["Head-down doesn't relieve aortocaval compression.",null,"Supine position causes aortocaval compression.","Leg raise doesn't relieve the compression."],
-"e":"After about 20 weeks, the gravid uterus compresses the IVC and aorta when supine, reducing venous return by up to 30%. Rosen's notes tilting 30° to the left may relieve hypotension. Manual left uterine displacement is preferred during CPR as it allows good compressions. Resuscitating the mother is the best way to resuscitate the fetus.",
-"p":["Pregnant women can lose a lot of blood before vital signs change; the fetus shows distress early."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, p 304"]},
-
-{"id":"tra-34","s":"trauma","t":"Placental abruption after trauma","y":"scq","d":"advanced","g":["pregnancy"],
-"q":"A woman at 28 weeks has minor abdominal trauma. She feels well. How long should cardiotocography (CTG) monitoring continue?",
-"o":["None if she feels well","At least 4–6 hours; longer if there are contractions, uterine tenderness, bleeding or abnormal FHR","15 minutes","Only an ultrasound is needed"],
-"a":1,
-"w":["Abruption can occur after minor trauma.",null,"Too short.","Ultrasound misses many abruptions."],
-"e":"Placental abruption can follow minor trauma and may be occult. Rosen's notes the diagnosis is clinical and ultrasound and Kleihauer–Betke testing are of limited value. Rosen's recommends cardiotocographic monitoring for a minimum of 4 hours. Continuous CTG for at least 4–6 hours from 20–24 weeks detects most; prolong if abnormal. Give anti-D to RhD-negative women; Kleihauer quantifies fetomaternal haemorrhage to guide the dose.",
-"p":["Frequent contractions after trauma predict abruption."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 298, 303"]},
-
-{"id":"tra-35","s":"trauma","t":"Perimortem caesarean section","y":"scq","d":"fellowship","g":["pregnancy","cardiac-arrest"],
-"q":"A woman at about 34 weeks arrests after trauma. CPR has been under way for 2 minutes. What is the recommendation regarding resuscitative hysterotomy?",
-"o":["Wait 20 minutes","Begin hysterotomy (perimortem caesarean) by 4 minutes of arrest, aiming for delivery by 5 minutes, primarily to improve maternal resuscitation","Never in trauma","Only if the fetus is viable on ultrasound"],
-"a":1,
-"w":["Too late for maternal benefit.",null,"It's indicated in trauma too.","Don't delay for ultrasound; it's a maternal resuscitation procedure."],
-"e":"For pregnancy beyond about 20 weeks (fundus at or above the umbilicus), resuscitative hysterotomy is recommended if there is no ROSC within 4 minutes, with delivery by 5 minutes. Emptying the uterus relieves aortocaval compression and improves CPR effectiveness. Rosen's notes the ability to perform an immediate caesarean is necessary. Don't move the patient: do it where she is.",
-"p":["Fundal height at the umbilicus is about 20 weeks."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, p 299","ANZCOR Guideline 11.10 – Resuscitation in Special Circumstances"]},
-
-{"id":"tra-36","s":"trauma","t":"Pelvic binder placement","y":"scq","d":"intermediate","g":["pelvis"],
-"q":"Where should a pelvic binder be centred?",
-"o":["Over the iliac crests","Over the greater trochanters","Over the umbilicus","Over the lower lumbar spine"],
-"a":1,
-"w":["Placement over the iliac crests is too high and may widen the pelvic ring.",null,"Too high.","Not correct."],
-"e":"Pelvic binders (or a sheet with clamps, as Rosen's describes) should be centred over the greater trochanters to reduce pelvic volume and tamponade venous bleeding. Apply in suspected unstable pelvic fracture with haemodynamic instability, before imaging. Internally rotate and tie the feet together to help. Avoid repeated pelvic springing.",
-"p":["Binder too high is a common error."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, p 668"]},
-
-{"id":"tra-37","s":"trauma","t":"Inhalation injury","y":"scq","d":"advanced","g":["burns","airway"],
-"q":"A man from an enclosed-space house fire has singed nasal hair, carbonaceous sputum and a hoarse voice. What is the priority?",
-"o":["Observe; symptoms will settle","Early intubation by an experienced operator with a large ETT, before airway oedema progresses","Nebulised salbutamol only","High-flow oxygen and discharge"],
-"a":1,
-"w":["Upper airway oedema can progress rapidly over hours.",null,"Salbutamol doesn't address upper airway oedema.","He needs airway management and monitoring for CO or cyanide."],
-"e":"Inhalation injury (Rosen's describes the pathophysiology) includes thermal upper airway injury, chemical lower airway injury, and systemic toxins (CO, cyanide). Signs of airway burns (hoarseness, stridor, singed hair, soot, facial burns, enclosed space) suggest early intubation. Delay makes intubation much harder. Use a large ETT (8.0 or more) to allow bronchoscopy. Check COHb and lactate.",
-"p":["A hoarse voice after a fire is a warning sign."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, pp 809, 811"]},
-
-{"id":"tra-38","s":"trauma","t":"Escharotomy","y":"scq","d":"advanced","g":["burns"],
-"q":"A patient with full-thickness circumferential chest burns becomes difficult to ventilate with rising peak pressures. What is the treatment?",
-"o":["Increase PEEP","Chest escharotomy","Bronchodilators","Increase tidal volume"],
-"a":1,
-"w":["Doesn't address chest wall restriction.",null,"Not bronchospasm.","Worsens barotrauma."],
-"e":"Circumferential full-thickness burns form inelastic eschar. On the chest, this restricts ventilation; on limbs, it causes compartment syndrome. Escharotomy (Rosen's) is incision through the eschar along mid-axillary lines and across the chest. It's relatively painless through full-thickness burn. Discuss with the burns unit.",
-"p":["Check limb perfusion hourly in circumferential limb burns."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, p 815"]},
-
-{"id":"tra-39","s":"trauma","t":"Burns unit referral","y":"scq","d":"intermediate","g":["burns"],
-"q":"Which burn meets ANZBA criteria for referral to a burns unit?",
-"o":["Superficial (epidermal) burn of 15% TBSA","Partial-thickness burn of 6% TBSA to the hand and face","2% superficial partial thickness to the forearm in an adult","Sunburn"],
-"a":1,
-"w":["Epidermal (superficial) burns aren't counted in TBSA.",null,"Small burns in non-special areas can be managed locally.","Not counted."],
-"e":"ANZBA referral criteria include: burns over 10% TBSA in adults (5% in children); full thickness over 5%; burns to special areas (face, hands, feet, genitalia, perineum, major joints); circumferential burns; electrical, chemical, inhalation injuries; burns in pregnancy, the very young or old, or with comorbidities or trauma; and suspected non-accidental injury.",
-"p":["Don't include erythema in TBSA when calculating fluids."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, p 808","Australian and New Zealand Burn Association. Emergency Management of Severe Burns (EMSB) course manual"]},
-
-{"id":"tra-40","s":"trauma","t":"Primary survey priorities","y":"scq","d":"intermediate","g":["primary-survey"],
-"q":"A motorcyclist arrives with massive bleeding from a mangled leg, an obstructed airway and a GCS of 9. According to the <C>ABCDE approach, what comes first?",
-"o":["Intubate","Control catastrophic external haemorrhage (tourniquet), then airway with c-spine protection","CT scan","Assess GCS"],
-"a":1,
-"w":["Catastrophic haemorrhage is addressed first or simultaneously.",null,"CT comes after stabilisation.","Disability assessment follows ABC."],
-"e":"Modern trauma care puts control of catastrophic external haemorrhage first (<C>ABCDE), as exsanguination can kill faster than airway problems. In practice, a team works in parallel: one member applies a tourniquet while another manages the airway. Rosen's describes the primary survey approach.",
-"p":["In a team, horizontal (parallel) resuscitation saves time."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, p 291","American College of Surgeons. ATLS 10th ed (2018)"]},
-
-{"id":"tra-41","s":"trauma","t":"Tension pneumothorax signs","y":"scq","d":"intermediate","g":["thoracic"],
-"q":"Which clinical finding is most suggestive of tension pneumothorax in a ventilated trauma patient?",
-"o":["Gradual desaturation over hours","Sudden hypotension and rising airway pressures, with unilateral absent breath sounds","Bilateral wheeze","Hypertension"],
-"a":1,
-"w":["Tension develops quickly in ventilated patients.",null,"Bilateral wheeze suggests bronchospasm.","Tension causes hypotension."],
-"e":"In ventilated patients, tension pneumothorax develops rapidly with hypotension, hypoxia, rising airway pressures, unilateral reduced air entry and possibly tracheal deviation (late) and distended neck veins. Treat immediately with decompression: finger thoracostomy in ventilated patients, or needle decompression (4th/5th intercostal space anterior axillary line preferred).",
-"p":["Don't wait for an X-ray to confirm a tension pneumothorax."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 431, 437"]},
-
-{"id":"tra-42","s":"trauma","t":"Pancreatic and duodenal injury","y":"scq","d":"advanced","g":["abdominal"],
-"q":"A child has epigastric pain after a bicycle handlebar injury. Initial CT is subtle and amylase is mildly raised. What injury is classically missed?",
-"o":["Spleen","Duodenal or pancreatic injury","Liver","Kidney"],
-"a":1,
-"w":["Splenic injury is usually obvious on CT.",null,"Liver injuries are usually seen.","Renal injuries cause haematuria and show on CT."],
-"e":"Handlebar injuries compress the duodenum and pancreas against the spine. Duodenal haematoma or perforation and pancreatic transection can be subtle on early CT and amylase is unreliable early. Repeat imaging or serial assessment is needed if suspicion persists.",
-"p":["Handlebar mark on the abdomen: think pancreas and duodenum."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, p 462; Ch 38 Pediatric Trauma"]},
-
-{"id":"tra-43","s":"trauma","t":"Haemorrhagic shock in trauma SAQ","y":"saq","d":"fellowship","g":["shock","primary-survey"],
-"q":"A 35-year-old pedestrian struck at 60 km/h arrives with HR 135, BP 80/50, GCS 13. Outline your approach to finding and controlling the source of bleeding, and your resuscitation strategy.",
-"m":[["Sources: chest (CXR/eFAST), abdomen (FAST), pelvis (X-ray/binder), long bones, external ('blood on the floor and four more')",2,["chest","abdomen","pelvis","long bone","external","floor"]],["Control: direct pressure/tourniquet, pelvic binder, splint long bones",1,["tourniquet","binder","splint","pressure"]],["Activate MTP; balanced blood products, TXA within 3 h",2,["mtp","massive","txa","tranexamic","plasma"]],["Permissive hypotension (no TBI evident? GCS 13 so caution: aim SBP ~100 if TBI suspected)",1,["permissive","hypotension","sbp"]],["Prevent the lethal triad: warm, correct calcium, acidosis",1,["hypotherm","calcium","acidosis","warm"]],["Early definitive control: theatre/angioembolisation; trauma team leader coordination",1,["theatre","surgery","angio","emboli"]]],
-"e":"Five sites: chest, abdomen, pelvis, long bones, external. eFAST and pelvic X-ray in the resuscitation bay identify the source in unstable patients. Damage control resuscitation: balanced transfusion, TXA (CRASH-2), permissive hypotension (unless TBI), avoid crystalloid, warm, calcium, rapid surgical or interventional control. With possible TBI (GCS 13), avoid hypotension.",
-"p":["Hypotension in trauma is haemorrhage until proven otherwise."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, p 291; Ch 6 Shock","CRASH-2 collaborators. Lancet 2010","National Blood Authority. PBM Guidelines Module 1"]},
-
-{"id":"tra-44","s":"trauma","t":"Severe TBI management SAQ","y":"saq","d":"advanced","g":["head-injury"],
-"q":"A 25-year-old with isolated severe TBI (GCS 6) has been intubated. List your physiological targets in the ED to prevent secondary brain injury.",
-"m":[["SBP ≥100–110 mmHg (MAP ≥80); avoid any hypotension",2,["sbp","100","110","map","hypotension"]],["SpO2 >94% / PaO2 >80 mmHg; avoid hypoxia",1,["spo2","oxygen","hypox"]],["Normocapnia PaCO2 35–40 mmHg (avoid prophylactic hyperventilation)",1,["35","40","normocapn","pco2"]],["Head-up 30°, neutral neck, tube ties not compressing jugular veins",1,["head up","30","neck","jugular"]],["Glucose normal (avoid hypo/hyperglycaemia); normothermia; sodium 140–150 if osmotherapy",1,["glucose","temperature","sodium"]],["Adequate sedation/analgesia; seizure prophylaxis (levetiracetam/phenytoin) for 7 days; urgent CT and neurosurgery",2,["sedation","seizure","levetiracetam","phenytoin","neurosurg"]]],
-"e":"A single episode of hypotension or hypoxia doubles mortality in severe TBI. Brain Trauma Foundation guidance: SBP of 100 mmHg or more (110 or more for ages 15–49 or over 70), avoid hypoxia, normocapnia, head-up, seizure prophylaxis for 7 days, avoid hyperthermia and steroids. Rosen's 8th ed (2014) uses an SBP floor of 90 mmHg; current BTF (2016) targets are higher, as used here. Rosen's also notes hypotension or hypoxia roughly doubles mortality.",
-"p":["Hypotension in TBI is rarely from the head injury: look for bleeding."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, pp 343, 349–350","Brain Trauma Foundation. Guidelines for the management of severe TBI, 4th ed (2016)"]},
-
-{"id":"tra-45","s":"trauma","t":"Trauma in pregnancy SAQ","y":"saq","d":"advanced","g":["pregnancy"],
-"q":"A woman at 32 weeks is in a moderate-speed car crash. She has abdominal pain but stable observations. List five specific aspects of assessment and management in addition to the standard trauma approach.",
-"m":[["Left lateral tilt/manual uterine displacement to avoid aortocaval compression",1,["tilt","left","uterine displacement"]],["Early obstetric involvement and fetal assessment (FHR, CTG for at least 4–6 h)",1,["obstetric","ctg","fetal"]],["Assess for abruption (pain, bleeding, contractions, uterine tenderness) and uterine rupture",1,["abruption","rupture","contraction"]],["Kleihauer–Betke and anti-D immunoglobulin if RhD negative",1,["kleihauer","anti-d","rh"]],["Don't withhold necessary imaging (CT if indicated); shield where possible",1,["ct","imaging","radiation"]],["Recognise physiological changes: increased HR, lower BP, increased blood volume masking shock; higher aspiration risk; lower PaCO2 normal",1,["physiolog","blood volume","aspiration"]]],
-"e":"Rosen's covers anatomical and physiological changes: increased blood volume (masks blood loss), compensated respiratory alkalosis (PaCO2 about 30 mmHg is normal), aortocaval compression, increased aspiration risk. Abruption is the main fetal threat after minor trauma. Necessary radiological investigations should not be withheld: maternal wellbeing comes first.",
-"p":["The fetus may be in distress before maternal vital signs change."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 296–298, 303–304"]},
-
-{"id":"tra-46","s":"trauma","t":"Burns resuscitation SAQ","y":"saq","d":"advanced","g":["burns"],
-"q":"An 80-kg man has 30% TBSA partial- and full-thickness flame burns, 2 hours ago. (a) Calculate fluid requirements for the first 24 hours using the modified Parkland formula. (b) How would you monitor adequacy? (c) List three other immediate management priorities.",
-"m":[["3 mL × 80 kg × 30% = 7200 mL over 24 h from time of burn (ANZBA/EMSB); half (3600 mL) in first 8 h from burn",2,["7200","3600","3 ml","parkland"]],["Given 2 h after the burn, 3600 mL needs to be given over the remaining 6 h",1,["6 hour","remaining"]],["Urine output target 0.5 mL/kg/h (about 40 mL/h); adjust fluid to response",2,["urine","0.5","40"]],["Airway assessment (inhalation injury), analgesia (IV opioid), cooling the burn (20 min cool running water within 3 h) and keep patient warm",2,["airway","analgesia","cool","warm"]],["Escharotomy if circumferential; tetanus; referral to burns unit",1,["escharotomy","tetanus","burns unit"]]],
-"e":"ANZBA EMSB uses 3 mL/kg/%TBSA of Hartmann's for adults (2 mL in some updated versions; local protocols vary), half in the first 8 hours from the time of burn, adjusted to urine output 0.5 mL/kg/h (1 mL/kg/h in children). Avoid fluid creep. Cool the burn (not the patient) with running water for 20 minutes within 3 hours.",
-"p":["Fluid timing starts from the time of the burn, not arrival."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, pp 808, 811–812, 815","Australian and New Zealand Burn Association. EMSB course manual"]},
-
-{"id":"tra-47","s":"trauma","t":"Mechanism and occult injury in children","y":"scq","d":"intermediate","g":["paediatric"],
-"q":"Why are children more likely than adults to have significant internal injuries without rib fractures?",
-"o":["Their ribs are more brittle","Their chest wall is more compliant, so energy transmits to underlying organs without fracturing ribs","They have more fat","Their organs are smaller"],
-"a":1,
-"w":["Children's ribs are more elastic, not brittle.",null,"Children have less protective fat and muscle.","Proportionally larger solid organs (liver, spleen) are less protected."],
-"e":"Paediatric anatomy: compliant chest wall (pulmonary contusion without rib fractures), relatively large solid organs and less protective musculature, large head-to-body ratio (head injury), and strong compensation (hypotension is late). Rib fractures in a child indicate high force, or non-accidental injury in infants.",
-"p":["In infants, rib fractures (especially posterior) are highly specific for abuse."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, pp 306, 318"]},
-
-{"id":"tra-48","s":"trauma","t":"REBOA","y":"scq","d":"fellowship","g":["shock","vascular"],
-"q":"What is the role of REBOA (resuscitative endovascular balloon occlusion of the aorta) in trauma?",
-"o":["Definitive haemorrhage control","A temporising bridge to definitive control for non-compressible torso or pelvic haemorrhage in selected centres; zone III for pelvic bleeding","Recommended for all trauma arrests","Used for head injury"],
-"a":1,
-"w":["It's temporary; it buys time.",null,"Evidence is mixed; the UK-REBOA trial (2023) suggested possible harm.","No role in head injury."],
-"e":"REBOA inflates a balloon in the aorta: zone I (thoracic, for abdominal haemorrhage) or zone III (infrarenal, for pelvic haemorrhage). It raises proximal pressure and reduces distal bleeding but causes ischaemia, so it is time-limited. The UK-REBOA RCT found no benefit and possible harm when added to standard care. Use is limited to experienced trauma systems.",
-"p":["Know your institution's capability: pelvic packing and angioembolisation are alternatives."],
-"r":["Jansen JO et al. UK-REBOA trial. JAMA 2023","Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, p 668"]},
-
-{"id":"tra-49","s":"trauma","t":"Concussion advice","y":"scq","d":"intermediate","g":["head-injury"],
-"q":"A 19-year-old footballer has a concussion with a normal CT. What return-to-play advice is appropriate?",
-"o":["Return to play today if feeling fine","A graded return-to-sport programme after an initial period of relative rest (24–48 hours), progressing only when symptom-free at each stage; no same-day return","Strict bed rest for 2 weeks","No restrictions"],
-"a":1,
-"w":["Same-day return is prohibited after diagnosed concussion.",null,"Prolonged strict rest delays recovery.","Graded return is needed."],
-"e":"The international consensus on concussion in sport (Amsterdam 2022) recommends relative rest for 24–48 hours, gradual return to activity, and a graded return to sport with progression after 24 hours symptom-free at each stage. Australian sporting codes have mandatory minimum stand-down periods. Watch for persistent symptoms and refer.",
-"p":["'If in doubt, sit them out.'"],
-"r":["Patricios JS et al. Consensus statement on concussion in sport: Amsterdam 2022. Br J Sports Med 2023","Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, p 354"]},
-
-{"id":"tra-50","s":"trauma","t":"Spinal immobilisation","y":"scq","d":"intermediate","g":["spine"],
-"q":"Which statement about spinal immobilisation is supported by current evidence?",
-"o":["Rigid collars and long spine boards should be used for all trauma patients for hours","Long boards should be used for extrication only, with patients removed promptly; selective immobilisation using clinical criteria reduces harm","Collars improve neurological outcome","Collars prevent aspiration"],
-"a":1,
-"w":["Prolonged immobilisation causes pressure injuries, discomfort, respiratory compromise and raised ICP.",null,"There's no high-quality evidence that collars improve outcome.","Collars can increase aspiration risk."],
-"e":"Spinal motion restriction is now used selectively. Long boards are extrication devices; remove patients promptly to a scoop or mattress. Rigid collars can raise ICP and cause pressure injury; some Australian services have moved away from them. Rosen's describes clinical decision rules for clearance.",
-"p":["Time on the board matters: pressure injuries start within 30 minutes."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, pp 402, 416","Australian Resuscitation Council / ANZCOR Guideline 9.1.6 – Management of Suspected Spinal Injury"]}
+{
+"id": "tra-09",
+"s": "trauma",
+"t": "Canadian C-spine Rule",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"spine",
+"decision-rules"
+],
+"q": "A 45-year-old was rear-ended at low speed and walked at the scene. She has delayed-onset neck pain, no midline tenderness, and can rotate her neck 45° left and right. Using the Canadian C-spine Rule, what is the imaging decision?",
+"o": [
+"CT cervical spine",
+"No imaging required",
+"Flexion–extension X-rays",
+"MRI"
+],
+"a": 1,
+"w": [
+"She has no high-risk factor, has low-risk factors permitting assessment, and can rotate 45° both ways.",
+null,
+"Flexion–extension films are not part of the acute assessment.",
+"MRI isn't indicated."
+],
+"e": "Canadian C-spine Rule (Stiell, Rosen's describes it): high-risk factors (age 65 or over, dangerous mechanism, paraesthesias in extremities) mandate imaging. If none, check for a low-risk factor allowing range-of-motion assessment (simple rear-end crash, sitting in ED, ambulatory at any time, delayed onset of neck pain, no midline tenderness). If present and the patient can actively rotate 45° left and right, no imaging is needed. The CCR was more sensitive and specific than NEXUS in the head-to-head study.",
+"p": [
+"CCR doesn't apply to GCS under 15, unstable vital signs, age under 16, or acute paralysis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, pp 402–403",
+"Stiell IG et al. The Canadian C-Spine Rule versus the NEXUS low-risk criteria. NEJM 2003"
+]
+},
+{
+"id": "tra-10",
+"s": "trauma",
+"t": "NEXUS criteria",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"spine",
+"decision-rules"
+],
+"q": "Which of these is NOT one of the NEXUS low-risk criteria for clearing the cervical spine without imaging?",
+"o": [
+"No posterior midline cervical tenderness",
+"No focal neurological deficit",
+"Normal level of alertness and no intoxication",
+"Age under 65"
+],
+"a": 3,
+"w": [
+"This is a NEXUS criterion.",
+"This is a NEXUS criterion.",
+"These are NEXUS criteria.",
+null
+],
+"e": "NEXUS low-risk criteria: no midline tenderness, no focal neurological deficit, normal alertness, no intoxication, no painful distracting injury. Age isn't a NEXUS criterion, though it's a high-risk factor in the Canadian C-spine Rule. NEXUS has lower specificity in elderly patients. Rosen's describes both rules.",
+"p": [
+"Older patients can fracture C1–C2 from a simple fall: keep a low threshold for CT."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, p 402",
+"Hoffman JR et al. Validity of a set of clinical criteria to rule out injury to the cervical spine (NEXUS). NEJM 2000"
+]
+},
+{
+"id": "tra-11",
+"s": "trauma",
+"t": "Spinal shock vs neurogenic shock",
+"y": "scq",
+"d": "advanced",
+"g": [
+"spine",
+"shock"
+],
+"q": "Which statement correctly distinguishes spinal shock from neurogenic shock?",
+"o": [
+"They are the same thing",
+"Spinal shock is temporary loss of reflexes and tone below a cord injury; neurogenic shock is hypotension with bradycardia from loss of sympathetic tone (injury above T6)",
+"Neurogenic shock causes tachycardia",
+"Spinal shock causes hypotension only"
+],
+"a": 1,
+"w": [
+"They're distinct concepts that often coexist.",
+null,
+"Loss of cardiac sympathetic supply (T1–T4) causes bradycardia.",
+"Spinal shock is a neurological, not a haemodynamic, state."
+],
+"e": "Spinal shock (Rosen's: transient reflex depression below the injury) causes flaccidity and areflexia, and it can mask the extent of injury until it resolves (bulbocavernosus reflex returns). Neurogenic shock is distributive: hypotension, bradycardia, warm peripheries. Always exclude haemorrhage first in hypotensive trauma patients. Treat neurogenic shock with fluid, vasopressors (noradrenaline), and atropine or pacing for bradycardia.",
+"p": [
+"Hypotension with tachycardia in a spinal-injured patient means bleeding until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, p 398"
+]
+},
+{
+"id": "tra-12",
+"s": "trauma",
+"t": "SCIWORA in children",
+"y": "scq",
+"d": "advanced",
+"g": [
+"paediatric",
+"spine"
+],
+"q": "An 8-year-old pedestrian has transient bilateral arm paraesthesia after being struck by a car. Plain films and CT of the cervical spine are normal. What is the next step?",
+"o": [
+"Discharge, as imaging is normal",
+"Keep immobilised and arrange MRI of the cervical spine (spinal cord injury without radiographic abnormality is possible)",
+"Flexion–extension films in ED",
+"Remove the collar and observe walking"
+],
+"a": 1,
+"w": [
+"Normal CT doesn't exclude a cord injury in children.",
+null,
+"Flexion–extension views are not used acutely.",
+"Neurological symptoms mean the collar stays until MRI."
+],
+"e": "Children's cervical spines are elastic: ligaments and the cord can be injured without fracture (SCIWORA, described in Rosen's). Even transient neurological symptoms warrant MRI. Delayed neurological deterioration can occur up to days later.",
+"p": [
+"Children under 8 tend to injure the upper cervical spine (C1–C3) because of a relatively large head and fulcrum height."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, p 306"
+]
+},
+{
+"id": "tra-13",
+"s": "trauma",
+"t": "Flail chest",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"thoracic"
+],
+"q": "A 60-year-old with a left flail segment after a car crash is hypoxic (SpO2 89% on 15 L). What causes most of the respiratory compromise?",
+"o": [
+"Paradoxical movement of the flail segment",
+"Underlying pulmonary contusion and pain-limited ventilation",
+"Diaphragmatic rupture",
+"Tension pneumothorax in all cases"
+],
+"a": 1,
+"w": [
+"Paradoxical movement looks dramatic but contributes less than the underlying lung injury.",
+null,
+"Diaphragmatic rupture is a separate injury.",
+"Possible, but not the main mechanism."
+],
+"e": "Flail chest (Rosen's: about 5% of chest wall injuries) is two or more adjacent ribs fractured in two or more places. Hypoxia is mainly due to pulmonary contusion and splinting from pain. Management: oxygen, excellent analgesia (regional techniques such as erector spinae or epidural blocks), physiotherapy, judicious fluids, NIV in selected patients, and intubation for failure. Surgical rib fixation may reduce ventilator days.",
+"p": [
+"Contusions blossom over 24–48 hours: early X-ray may underestimate."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 431–434"
+]
+},
+{
+"id": "tra-14",
+"s": "trauma",
+"t": "Massive haemothorax",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"thoracic"
+],
+"q": "After inserting an intercostal catheter for a stab wound to the right chest, 1700 mL of blood drains immediately. What is the next step?",
+"o": [
+"Clamp the drain",
+"Activate massive transfusion and arrange urgent thoracotomy",
+"Insert a second drain",
+"Observe for 6 hours"
+],
+"a": 1,
+"w": [
+"Clamping doesn't stop the bleeding and risks tamponade or a tension haemothorax.",
+null,
+"A second drain doesn't address the source.",
+"An initial drain output of ≥1500 mL indicates massive haemothorax, which needs surgery, not observation."
+],
+"e": "Indications for thoracotomy after a haemothorax (Rosen's): immediate drainage of more than 1500 mL, or ongoing loss of more than about 200 mL/h for 2–4 hours, or persistent instability. Use a large-bore drain and consider autotransfusion. Resuscitate with blood products.",
+"p": [
+"Mark the drain level and record hourly output."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, p 440"
+]
+},
+{
+"id": "tra-15",
+"s": "trauma",
+"t": "Resuscitative thoracotomy indications",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"thoracic",
+"cardiac-arrest"
+],
+"q": "In which patient is emergency department resuscitative thoracotomy most likely to be successful?",
+"o": [
+"Blunt trauma with asystole and no signs of life for 15 minutes",
+"Penetrating chest wound with loss of signs of life within the last 10 minutes (e.g. suspected tamponade)",
+"Isolated severe head injury in arrest",
+"Elderly fall with arrest and no output for 30 minutes"
+],
+"a": 1,
+"w": [
+"Blunt trauma with prolonged arrest has near-zero survival.",
+null,
+"Head injury arrest isn't helped by thoracotomy.",
+"Prolonged arrest after blunt trauma is futile."
+],
+"e": "Survival after ED thoracotomy is best for penetrating cardiac wounds with tamponade and recent loss of signs of life (about 15% or more for stab wounds), and very poor in blunt trauma (around 1–2%). Guidelines suggest thoracotomy for penetrating trauma with CPR under 15 minutes, and for blunt trauma with CPR under 10 minutes. Goals: release tamponade, control cardiac or thoracic haemorrhage, cross-clamp the aorta, and massage the heart directly. Clamshell is the usual approach.",
+"p": [
+"Traumatic arrest priorities: control haemorrhage, oxygenate, decompress both chests, release tamponade."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 440, 444",
+"Seamon MJ et al. EAST practice management guideline for emergency department thoracotomy. J Trauma Acute Care Surg 2015"
+]
+},
+{
+"id": "tra-16",
+"s": "trauma",
+"t": "Blunt aortic injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"thoracic",
+"aorta"
+],
+"q": "After a high-speed head-on collision, a driver's chest X-ray shows a widened mediastinum and loss of the aortic knob. He is haemodynamically stable. What is the most appropriate next step?",
+"o": [
+"Reassure; X-ray signs are non-specific",
+"CT angiography of the chest; control HR (under about 100) and SBP (about 100–120) while arranging cardiothoracic/vascular review",
+"Immediate thoracotomy",
+"Aortography is the only test"
+],
+"a": 1,
+"w": [
+"Although non-specific, these signs with a high-energy mechanism need CT.",
+null,
+"Stable patients get imaging first.",
+"CTA has replaced conventional angiography as the initial test."
+],
+"e": "Blunt aortic injury typically occurs at the isthmus (just distal to the left subclavian) after rapid deceleration. Rosen's notes mediastinal widening has limited specificity. CT angiography is the test of choice. Anti-impulse therapy (beta-blockade) reduces rupture risk while awaiting repair, usually endovascular (TEVAR). Treat haemorrhage elsewhere first.",
+"p": [
+"A normal chest X-ray doesn't exclude aortic injury after a major deceleration mechanism."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 451–455"
+]
+},
+{
+"id": "tra-17",
+"s": "trauma",
+"t": "Blunt cardiac injury",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"thoracic"
+],
+"q": "A driver has sternal pain after hitting the steering wheel. He is stable. Which screening approach is recommended for blunt cardiac injury?",
+"o": [
+"Echocardiogram for all",
+"ECG and troponin; if both are normal, BCI is effectively excluded",
+"CT coronary angiography",
+"No investigation needed"
+],
+"a": 1,
+"w": [
+"Echo is for haemodynamic instability or abnormal screening.",
+null,
+"CTCA isn't indicated.",
+"Screening is needed after significant anterior chest trauma."
+],
+"e": "Blunt cardiac injury ranges from asymptomatic contusion to free wall rupture. Rosen's notes myocardial contusion occurs in a small percentage of chest injuries. A normal ECG and normal troponin have a high negative predictive value (EAST guideline). An abnormal ECG (arrhythmia, conduction block, ST changes) warrants admission with monitoring.",
+"p": [
+"Isolated sternal fracture doesn't predict BCI on its own."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, p 433",
+"Clancy K et al. EAST guideline: screening for blunt cardiac injury. J Trauma Acute Care Surg 2012"
+]
+},
+{
+"id": "tra-18",
+"s": "trauma",
+"t": "Diaphragmatic injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"thoracic",
+"abdominal"
+],
+"q": "A patient with a left thoracoabdominal stab wound is stable, with normal chest X-ray and FAST. What is the main concern?",
+"o": [
+"Low risk; discharge with return advice as imaging is normal",
+"Occult diaphragmatic injury; diagnostic laparoscopy is often recommended because CT can miss small tears",
+"Splenic rupture only",
+"Rib fracture"
+],
+"a": 1,
+"w": [
+"Small diaphragmatic tears are often invisible on X-ray and CT.",
+null,
+"Possible, but FAST is negative and the concern is the diaphragm.",
+"Not the main concern."
+],
+"e": "Left thoracoabdominal penetrating wounds (below the nipple anteriorly, scapular tip posteriorly) carry a significant risk of diaphragmatic injury. Small tears may not be seen on imaging, and untreated they can lead to delayed herniation and strangulation years later. Diagnostic laparoscopy is the most reliable test in stable patients. The liver protects the right side somewhat.",
+"p": [
+"Left-sided injuries are more often diagnosed and more dangerous later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma; Ch 46 Abdominal Trauma"
+]
+},
+{
+"id": "tra-19",
+"s": "trauma",
+"t": "Seatbelt sign",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"abdominal"
+],
+"q": "A restrained back-seat passenger has a lap-belt abrasion across the lower abdomen and back pain. What injuries should be suspected?",
+"o": [
+"Splenic injury only",
+"Hollow viscus (small bowel, mesentery) injury and a flexion-distraction (Chance) fracture of the lumbar spine",
+"Pelvic fracture only",
+"Isolated abdominal wall contusion only"
+],
+"a": 1,
+"w": [
+"The seatbelt sign suggests bowel and spine injury.",
+null,
+"Pelvic injury isn't the typical pattern.",
+"The seatbelt sign significantly increases intra-abdominal injury risk."
+],
+"e": "The seatbelt sign (Rosen's) is associated with intestinal and mesenteric injury and lumbar flexion-distraction (Chance) fractures. CT may initially miss bowel injury: findings include free fluid without solid organ injury, bowel wall thickening and mesenteric stranding. Serial examination or laparoscopy may be needed.",
+"p": [
+"Free fluid without solid organ injury on CT in a male: think bowel injury."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 459–461"
+]
+},
+{
+"id": "tra-20",
+"s": "trauma",
+"t": "FAST in unstable blunt trauma",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"abdominal",
+"ultrasound"
+],
+"q": "A hypotensive patient after a motorbike crash has free fluid in Morison's pouch on FAST and doesn't respond to blood. What is the next step?",
+"o": [
+"CT abdomen",
+"Laparotomy (haemorrhage control)",
+"Repeat FAST in 30 minutes",
+"Diagnostic peritoneal lavage"
+],
+"a": 1,
+"w": [
+"Unstable patients shouldn't go to CT.",
+null,
+"Repeating delays definitive care.",
+"DPL adds nothing when FAST is positive."
+],
+"e": "In unstable blunt trauma, a positive FAST identifies the abdomen as the source of haemorrhage, so go to theatre for laparotomy (or angioembolisation in hybrid settings). FAST detects about 200 mL of free fluid or more, but a negative FAST doesn't exclude injury, especially retroperitoneal or hollow viscus.",
+"p": [
+"Unstable plus negative FAST: look elsewhere (chest, pelvis, long bones, external) and repeat."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 463, 467; Ch 196 Emergency Ultrasound"
+]
+},
+{
+"id": "tra-21",
+"s": "trauma",
+"t": "Splenic injury management",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"abdominal"
+],
+"q": "A haemodynamically stable 25-year-old has a grade III splenic laceration with a contrast blush on CT. What is the best management?",
+"o": [
+"Splenectomy for all",
+"Angioembolisation with non-operative management in a monitored setting",
+"Discharge with activity restriction and outpatient CT",
+"Observation without any intervention"
+],
+"a": 1,
+"w": [
+"Most stable splenic injuries are managed without surgery.",
+null,
+"Admission is required.",
+"A contrast blush indicates active bleeding: embolisation improves success of non-operative management."
+],
+"e": "Non-operative management is standard for haemodynamically stable solid organ injury. A contrast blush, high-grade injury or haemoperitoneum increase the failure risk: angioembolisation reduces this. Instability or peritonitis mandate surgery. After splenectomy or major embolisation, vaccinate against encapsulated organisms.",
+"p": [
+"Left shoulder tip pain (Kehr's sign) suggests splenic injury."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 459, 465"
+]
+},
+{
+"id": "tra-22",
+"s": "trauma",
+"t": "Urethral injury",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"genitourinary"
+],
+"q": "A man with a pelvic fracture has blood at the urethral meatus. What should be done before inserting a urinary catheter?",
+"o": [
+"Insert a catheter gently",
+"Retrograde urethrogram (or urology consult); avoid blind catheterisation; suprapubic catheter if needed",
+"Give antibiotics and catheterise",
+"Insert a three-way catheter"
+],
+"a": 1,
+"w": [
+"Blind catheterisation can convert a partial tear into a complete one.",
+null,
+"Antibiotics don't make catheterisation safe.",
+"A larger catheter increases the risk."
+],
+"e": "Blood at the meatus, a high-riding prostate, perineal haematoma or inability to void suggest posterior urethral injury in pelvic fractures. Rosen's notes gross haematuria or blood at the meatus identifies nearly all significant lower urinary tract injuries. Do a retrograde urethrogram first. Bladder rupture is diagnosed with CT cystography.",
+"p": [
+"Don't force a catheter in pelvic trauma."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 479–480"
+]
+},
+{
+"id": "tra-23",
+"s": "trauma",
+"t": "Bladder rupture",
+"y": "scq",
+"d": "advanced",
+"g": [
+"genitourinary"
+],
+"q": "CT cystography after a pelvic fracture shows contrast extravasating around the bladder into the perivesical space but not into the peritoneum. What is the usual management?",
+"o": [
+"Emergency laparotomy",
+"Catheter drainage (urethral or suprapubic) for about 10–14 days",
+"Immediate laparotomy and bladder repair",
+"Nephrostomy"
+],
+"a": 1,
+"w": [
+"Intraperitoneal rupture needs surgery; extraperitoneal is usually conservative.",
+null,
+"Contrast in the perivesical space without peritoneal spill is extraperitoneal rupture, which is managed with catheter drainage. Intraperitoneal rupture needs surgery.",
+"Nephrostomy is for upper tract obstruction."
+],
+"e": "Extraperitoneal bladder rupture (most common, associated with pelvic fractures) is usually managed with catheter drainage. Intraperitoneal rupture (dome, from a blow to a full bladder) requires surgical repair. Plain CT without retrograde distension can miss bladder rupture; use CT cystography.",
+"p": [
+"Intraperitoneal urine causes a rising creatinine from peritoneal reabsorption."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, p 485"
+]
+},
+{
+"id": "tra-24",
+"s": "trauma",
+"t": "Peripheral vascular injury",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"vascular"
+],
+"q": "A patient has a gunshot wound to the thigh with a pulsatile haematoma and absent distal pulses. What is the management?",
+"o": [
+"CT angiography first",
+"Direct surgical exploration (hard signs of arterial injury); control haemorrhage with pressure or tourniquet",
+"Ankle–brachial index then observe",
+"Doppler only"
+],
+"a": 1,
+"w": [
+"Hard signs generally go straight to surgery, though CTA may help in some settings.",
+null,
+"ABI is for soft signs.",
+"Hard signs need intervention."
+],
+"e": "Hard signs of arterial injury (Rosen's): pulsatile bleeding, expanding haematoma, absent pulses, bruit or thrill, distal ischaemia. These need operative exploration. Soft signs (small stable haematoma, adjacent nerve injury, proximity, history of bleeding) are assessed with ABI (under 0.9 abnormal) and CTA. Use tourniquets for life-threatening limb bleeding.",
+"p": [
+"Record the time a tourniquet is applied."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 504, 508"
+]
+},
+{
+"id": "tra-25",
+"s": "trauma",
+"t": "Le Fort fractures",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"facial"
+],
+"q": "After a facial impact, grasping the upper incisors moves the entire midface including the nasal bones, but not the zygomas. What fracture is this?",
+"o": [
+"Le Fort I",
+"Le Fort II",
+"Le Fort III",
+"Isolated nasal fracture"
+],
+"a": 1,
+"w": [
+"Le Fort I moves the maxillary alveolus and palate only.",
+null,
+"Le Fort III (craniofacial dissociation) moves the entire face including the zygomas.",
+"Nasal fractures don't cause maxillary mobility."
+],
+"e": "Le Fort I: horizontal fracture above the teeth, mobile palate. Le Fort II: pyramidal, involving the nasal bridge and medial orbits, mobile maxilla and nose. Le Fort III: craniofacial dissociation through the zygomatic arches and orbits. Rosen's describes the test of grasping the incisors. Associated risks: airway compromise, CSF leak, ocular injury.",
+"p": [
+"Avoid nasal tubes in midface fractures with possible cribriform plate injury."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, p 372"
+]
+},
+{
+"id": "tra-26",
+"s": "trauma",
+"t": "Retrobulbar haemorrhage",
+"y": "scq",
+"d": "advanced",
+"g": [
+"facial",
+"ophthalmology"
+],
+"q": "After facial trauma, a patient has a tense, proptotic eye, reduced visual acuity, an RAPD and intraocular pressure of 50 mmHg. What is the treatment?",
+"o": [
+"Topical timolol only and wait for ophthalmology",
+"Immediate lateral canthotomy and cantholysis",
+"CT first, then decide",
+"IV mannitol only"
+],
+"a": 1,
+"w": [
+"Medical therapy alone is inadequate for orbital compartment syndrome.",
+null,
+"Imaging delays sight-saving treatment; this is a clinical diagnosis.",
+"Mannitol may lower IOP slightly but doesn't decompress the orbit. Canthotomy should not be delayed."
+],
+"e": "Orbital compartment syndrome from retrobulbar haemorrhage threatens the optic nerve within about 90–120 minutes. Rosen's notes a large retrobulbar haematoma may cause exophthalmos. Lateral canthotomy and inferior cantholysis decompress the orbit. Indications: decreased vision, proptosis, RAPD, raised IOP, ophthalmoplegia.",
+"p": [
+"Unconscious patient with a tense, proptotic eye: don't wait for vision testing."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, p 372; Ch 71 Ophthalmology"
+]
+},
+{
+"id": "tra-27",
+"s": "trauma",
+"t": "Penetrating neck injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"neck"
+],
+"q": "A stable patient has a stab wound penetrating platysma in zone II of the neck, with no hard signs. What is the current recommended approach?",
+"o": [
+"Mandatory surgical exploration for all zone II injuries",
+"'No-zone' approach: CT angiography of the neck to guide management, with surgery for hard signs",
+"Local wound exploration in ED and discharge if no bleeding",
+"Probe the wound in ED"
+],
+"a": 1,
+"w": [
+"Mandatory exploration has been replaced by selective management.",
+null,
+"Bedside probing beyond platysma is unsafe and misses vascular and aerodigestive injury. CTA is needed.",
+"Probing can dislodge clot and cause bleeding."
+],
+"e": "Traditionally neck zones (I: clavicle to cricoid; II: cricoid to angle of mandible; III: above the angle) guided management, with mandatory exploration of zone II. Rosen's describes zones I and III as more surgically challenging. Modern practice uses a 'no-zone' approach: hard signs go to theatre; others get CTA. Hard signs: active bleeding, expanding haematoma, bruit, air bubbling, stridor, haematemesis, neurological deficit.",
+"p": [
+"Never probe a neck wound in the ED."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 421–425"
+]
+},
+{
+"id": "tra-28",
+"s": "trauma",
+"t": "Extradural haematoma",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"head-injury"
+],
+"q": "A young man hit on the temple is briefly knocked out, recovers, then 2 hours later becomes drowsy with a dilated right pupil. What is the likely diagnosis?",
+"o": [
+"Acute subdural haematoma",
+"Extradural (epidural) haematoma from middle meningeal artery injury",
+"Diffuse axonal injury",
+"Concussion only"
+],
+"a": 1,
+"w": [
+"SDH is usually from bridging veins, with less lucid intervals; possible but less classic.",
+null,
+"DAI causes immediate coma without a lucid interval.",
+"Pupillary change indicates mass effect."
+],
+"e": "Extradural haematoma classically follows temporal bone fracture with middle meningeal artery tear. A lucid interval occurs in a minority (Rosen's notes mental status may not be completely normal during it). CT shows a lens-shaped (biconvex) collection. Urgent evacuation gives excellent outcomes if done before herniation.",
+"p": [
+"Uncal herniation: ipsilateral dilated pupil, contralateral hemiparesis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, p 363"
+]
+},
+{
+"id": "tra-29",
+"s": "trauma",
+"t": "Raised ICP – osmotherapy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"head-injury"
+],
+"q": "A patient with severe TBI shows signs of herniation (unilateral fixed dilated pupil, extensor posturing) while awaiting neurosurgery. Which temporising measure is appropriate?",
+"o": [
+"Restrict fluids and lower BP",
+"Hyperosmolar therapy (e.g. 3% saline 250 mL or mannitol 0.25–1 g/kg), head-up 30°, and brief controlled hyperventilation (PaCO2 about 30–35 mmHg) as a bridge to surgery",
+"Prophylactic hyperventilation to PaCO2 25 for 24 hours",
+"IV dexamethasone 10 mg"
+],
+"a": 1,
+"w": [
+"Hypotension worsens secondary brain injury.",
+null,
+"Prolonged hyperventilation causes cerebral ischaemia.",
+"Steroids increase mortality in TBI (CRASH trial)."
+],
+"e": "Rosen's algorithm includes hyperventilation, mannitol (0.25–1.0 g/kg) and hypertonic saline for deterioration. Avoid hypotension (SBP under 100–110) and hypoxia. Brief hyperventilation is only a bridge. Definitive management is surgical decompression.",
+"p": [
+"Hypertonic saline is useful in hypotensive patients, as it doesn't cause diuresis."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, pp 344, 349",
+"Brain Trauma Foundation. Guidelines for the management of severe TBI, 4th ed (2016)"
+]
+},
+{
+"id": "tra-30",
+"s": "trauma",
+"t": "Cushing reflex",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"head-injury"
+],
+"q": "What does the Cushing reflex consist of, and what does it indicate?",
+"o": [
+"Tachycardia, hypotension: haemorrhage",
+"Hypertension, bradycardia and irregular respirations: raised ICP with impending herniation",
+"Hypotension and bradycardia: spinal injury",
+"Fever and tachycardia: infection"
+],
+"a": 1,
+"w": [
+"This is hypovolaemia.",
+null,
+"This describes neurogenic shock.",
+"This is sepsis or SIRS."
+],
+"e": "The Cushing reflex (Rosen's) is a late sign of raised ICP: rising BP (to maintain cerebral perfusion), reflex bradycardia, and irregular breathing. It indicates brainstem compression. Act immediately: osmotherapy and urgent neurosurgery.",
+"p": [
+"Don't treat Cushing hypertension with antihypertensives: treat the ICP."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, p 344"
+]
+},
+{
+"id": "tra-31",
+"s": "trauma",
+"t": "Geriatric head injury on anticoagulants",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"geriatric",
+"head-injury"
+],
+"q": "An 82-year-old on apixaban falls and hits her head. GCS 15, no LOC, normal examination. What is the most appropriate management?",
+"o": [
+"Discharge with head injury advice",
+"CT brain (anticoagulation is an indication regardless of symptoms)",
+"Repeat GCS in 4 hours, no CT",
+"Reverse apixaban empirically"
+],
+"a": 1,
+"w": [
+"Anticoagulated older patients have higher rates of intracranial bleeding, even when well.",
+null,
+"Anticoagulated older patients with head injury have a high risk of intracranial haemorrhage despite GCS 15. Guidelines (e.g. NICE CG176 2023) recommend CT.",
+"Reversal only if bleeding is confirmed or there are signs of deterioration."
+],
+"e": "Older age and anticoagulation increase the risk of intracranial haemorrhage after even minor head injury. Rosen's notes geriatric patients are more likely to be anticoagulated. Australian guidelines recommend CT for anticoagulated head-injured patients. Some centres also observe or rescan selected patients, as delayed haemorrhage is uncommon but described.",
+"p": [
+"Many falls in older people are caused by syncope: ask why they fell."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, pp 325, 328",
+"NSW Agency for Clinical Innovation. Initial management of closed head injury in adults, 2nd ed (2011)"
+]
+},
+{
+"id": "tra-32",
+"s": "trauma",
+"t": "Rib fractures in the elderly",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"geriatric",
+"thoracic"
+],
+"q": "A 79-year-old has three right rib fractures after a fall. She's comfortable at rest but can't cough effectively. What is the main risk and response?",
+"o": [
+"Low risk: discharge with paracetamol",
+"High risk of pneumonia, respiratory failure and death; admit, optimise analgesia (including regional blocks), physiotherapy and incentive spirometry",
+"Rib fixation for all",
+"Strapping the chest"
+],
+"a": 1,
+"w": [
+"Older patients have high morbidity with rib fractures.",
+null,
+"Fixation is for selected cases (flail chest).",
+"Strapping reduces ventilation and increases pneumonia."
+],
+"e": "In older people, each additional rib fracture increases mortality and pneumonia risk. Rosen's notes most elderly rib fractures follow falls. Aggressive multimodal analgesia (paracetamol, opioids, regional blocks such as serratus anterior or erector spinae plane blocks), physiotherapy, and early recognition of deterioration reduce complications. Scores such as STUMBL help predict risk.",
+"p": [
+"A poor cough is a warning sign: escalate analgesia."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 39 Geriatric Trauma, p 328",
+"Battle C et al. STUMBL score for blunt chest wall trauma. Crit Care 2014"
+]
+},
+{
+"id": "tra-33",
+"s": "trauma",
+"t": "Trauma in pregnancy – positioning",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pregnancy"
+],
+"q": "A woman at 30 weeks' gestation is hypotensive after a car crash, lying supine on a spinal board. What simple manoeuvre may improve her BP?",
+"o": [
+"Trendelenburg",
+"Manual left uterine displacement or tilting the board 15–30° to the left",
+"Lie her flat",
+"Raise the legs only"
+],
+"a": 1,
+"w": [
+"Head-down doesn't relieve aortocaval compression.",
+null,
+"Supine position causes aortocaval compression.",
+"Leg raise doesn't relieve the compression."
+],
+"e": "After about 20 weeks, the gravid uterus compresses the IVC and aorta when supine, reducing venous return by up to 30%. Rosen's notes tilting 30° to the left may relieve hypotension. Manual left uterine displacement is preferred during CPR as it allows good compressions. Resuscitating the mother is the best way to resuscitate the fetus.",
+"p": [
+"Pregnant women can lose a lot of blood before vital signs change; the fetus shows distress early."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, p 304"
+]
+},
+{
+"id": "tra-34",
+"s": "trauma",
+"t": "Placental abruption after trauma",
+"y": "scq",
+"d": "advanced",
+"g": [
+"pregnancy"
+],
+"q": "A woman at 28 weeks has minor abdominal trauma. She feels well. How long should cardiotocography (CTG) monitoring continue?",
+"o": [
+"No monitoring if she feels well and the fetal heart is present",
+"At least 4–6 hours; longer if there are contractions, uterine tenderness, bleeding or abnormal FHR",
+"15 minutes",
+"Only an ultrasound is needed"
+],
+"a": 1,
+"w": [
+"Abruption can occur after minor trauma.",
+null,
+"Placental abruption may only show after hours. At least 4–6 hours of CTG is recommended after 20–24 weeks.",
+"Ultrasound misses many abruptions."
+],
+"e": "Placental abruption can follow minor trauma and may be occult. Rosen's notes the diagnosis is clinical and ultrasound and Kleihauer–Betke testing are of limited value. Rosen's recommends cardiotocographic monitoring for a minimum of 4 hours. Continuous CTG for at least 4–6 hours from 20–24 weeks detects most; prolong if abnormal. Give anti-D to RhD-negative women; Kleihauer quantifies fetomaternal haemorrhage to guide the dose.",
+"p": [
+"Frequent contractions after trauma predict abruption."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 298, 303"
+]
+},
+{
+"id": "tra-35",
+"s": "trauma",
+"t": "Perimortem caesarean section",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"pregnancy",
+"cardiac-arrest"
+],
+"q": "A woman at about 34 weeks arrests after trauma. CPR has been under way for 2 minutes. What is the recommendation regarding resuscitative hysterotomy?",
+"o": [
+"Wait 20 minutes",
+"Begin hysterotomy (perimortem caesarean) by 4 minutes of arrest, aiming for delivery by 5 minutes, primarily to improve maternal resuscitation",
+"Never in trauma",
+"Only if the fetus is viable on ultrasound"
+],
+"a": 1,
+"w": [
+"Too late for maternal benefit.",
+null,
+"It's indicated in trauma too.",
+"Don't delay for ultrasound; it's a maternal resuscitation procedure."
+],
+"e": "For pregnancy beyond about 20 weeks (fundus at or above the umbilicus), resuscitative hysterotomy is recommended if there is no ROSC within 4 minutes, with delivery by 5 minutes. Emptying the uterus relieves aortocaval compression and improves CPR effectiveness. Rosen's notes the ability to perform an immediate caesarean is necessary. Don't move the patient: do it where she is.",
+"p": [
+"Fundal height at the umbilicus is about 20 weeks."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, p 299",
+"ANZCOR Guideline 11.10 – Resuscitation in Special Circumstances"
+]
+},
+{
+"id": "tra-36",
+"s": "trauma",
+"t": "Pelvic binder placement",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"pelvis"
+],
+"q": "Where should a pelvic binder be centred?",
+"o": [
+"Over the iliac crests",
+"Over the greater trochanters",
+"Over the umbilicus",
+"Over the lower lumbar spine"
+],
+"a": 1,
+"w": [
+"Placement over the iliac crests is too high and may widen the pelvic ring.",
+null,
+"Placing it at the iliac crests or umbilicus fails to close the pelvic ring and may widen the fracture.",
+"It must be anterior over the trochanters to compress the pelvic ring."
+],
+"e": "Pelvic binders (or a sheet with clamps, as Rosen's describes) should be centred over the greater trochanters to reduce pelvic volume and tamponade venous bleeding. Apply in suspected unstable pelvic fracture with haemodynamic instability, before imaging. Internally rotate and tie the feet together to help. Avoid repeated pelvic springing.",
+"p": [
+"Binder too high is a common error."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, p 668"
+]
+},
+{
+"id": "tra-37",
+"s": "trauma",
+"t": "Inhalation injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"burns",
+"airway"
+],
+"q": "A man from an enclosed-space house fire has singed nasal hair, carbonaceous sputum and a hoarse voice. What is the priority?",
+"o": [
+"Observe; symptoms will settle",
+"Early intubation by an experienced operator with a large ETT, before airway oedema progresses",
+"Nebulised salbutamol only",
+"High-flow oxygen and discharge"
+],
+"a": 1,
+"w": [
+"Upper airway oedema can progress rapidly over hours.",
+null,
+"Salbutamol doesn't address upper airway oedema.",
+"He needs airway management and monitoring for CO or cyanide."
+],
+"e": "Inhalation injury (Rosen's describes the pathophysiology) includes thermal upper airway injury, chemical lower airway injury, and systemic toxins (CO, cyanide). Signs of airway burns (hoarseness, stridor, singed hair, soot, facial burns, enclosed space) suggest early intubation. Delay makes intubation much harder. Use a large ETT (8.0 or more) to allow bronchoscopy. Check COHb and lactate.",
+"p": [
+"A hoarse voice after a fire is a warning sign."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, pp 809, 811"
+]
+},
+{
+"id": "tra-38",
+"s": "trauma",
+"t": "Escharotomy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"burns"
+],
+"q": "A patient with full-thickness circumferential chest burns becomes difficult to ventilate with rising peak pressures. What is the treatment?",
+"o": [
+"Increase PEEP",
+"Chest escharotomy",
+"Bronchodilators",
+"Increase tidal volume"
+],
+"a": 1,
+"w": [
+"Doesn't address chest wall restriction.",
+null,
+"The problem is restricted chest wall compliance, not bronchospasm.",
+"Higher volumes raise airway pressure further without relieving the restriction. Escharotomy does."
+],
+"e": "Circumferential full-thickness burns form inelastic eschar. On the chest, this restricts ventilation; on limbs, it causes compartment syndrome. Escharotomy (Rosen's) is incision through the eschar along mid-axillary lines and across the chest. It's relatively painless through full-thickness burn. Discuss with the burns unit.",
+"p": [
+"Check limb perfusion hourly in circumferential limb burns."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, p 815"
+]
+},
+{
+"id": "tra-39",
+"s": "trauma",
+"t": "Burns unit referral",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"burns"
+],
+"q": "Which burn meets ANZBA criteria for referral to a burns unit?",
+"o": [
+"Superficial (epidermal) burn of 15% TBSA",
+"Partial-thickness burn of 6% TBSA to the hand and face",
+"2% superficial partial thickness to the forearm in an adult",
+"Sunburn"
+],
+"a": 1,
+"w": [
+"Epidermal (superficial) burns aren't counted in TBSA.",
+null,
+"Small burns in non-special areas can be managed locally.",
+"Superficial (erythema-only) burns are excluded from TBSA calculations for referral."
+],
+"e": "ANZBA referral criteria include: burns over 10% TBSA in adults (5% in children); full thickness over 5%; burns to special areas (face, hands, feet, genitalia, perineum, major joints); circumferential burns; electrical, chemical, inhalation injuries; burns in pregnancy, the very young or old, or with comorbidities or trauma; and suspected non-accidental injury.",
+"p": [
+"Don't include erythema in TBSA when calculating fluids."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, p 808",
+"Australian and New Zealand Burn Association. Emergency Management of Severe Burns (EMSB) course manual"
+]
+},
+{
+"id": "tra-40",
+"s": "trauma",
+"t": "Primary survey priorities",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"primary-survey"
+],
+"q": "A motorcyclist arrives with massive bleeding from a mangled leg, an obstructed airway and a GCS of 9. According to the <C>ABCDE approach, what comes first?",
+"o": [
+"Intubate",
+"Control catastrophic external haemorrhage (tourniquet), then airway with c-spine protection",
+"CT scan",
+"Assess GCS"
+],
+"a": 1,
+"w": [
+"Catastrophic haemorrhage is addressed first or simultaneously.",
+null,
+"CT comes after stabilisation.",
+"Disability assessment follows ABC."
+],
+"e": "Modern trauma care puts control of catastrophic external haemorrhage first (<C>ABCDE), as exsanguination can kill faster than airway problems. In practice, a team works in parallel: one member applies a tourniquet while another manages the airway. Rosen's describes the primary survey approach.",
+"p": [
+"In a team, horizontal (parallel) resuscitation saves time."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, p 291",
+"American College of Surgeons. ATLS 10th ed (2018)"
+]
+},
+{
+"id": "tra-41",
+"s": "trauma",
+"t": "Tension pneumothorax signs",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"thoracic"
+],
+"q": "Which clinical finding is most suggestive of tension pneumothorax in a ventilated trauma patient?",
+"o": [
+"Gradual desaturation over hours",
+"Sudden hypotension and rising airway pressures, with unilateral absent breath sounds",
+"Bilateral wheeze",
+"Hypertension"
+],
+"a": 1,
+"w": [
+"Tension develops quickly in ventilated patients.",
+null,
+"Bilateral wheeze suggests bronchospasm.",
+"Tension causes hypotension."
+],
+"e": "In ventilated patients, tension pneumothorax develops rapidly with hypotension, hypoxia, rising airway pressures, unilateral reduced air entry and possibly tracheal deviation (late) and distended neck veins. Treat immediately with decompression: finger thoracostomy in ventilated patients, or needle decompression (4th/5th intercostal space anterior axillary line preferred).",
+"p": [
+"Don't wait for an X-ray to confirm a tension pneumothorax."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 431, 437"
+]
+},
+{
+"id": "tra-42",
+"s": "trauma",
+"t": "Pancreatic and duodenal injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"abdominal"
+],
+"q": "A child has epigastric pain after a bicycle handlebar injury. Initial CT is subtle and amylase is mildly raised. What injury is classically missed?",
+"o": [
+"Spleen",
+"Duodenal or pancreatic injury",
+"Liver",
+"Kidney"
+],
+"a": 1,
+"w": [
+"Splenic injury is usually obvious on CT.",
+null,
+"Liver injuries are usually seen.",
+"Renal injuries cause haematuria and show on CT."
+],
+"e": "Handlebar injuries compress the duodenum and pancreas against the spine. Duodenal haematoma or perforation and pancreatic transection can be subtle on early CT and amylase is unreliable early. Repeat imaging or serial assessment is needed if suspicion persists.",
+"p": [
+"Handlebar mark on the abdomen: think pancreas and duodenum."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, p 462; Ch 38 Pediatric Trauma"
+]
+},
+{
+"id": "tra-43",
+"s": "trauma",
+"t": "Haemorrhagic shock in trauma SAQ",
+"y": "saq",
+"d": "fellowship",
+"g": [
+"shock",
+"primary-survey"
+],
+"q": "A 35-year-old pedestrian struck at 60 km/h arrives with HR 135, BP 80/50, GCS 13. Outline your approach to finding and controlling the source of bleeding, and your resuscitation strategy.",
+"m": [
+[
+"Sources: chest (CXR/eFAST), abdomen (FAST), pelvis (X-ray/binder), long bones, external ('blood on the floor and four more')",
+2,
+[
+"chest",
+"abdomen",
+"pelvis",
+"long bone",
+"external",
+"floor"
+]
+],
+[
+"Control: direct pressure/tourniquet, pelvic binder, splint long bones",
+1,
+[
+"tourniquet",
+"binder",
+"splint",
+"pressure"
+]
+],
+[
+"Activate MTP; balanced blood products, TXA within 3 h",
+2,
+[
+"mtp",
+"massive",
+"txa",
+"tranexamic",
+"plasma"
+]
+],
+[
+"Permissive hypotension (no TBI evident? GCS 13 so caution: aim SBP ~100 if TBI suspected)",
+1,
+[
+"permissive",
+"hypotension",
+"sbp"
+]
+],
+[
+"Prevent the lethal triad: warm, correct calcium, acidosis",
+1,
+[
+"hypotherm",
+"calcium",
+"acidosis",
+"warm"
+]
+],
+[
+"Early definitive control: theatre/angioembolisation; trauma team leader coordination",
+1,
+[
+"theatre",
+"surgery",
+"angio",
+"emboli"
+]
+]
+],
+"e": "Five sites: chest, abdomen, pelvis, long bones, external. eFAST and pelvic X-ray in the resuscitation bay identify the source in unstable patients. Damage control resuscitation: balanced transfusion, TXA (CRASH-2), permissive hypotension (unless TBI), avoid crystalloid, warm, calcium, rapid surgical or interventional control. With possible TBI (GCS 13), avoid hypotension.",
+"p": [
+"Hypotension in trauma is haemorrhage until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, p 291; Ch 6 Shock",
+"CRASH-2 collaborators. Lancet 2010",
+"National Blood Authority. PBM Guidelines Module 1"
+]
+},
+{
+"id": "tra-44",
+"s": "trauma",
+"t": "Severe TBI management SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"head-injury"
+],
+"q": "A 25-year-old with isolated severe TBI (GCS 6) has been intubated. List your physiological targets in the ED to prevent secondary brain injury.",
+"m": [
+[
+"SBP ≥100–110 mmHg (MAP ≥80); avoid any hypotension",
+2,
+[
+"sbp",
+"100",
+"110",
+"map",
+"hypotension"
+]
+],
+[
+"SpO2 >94% / PaO2 >80 mmHg; avoid hypoxia",
+1,
+[
+"spo2",
+"oxygen",
+"hypox"
+]
+],
+[
+"Normocapnia PaCO2 35–40 mmHg (avoid prophylactic hyperventilation)",
+1,
+[
+"35",
+"40",
+"normocapn",
+"pco2"
+]
+],
+[
+"Head-up 30°, neutral neck, tube ties not compressing jugular veins",
+1,
+[
+"head up",
+"30",
+"neck",
+"jugular"
+]
+],
+[
+"Glucose normal (avoid hypo/hyperglycaemia); normothermia; sodium 140–150 if osmotherapy",
+1,
+[
+"glucose",
+"temperature",
+"sodium"
+]
+],
+[
+"Adequate sedation/analgesia; seizure prophylaxis (levetiracetam/phenytoin) for 7 days; urgent CT and neurosurgery",
+2,
+[
+"sedation",
+"seizure",
+"levetiracetam",
+"phenytoin",
+"neurosurg"
+]
+]
+],
+"e": "A single episode of hypotension or hypoxia doubles mortality in severe TBI. Brain Trauma Foundation guidance: SBP of 100 mmHg or more (110 or more for ages 15–49 or over 70), avoid hypoxia, normocapnia, head-up, seizure prophylaxis for 7 days, avoid hyperthermia and steroids. Rosen's 8th ed (2014) uses an SBP floor of 90 mmHg; current BTF (2016) targets are higher, as used here. Rosen's also notes hypotension or hypoxia roughly doubles mortality.",
+"p": [
+"Hypotension in TBI is rarely from the head injury: look for bleeding."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, pp 343, 349–350",
+"Brain Trauma Foundation. Guidelines for the management of severe TBI, 4th ed (2016)"
+]
+},
+{
+"id": "tra-45",
+"s": "trauma",
+"t": "Trauma in pregnancy SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"pregnancy"
+],
+"q": "A woman at 32 weeks is in a moderate-speed car crash. She has abdominal pain but stable observations. List five specific aspects of assessment and management in addition to the standard trauma approach.",
+"m": [
+[
+"Left lateral tilt/manual uterine displacement to avoid aortocaval compression",
+1,
+[
+"tilt",
+"left",
+"uterine displacement"
+]
+],
+[
+"Early obstetric involvement and fetal assessment (FHR, CTG for at least 4–6 h)",
+1,
+[
+"obstetric",
+"ctg",
+"fetal"
+]
+],
+[
+"Assess for abruption (pain, bleeding, contractions, uterine tenderness) and uterine rupture",
+1,
+[
+"abruption",
+"rupture",
+"contraction"
+]
+],
+[
+"Kleihauer–Betke and anti-D immunoglobulin if RhD negative",
+1,
+[
+"kleihauer",
+"anti-d",
+"rh"
+]
+],
+[
+"Don't withhold necessary imaging (CT if indicated); shield where possible",
+1,
+[
+"ct",
+"imaging",
+"radiation"
+]
+],
+[
+"Recognise physiological changes: increased HR, lower BP, increased blood volume masking shock; higher aspiration risk; lower PaCO2 normal",
+1,
+[
+"physiolog",
+"blood volume",
+"aspiration"
+]
+]
+],
+"e": "Rosen's covers anatomical and physiological changes: increased blood volume (masks blood loss), compensated respiratory alkalosis (PaCO2 about 30 mmHg is normal), aortocaval compression, increased aspiration risk. Abruption is the main fetal threat after minor trauma. Necessary radiological investigations should not be withheld: maternal wellbeing comes first.",
+"p": [
+"The fetus may be in distress before maternal vital signs change."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 296–298, 303–304"
+]
+},
+{
+"id": "tra-46",
+"s": "trauma",
+"t": "Burns resuscitation SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"burns"
+],
+"q": "An 80-kg man has 30% TBSA partial- and full-thickness flame burns, 2 hours ago. (a) Calculate fluid requirements for the first 24 hours using the modified Parkland formula. (b) How would you monitor adequacy? (c) List three other immediate management priorities.",
+"m": [
+[
+"3 mL × 80 kg × 30% = 7200 mL over 24 h from time of burn (ANZBA/EMSB); half (3600 mL) in first 8 h from burn",
+2,
+[
+"7200",
+"3600",
+"3 ml",
+"parkland"
+]
+],
+[
+"Given 2 h after the burn, 3600 mL needs to be given over the remaining 6 h",
+1,
+[
+"6 hour",
+"remaining"
+]
+],
+[
+"Urine output target 0.5 mL/kg/h (about 40 mL/h); adjust fluid to response",
+2,
+[
+"urine",
+"0.5",
+"40"
+]
+],
+[
+"Airway assessment (inhalation injury), analgesia (IV opioid), cooling the burn (20 min cool running water within 3 h) and keep patient warm",
+2,
+[
+"airway",
+"analgesia",
+"cool",
+"warm"
+]
+],
+[
+"Escharotomy if circumferential; tetanus; referral to burns unit",
+1,
+[
+"escharotomy",
+"tetanus",
+"burns unit"
+]
+]
+],
+"e": "ANZBA EMSB uses 3 mL/kg/%TBSA of Hartmann's for adults (2 mL in some updated versions; local protocols vary), half in the first 8 hours from the time of burn, adjusted to urine output 0.5 mL/kg/h (1 mL/kg/h in children). Avoid fluid creep. Cool the burn (not the patient) with running water for 20 minutes within 3 hours.",
+"p": [
+"Fluid timing starts from the time of the burn, not arrival."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, pp 808, 811–812, 815",
+"Australian and New Zealand Burn Association. EMSB course manual"
+]
+},
+{
+"id": "tra-47",
+"s": "trauma",
+"t": "Mechanism and occult injury in children",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"paediatric"
+],
+"q": "Why are children more likely than adults to have significant internal injuries without rib fractures?",
+"o": [
+"Their ribs are more brittle",
+"Their chest wall is more compliant, so energy transmits to underlying organs without fracturing ribs",
+"They have more fat",
+"Their organs are smaller"
+],
+"a": 1,
+"w": [
+"Children's ribs are more elastic, not brittle.",
+null,
+"Children have less protective fat and muscle.",
+"Proportionally larger solid organs (liver, spleen) are less protected."
+],
+"e": "Paediatric anatomy: compliant chest wall (pulmonary contusion without rib fractures), relatively large solid organs and less protective musculature, large head-to-body ratio (head injury), and strong compensation (hypotension is late). Rib fractures in a child indicate high force, or non-accidental injury in infants.",
+"p": [
+"In infants, rib fractures (especially posterior) are highly specific for abuse."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, pp 306, 318"
+]
+},
+{
+"id": "tra-48",
+"s": "trauma",
+"t": "REBOA",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"shock",
+"vascular"
+],
+"q": "What is the role of REBOA (resuscitative endovascular balloon occlusion of the aorta) in trauma?",
+"o": [
+"Definitive haemorrhage control",
+"A temporising bridge to definitive control for non-compressible torso or pelvic haemorrhage in selected centres; zone III for pelvic bleeding",
+"Recommended for all trauma arrests",
+"Used for head injury"
+],
+"a": 1,
+"w": [
+"It's temporary; it buys time.",
+null,
+"Evidence is mixed; the UK-REBOA trial (2023) suggested possible harm.",
+"No role in head injury."
+],
+"e": "REBOA inflates a balloon in the aorta: zone I (thoracic, for abdominal haemorrhage) or zone III (infrarenal, for pelvic haemorrhage). It raises proximal pressure and reduces distal bleeding but causes ischaemia, so it is time-limited. The UK-REBOA RCT found no benefit and possible harm when added to standard care. Use is limited to experienced trauma systems.",
+"p": [
+"Know your institution's capability: pelvic packing and angioembolisation are alternatives."
+],
+"r": [
+"Jansen JO et al. UK-REBOA trial. JAMA 2023",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, p 668"
+]
+},
+{
+"id": "tra-49",
+"s": "trauma",
+"t": "Concussion advice",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"head-injury"
+],
+"q": "A 19-year-old footballer has a concussion with a normal CT. What return-to-play advice is appropriate?",
+"o": [
+"Return to play today if feeling fine",
+"A graded return-to-sport programme after an initial period of relative rest (24–48 hours), progressing only when symptom-free at each stage; no same-day return",
+"Strict bed rest for 2 weeks",
+"No restrictions"
+],
+"a": 1,
+"w": [
+"Same-day return is prohibited after diagnosed concussion.",
+null,
+"Prolonged strict rest delays recovery.",
+"Graded return is needed."
+],
+"e": "The international consensus on concussion in sport (Amsterdam 2022) recommends relative rest for 24–48 hours, gradual return to activity, and a graded return to sport with progression after 24 hours symptom-free at each stage. Australian sporting codes have mandatory minimum stand-down periods. Watch for persistent symptoms and refer.",
+"p": [
+"'If in doubt, sit them out.'"
+],
+"r": [
+"Patricios JS et al. Consensus statement on concussion in sport: Amsterdam 2022. Br J Sports Med 2023",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 41 Head Injury, p 354"
+]
+},
+{
+"id": "tra-50",
+"s": "trauma",
+"t": "Spinal immobilisation",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"spine"
+],
+"q": "Which statement about spinal immobilisation is supported by current evidence?",
+"o": [
+"Rigid collars and long spine boards should be used for all trauma patients for hours",
+"Long boards should be used for extrication only, with patients removed promptly; selective immobilisation using clinical criteria reduces harm",
+"Collars improve neurological outcome",
+"Collars prevent aspiration"
+],
+"a": 1,
+"w": [
+"Prolonged immobilisation causes pressure injuries, discomfort, respiratory compromise and raised ICP.",
+null,
+"There's no high-quality evidence that collars improve outcome.",
+"Collars can increase aspiration risk."
+],
+"e": "Spinal motion restriction is now used selectively. Long boards are extrication devices; remove patients promptly to a scoop or mattress. Rigid collars can raise ICP and cause pressure injury; some Australian services have moved away from them. Rosen's describes clinical decision rules for clearance.",
+"p": [
+"Time on the board matters: pressure injuries start within 30 minutes."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 43 Spinal Injuries, pp 402, 416",
+"Australian Resuscitation Council / ANZCOR Guideline 9.1.6 – Management of Suspected Spinal Injury"
+]
+}
 ]

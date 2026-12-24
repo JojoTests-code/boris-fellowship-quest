@@ -92,7 +92,7 @@ null,
 "Feeding protein worsens hyperammonaemia.",
 null,
 "Not the acute priority.",
-"Not the priority."
+"Ammonia testing comes first. EEG doesn't diagnose a urea cycle disorder."
 ],
 "e": "Urea cycle disorders present after a few days of protein feeding with encephalopathy and central hyperventilation (respiratory alkalosis). Ammonia above about 200 µmol/L is an emergency. Rosen's lists inborn errors of metabolism in the differential of the sick neonate. Neurological outcome depends on how long ammonia stays high, so haemodialysis may be needed.",
 "p": [
@@ -126,7 +126,7 @@ null,
 "Not supported. Most infants do well with standard care.",
 null,
 "No evidence of benefit without hypoxaemia.",
-"Not shown."
+"PARIS showed no mortality difference. HFNC reduced treatment failure."
 ],
 "e": "PARIS (Franklin et al., NEJM 2018, n=1,472) found less escalation of care with HFNC in hypoxaemic infants on the ward. Kepreotes et al. (Lancet 2017) supported using HFNC as rescue therapy. Australian bronchiolitis guidelines recommend standard oxygen to keep SpO2 ≥90% and HFNC for those who fail it. Avoid salbutamol, steroids, adrenaline and routine chest X-rays.",
 "p": [
@@ -158,7 +158,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"PECARN FLUID found no significant difference in neurological outcome between fast and slow rates.",
 null,
 "Not shown. Most protocols use isotonic fluids.",
 "Shocked children still need boluses."
@@ -391,7 +391,7 @@ null,
 "w": [
 "Abruption can occur after minor trauma, with delayed signs.",
 null,
-"Not indicated.",
+"Pelvic X-ray adds radiation and doesn't detect abruption. CTG monitoring is needed.",
 "Inadequate. Intermittent auscultation misses abruption."
 ],
 "e": "Rosen's describes placental abruption occurring even after minor trauma, with fetal monitoring as the most sensitive early indicator. Viable gestations (about ≥20–24 weeks) need a minimum period of CTG monitoring. Abnormal uterine activity, tenderness or bleeding prolong it. Rh-negative women need anti-D, with a Kleihauer test to quantify fetomaternal haemorrhage.",
@@ -424,7 +424,7 @@ null,
 "w": [
 "PDPH is positional and does not cause severe hypertension.",
 null,
-"Unsafe.",
+"Postpartum pre-eclampsia can progress to eclampsia and stroke.",
 "Vasoconstrictors are dangerous if RCVS or pre-eclampsia is present."
 ],
 "e": "Pre-eclampsia and eclampsia can present up to 6 weeks postpartum. The postpartum period also raises the risk of CVST, RCVS, PRES and stroke. A non-positional headache with hypertension and neurological symptoms needs treatment of the BP, seizure prophylaxis and imaging. Rosen's discusses headache in pregnancy-related hypertensive disorders.",
@@ -456,7 +456,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Unsafe.",
+"Invasive GAS with septic shock needs IV penicillin plus clindamycin and resuscitation.",
 null,
 "Maternal and neonatal iGAS triggers contact management.",
 "Antibiotics come first."
@@ -669,7 +669,7 @@ null,
 ],
 "q": "A 65-year-old wakes with right hemiparesis and aphasia; last known well 9 hours ago at bedtime. CT shows no haemorrhage. Which pathway may still allow thrombolysis?",
 "o": [
-"None — unknown onset excludes thrombolysis",
+"No thrombolysis: unknown onset time always excludes it",
 "Advanced imaging selection: MRI DWI–FLAIR mismatch (WAKE-UP) or CT perfusion/MRI penumbral mismatch within 9 hours of the midpoint of sleep (EXTEND)",
 "Thrombolysis without imaging",
 "Aspirin only"
@@ -714,7 +714,7 @@ null,
 "Superseded by 2022–2023 RCTs.",
 null,
 "Reasonable if eligible, but thrombectomy adds benefit.",
-"Not first-line."
+"Craniectomy is for malignant oedema later, not a substitute for reperfusion."
 ],
 "e": "Several RCTs (SELECT2, ANGEL-ASPECT, RESCUE-Japan LIMIT, TENSION) showed benefit from thrombectomy for large ischaemic cores (ASPECTS 3–5). Discuss with the comprehensive stroke centre rather than excluding these patients locally.",
 "p": [
@@ -780,7 +780,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown in ULTRA.",
+"ULTRA found no improvement in functional outcome with routine TXA.",
 null,
 "Oral or NG route. IV causes hypotension.",
 "Harmful to cerebral perfusion."
@@ -989,14 +989,14 @@ null,
 ],
 "q": "A patient in septic shock needs noradrenaline 0.3 µg/kg/min for 5 hours despite fluids. What is the evidence-based role of hydrocortisone?",
 "o": [
-"None",
+"No steroids, as they increase mortality in septic shock",
 "Hydrocortisone (e.g. 200 mg/day) is suggested for ongoing vasopressor need: ADRENAL showed faster shock resolution but no 90-day mortality benefit; APROCCHSS (with fludrocortisone) showed reduced mortality",
 "Dexamethasone 20 mg",
 "Only if random cortisol <100"
 ],
 "a": 1,
 "w": [
-"SSC 2021 suggests steroids for ongoing vasopressor requirement.",
+"Steroids don't increase mortality. They speed shock reversal (ADRENAL), and SSC 2021 suggests them.",
 null,
 "Not the regimen studied.",
 "Cortisol testing is not required before starting."
@@ -1176,7 +1176,7 @@ null,
 "Increased mortality in OSCILLATE.",
 null,
 "Improves oxygenation without a mortality benefit.",
-"ART showed harm."
+"The ART trial showed increased mortality with routine recruitment manoeuvres."
 ],
 "e": "PROSEVA (Guérin et al., NEJM 2013) found that early, prolonged prone positioning in moderate to severe ARDS (P/F <150) roughly halved 28-day mortality. Combine it with low tidal volumes (6 mL/kg PBW) and plateau pressure under 30 cmH2O. Rosen's covers lung-protective ventilation.",
 "p": [
@@ -1244,8 +1244,8 @@ null,
 "w": [
 "NIV with large tidal volumes in hypoxaemic failure was associated with worse outcomes.",
 null,
-"Inadequate.",
-"Not appropriate."
+"A venturi mask delivers lower FiO2 than his current support.",
+"Tracheostomy isn't an emergency airway strategy for hypoxaemic respiratory failure."
 ],
 "e": "In FLORALI (Frat et al., NEJM 2015), HFNO was associated with lower mortality in acute hypoxaemic, non-hypercapnic respiratory failure. NIV remains first-line for hypercapnic COPD and cardiogenic pulmonary oedema. The ROX index can help predict HFNO failure. Rosen's discusses high-flow oxygen.",
 "p": [
@@ -1347,7 +1347,7 @@ null,
 "w": [
 "Appropriate for intermediate risk, not very high risk.",
 null,
-"Unsafe.",
+"Ongoing pain with dynamic ST changes and a rising troponin is very-high-risk NSTEACS.",
 "Not indicated without ST elevation (or a posterior STEMI equivalent)."
 ],
 "e": "Refractory ischaemia often indicates an occlusion MI without diagnostic ST elevation, for example circumflex occlusion. The 2023 ESC guidelines recommend immediate angiography for very-high-risk patients. Look for posterior STEMI with posterior leads. Rosen's describes risk-stratified invasive strategies.",
@@ -1452,7 +1452,7 @@ null,
 "Continuous-flow devices often give no palpable pulse. Unnecessary compressions risk dislodging the device.",
 null,
 "Only for shockable rhythms, after assessment.",
-"Dangerous."
+"Disconnecting the controller stops the pump and can be fatal."
 ],
 "e": "LVAD complications include pump thrombosis (haemolysis, high power), bleeding (GI or AVMs on anticoagulation), driveline infection, arrhythmias, RV failure and suction events. Rosen's discusses LVAD assessment. AHA guidance supports compressions only if the patient is unresponsive and both flow and perfusion are absent.",
 "p": [

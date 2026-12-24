@@ -245,7 +245,7 @@ null,
 "a": 2,
 "w": [
 "Count each: confusion, urea over 7, RR 30 or more, BP (SBP under 90 or DBP 60 or less), age 65 or over.",
-"Undercounts.",
+"Count all five: Confusion, Urea >7, RR ≥30, BP <90 systolic or ≤60 diastolic, age ≥65. He scores 1+1+1+1+1 = 5.",
 null,
 "Undercounts by one: the DBP of 55 counts."
 ],
@@ -435,14 +435,14 @@ null,
 "Continue the same antibiotics alone",
 "Intercostal drain insertion plus antibiotics with anaerobic cover; consider intrapleural tPA/DNase or surgery if drainage fails",
 "Diuretics",
-"Steroids"
+"Change antibiotics and repeat imaging in 1 week"
 ],
 "a": 1,
 "w": [
 "Infected pleural collections don't resolve with antibiotics alone.",
 null,
 "Diuretics don't treat infection.",
-"Steroids don't help empyema."
+"A septated, infected effusion won't clear with antibiotics alone. Source control (drainage) is needed now."
 ],
 "e": "Empyema (Rosen's: pus in the pleural space) or a complicated parapneumonic effusion (pH under 7.2) needs drainage. Septations may need intrapleural fibrinolytics (tPA plus DNase, from MIST2) or VATS. Antibiotics should cover community or hospital organisms and anaerobes (e.g. amoxicillin-clavulanate or ceftriaxone plus metronidazole), usually for several weeks.",
 "p": [
@@ -1413,7 +1413,7 @@ null,
 "Mild exacerbation is about over 75%.",
 "Moderate is roughly 50–75%.",
 null,
-"Far from normal."
+"A normal PEF is above 80% predicted. 35% is in the severe band, near life-threatening."
 ],
 "e": "Australian and BTS severity markers: moderate (PEF 50–75%), severe (PEF 33–50%), life-threatening (PEF under 33%). Many in severe distress can't perform PEF, and you shouldn't delay treatment to get it. Serial PEF helps monitor response. Rosen's notes perimenstrual drops in PEF in some women.",
 "p": [

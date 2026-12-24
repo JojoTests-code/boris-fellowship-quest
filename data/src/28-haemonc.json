@@ -45,14 +45,14 @@ null,
 "o": [
 "Higher-dose factor VIII",
 "A bypassing agent (recombinant factor VIIa or activated prothrombin complex concentrate), guided by the haemophilia centre",
-"Vitamin K",
+"High-dose factor VIII concentrate",
 "Platelets"
 ],
 "a": 1,
 "w": [
 "High-titre inhibitors neutralise factor VIII.",
 null,
-"Not relevant.",
+"A high-titre inhibitor neutralises infused factor VIII. Bypassing agents are needed.",
 "Platelet count is normal."
 ],
 "e": "Rosen's notes inhibitors complicate replacement therapy. Many patients now take emicizumab prophylaxis, which affects aPTT-based tests and interacts with aPCC (thrombotic microangiopathy risk): always ask the haemophilia centre before giving bypassing agents.",
@@ -82,10 +82,10 @@ null,
 ],
 "a": 1,
 "w": [
-"For haemophilia B.",
+"Factor IX treats haemophilia B, not von Willebrand disease.",
 null,
-"Not relevant.",
-"Not first-line."
+"VWD isn't a vitamin K-dependent factor deficiency.",
+"Platelets aren't first-line. DDAVP releases stored VWF in type 1."
 ],
 "e": "Desmopressin releases vWF from endothelial stores in type 1 disease (Rosen's). Watch for hyponatraemia; fluid restriction is needed after desmopressin. Type 2B or 3 may need vWF-containing concentrate.",
 "p": [
@@ -116,7 +116,7 @@ null,
 "w": [
 "HIT is prothrombotic.",
 null,
-"Cross-reacts.",
+"UFH cross-reacts with HIT antibodies and worsens thrombosis.",
 "May worsen thrombosis."
 ],
 "e": "Use the 4Ts score (thrombocytopenia, timing, thrombosis, other causes). HIT usually occurs 5–10 days after heparin starts. Rosen's describes HIT as a prothrombotic disorder. Don't start warfarin until platelets recover (venous limb gangrene).",
@@ -142,14 +142,14 @@ null,
 "o": [
 "Platelet transfusion",
 "Urgent plasma exchange (with steroids; caplacizumab per haematology); give FFP if exchange is delayed",
-"Antibiotics",
+"Platelet transfusion to keep platelets above 50",
 "IVIG alone"
 ],
 "a": 1,
 "w": [
 "Platelets may worsen thrombosis; give only for life-threatening bleeding.",
 null,
-"Not infection.",
+"Platelet transfusion in TTP may fuel microthrombosis. Plasma exchange is the treatment.",
 "Not first-line in TTP."
 ],
 "e": "TTP is caused by severe ADAMTS13 deficiency. Untreated mortality is very high. Rosen's describes TTP features; the classic pentad is often incomplete. The PLASMIC score helps estimate probability. Draw ADAMTS13 before plasma.",
@@ -182,7 +182,7 @@ null,
 "Transfused platelets are rapidly destroyed; use only for severe bleeding.",
 null,
 "Treatment is usually needed at this level.",
-"Not first-line."
+"Splenectomy is a later option for chronic refractory ITP, not emergency first-line."
 ],
 "e": "ITP is a diagnosis of exclusion: check the film (exclude TTP, leukaemia), HIV and HCV, medications. Rosen's describes ITP. Avoid antiplatelets and NSAIDs.",
 "p": [
@@ -246,7 +246,7 @@ null,
 "w": [
 "Delays are common and harmful.",
 null,
-"Usually inadequate.",
+"Vaso-occlusive pain usually needs parenteral opioids within 30–60 minutes.",
 "Over-hydration can cause acute chest syndrome."
 ],
 "e": "Rosen's describes vaso-occlusive crisis. Look for fever, chest symptoms, neurological signs, priapism and splenic enlargement. Avoid stigmatising language.",
@@ -272,14 +272,14 @@ null,
 "Treat as simple pneumonia with oral amoxicillin",
 "Acute chest syndrome: oxygen, antibiotics covering atypicals (e.g. ceftriaxone plus azithromycin), analgesia, incentive spirometry and early haematology input for transfusion or exchange",
 "Diuretics",
-"Discharge"
+"Diagnose a vaso-occlusive crisis and continue analgesia only"
 ],
 "a": 1,
 "w": [
-"Inadequate.",
+"Acute chest syndrome needs atypical cover, oxygen and consideration of transfusion.",
 null,
-"Not indicated.",
-"Unsafe."
+"Diuretics don't treat ACS.",
+"A new infiltrate with fever and hypoxia is acute chest syndrome, the leading cause of death in sickle cell disease."
 ],
 "e": "Acute chest syndrome is a leading cause of death in sickle cell disease (Rosen's). Worsening hypoxia needs exchange transfusion.",
 "p": [
@@ -311,7 +311,7 @@ null,
 "Reticulocytes are low and the spleen isn't enlarged.",
 null,
 "Doesn't cause sudden Hb fall with splenomegaly.",
-"No."
+"Hepatitis doesn't cause rapid splenomegaly with an Hb drop in a child with sickle cell disease."
 ],
 "e": "Splenic sequestration occurs mainly in young children before autosplenectomy (Rosen's). It can cause hypovolaemic shock. Teach parents to palpate the spleen.",
 "p": [
@@ -342,7 +342,7 @@ null,
 "w": [
 "Reticulocytes would be high.",
 null,
-"Gradual.",
+"Iron deficiency develops slowly and doesn't cause reticulocytopenia after a viral illness.",
 "Spleen enlarges and reticulocytes remain high."
 ],
 "e": "Parvovirus B19 infects erythroid precursors, causing transient red cell aplasia. In chronic haemolytic states this causes severe anaemia (Rosen's). Patients are infectious: isolate from pregnant staff.",
@@ -374,8 +374,8 @@ null,
 "w": [
 "Generally safe at therapeutic doses.",
 null,
-"Safe.",
-"Safe."
+"Amoxicillin is safe in G6PD deficiency.",
+"Ondansetron is safe in G6PD deficiency."
 ],
 "e": "Oxidant stress causes haemolysis in G6PD deficiency (Rosen's). Methylene blue is ineffective and can cause haemolysis in methaemoglobinaemia with G6PD deficiency. Check G6PD before rasburicase and primaquine.",
 "p": [
@@ -403,10 +403,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Opposite.",
+"Haemolysis raises LDH and consumes haptoglobin.",
 null,
 "Suggests marrow failure or iron deficiency.",
-"Non-specific."
+"Ferritin is an acute-phase reactant and non-specific."
 ],
 "e": "Then look for the cause: film (spherocytes, schistocytes, bite cells), direct antiglobulin test (immune vs non-immune), drugs, infection. Rosen's describes the evaluation of anaemia.",
 "p": [
@@ -437,8 +437,8 @@ null,
 "w": [
 "Not needed in a stable patient (PBM).",
 null,
-"Miss GI malignancy.",
-"Not indicated."
+"Iron deficiency in an older man needs GI investigation for malignancy.",
+"Marrow biopsy isn't needed for clear iron deficiency."
 ],
 "e": "Iron deficiency in men and postmenopausal women needs GI investigation. National Blood Authority patient blood management guidelines support restrictive transfusion. Rosen's describes iron deficiency.",
 "p": [
@@ -467,10 +467,10 @@ null,
 ],
 "a": 1,
 "w": [
-"For bleeding.",
+"Prothrombinex is for bleeding or urgent reversal, not an asymptomatic high INR.",
 null,
 "Not needed without bleeding.",
-"Unsafe."
+"An INR of 9.5 carries significant bleeding risk."
 ],
 "e": "Australasian consensus guidance (Tran et al.): for INR above 9 without bleeding, cease warfarin and give vitamin K, with the route and dose set by bleeding risk and local protocol; Prothrombinex-VF is reserved for bleeding or very high bleeding risk. Major bleeding: Prothrombinex-VF 25–50 IU/kg plus IV vitamin K 5–10 mg. Rosen's notes vitamin K reverses warfarin.",
 "p": [
@@ -496,14 +496,14 @@ null,
 "Wait for bone marrow results",
 "Suspect acute promyelocytic leukaemia: urgent haematology, start all-trans retinoic acid (ATRA) immediately on suspicion, and aggressively correct coagulopathy (cryoprecipitate, platelets, FFP)",
 "Heparin",
-"Discharge"
+"Platelet transfusion and outpatient haematology"
 ],
 "a": 1,
 "w": [
 "Early death from haemorrhage is common.",
 null,
-"Not indicated.",
-"Unsafe."
+"Heparin isn't routine in APML coagulopathy. Replace fibrinogen and platelets.",
+"APML is a haematological emergency. Early ATRA prevents fatal haemorrhage."
 ],
 "e": "APML is highly curable but early deaths from DIC-related haemorrhage are common. ATRA treatment is started on clinical suspicion. Avoid invasive procedures where possible.",
 "p": [
@@ -535,7 +535,7 @@ null,
 "Discrepancy has a known cause.",
 null,
 "Possible but less likely.",
-"Would lower SpO2."
+"Methaemoglobinaemia lowers SpO2 (towards 85%). Here SpO2 is normal while PaO2 is falsely low."
 ],
 "e": "Rosen's describes leukostasis (hyperleukocytosis). Transfusion increases viscosity. Also anticipate tumour lysis. Put the ABG sample on ice and analyse promptly.",
 "p": [
@@ -567,7 +567,7 @@ null,
 "Delay increases mortality.",
 null,
 "Possible later only for low-risk patients after assessment, per protocol.",
-"Unsafe."
+"Febrile neutropenia needs antibiotics within 60 minutes, even in well-looking patients."
 ],
 "e": "Febrile neutropenia is an oncological emergency. Rosen's describes infection in neutropenic patients. Australian eviQ and Therapeutic Guidelines support antibiotics within 1 hour. Add vancomycin for line infection, MRSA or haemodynamic instability.",
 "p": [
@@ -598,10 +598,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Opposite.",
+"Tumour lysis raises potassium and phosphate.",
 null,
 "Calcium falls (phosphate binds it).",
-"No."
+"TLS has characteristic derangements."
 ],
 "e": "Treatment (Rosen's):\n- Aggressive IV fluids.\n- Rasburicase (check G6PD).\n- Treat hyperkalaemia.\n- Dialysis for refractory cases.\nTreat hypocalcaemia only if symptomatic: giving calcium with high phosphate risks calcium phosphate deposition.",
 "p": [
@@ -632,8 +632,8 @@ null,
 "w": [
 "Only after rehydration, if fluid overloaded.",
 null,
-"Worsens it.",
-"Raises calcium."
+"Calcium worsens hypercalcaemia.",
+"Thiazides reduce calcium excretion and raise calcium."
 ],
 "e": "Rosen's describes hypercalcaemia of malignancy (often PTHrP mediated). Bisphosphonates take 2–4 days to act; calcitonin works within hours. Check renal function for bisphosphonate dosing.",
 "p": [
@@ -664,7 +664,7 @@ null,
 "May compromise lymphoma diagnosis; reserve for airway compromise or specific indications.",
 null,
 "Not first in stable patients.",
-"Not definitive."
+"Diuretics don't treat SVC obstruction, and they delay tissue diagnosis."
 ],
 "e": "Rosen's notes SVC syndrome is rarely an immediate emergency unless there is airway or cerebral compromise. Endovascular stenting gives rapid relief.",
 "p": [
@@ -688,14 +688,14 @@ null,
 "Red cell transfusion",
 "Plasmapheresis",
 "Heparin",
-"Steroids"
+"High-dose IV dexamethasone"
 ],
 "a": 1,
 "w": [
 "Increases viscosity.",
 null,
-"Not the treatment.",
-"Not definitive."
+"Heparin doesn't reduce viscosity.",
+"Steroids don't rapidly reduce IgM viscosity. Plasmapheresis does."
 ],
 "e": "Hyperviscosity from IgM paraprotein is most common in Waldenström's (Rosen's). Isovolaemic phlebotomy with saline replacement is a temporising option if plasmapheresis isn't immediately available.",
 "p": [
@@ -726,7 +726,7 @@ null,
 "Missed immune toxicity can be fatal.",
 null,
 "Immunotherapy isn't cytotoxic chemotherapy.",
-"Not the treatment."
+"Immune colitis needs steroids. Antibiotics alone don't treat it."
 ],
 "e": "Immune checkpoint inhibitors cause immune-related adverse events in any organ: colitis, pneumonitis, hepatitis, hypophysitis, adrenal insufficiency, type 1 diabetes, myocarditis. Ask every cancer patient what treatment they're on.",
 "p": [
@@ -749,16 +749,16 @@ null,
 ],
 "q": "A patient with active (non-GI) cancer has a new proximal DVT. What anticoagulation is generally recommended?",
 "o": [
-"No treatment",
+"Compression stockings and repeat ultrasound in a week",
 "LMWH or a DOAC (apixaban, rivaroxaban, edoxaban), considering bleeding risk, drug interactions and GI or GU tumours",
 "Aspirin",
 "Warfarin preferred"
 ],
 "a": 1,
 "w": [
-"High recurrence risk.",
+"Cancer-associated DVT has a high risk of recurrence and PE. It needs anticoagulation.",
 null,
-"Inadequate.",
+"Aspirin is inadequate for treating VTE.",
 "Less effective than LMWH in cancer."
 ],
 "e": "Trials (Hokusai-VTE Cancer, SELECT-D, CARAVAGGIO) support DOACs. GI and GU cancers have higher bleeding risk with some DOACs.",
@@ -822,7 +822,7 @@ null,
 "w": [
 "Fever can be the first sign of a serious reaction.",
 null,
-"Unsafe.",
+"Fever may be the first sign of haemolytic or septic reactions. Stop and assess.",
 "Not indicated without anaphylaxis."
 ],
 "e": "Febrile non-haemolytic reactions are common but are a diagnosis of exclusion. Rosen's describes transfusion reactions. Identification errors are the leading preventable cause of acute haemolytic reactions.",
@@ -851,10 +851,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not needed.",
+"Immunocompetent patients don't need irradiated products.",
 null,
-"Not needed.",
-"Not needed alone."
+"Iron deficiency doesn't impair immunity enough to need irradiated products.",
+"Age alone isn't an indication."
 ],
 "e": "TA-GVHD is almost always fatal. Rosen's lists indications for irradiated blood. In Australia, Lifeblood supplies irradiated components on request.",
 "p": [
@@ -886,8 +886,8 @@ null,
 "w": [
 "Doesn't replace fibrinogen.",
 null,
-"No.",
-"No."
+"Albumin contains no fibrinogen.",
+"Vitamin K doesn't replace fibrinogen."
 ],
 "e": "Fibrinogen falls early in major haemorrhage. Rosen's describes cryoprecipitate content (fibrinogen, factor VIII, vWF, factor XIII). Viscoelastic testing (ROTEM/TEG) guides targeted replacement.",
 "p": [

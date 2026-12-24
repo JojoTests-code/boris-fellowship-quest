@@ -1,1418 +1,1418 @@
 [
- {
-  "id": "pae-01",
-  "s": "paeds",
-  "t": "Bronchiolitis",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "management"
-  ],
-  "q": "A 4-month-old with bronchiolitis (day 3) has moderate work of breathing, is feeding at about 60% of normal, and SpO2 is 91–93% on room air. According to the Australasian (PREDICT) bronchiolitis guideline, what is the most appropriate management?",
-  "o": [
-   "Trial of salbutamol",
-   "Nebulised adrenaline",
-   "Supportive care: no supplemental oxygen at this saturation, nasogastric or IV hydration for inadequate feeding, monitoring for deterioration",
-   "Oral prednisolone",
-   "Chest X-ray and antibiotics"
-  ],
-  "a": 2,
-  "w": [
-   "Salbutamol has no benefit in bronchiolitis (PREDICT recommends against it).",
-   "Nebulised adrenaline is not recommended.",
-   null,
-   "Steroids are not recommended.",
-   "Routine CXR is not recommended and leads to unnecessary antibiotics."
-  ],
-  "e": "PREDICT (2016): bronchiolitis is a clinical diagnosis. Do not use salbutamol, adrenaline, steroids, hypertonic saline (in ED), antibiotics or routine CXR or viral testing. Oxygen is indicated when SpO2 is persistently < 90%. NG hydration is preferred to IV for infants needing hydration support. High-flow nasal cannula is for infants failing standard oxygen therapy (PARIS trials) and is not first-line. Risk factors for severe disease: prematurity, age < 10 weeks, chronic lung or heart disease, Aboriginal or Torres Strait Islander background, neuromuscular disease.",
-  "p": [
-   "Peak severity is usually days 2–3 of illness.",
-   "Apnoea is a risk in young infants and premature babies."
-  ],
-  "r": [
-   "O'Brien S, Borland ML, et al. Australasian bronchiolitis guideline (PREDICT). J Paediatr Child Health 2019",
-   "Franklin D et al. PARIS trial. NEJM 2018"
-  ]
- },
- {
-  "id": "pae-02",
-  "s": "paeds",
-  "t": "Paediatric DKA – cerebral oedema",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "drug-dosing"
-  ],
-  "q": "A 9-year-old (30 kg) being treated for DKA develops headache, bradycardia, hypertension and a falling GCS 4 hours into treatment. What is the most appropriate immediate therapy?",
-  "o": [
-   "Increase the IV fluid rate",
-   "Mannitol 0.5–1 g/kg IV over 10–15 minutes (or 3% saline 2.5–5 mL/kg), reduce fluid rate, elevate the head of bed, and seek senior or PICU help",
-   "Insulin bolus 0.1 U/kg",
-   "Sodium bicarbonate",
-   "CT brain before any treatment"
-  ],
-  "a": 1,
-  "w": [
-   "More fluid may worsen cerebral oedema.",
-   null,
-   "Insulin bolus is not recommended and increases the risk of cerebral oedema.",
-   "Bicarbonate is associated with cerebral oedema and is not indicated.",
-   "Treatment must not be delayed for imaging; CT follows stabilisation."
-  ],
-  "e": "Cerebral oedema occurs in about 0.5–1% of paediatric DKA with significant mortality and morbidity. Risk factors: young age, new diagnosis, severe acidosis, low PaCO2, high urea, bicarbonate use, and a failure of sodium to rise as glucose falls. Signs: headache, a change in neurological status, inappropriate slowing of HR, rising BP, incontinence, vomiting. Treat immediately with hyperosmolar therapy and reduced fluids. PECARN FLUID (2018) showed fluid rate and sodium content did not significantly affect neurological outcomes. ISPAD guidance is still used.",
-  "p": [
-   "In paediatric DKA, insulin infusion is 0.05–0.1 U/kg/hour, with no bolus.",
-   "Calculate the corrected sodium; a falling corrected Na is a warning sign."
-  ],
-  "r": [
-   "ISPAD Clinical Practice Consensus Guidelines 2022: DKA and HHS",
-   "Kuppermann N et al. PECARN FLUID trial. NEJM 2018"
-  ]
- },
- {
-  "id": "pae-03",
-  "s": "paeds",
-  "t": "Febrile neonate",
-  "y": "saq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "management"
-  ],
-  "q": "A 3-week-old has a temperature of 38.4 °C. She is feeding slightly less but appears well. Outline your assessment and management (8 marks).",
-  "m": [
-   [
-    "Recognise high risk: all febrile infants < 28 days need a full septic work-up regardless of appearance",
-    1,
-    [
-     "28 days",
-     "high risk",
-     "regardless",
-     "full septic"
-    ]
-   ],
-   [
-    "Blood culture, FBC, CRP (± procalcitonin), glucose",
-    1,
-    [
-     "blood culture",
-     "fbc",
-     "crp",
-     "procalcitonin"
-    ]
-   ],
-   [
-    "Urine by catheter or suprapubic aspiration (not bag) for microscopy and culture",
-    2,
-    [
-     "catheter",
-     "suprapubic",
-     "spa",
-     "urine"
-    ]
-   ],
-   [
-    "Lumbar puncture for CSF analysis (do not delay antibiotics if LP is delayed)",
-    1,
-    [
-     "lumbar",
-     "lp",
-     "csf"
-    ]
-   ],
-   [
-    "Empiric IV antibiotics: amoxicillin or ampicillin 50 mg/kg plus cefotaxime 50 mg/kg (Listeria, GBS, E. coli coverage)",
-    2,
-    [
-     "amoxicillin",
-     "ampicillin",
-     "cefotaxime",
-     "gentamicin"
-    ]
-   ],
-   [
-    "Consider aciclovir 20 mg/kg IV for HSV risk (maternal HSV, seizures, vesicles, raised LFTs, CSF pleocytosis); admit",
-    1,
-    [
-     "aciclovir",
-     "acyclovir",
-     "hsv",
-     "admit"
-    ]
-   ]
-  ],
-  "e": "Neonates have a high rate of serious bacterial infection (about 10–20%), including bacteraemia and meningitis, and appearance is unreliable. Model answer: full septic screen (bloods, catheter urine, LP), empiric IV amoxicillin plus cefotaxime (avoid ceftriaxone in neonates because of the risk of hyperbilirubinaemia and calcium precipitation), aciclovir if HSV risk, admission. For 29–90-day-old infants, validated rules (AAP 2021, PECARN, Step-by-Step) with procalcitonin allow risk stratification.",
-  "p": [
-   "Ceftriaxone is avoided in neonates: use cefotaxime.",
-   "A rectal temperature ≥ 38.0 °C defines fever in infants."
-  ],
-  "r": [
-   "Pantell RH et al. AAP Clinical Practice Guideline: febrile infants 8–60 days. Pediatrics 2021",
-   "Therapeutic Guidelines: Antibiotic – Sepsis in neonates",
-   "RCH Melbourne – Clinical Practice Guidelines: Febrile infant / Sepsis"
-  ]
- },
- {
-  "id": "pae-04",
-  "s": "paeds",
-  "t": "Intussusception",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "imaging",
-   "ddx"
-  ],
-  "q": "A 10-month-old has episodic inconsolable crying with drawing up of the legs, intermittent lethargy between episodes, and one redcurrant-jelly stool. Which is the best first investigation?",
-  "o": [
-   "Abdominal X-ray",
-   "Abdominal ultrasound",
-   "CT abdomen",
-   "Contrast barium meal",
-   "Stool culture"
-  ],
-  "a": 1,
-  "w": [
-   "AXR has low sensitivity, though it can show obstruction or free air.",
-   null,
-   "CT involves radiation and is unnecessary as a first line.",
-   "Barium meal is not indicated; air or fluid enema is the therapeutic modality after diagnosis.",
-   "Stool culture delays diagnosis of a surgical emergency."
-  ],
-  "e": "Ultrasound (target or doughnut sign) has sensitivity and specificity of about 98% in experienced hands; POCUS is increasingly used. Treatment: fluid resuscitation, then pneumatic (air) or hydrostatic enema reduction under imaging guidance (success about 80–90%) if there is no peritonitis or perforation; surgery otherwise. Lethargy can be the only sign and can mimic a neurological presentation. Lead points (Meckel's, polyps, lymphoma) are more common outside the typical age range of 3 months to 3 years.",
-  "p": [
-   "The classic triad (pain, mass, redcurrant stool) is present in fewer than 25%.",
-   "Recurrence after enema reduction occurs in about 10%."
-  ],
-  "r": [
-   "Rosen's Emergency Medicine (10th ed.) – Pediatric gastrointestinal disorders",
-   "RCH Melbourne – Clinical Practice Guideline: Intussusception"
-  ]
- },
- {
-  "id": "pae-05",
-  "s": "paeds",
-  "t": "Severe croup",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "drug-dosing",
-   "rapid"
-  ],
-  "q": "A 2-year-old (12 kg) with croup has stridor at rest, marked sternal recession and agitation. What is the most appropriate immediate treatment?",
-  "o": [
-   "Oral dexamethasone alone and observe",
-   "Nebulised adrenaline 1:1000, 0.5 mL/kg (max 5 mL), plus a corticosteroid (dexamethasone 0.15–0.6 mg/kg orally or IV, or nebulised budesonide)",
-   "Nebulised salbutamol",
-   "Oral amoxicillin",
-   "Immediate intubation in ED by the junior doctor"
-  ],
-  "a": 1,
-  "w": [
-   "Steroids take hours to work; severe croup needs immediate adrenaline.",
-   null,
-   "Salbutamol does not help upper airway oedema.",
-   "Croup is viral; antibiotics are not indicated.",
-   "Intubation, if needed, is by the most experienced operator, with a smaller ETT (0.5–1 size down), ideally in theatre with ENT and anaesthetics."
-  ],
-  "e": "Nebulised adrenaline acts within 10–30 minutes and lasts about 2 hours; observe for at least 3–4 hours afterwards because of rebound. Keep the child calm (with a parent, avoid distressing procedures, no tongue depressors). Steroids reduce return visits and need for intubation. Consider bacterial tracheitis or epiglottitis if the child is toxic or not responding.",
-  "p": [
-   "Barking cough, hoarse voice, inspiratory stridor; worse at night.",
-   "Repeated adrenaline nebs: consult PICU or retrieval."
-  ],
-  "r": [
-   "RCH Melbourne – Clinical Practice Guideline: Croup",
-   "Therapeutic Guidelines: Respiratory – Croup"
-  ]
- },
- {
-  "id": "pae-06",
-  "s": "paeds",
-  "t": "Paediatric head injury decision rules",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "imaging",
-   "scenario"
-  ],
-  "q": "An 18-month-old fell about 1.2 m from a change table. GCS 15, behaving normally per parents, no vomiting, a small occipital scalp haematoma, no palpable fracture. Using PECARN (as recommended by the PREDICT 2021 guideline), what is the most appropriate plan?",
-  "o": [
-   "Immediate CT for all children who have fallen",
-   "Observation in ED versus CT, based on clinical factors (multiple vs isolated findings, worsening, age < 3 months, clinician experience, parental preference)",
-   "Discharge without observation, as it is a trivial injury",
-   "Skull X-ray",
-   "MRI under general anaesthetic"
-  ],
-  "a": 1,
-  "w": [
-   "PECARN aims to reduce unnecessary CT; an isolated intermediate-risk finding does not mandate CT.",
-   null,
-   "A non-frontal haematoma in a child < 2 years is an intermediate-risk feature (risk of clinically important TBI about 0.9%); a period of observation is appropriate.",
-   "Skull X-rays are not recommended for TBI decisions.",
-   "MRI is not appropriate for acute assessment."
-  ],
-  "e": "PREDICT's 2021 Australian and NZ guideline for mild to moderate head injuries in children recommends PECARN. For under-2s, high risk (GCS < 15, altered mental status, palpable skull fracture) means CT. Intermediate risk (non-frontal scalp haematoma, LOC ≥ 5 s, severe mechanism such as a fall > 0.9 m for under-2s, not acting normally per parent) means observation versus CT. Observing for 4 hours from the time of injury in an intermediate-risk child is reasonable; CT if worsening. Consider non-accidental injury in every infant with a head injury (mechanism plausibility, developmental stage).",
-  "p": [
-   "Under-2 severe mechanism threshold: a fall > 0.9 m (3 feet).",
-   "A history inconsistent with development: think NAI."
-  ],
-  "r": [
-   "Babl FE et al. Australian and New Zealand guideline for mild to moderate head injuries in children (PREDICT). Emerg Med Australas 2021",
-   "Kuppermann N et al. PECARN head injury rules. Lancet 2009"
-  ]
- },
- {
-  "id": "pae-07",
-  "s": "paeds",
-  "t": "Sentinel injuries and NAI",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "scenario",
-   "ddx"
-  ],
-  "q": "A 3-month-old is brought in with a small bruise on the cheek. Parents say she 'must have hit herself with the rattle'. She is not yet rolling. What is the most appropriate approach?",
-  "o": [
-   "Reassure; bruising in infants is common",
-   "Recognise a sentinel injury: bruising in a non-mobile infant needs evaluation for physical abuse (skeletal survey, neuroimaging per guideline, bloods) and child protection notification as per jurisdiction",
-   "Discharge with GP follow-up in a week",
-   "Order only a coagulation screen",
-   "Prescribe arnica cream"
-  ],
-  "a": 1,
-  "w": [
-   "Bruising in pre-mobile infants is rare (about 1%) and is a red flag ('those who don't cruise rarely bruise').",
-   null,
-   "Missing a sentinel injury risks escalation to serious or fatal abuse.",
-   "Coagulation testing is part of the work-up, not the whole of it.",
-   "This ignores the safeguarding concern."
-  ],
-  "e": "TEN-4-FACESp: bruising on the Torso, Ears, Neck, Frenulum, Angle of jaw, Cheeks, Eyelids, Subconjunctival, or patterned bruising in children < 4 years, or any bruising in infants < 4 months, raises concern. Evaluation includes a full skin exam, skeletal survey, head imaging in infants (CT or MRI per protocol), ophthalmology (retinal haemorrhages), FBC/coags and LFTs/lipase. Mandatory reporting obligations apply to doctors in all Australian states and territories. Document objectively, involve the child protection unit, and ensure the safety of siblings.",
-  "p": [
-   "Siblings and other children in the house may need assessment too.",
-   "Document verbatim what carers say."
-  ],
-  "r": [
-   "Pierce MC et al. Validation of a clinical decision rule to predict abuse (TEN-4-FACESp). JAMA Netw Open 2021",
-   "RCH Melbourne – Clinical Practice Guideline: Child abuse"
-  ]
- },
- {
-  "id": "obs-01",
-  "s": "og",
-  "t": "Ruptured ectopic pregnancy",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "scenario",
-   "prioritisation",
-   "imaging"
-  ],
-  "q": "A 27-year-old with 7 weeks of amenorrhoea has abdominal pain, HR 128, BP 82/50. Urine hCG is positive. POCUS shows free fluid in Morison's pouch and no intrauterine pregnancy. What is the most appropriate management?",
-  "o": [
-   "Formal departmental ultrasound then a gynaecology review",
-   "Serial beta-hCG at 48 hours",
-   "Resuscitation (activate MTP, O-negative blood), anti-D if Rh-negative, and immediate transfer to theatre with gynaecology",
-   "Intramuscular methotrexate",
-   "CT abdomen to confirm"
-  ],
-  "a": 2,
-  "w": [
-   "Delays to imaging in an unstable patient are dangerous.",
-   "This is for stable pregnancy of unknown location.",
-   null,
-   "Methotrexate is only for stable, unruptured ectopic pregnancy with low hCG and no fetal heart activity.",
-   "CT is inappropriate in haemorrhagic shock."
-  ],
-  "e": "Positive hCG, an empty uterus and free fluid in a shocked patient means a ruptured ectopic until proven otherwise. Free fluid in Morison's pouch implies significant haemoperitoneum. Resuscitate with blood products and go straight to surgery (laparoscopy or laparotomy). Give anti-D (250 IU in the first trimester) if Rh-negative. Heterotopic pregnancy is more common with IVF.",
-  "p": [
-   "Morison's pouch fluid in suspected ectopic predicts the need for operative management.",
-   "Discriminatory zone (hCG about 1500–3500 IU/L) for transvaginal ultrasound."
-  ],
-  "r": [
-   "RANZCOG – Early pregnancy resources; NICE NG126 Ectopic pregnancy and miscarriage (2019, updated 2023)",
-   "Rosen's Emergency Medicine (10th ed.) – Complications of early pregnancy"
-  ]
- },
- {
-  "id": "obs-02",
-  "s": "og",
-  "t": "Eclampsia",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "drug-dosing",
-   "rapid"
-  ],
-  "q": "A woman at 35 weeks' gestation has a generalised seizure. BP 170/112. What is the first-line anticonvulsant regimen?",
-  "o": [
-   "Diazepam 10 mg IV, then phenytoin",
-   "Magnesium sulfate 4 g IV over 15–20 minutes, then infusion 1 g/hour (with a further 2 g for a recurrent seizure)",
-   "Levetiracetam 60 mg/kg",
-   "Phenytoin 20 mg/kg",
-   "Midazolam infusion"
-  ],
-  "a": 1,
-  "w": [
-   "The Collaborative Eclampsia Trial showed magnesium is superior to diazepam and phenytoin.",
-   null,
-   "Levetiracetam is not first-line for eclampsia.",
-   "Phenytoin is inferior to magnesium.",
-   "Benzodiazepines may be used for a seizure that is not stopping, but magnesium is first-line."
-  ],
-  "e": "Magnesium sulfate is first-line for eclampsia and seizure prophylaxis in severe pre-eclampsia. Monitor reflexes, RR and urine output; toxicity (loss of reflexes, then respiratory depression, then arrest) is treated with calcium gluconate 10% 10 mL IV. Control BP to < 160/110 (e.g. labetalol IV, hydralazine IV, oral nifedipine). Definitive treatment is delivery once the woman is stabilised. Eclampsia can occur up to several weeks postpartum.",
-  "p": [
-   "Patellar reflexes disappear at about 3.5–5 mmol/L of magnesium, before respiratory depression.",
-   "Postpartum eclampsia is real: ask about recent delivery."
-  ],
-  "r": [
-   "SOMANZ Guideline for the management of hypertensive disorders of pregnancy 2014 (and updates)",
-   "Collaborative Eclampsia Trial. Lancet 1995"
-  ]
- },
- {
-  "id": "obs-03",
-  "s": "og",
-  "t": "Postpartum haemorrhage",
-  "y": "saq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "management",
-   "drug-dosing"
-  ],
-  "q": "A woman who delivered at home 1 hour ago arrives with heavy ongoing PV bleeding, HR 130, BP 85/50. Outline your ED management (10 marks).",
-  "m": [
-   [
-    "Resuscitation: call obstetrics, anaesthetics and haematology, two large-bore IV lines, activate the MTP, O-negative blood, warmed products",
-    2,
-    [
-     "mtp",
-     "massive",
-     "blood",
-     "large bore",
-     "help"
-    ]
-   ],
-   [
-    "Assess the 4 Ts: Tone (uterine atony, about 70%), Trauma, Tissue (retained placenta), Thrombin",
-    2,
-    [
-     "tone",
-     "trauma",
-     "tissue",
-     "thrombin",
-     "4 t"
-    ]
-   ],
-   [
-    "Uterine massage (fundal rub) and bimanual compression; empty the bladder (catheter)",
-    2,
-    [
-     "massage",
-     "bimanual",
-     "fundal",
-     "catheter",
-     "bladder"
-    ]
-   ],
-   [
-    "Uterotonics: oxytocin 5–10 IU IV slowly or IM then infusion; ergometrine 250 mcg (avoid in hypertension); carboprost 250 mcg IM (avoid in asthma); misoprostol 800–1000 mcg PR",
-    2,
-    [
-     "oxytocin",
-     "ergometrine",
-     "carboprost",
-     "misoprostol",
-     "syntocinon"
-    ]
-   ],
-   [
-    "Tranexamic acid 1 g IV within 3 hours of birth (WOMAN trial), repeat if ongoing; fibrinogen replacement (cryoprecipitate) targeting > 2 g/L; then intrauterine balloon tamponade or theatre",
-    2,
-    [
-     "tranexamic",
-     "txa",
-     "fibrinogen",
-     "cryo",
-     "balloon",
-     "bakri",
-     "theatre"
-    ]
-   ]
-  ],
-  "e": "Model answer: PPH is blood loss ≥ 500 mL; it is severe at ≥ 1000 mL or with shock. Resuscitate and treat the cause simultaneously. Atony is most common: massage, bimanual compression, then uterotonics in sequence. Inspect the placenta for completeness, examine for genital tract trauma, check fibrinogen (low fibrinogen predicts severe PPH), and give TXA early (WOMAN trial: reduces death from bleeding if given within 3 hours). Refractory bleeding needs theatre: balloon tamponade, B-Lynch suture, uterine artery embolisation or ligation, hysterectomy.",
-  "p": [
-   "Fibrinogen < 2 g/L in PPH predicts progression to severe haemorrhage.",
-   "Shock index > 1 in a postpartum woman is a red flag."
-  ],
-  "r": [
-   "RANZCOG Statement – Management of postpartum haemorrhage (C-Obs 43)",
-   "WOMAN Trial Collaborators. Lancet 2017"
-  ]
- },
- {
-  "id": "obs-04",
-  "s": "og",
-  "t": "Anti-D prophylaxis",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "drug-dosing",
-   "rapid"
-  ],
-  "q": "An Rh D-negative woman at 18 weeks' gestation presents after a fall with abdominal trauma and minor PV spotting. What is the correct anti-D management?",
-  "o": [
-   "No anti-D needed before 20 weeks",
-   "Anti-D 250 IU IM",
-   "Anti-D 625 IU IM within 72 hours, with a Kleihauer test to quantify fetomaternal haemorrhage from 20 weeks",
-   "Anti-D only if the partner is Rh-positive and confirmed",
-   "Anti-D 5000 IU IV"
-  ],
-  "a": 2,
-  "w": [
-   "Sensitising events after 12 weeks need anti-D.",
-   "250 IU is the first-trimester dose (up to 12+6 weeks).",
-   null,
-   "Paternal status is rarely certain in ED; give anti-D unless the partner is known Rh-negative and paternity is certain, per guideline.",
-   "This is not the standard dose or route."
-  ],
-  "e": "Australian National Blood Authority / RANZCOG: first trimester 250 IU; ≥ 13 weeks 625 IU, given within 72 hours of a sensitising event (benefit is still possible up to 10 days). From 20 weeks, quantify fetomaternal haemorrhage (Kleihauer–Betke or flow cytometry) to determine whether additional doses are needed. Abdominal trauma in pregnancy also needs cardiotocography from about 20–24 weeks (at least 4 hours) to detect abruption.",
-  "p": [
-   "Minor abdominal trauma can still cause abruption: CTG monitoring for ≥ 4 hours after 20–24 weeks."
-  ],
-  "r": [
-   "National Blood Authority – Prophylactic use of Rh D immunoglobulin in pregnancy care (2021)",
-   "RANZCOG – Guidelines for the use of Rh(D) immunoglobulin (C-Obs 6)"
-  ]
- },
- {
-  "id": "obs-05",
-  "s": "og",
-  "t": "Ovarian torsion",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "imaging",
-   "ddx"
-  ],
-  "q": "A 24-year-old has sudden severe right iliac fossa pain with vomiting. Ultrasound shows a 6 cm right ovarian cyst with arterial Doppler flow present. What is true?",
-  "o": [
-   "Normal Doppler flow excludes torsion",
-   "Torsion remains possible; if clinical suspicion is high, urgent gynaecological review for diagnostic laparoscopy is indicated",
-   "CT is the gold standard for torsion",
-   "Torsion only occurs in postmenopausal women",
-   "Torsion only occurs with cysts > 10 cm"
-  ],
-  "a": 1,
-  "w": [
-   "Doppler flow is present in a significant proportion of surgically confirmed torsions (dual blood supply, intermittent torsion).",
-   null,
-   "Diagnosis is clinical plus ultrasound; definitive diagnosis is laparoscopic.",
-   "It is most common in reproductive-aged women and children.",
-   "Masses of 5–10 cm carry the highest risk; very large masses can be fixed in place."
-  ],
-  "e": "Ovarian torsion is a surgical emergency for ovarian salvage. Ultrasound findings: an enlarged oedematous ovary, peripherally displaced follicles, a whirlpool sign, and free fluid. Doppler flow does not exclude torsion. Detorsion (laparoscopic) is preferred even when the ovary looks dark, because function often recovers.",
-  "p": [
-   "Sudden-onset unilateral pain with vomiting plus an adnexal mass: think torsion.",
-   "In pregnancy, torsion risk is higher in the first trimester (corpus luteum cyst)."
-  ],
-  "r": [
-   "Rosen's Emergency Medicine (10th ed.) – Gynecological disorders",
-   "RANZCOG resources – Acute gynaecology"
-  ]
- },
- {
-  "id": "obs-06",
-  "s": "og",
-  "t": "Imaging for suspected PE in pregnancy",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "imaging",
-   "ddx"
-  ],
-  "q": "A 30-year-old at 28 weeks' gestation has pleuritic pain and tachycardia. No leg symptoms. CXR is normal. Which approach is most appropriate if PE remains suspected?",
-  "o": [
-   "D-dimer alone to exclude PE",
-   "V/Q (or perfusion-only) scan is preferred with a normal CXR because of lower maternal breast radiation; CTPA is acceptable if V/Q is unavailable or the CXR is abnormal",
-   "No imaging; treat empirically for 3 months",
-   "MRI pulmonary angiography as first-line",
-   "CT abdomen"
-  ],
-  "a": 1,
-  "w": [
-   "D-dimer rises in normal pregnancy; pregnancy-adapted algorithms (YEARS, PEGeD) exist but standard D-dimer alone is not adequate.",
-   null,
-   "Empirical anticoagulation without diagnosis exposes the patient to bleeding risk and has implications for delivery and future pregnancies.",
-   "MRPA has limited availability and accuracy.",
-   "Not relevant."
-  ],
-  "e": "Both CTPA and V/Q are acceptable. Fetal radiation dose is low for both (well below thresholds for harm). CTPA delivers more maternal breast radiation; V/Q (perfusion-only) is often preferred with a normal CXR. Compression ultrasound of the legs first if there are leg symptoms (a positive scan means treat without chest imaging). Treatment is LMWH (warfarin is teratogenic and DOACs are contraindicated). Pregnancy-adapted YEARS (Artemis study) safely reduced imaging.",
-  "p": [
-   "Pregnancy-adapted YEARS: clinical DVT signs, haemoptysis, PE most likely; D-dimer thresholds 1000 or 500 ng/mL."
-  ],
-  "r": [
-   "van der Pol LM et al. Pregnancy-adapted YEARS algorithm (Artemis). NEJM 2019",
-   "Konstantinides SV et al. ESC Guidelines for acute PE 2019"
-  ]
- },
- {
-  "id": "inf-01",
-  "s": "id",
-  "t": "Septic shock – vasopressor",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "management",
-   "rapid"
-  ],
-  "q": "In adult septic shock with persistent hypotension after initial fluid resuscitation, what is the first-line vasopressor and target?",
-  "o": [
-   "Dopamine, target MAP 75",
-   "Noradrenaline, target MAP ≥ 65 mmHg",
-   "Adrenaline, target SBP 120",
-   "Vasopressin as sole first-line agent, MAP 80",
-   "Phenylephrine, MAP 60"
-  ],
-  "a": 1,
-  "w": [
-   "Dopamine causes more arrhythmias than noradrenaline (SOAP II).",
-   null,
-   "Adrenaline is a second-line addition.",
-   "Vasopressin is added to noradrenaline (VASST) rather than used first-line.",
-   "MAP 60 is below the recommended target; phenylephrine is not first-line."
-  ],
-  "e": "Surviving Sepsis 2021: noradrenaline first-line; add vasopressin (0.03 U/min) if MAP is inadequate on moderate-dose noradrenaline (about 0.25–0.5 mcg/kg/min), then adrenaline. Target MAP 65 (the 65 trial supports permissive targets in older patients). Peripheral noradrenaline is acceptable to avoid delay. Consider hydrocortisone 200 mg/day for ongoing vasopressor requirement (ADRENAL, APROCCHSS). Give antibiotics within 1 hour for shock, use balanced crystalloids, and reassess fluid responsiveness dynamically.",
-  "p": [
-   "Start peripheral noradrenaline early rather than drowning the patient in crystalloid.",
-   "Lactate ≥ 2 with vasopressor requirement defines septic shock (Sepsis-3)."
-  ],
-  "r": [
-   "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021",
-   "Venkatesh B et al. ADRENAL trial. NEJM 2018"
-  ]
- },
- {
-  "id": "inf-02",
-  "s": "id",
-  "t": "Adult bacterial meningitis – empiric therapy",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "drug-dosing",
-   "management"
-  ],
-  "q": "A 67-year-old with fever, neck stiffness and confusion is suspected to have bacterial meningitis. LP will be delayed for CT. What is the most appropriate immediate empirical therapy (eTG)?",
-  "o": [
-   "Ceftriaxone 1 g IV daily alone",
-   "Dexamethasone 10 mg IV just before or with the first antibiotic dose, plus ceftriaxone 2 g IV 12-hourly and amoxicillin or ampicillin 2 g IV 4-hourly (Listeria coverage over 50 years)",
-   "Vancomycin alone",
-   "Benzylpenicillin 1.2 g IV alone",
-   "Wait for CSF results before antibiotics"
-  ],
-  "a": 1,
-  "w": [
-   "The meningitic dose of ceftriaxone is 2 g 12-hourly; Listeria is not covered.",
-   null,
-   "Vancomycin is an add-on for suspected resistant pneumococcus, not monotherapy.",
-   "This is inadequate empirical coverage.",
-   "Delaying antibiotics increases mortality; take blood cultures and treat immediately."
-  ],
-  "e": "Therapeutic Guidelines: dexamethasone 10 mg IV 6-hourly for 4 days, starting before or with the first antibiotic dose (de Gans trial: reduced unfavourable outcome and mortality in pneumococcal meningitis). Ceftriaxone 2 g 12-hourly (or cefotaxime 2 g 6-hourly). Add amoxicillin or ampicillin for Listeria in those > 50 years, immunocompromised, pregnant or alcohol-dependent. Add vancomycin if Gram-positive diplococci are seen or there are resistance concerns. Do not delay antibiotics for CT or LP. Give household contacts of meningococcal disease prophylaxis (ciprofloxacin, rifampicin or ceftriaxone), and notify public health.",
-  "p": [
-   "CT before LP if: focal deficit, new seizure, papilloedema, GCS < 10–12, immunocompromise.",
-   "Stop dexamethasone if the pathogen is not pneumococcus (or per eTG)."
-  ],
-  "r": [
-   "Therapeutic Guidelines: Antibiotic – Meningitis (eTG complete)",
-   "de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. NEJM 2002"
-  ]
- },
- {
-  "id": "inf-03",
-  "s": "id",
-  "t": "Necrotising soft tissue infection",
-  "y": "saq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "management",
-   "ddx"
-  ],
-  "q": "A 52-year-old diabetic has rapidly progressive thigh pain, HR 125, BP 90/55, with tense oedema and skin that looks only mildly erythematous. Outline the clinical features that suggest necrotising fasciitis and your management (10 marks).",
-  "m": [
-   [
-    "Pain out of proportion to signs, tenderness beyond erythema, rapid progression",
-    2,
-    [
-     "out of proportion",
-     "beyond",
-     "rapid"
-    ]
-   ],
-   [
-    "Late signs: bullae (haemorrhagic), skin necrosis or dusky skin, crepitus, anaesthesia of the skin, systemic toxicity",
-    2,
-    [
-     "bullae",
-     "crepitus",
-     "necrosis",
-     "anaesthesia",
-     "dusky"
-    ]
-   ],
-   [
-    "Investigations must not delay surgery: LRINEC has poor sensitivity; CT may show gas or fascial fluid; surgical exploration is diagnostic (finger test)",
-    2,
-    [
-     "lrinec",
-     "ct",
-     "surgical",
-     "explor",
-     "finger"
-    ]
-   ],
-   [
-    "Urgent surgical debridement (the definitive treatment); repeat look within 24 hours",
-    2,
-    [
-     "debridement",
-     "surgery",
-     "surgical"
-    ]
-   ],
-   [
-    "Empiric antibiotics: meropenem 1 g IV 8-hourly plus clindamycin 600 mg IV 8-hourly (toxin suppression) ± vancomycin for MRSA risk; IVIG for streptococcal toxic shock; resuscitation and ICU",
-    2,
-    [
-     "meropenem",
-     "clindamycin",
-     "vancomycin",
-     "ivig",
-     "piperacillin"
-    ]
-   ]
-  ],
-  "e": "Necrotising soft tissue infections have high mortality, and delay to debridement is the main modifiable factor. Types: polymicrobial (type I, diabetics, perineum or Fournier's) and monomicrobial (type II, group A strep ± toxic shock). Model answer: recognise early clinical clues, resuscitate, give eTG empirical therapy (meropenem plus clindamycin; add vancomycin if MRSA risk), get immediate surgical consult for exploration and debridement, consider IVIG in streptococcal TSS, and ICU. Do not let a normal CK, CT or LRINEC delay theatre when suspicion is high.",
-  "p": [
-   "LRINEC < 6 does not exclude necrotising fasciitis.",
-   "Clindamycin suppresses toxin production (Eagle effect)."
-  ],
-  "r": [
-   "Therapeutic Guidelines: Antibiotic – Necrotising skin and soft tissue infections",
-   "Stevens DL et al. IDSA practice guideline for skin and soft tissue infections. Clin Infect Dis 2014"
-  ]
- },
- {
-  "id": "inf-04",
-  "s": "id",
-  "t": "Febrile neutropenia",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "drug-dosing",
-   "rapid"
-  ],
-  "q": "A patient 10 days after chemotherapy has temperature 38.6 °C, neutrophils 0.2 × 10⁹/L, BP 110/70. What is the most appropriate initial antibiotic and timing?",
-  "o": [
-   "Oral amoxicillin–clavulanate after results",
-   "Piperacillin–tazobactam 4.5 g IV within 60 minutes of presentation (door to needle), after blood cultures",
-   "Vancomycin alone",
-   "Ceftriaxone 1 g IV daily",
-   "Wait for a culture result before starting antibiotics"
-  ],
-  "a": 1,
-  "w": [
-   "Oral therapy is only for carefully selected low-risk patients (MASCC ≥ 21) after assessment.",
-   null,
-   "Vancomycin is only added for specific indications (line infection, MRSA, haemodynamic instability).",
-   "Ceftriaxone lacks anti-pseudomonal cover.",
-   "Delay increases mortality."
-  ],
-  "e": "eTG and ANZ consensus: empirical anti-pseudomonal beta-lactam (piperacillin–tazobactam 4.5 g IV 6-hourly, or cefepime) within 60 minutes. Add gentamicin or vancomycin if septic shock or specific risks. Meropenem if there is known ESBL colonisation. MASCC score for risk stratification. Avoid PR exam and rectal temperatures.",
-  "p": [
-   "Febrile neutropenia: temp ≥ 38 °C and neutrophils < 1.0 × 10⁹/L (or < 0.5 expected).",
-   "Door-to-antibiotic time is the key performance indicator."
-  ],
-  "r": [
-   "Therapeutic Guidelines: Antibiotic – Febrile neutropenia",
-   "Lingaratnam S et al. Consensus guidelines for antimicrobial management of neutropenic fever. Intern Med J 2011 (and eviQ resources)"
-  ]
- },
- {
-  "id": "inf-05",
-  "s": "id",
-  "t": "Severe falciparum malaria",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "drug-dosing"
-  ],
-  "q": "A 34-year-old returned from Papua New Guinea 10 days ago with fever and confusion. Thick and thin films show P. falciparum with 6% parasitaemia. Creatinine 220 µmol/L. What is the correct treatment?",
-  "o": [
-   "Oral artemether–lumefantrine",
-   "IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until able to take oral therapy (then a full oral course)",
-   "Chloroquine",
-   "Oral doxycycline only",
-   "IV quinine as first-line in all cases"
-  ],
-  "a": 1,
-  "w": [
-   "Oral therapy is for uncomplicated malaria; this is severe malaria (cerebral involvement, parasitaemia > 2–5%, AKI).",
-   null,
-   "Widespread chloroquine resistance exists for falciparum.",
-   "Doxycycline is a partner drug, not monotherapy for severe disease.",
-   "Artesunate reduced mortality versus quinine (SEAQUAMAT, AQUAMAT); quinine is only a backup."
-  ],
-  "e": "Severe malaria criteria: impaired consciousness, seizures, prostration, shock, pulmonary oedema or ARDS, acidosis, hypoglycaemia, severe anaemia, AKI, jaundice, hyperparasitaemia (thresholds vary: commonly > 2–5% in non-immune travellers; WHO uses > 10%). Treatment: IV artesunate (available from hospital pharmacies or the National Medical Stockpile pathway), ICU support, glucose monitoring, and follow with a full course of oral artemether–lumefantrine. Monitor for post-artesunate delayed haemolysis (1–3 weeks).",
-  "p": [
-   "Any febrile traveller from an endemic area: malaria smears times three before excluding.",
-   "P. knowlesi (Southeast Asia) can be severe as well."
-  ],
-  "r": [
-   "Therapeutic Guidelines: Antibiotic – Malaria",
-   "Dondorp AM et al. AQUAMAT. Lancet 2010"
-  ]
- },
- {
-  "id": "inf-06",
-  "s": "id",
-  "t": "Melioidosis",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "ddx"
-  ],
-  "q": "In the wet season in Darwin, a 55-year-old man with diabetes and heavy alcohol use presents with pneumonia and septic shock. Which empirical antibiotic regimen best covers the most important regional pathogen?",
-  "o": [
-   "Ceftriaxone plus azithromycin",
-   "Meropenem (plus additional cover per local guideline, e.g. for MRSA or atypicals)",
-   "Amoxicillin",
-   "Doxycycline alone",
-   "Gentamicin alone"
-  ],
-  "a": 1,
-  "w": [
-   "Burkholderia pseudomallei is intrinsically resistant to ceftriaxone, so ceftriaxone is not reliable.",
-   null,
-   "Amoxicillin lacks activity.",
-   "Doxycycline is used in eradication with TMP-SMX, not in acute severe sepsis.",
-   "B. pseudomallei is resistant to aminoglycosides."
-  ],
-  "e": "Melioidosis (Burkholderia pseudomallei) is endemic in tropical northern Australia; risk factors are diabetes, hazardous alcohol use, CKD and immunosuppression, with exposure to soil and water in the wet season. It presents as pneumonia, sepsis, abscesses (prostate, spleen, liver), or neurological disease. Empirical therapy in the Top End for severe community-acquired pneumonia or sepsis in the wet season includes meropenem (or ceftazidime). The intensive phase is at least 2 weeks IV, then eradication with TMP-SMX for 3–6 months.",
-  "p": [
-   "Gentamicin resistance and colistin resistance are microbiology clues.",
-   "Prostatic abscess is common in men: image if bacteraemic."
-  ],
-  "r": [
-   "Therapeutic Guidelines: Antibiotic – Melioidosis",
-   "Currie BJ et al. Darwin Prospective Melioidosis Study. Lancet Glob Health 2021"
-  ]
- },
- {
-  "id": "inf-07",
-  "s": "id",
-  "t": "Occupational HIV PEP",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "rapid",
-   "management"
-  ],
-  "q": "A nurse sustains a deep needlestick injury from a patient known to have HIV with a detectable viral load. When should post-exposure prophylaxis be started?",
-  "o": [
-   "Within 7 days",
-   "As soon as possible, ideally within 2 hours and no later than 72 hours, continued for 28 days",
-   "Only after the nurse's HIV test returns",
-   "Only if the source patient's CD4 count is low",
-   "PEP is not recommended for percutaneous injury"
-  ],
-  "a": 1,
-  "w": [
-   "Efficacy declines with time; there is no benefit after 72 hours.",
-   null,
-   "Do baseline testing, but don't delay PEP.",
-   "The source CD4 count is irrelevant; viral load matters.",
-   "Deep percutaneous injury from a viraemic source is the highest-risk occupational exposure."
-  ],
-  "e": "ASHM national PEP guidelines: start as soon as possible (ideally within 2 hours, within 72 hours), with a 3-drug regimen (e.g. tenofovir/emtricitabine plus dolutegravir) for high-risk exposures, for 28 days. Do baseline HIV, HBV and HCV serology in the exposed person and test the source with consent. Hepatitis B: check vaccination status and anti-HBs, and give HBIG with or without vaccine as needed. No PEP exists for HCV, so monitor. If the source viral load is undetectable on treatment, PEP may not be required; discuss with an expert.",
-  "p": [
-   "Percutaneous HIV transmission risk is about 0.3% (higher with deep injury, visible blood, hollow-bore needle)."
-  ],
-  "r": [
-   "ASHM – National guidelines for post-exposure prophylaxis after non-occupational and occupational exposure to HIV (2nd ed.)",
-   "Australian Immunisation Handbook – Hepatitis B"
-  ]
- },
- {
-  "id": "inf-08",
-  "s": "id",
-  "t": "Fever in the returned traveller",
-  "y": "saq",
-  "d": "intermediate",
-  "g": [
-   "ddx",
-   "scenario"
-  ],
-  "q": "A 30-year-old has a fever 12 days after returning from Bali. List four important differential diagnoses and your initial investigations (8 marks).",
-  "m": [
-   [
-    "Malaria (must be excluded in anyone who travelled to an endemic area; Bali is low-risk but Indonesia overall is endemic)",
-    1,
-    [
-     "malaria"
-    ]
-   ],
-   [
-    "Dengue (common in Bali; leukopenia, thrombocytopenia, rash; warning signs)",
-    1,
-    [
-     "dengue"
-    ]
-   ],
-   [
-    "Enteric fever (typhoid or paratyphoid)",
-    1,
-    [
-     "typhoid",
-     "enteric",
-     "paratyphoid"
-    ]
-   ],
-   [
-    "Others: rickettsial infection, leptospirosis, influenza or COVID-19, measles, HIV seroconversion, chikungunya, Zika",
-    1,
-    [
-     "rickett",
-     "lepto",
-     "influenza",
-     "covid",
-     "measles",
-     "hiv",
-     "chikungunya",
-     "zika"
-    ]
-   ],
-   [
-    "Thick and thin blood films ± rapid antigen test (repeat if negative, at least 3 sets over 24–48 hours)",
-    2,
-    [
-     "film",
-     "smear",
-     "thick",
-     "rapid antigen"
-    ]
-   ],
-   [
-    "FBC, LFTs, U&E, blood cultures, dengue NS1 antigen and serology, urinalysis, CXR as indicated",
-    2,
-    [
-     "fbc",
-     "blood culture",
-     "ns1",
-     "serology",
-     "lft"
-    ]
-   ]
-  ],
-  "e": "Take a structured travel history: destination, dates, activities (freshwater, animals, sexual contacts, rural stays), vaccination and malaria prophylaxis. Incubation periods help: dengue is under 14 days, while malaria can present months later. Also consider non-travel causes. Notify public health for notifiable diseases. In dengue, avoid NSAIDs and monitor for warning signs.",
-  "p": [
-   "Fever plus thrombocytopenia in a returned traveller: dengue or malaria first."
-  ],
-  "r": [
-   "Therapeutic Guidelines: Antibiotic – Fever in the returned traveller",
-   "CDC Yellow Book – Post-travel evaluation"
-  ]
- },
- {
-  "id": "ren-01",
-  "s": "renal",
-  "t": "Hyperkalaemia – insulin–dextrose",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "drug-dosing",
-   "management"
-  ],
-  "q": "A 60 kg patient with AKI has K+ 7.1 mmol/L and peaked T waves. After IV calcium, you give 10 units of short-acting insulin with 50 mL of 50% glucose. Pre-treatment BGL is 5.2. What is the most important ongoing consideration?",
-  "o": [
-   "No further monitoring needed",
-   "Hourly glucose monitoring for at least 4–6 hours (hypoglycaemia occurs in up to 20%, especially in renal impairment), considering a dextrose infusion; recheck K+ at 1–2 hours; arrange definitive removal",
-   "Repeat insulin every 30 minutes",
-   "Give furosemide 500 mg IV",
-   "Give potassium-binding resin as the sole therapy"
-  ],
-  "a": 1,
-  "w": [
-   "Hypoglycaemia is common and dangerous.",
-   null,
-   "Repeated insulin without glucose risks severe hypoglycaemia.",
-   "Diuretics may help where kidney function permits but do not replace definitive therapy in oliguric AKI.",
-   "Binders are slow (hours to days) and adjunctive."
-  ],
-  "e": "UK Kidney Association 2023: insulin–glucose (10 units with 25 g glucose) lowers K+ by about 0.6–1.0 mmol/L within 15–30 minutes, lasting 4–6 hours. If pre-treatment glucose is < 7 mmol/L, give a 10% glucose infusion at 50 mL/hour for 5 hours. Salbutamol 10–20 mg nebulised adds about 0.5–1 mmol/L. Removal: dialysis, binders (sodium zirconium cyclosilicate, patiromer), diuretics if appropriate, and treating the cause. Recheck K+ at 1, 2, 4 and 6 hours, then 24 hours.",
-  "p": [
-   "Rebound hyperkalaemia after 4–6 hours is common: plan removal."
-  ],
-  "r": [
-   "UK Kidney Association – Clinical practice guidelines: Treatment of acute hyperkalaemia in adults (2023)"
-  ]
- },
- {
-  "id": "ren-02",
-  "s": "renal",
-  "t": "Symptomatic hyponatraemia",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "drug-dosing",
-   "scenario"
-  ],
-  "q": "A 70 kg woman, after a marathon, is seizing with Na+ 118 mmol/L. What is the most appropriate treatment?",
-  "o": [
-   "0.9% saline at 100 mL/hour",
-   "3% hypertonic saline 150 mL (about 2 mL/kg) IV over 10–20 minutes, repeated up to twice until symptoms improve (aim for a 4–6 mmol/L rise), limiting correction to < 10 mmol/L in the first 24 hours",
-   "Fluid restriction",
-   "Tolvaptan",
-   "Desmopressin"
-  ],
-  "a": 1,
-  "w": [
-   "Isotonic saline will not rapidly increase Na+ and may worsen hyponatraemia in SIADH-like states.",
-   null,
-   "Fluid restriction is too slow for life-threatening symptoms.",
-   "Vaptans are not used for emergency treatment and risk overcorrection.",
-   "Desmopressin is used in 'clamp' strategies to prevent overcorrection, not as initial therapy here."
-  ],
-  "e": "Severe symptomatic hyponatraemia (seizures, coma, cardiorespiratory distress) means cerebral oedema, and hypertonic saline boluses are lifesaving. Raising Na+ by 4–6 mmol/L typically resolves symptoms. Limit correction to 8–10 mmol/L in 24 hours (8 mmol/L in high-risk ODS patients: alcohol, malnutrition, hypokalaemia, liver disease). Exercise-associated hyponatraemia often involves a non-osmotic ADH effect with overdrinking. The SALSA trial supports rapid intermittent bolus over slow continuous infusion.",
-  "p": [
-   "Monitor sodium every 2–4 hours; overcorrection risks osmotic demyelination.",
-   "Watch for aquaresis after the cause resolves, which causes a rapid rise."
-  ],
-  "r": [
-   "Spasovski G et al. European clinical practice guideline on hyponatraemia. Eur J Endocrinol 2014",
-   "Baek SH et al. SALSA trial. JAMA Intern Med 2021"
-  ]
- },
- {
-  "id": "ren-03",
-  "s": "renal",
-  "t": "Rhabdomyolysis",
-  "y": "saq",
-  "d": "intermediate",
-  "g": [
-   "management",
-   "scenario"
-  ],
-  "q": "A 40-year-old found on the floor after 18 hours has CK 85,000 U/L. Outline the key investigations and management (8 marks).",
-  "m": [
-   [
-    "Investigations: CK, U&E and creatinine, K+, calcium, phosphate, urinalysis (blood positive without red cells suggests myoglobin), ECG, VBG with lactate and pH",
-    2,
-    [
-     "ck",
-     "potassium",
-     "k+",
-     "calcium",
-     "phosphate",
-     "urinalysis",
-     "myoglobin",
-     "ecg"
-    ]
-   ],
-   [
-    "Aggressive IV crystalloid (isotonic) targeting urine output about 200–300 mL/hour (around 2–3 mL/kg/hour) while monitoring for fluid overload",
-    2,
-    [
-     "fluid",
-     "crystalloid",
-     "urine output",
-     "200",
-     "300"
-    ]
-   ],
-   [
-    "Treat hyperkalaemia urgently; avoid treating hypocalcaemia unless symptomatic or with hyperkalaemic ECG changes (rebound hypercalcaemia)",
-    2,
-    [
-     "hyperkal",
-     "hypocalc",
-     "calcium"
-    ]
-   ],
-   [
-    "Assess for compartment syndrome, the cause (drugs, toxins, seizures, hypothermia, sepsis, trauma), and indications for dialysis (refractory K+, acidosis, fluid overload, anuric AKI)",
-    2,
-    [
-     "compartment",
-     "cause",
-     "dialysis",
-     "seizure",
-     "drug"
-    ]
-   ]
-  ],
-  "e": "Myoglobin causes AKI through tubular obstruction, direct toxicity and vasoconstriction. Early volume expansion is the key intervention; bicarbonate and mannitol lack evidence of benefit (no outcome difference). Look for compartment syndrome (pressure injury from a long lie). CK > 5000 U/L carries a higher AKI risk; the McMahon score predicts the risk of dialysis or death.",
-  "p": [
-   "Long lie: check for pressure areas, hypothermia, and the cause of the fall (stroke, sepsis, arrhythmia)."
-  ],
-  "r": [
-   "Bosch X et al. Rhabdomyolysis and acute kidney injury. NEJM 2009",
-   "Rosen's Emergency Medicine (10th ed.) – Rhabdomyolysis"
-  ]
- },
- {
-  "id": "ren-04",
-  "s": "renal",
-  "t": "Hypercalcaemia of malignancy",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "management"
-  ],
-  "q": "A 65-year-old with metastatic breast cancer is confused and polyuric. Corrected calcium 3.6 mmol/L, eGFR 55. What is the most appropriate initial treatment?",
-  "o": [
-   "Furosemide 80 mg IV first",
-   "IV 0.9% saline rehydration, then IV zoledronic acid 4 mg (dose adjusted to renal function) once rehydrated",
-   "Calcium-free diet only",
-   "Oral prednisolone as first-line",
-   "Haemodialysis"
-  ],
-  "a": 1,
-  "w": [
-   "Loop diuretics before volume repletion worsen dehydration; they are only for fluid overload.",
-   null,
-   "Diet has no role in acute management.",
-   "Steroids are useful for vitamin D-mediated causes (lymphoma, granulomatous disease) but not here first-line.",
-   "Dialysis is reserved for refractory cases or renal failure."
-  ],
-  "e": "Hypercalcaemia causes nephrogenic diabetes insipidus and volume depletion. Rehydrate with saline (e.g. 3–4 L over 24 hours as tolerated). Bisphosphonates act within 2–4 days; calcitonin acts in hours (adjunct, with tachyphylaxis); denosumab is used in refractory cases or renal impairment. Malignancy causes include PTHrP, osteolytic metastases and calcitriol.",
-  "p": [
-   "Symptoms: 'bones, stones, groans, thrones and psychiatric overtones'.",
-   "ECG: short QT."
-  ],
-  "r": [
-   "eviQ – Hypercalcaemia of malignancy (Cancer Institute NSW)",
-   "Therapeutic Guidelines: Endocrinology – Hypercalcaemia"
-  ]
- },
- {
-  "id": "ren-05",
-  "s": "renal",
-  "t": "Mixed acid–base disorder",
-  "y": "scq",
-  "d": "fellowship",
-  "g": [
-   "ddx"
-  ],
-  "q": "A patient with DKA who has been vomiting for 3 days has Na+ 140, Cl− 90, HCO3− 20 mmol/L, pH 7.36, PaCO2 35 mmHg. What is the best interpretation?",
-  "o": [
-   "Normal anion gap metabolic acidosis",
-   "Pure high anion gap metabolic acidosis",
-   "High anion gap metabolic acidosis with a concurrent metabolic alkalosis",
-   "Respiratory alkalosis",
-   "Normal acid–base status"
-  ],
-  "a": 2,
-  "w": [
-   "The anion gap is 30, which is high.",
-   "The delta ratio is well above 2, indicating an additional process.",
-   null,
-   "PaCO2 is near the expected compensation range; the primary picture is metabolic.",
-   "A near-normal pH hides two opposing processes."
-  ],
-  "e": "Anion gap = Na − (Cl + HCO3) = 140 − 110 = 30 (normal about 12). ΔAG = 18. ΔHCO3 = 24 − 20 = 4. Delta ratio = ΔAG/ΔHCO3 = 4.5, and > 2 suggests a concurrent metabolic alkalosis (vomiting: loss of HCl). Expected PaCO2 by Winter's formula for a pure acidosis would be about 1.5 × 20 + 8 = 38 ± 2, so respiratory compensation is appropriate. A normal pH can mask life-threatening ketoacidosis.",
-  "p": [
-   "Delta ratio < 0.4: hyperchloraemic NAGMA; 0.4–0.8: mixed; 1–2: pure HAGMA; > 2: concurrent metabolic alkalosis or chronic respiratory acidosis.",
-   "Correct the anion gap for albumin: add 2.5 for every 10 g/L below 40."
-  ],
-  "r": [
-   "Rosen's Emergency Medicine (10th ed.) – Acid–base disorders",
-   "Kraut JA, Madias NE. Serum anion gap. Clin J Am Soc Nephrol 2007"
-  ]
- },
- {
-  "id": "ren-06",
-  "s": "renal",
-  "t": "Urgent dialysis indications",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "rapid"
-  ],
-  "q": "Which of the following is an indication for urgent renal replacement therapy in AKI?",
-  "o": [
-   "Creatinine 350 µmol/L, asymptomatic",
-   "Uraemic pericarditis",
-   "Urea 18 mmol/L",
-   "K+ 5.8 mmol/L without ECG changes",
-   "Mild peripheral oedema"
-  ],
-  "a": 1,
-  "w": [
-   "The absolute creatinine alone is not an indication.",
-   null,
-   "Moderate uraemia without complications is not an indication.",
-   "Mild hyperkalaemia responding to medical therapy is not an indication.",
-   "Mild oedema is managed medically."
-  ],
-  "e": "Urgent indications ('AEIOU'): refractory Acidosis, Electrolytes (refractory hyperkalaemia), Intoxications (dialysable toxins: lithium, toxic alcohols, salicylates, metformin, valproate), refractory fluid Overload, Uraemic complications (pericarditis, encephalopathy, bleeding). STARRT-AKI and AKIKI found no benefit from accelerated RRT initiation without these indications.",
-  "p": [
-   "Dialysable drugs: 'I STUMBLE': isopropanol, salicylates, theophylline, uraemia, methanol, barbiturates, lithium, ethylene glycol."
-  ],
-  "r": [
-   "STARRT-AKI Investigators. NEJM 2020",
-   "KDIGO Clinical Practice Guideline for Acute Kidney Injury"
-  ]
- },
- {
-  "id": "end-01",
-  "s": "endo",
-  "t": "DKA – potassium before insulin",
-  "y": "scq",
-  "d": "intermediate",
-  "g": [
-   "scenario",
-   "management"
-  ],
-  "q": "An adult in DKA has pH 7.05, BGL 32 mmol/L, ketones 6.5 mmol/L and K+ 3.1 mmol/L. What is the most appropriate step regarding insulin?",
-  "o": [
-   "Start fixed-rate insulin infusion at 0.1 U/kg/hour immediately",
-   "Withhold insulin until K+ is ≥ 3.5 mmol/L while giving IV fluid with potassium replacement",
-   "Give a 10 U IV insulin bolus",
-   "Give sodium bicarbonate",
-   "Start subcutaneous insulin"
-  ],
-  "a": 1,
-  "w": [
-   "Insulin will drive potassium intracellularly, causing life-threatening hypokalaemia.",
-   null,
-   "Boluses add to hypokalaemia risk and are not needed with fixed-rate infusion.",
-   "Bicarbonate is not indicated at pH 7.05 and worsens hypokalaemia.",
-   "SC insulin is unreliable in DKA with poor perfusion."
-  ],
-  "e": "Despite total body potassium depletion, serum K+ is often normal or high in DKA. With K+ < 3.5, replace potassium (e.g. 20–40 mmol/hour via central or monitored line) before starting insulin. When K+ is 3.5–5.5, add potassium to fluids. Insulin fixed rate 0.1 U/kg/hour (continue basal long-acting insulin). Add 5–10% glucose when BGL < 14 mmol/L. Resolution: pH > 7.3, ketones < 0.6 mmol/L.",
-  "p": [
-   "Cerebral oedema is rare in adults but occurs; avoid overly rapid osmolality shifts.",
-   "Look for the precipitant: infection, missed insulin, MI, SGLT2 inhibitor."
-  ],
-  "r": [
-   "ADS / Australian Diabetes Society – DKA resources; Joint British Diabetes Societies – Management of DKA in adults (2023)"
-  ]
- },
- {
-  "id": "end-02",
-  "s": "endo",
-  "t": "Euglycaemic DKA",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "scenario",
-   "ddx"
-  ],
-  "q": "A 58-year-old on empagliflozin is 2 days post-cholecystectomy with nausea and tachypnoea. BGL 9.2 mmol/L, ketones 5.4 mmol/L, pH 7.14, HCO3 9. What is the best management?",
-  "o": [
-   "Reassure, as glucose is normal",
-   "Stop the SGLT2 inhibitor; treat as DKA with IV fluids plus insulin infusion and concurrent dextrose (e.g. 5–10% glucose) to allow adequate insulin delivery while maintaining glucose",
-   "IV bicarbonate only",
-   "Increase empagliflozin dose",
-   "Give insulin without dextrose and observe"
-  ],
-  "a": 1,
-  "w": [
-   "Euglycaemia does not exclude DKA; the acidosis is life-threatening.",
-   null,
-   "Bicarbonate does not address ketogenesis.",
-   "The SGLT2 inhibitor is the precipitant and must be stopped.",
-   "Insulin without dextrose at this BGL will cause hypoglycaemia; dextrose is required from the start."
-  ],
-  "e": "SGLT2 inhibitors cause glycosuria and can lead to ketoacidosis with near-normal glucose, especially during fasting, surgery or acute illness. Ketones must be checked in any unwell patient on an SGLT2 inhibitor. The ADS advises withholding SGLT2 inhibitors before procedures and during acute illness; check current ADS periprocedural guidance for exact timing. Treatment: fluids, insulin infusion, dextrose from the outset, potassium, and endocrine input.",
-  "p": [
-   "Unexplained metabolic acidosis on an SGLT2 inhibitor: check ketones even if BGL < 14.",
-   "Stop SGLT2 inhibitors before surgery or during acute illness ('sick day rules')."
-  ],
-  "r": [
-   "Australian Diabetes Society – Alert: Periprocedural diabetic ketoacidosis with SGLT2 inhibitor use (updated)",
-   "Joint British Diabetes Societies – Management of DKA in adults"
-  ]
- },
- {
-  "id": "end-03",
-  "s": "endo",
-  "t": "Adrenal crisis",
-  "y": "saq",
-  "d": "intermediate",
-  "g": [
-   "scenario",
-   "management",
-   "drug-dosing"
-  ],
-  "q": "A 45-year-old with known Addison's disease has vomiting and diarrhoea, BP 75/40, Na+ 126, K+ 5.9, BGL 3.1. Outline your management (8 marks).",
-  "m": [
-   [
-    "Hydrocortisone 100 mg IV or IM immediately",
-    2,
-    [
-     "hydrocortisone",
-     "100"
-    ]
-   ],
-   [
-    "Then hydrocortisone 50 mg IV 6-hourly (or 200 mg/24 hours infusion)",
-    1,
-    [
-     "50 mg",
-     "200 mg",
-     "6-hourly",
-     "infusion"
-    ]
-   ],
-   [
-    "Rapid IV fluid resuscitation: 1 L 0.9% saline over the first hour, then guided by response (cardiac monitoring)",
-    2,
-    [
-     "saline",
-     "fluid",
-     "1 l",
-     "1l"
-    ]
-   ],
-   [
-    "Treat hypoglycaemia (IV dextrose) and monitor electrolytes; hyperkalaemia usually corrects with steroid and fluid",
-    1,
-    [
-     "dextrose",
-     "glucose",
-     "hypogly"
-    ]
-   ],
-   [
-    "Find and treat the precipitant (infection, gastroenteritis); do not delay treatment for cortisol testing; endocrinology review; sick day rules and emergency card education",
-    2,
-    [
-     "precipitant",
-     "infection",
-     "sick day",
-     "educat",
-     "endocrin",
-     "cortisol"
-    ]
-   ]
-  ],
-  "e": "Adrenal crisis is life-threatening and steroid must not be delayed for investigations. Hydrocortisone at stress doses has adequate mineralocorticoid effect (fludrocortisone is not needed acutely when hydrocortisone is ≥ 50 mg/day). In undiagnosed suspected crisis, draw cortisol and ACTH if possible but do not wait. Patients should carry an emergency card and IM hydrocortisone kit and double or triple oral doses when unwell (sick day rules).",
-  "p": [
-   "Dexamethasone does not interfere with cortisol assays (but lacks mineralocorticoid effect).",
-   "Think adrenal crisis in hypotension refractory to pressors in patients on long-term steroids."
-  ],
-  "r": [
-   "Endocrine Society of Australia / ANZSPED – Adrenal insufficiency resources",
-   "Husebye ES et al. Adrenal insufficiency. Lancet 2021"
-  ]
- },
- {
-  "id": "end-04",
-  "s": "endo",
-  "t": "Thyroid storm",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "management",
-   "drug-dosing"
-  ],
-  "q": "In thyroid storm, which statement about the sequence of therapy is correct?",
-  "o": [
-   "Iodine should be given before thionamides to quickly block hormone release",
-   "A thionamide (PTU or carbimazole) should be given at least 1 hour before iodine, to prevent iodine being used as substrate for new hormone synthesis",
-   "Aspirin is the preferred antipyretic",
-   "Beta-blockers are contraindicated",
-   "Steroids worsen thyroid storm"
-  ],
-  "a": 1,
-  "w": [
-   "Iodine first can provide substrate for more hormone synthesis (Jod-Basedow).",
-   null,
-   "Aspirin displaces thyroid hormone from binding proteins, increasing free hormone; use paracetamol.",
-   "Beta-blockade (propranolol) is a cornerstone (caution in heart failure; esmolol if decompensated).",
-   "Hydrocortisone reduces T4 to T3 conversion and treats relative adrenal insufficiency."
-  ],
-  "e": "Management: supportive care and cooling, propranolol (60–80 mg orally 4-hourly or IV) or esmolol, a thionamide (PTU 200–250 mg 4-hourly blocks T4 to T3 conversion as well; carbimazole is alternative outside the first trimester), iodine (Lugol's) 1 hour after the thionamide, hydrocortisone 100 mg IV 8-hourly, and treatment of the precipitant (infection, surgery, iodinated contrast, amiodarone, pregnancy). Burch–Wartofsky score > 45 is highly suggestive.",
-  "p": [
-   "Thyrotoxic periodic paralysis: hypokalaemic weakness in young Asian men; treat with potassium and a beta-blocker (beware rebound hyperkalaemia)."
-  ],
-  "r": [
-   "Ross DS et al. ATA Guidelines for the diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis 2016",
-   "Therapeutic Guidelines: Endocrinology – Thyroid storm"
-  ]
- },
- {
-  "id": "end-05",
-  "s": "endo",
-  "t": "Myxoedema coma",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "management"
-  ],
-  "q": "An 82-year-old woman is found hypothermic (32 °C), bradycardic and obtunded, with hyponatraemia and hypercapnia. TSH is markedly raised. What is the critical treatment principle?",
-  "o": [
-   "Thyroxine alone at a standard oral dose",
-   "Give IV hydrocortisone (e.g. 100 mg) before or with IV thyroid hormone replacement, alongside supportive care (passive rewarming, ventilatory support, cautious fluids)",
-   "Rapid active external rewarming as the priority",
-   "Withhold all thyroid hormone until endocrine review",
-   "Fluid restriction alone for hyponatraemia"
-  ],
-  "a": 1,
-  "w": [
-   "Oral absorption is unreliable in myxoedema (gut oedema, ileus); IV therapy is preferred.",
-   null,
-   "Aggressive active rewarming can cause vasodilation and cardiovascular collapse; passive rewarming is preferred.",
-   "Delay increases mortality; treat on clinical suspicion.",
-   "Hyponatraemia may need hypertonic saline if severe; fluid restriction alone is inadequate for critical illness."
-  ],
-  "e": "Myxoedema coma has high mortality (20–50%). Co-existing adrenal insufficiency is possible, and thyroid hormone increases cortisol metabolism, which can precipitate adrenal crisis, so give hydrocortisone first. Thyroid hormone: IV levothyroxine loading (e.g. 200–400 mcg) then daily, reduced in older or cardiac patients, with or without liothyronine. Supportive care: ventilation for hypercapnia, glucose, sodium, passive rewarming, and treatment of the precipitant (infection, drugs, cold).",
-  "p": [
-   "Precipitants: infection, cold exposure, sedatives, amiodarone, lithium, stroke."
-  ],
-  "r": [
-   "Jonklaas J et al. ATA Guidelines for the treatment of hypothyroidism 2014",
-   "Rosen's Emergency Medicine (10th ed.) – Thyroid and adrenal disorders"
-  ]
- },
- {
-  "id": "end-06",
-  "s": "endo",
-  "t": "Sulfonylurea-induced hypoglycaemia",
-  "y": "scq",
-  "d": "advanced",
-  "g": [
-   "drug-dosing",
-   "rapid"
-  ],
-  "q": "A patient has recurrent hypoglycaemia after a deliberate gliclazide overdose despite repeated IV dextrose. What is the specific antidote?",
-  "o": [
-   "Glucagon infusion",
-   "Octreotide 50 mcg IV or SC (6-hourly), with ongoing dextrose and observation",
-   "Hydrocortisone",
-   "Diazoxide as first-line",
-   "Naloxone"
-  ],
-  "a": 1,
-  "w": [
-   "Glucagon gives a transient response and stimulates further insulin release.",
-   null,
-   "Steroids are not an effective antidote.",
-   "Diazoxide is less effective and less used than octreotide.",
-   "Naloxone has no role."
-  ],
-  "e": "Sulfonylureas stimulate insulin release; dextrose triggers further insulin secretion and recurrent hypoglycaemia. Octreotide suppresses insulin release. Admit for prolonged observation (gliclazide MR can cause delayed or prolonged hypoglycaemia, at least 24 hours). Any sulfonylurea ingestion by a child is potentially serious ('one pill can kill').",
-  "p": [
-   "Feed the patient if conscious; avoid overly concentrated dextrose boluses where possible (use 10% infusion)."
-  ],
-  "r": [
-   "Murray L et al. Toxicology Handbook (4th ed.) – Sulfonylureas"
-  ]
- }
+{
+"id": "pae-01",
+"s": "paeds",
+"t": "Bronchiolitis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"management"
+],
+"q": "A 4-month-old with bronchiolitis (day 3) has moderate work of breathing, is feeding at about 60% of normal, and SpO2 is 91–93% on room air. According to the Australasian (PREDICT) bronchiolitis guideline, what is the most appropriate management?",
+"o": [
+"Trial of salbutamol",
+"Nebulised adrenaline",
+"Supportive care: no supplemental oxygen at this saturation, nasogastric or IV hydration for inadequate feeding, monitoring for deterioration",
+"Oral prednisolone",
+"Chest X-ray and antibiotics"
+],
+"a": 2,
+"w": [
+"Salbutamol has no benefit in bronchiolitis (PREDICT recommends against it).",
+"Nebulised adrenaline is not recommended.",
+null,
+"Steroids are not recommended.",
+"Routine CXR is not recommended and leads to unnecessary antibiotics."
+],
+"e": "PREDICT (2016): bronchiolitis is a clinical diagnosis. Do not use salbutamol, adrenaline, steroids, hypertonic saline (in ED), antibiotics or routine CXR or viral testing. Oxygen is indicated when SpO2 is persistently < 90%. NG hydration is preferred to IV for infants needing hydration support. High-flow nasal cannula is for infants failing standard oxygen therapy (PARIS trials) and is not first-line. Risk factors for severe disease: prematurity, age < 10 weeks, chronic lung or heart disease, Aboriginal or Torres Strait Islander background, neuromuscular disease.",
+"p": [
+"Peak severity is usually days 2–3 of illness.",
+"Apnoea is a risk in young infants and premature babies."
+],
+"r": [
+"O'Brien S, Borland ML, et al. Australasian bronchiolitis guideline (PREDICT). J Paediatr Child Health 2019",
+"Franklin D et al. PARIS trial. NEJM 2018"
+]
+},
+{
+"id": "pae-02",
+"s": "paeds",
+"t": "Paediatric DKA – cerebral oedema",
+"y": "scq",
+"d": "advanced",
+"g": [
+"scenario",
+"drug-dosing"
+],
+"q": "A 9-year-old (30 kg) being treated for DKA develops headache, bradycardia, hypertension and a falling GCS 4 hours into treatment. What is the most appropriate immediate therapy?",
+"o": [
+"Increase the IV fluid rate",
+"Mannitol 0.5–1 g/kg IV over 10–15 minutes (or 3% saline 2.5–5 mL/kg), reduce fluid rate, elevate the head of bed, and seek senior or PICU help",
+"Insulin bolus 0.1 U/kg",
+"Sodium bicarbonate",
+"CT brain before any treatment"
+],
+"a": 1,
+"w": [
+"More fluid may worsen cerebral oedema.",
+null,
+"Insulin bolus is not recommended and increases the risk of cerebral oedema.",
+"Bicarbonate is associated with cerebral oedema and is not indicated.",
+"Treatment must not be delayed for imaging; CT follows stabilisation."
+],
+"e": "Cerebral oedema occurs in about 0.5–1% of paediatric DKA with significant mortality and morbidity. Risk factors: young age, new diagnosis, severe acidosis, low PaCO2, high urea, bicarbonate use, and a failure of sodium to rise as glucose falls. Signs: headache, a change in neurological status, inappropriate slowing of HR, rising BP, incontinence, vomiting. Treat immediately with hyperosmolar therapy and reduced fluids. PECARN FLUID (2018) showed fluid rate and sodium content did not significantly affect neurological outcomes. ISPAD guidance is still used.",
+"p": [
+"In paediatric DKA, insulin infusion is 0.05–0.1 U/kg/hour, with no bolus.",
+"Calculate the corrected sodium; a falling corrected Na is a warning sign."
+],
+"r": [
+"ISPAD Clinical Practice Consensus Guidelines 2022: DKA and HHS",
+"Kuppermann N et al. PECARN FLUID trial. NEJM 2018"
+]
+},
+{
+"id": "pae-03",
+"s": "paeds",
+"t": "Febrile neonate",
+"y": "saq",
+"d": "advanced",
+"g": [
+"scenario",
+"management"
+],
+"q": "A 3-week-old has a temperature of 38.4 °C. She is feeding slightly less but appears well. Outline your assessment and management (8 marks).",
+"m": [
+[
+"Recognise high risk: all febrile infants < 28 days need a full septic work-up regardless of appearance",
+1,
+[
+"28 days",
+"high risk",
+"regardless",
+"full septic"
+]
+],
+[
+"Blood culture, FBC, CRP (± procalcitonin), glucose",
+1,
+[
+"blood culture",
+"fbc",
+"crp",
+"procalcitonin"
+]
+],
+[
+"Urine by catheter or suprapubic aspiration (not bag) for microscopy and culture",
+2,
+[
+"catheter",
+"suprapubic",
+"spa",
+"urine"
+]
+],
+[
+"Lumbar puncture for CSF analysis (do not delay antibiotics if LP is delayed)",
+1,
+[
+"lumbar",
+"lp",
+"csf"
+]
+],
+[
+"Empiric IV antibiotics: amoxicillin or ampicillin 50 mg/kg plus cefotaxime 50 mg/kg (Listeria, GBS, E. coli coverage)",
+2,
+[
+"amoxicillin",
+"ampicillin",
+"cefotaxime",
+"gentamicin"
+]
+],
+[
+"Consider aciclovir 20 mg/kg IV for HSV risk (maternal HSV, seizures, vesicles, raised LFTs, CSF pleocytosis); admit",
+1,
+[
+"aciclovir",
+"acyclovir",
+"hsv",
+"admit"
+]
+]
+],
+"e": "Neonates have a high rate of serious bacterial infection (about 10–20%), including bacteraemia and meningitis, and appearance is unreliable. Model answer: full septic screen (bloods, catheter urine, LP), empiric IV amoxicillin plus cefotaxime (avoid ceftriaxone in neonates because of the risk of hyperbilirubinaemia and calcium precipitation), aciclovir if HSV risk, admission. For 29–90-day-old infants, validated rules (AAP 2021, PECARN, Step-by-Step) with procalcitonin allow risk stratification.",
+"p": [
+"Ceftriaxone is avoided in neonates: use cefotaxime.",
+"A rectal temperature ≥ 38.0 °C defines fever in infants."
+],
+"r": [
+"Pantell RH et al. AAP Clinical Practice Guideline: febrile infants 8–60 days. Pediatrics 2021",
+"Therapeutic Guidelines: Antibiotic – Sepsis in neonates",
+"RCH Melbourne – Clinical Practice Guidelines: Febrile infant / Sepsis"
+]
+},
+{
+"id": "pae-04",
+"s": "paeds",
+"t": "Intussusception",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"imaging",
+"ddx"
+],
+"q": "A 10-month-old has episodic inconsolable crying with drawing up of the legs, intermittent lethargy between episodes, and one redcurrant-jelly stool. Which is the best first investigation?",
+"o": [
+"Abdominal X-ray",
+"Abdominal ultrasound",
+"CT abdomen",
+"Contrast barium meal",
+"Stool culture"
+],
+"a": 1,
+"w": [
+"AXR has low sensitivity, though it can show obstruction or free air.",
+null,
+"CT involves radiation and is unnecessary as a first line.",
+"Barium meal is not indicated; air or fluid enema is the therapeutic modality after diagnosis.",
+"Stool culture delays diagnosis of a surgical emergency."
+],
+"e": "Ultrasound (target or doughnut sign) has sensitivity and specificity of about 98% in experienced hands; POCUS is increasingly used. Treatment: fluid resuscitation, then pneumatic (air) or hydrostatic enema reduction under imaging guidance (success about 80–90%) if there is no peritonitis or perforation; surgery otherwise. Lethargy can be the only sign and can mimic a neurological presentation. Lead points (Meckel's, polyps, lymphoma) are more common outside the typical age range of 3 months to 3 years.",
+"p": [
+"The classic triad (pain, mass, redcurrant stool) is present in fewer than 25%.",
+"Recurrence after enema reduction occurs in about 10%."
+],
+"r": [
+"Rosen's Emergency Medicine (10th ed.) – Pediatric gastrointestinal disorders",
+"RCH Melbourne – Clinical Practice Guideline: Intussusception"
+]
+},
+{
+"id": "pae-05",
+"s": "paeds",
+"t": "Severe croup",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drug-dosing",
+"rapid"
+],
+"q": "A 2-year-old (12 kg) with croup has stridor at rest, marked sternal recession and agitation. What is the most appropriate immediate treatment?",
+"o": [
+"Oral dexamethasone alone and observe",
+"Nebulised adrenaline 1:1000, 0.5 mL/kg (max 5 mL), plus a corticosteroid (dexamethasone 0.15–0.6 mg/kg orally or IV, or nebulised budesonide)",
+"Nebulised salbutamol",
+"Oral amoxicillin",
+"Immediate intubation in ED by the junior doctor"
+],
+"a": 1,
+"w": [
+"Steroids take hours to work; severe croup needs immediate adrenaline.",
+null,
+"Salbutamol does not help upper airway oedema.",
+"Croup is viral; antibiotics are not indicated.",
+"Intubation, if needed, is by the most experienced operator, with a smaller ETT (0.5–1 size down), ideally in theatre with ENT and anaesthetics."
+],
+"e": "Nebulised adrenaline acts within 10–30 minutes and lasts about 2 hours; observe for at least 3–4 hours afterwards because of rebound. Keep the child calm (with a parent, avoid distressing procedures, no tongue depressors). Steroids reduce return visits and need for intubation. Consider bacterial tracheitis or epiglottitis if the child is toxic or not responding.",
+"p": [
+"Barking cough, hoarse voice, inspiratory stridor; worse at night.",
+"Repeated adrenaline nebs: consult PICU or retrieval."
+],
+"r": [
+"RCH Melbourne – Clinical Practice Guideline: Croup",
+"Therapeutic Guidelines: Respiratory – Croup"
+]
+},
+{
+"id": "pae-06",
+"s": "paeds",
+"t": "Paediatric head injury decision rules",
+"y": "scq",
+"d": "advanced",
+"g": [
+"imaging",
+"scenario"
+],
+"q": "An 18-month-old fell about 1.2 m from a change table. GCS 15, behaving normally per parents, no vomiting, a small occipital scalp haematoma, no palpable fracture. Using PECARN (as recommended by the PREDICT 2021 guideline), what is the most appropriate plan?",
+"o": [
+"Immediate CT for all children who have fallen",
+"Observation in ED versus CT, based on clinical factors (multiple vs isolated findings, worsening, age < 3 months, clinician experience, parental preference)",
+"Discharge without observation, as it is a trivial injury",
+"Skull X-ray",
+"MRI under general anaesthetic"
+],
+"a": 1,
+"w": [
+"PECARN aims to reduce unnecessary CT; an isolated intermediate-risk finding does not mandate CT.",
+null,
+"A non-frontal haematoma in a child < 2 years is an intermediate-risk feature (risk of clinically important TBI about 0.9%); a period of observation is appropriate.",
+"Skull X-rays are not recommended for TBI decisions.",
+"MRI is not appropriate for acute assessment."
+],
+"e": "PREDICT's 2021 Australian and NZ guideline for mild to moderate head injuries in children recommends PECARN. For under-2s, high risk (GCS < 15, altered mental status, palpable skull fracture) means CT. Intermediate risk (non-frontal scalp haematoma, LOC ≥ 5 s, severe mechanism such as a fall > 0.9 m for under-2s, not acting normally per parent) means observation versus CT. Observing for 4 hours from the time of injury in an intermediate-risk child is reasonable; CT if worsening. Consider non-accidental injury in every infant with a head injury (mechanism plausibility, developmental stage).",
+"p": [
+"Under-2 severe mechanism threshold: a fall > 0.9 m (3 feet).",
+"A history inconsistent with development: think NAI."
+],
+"r": [
+"Babl FE et al. Australian and New Zealand guideline for mild to moderate head injuries in children (PREDICT). Emerg Med Australas 2021",
+"Kuppermann N et al. PECARN head injury rules. Lancet 2009"
+]
+},
+{
+"id": "pae-07",
+"s": "paeds",
+"t": "Sentinel injuries and NAI",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"scenario",
+"ddx"
+],
+"q": "A 3-month-old is brought in with a small bruise on the cheek. Parents say she 'must have hit herself with the rattle'. She is not yet rolling. What is the most appropriate approach?",
+"o": [
+"Reassure; bruising in infants is common",
+"Recognise a sentinel injury: bruising in a non-mobile infant needs evaluation for physical abuse (skeletal survey, neuroimaging per guideline, bloods) and child protection notification as per jurisdiction",
+"Discharge with GP follow-up in a week",
+"Order only a coagulation screen",
+"Prescribe arnica cream"
+],
+"a": 1,
+"w": [
+"Bruising in pre-mobile infants is rare (about 1%) and is a red flag ('those who don't cruise rarely bruise').",
+null,
+"Missing a sentinel injury risks escalation to serious or fatal abuse.",
+"Coagulation testing is part of the work-up, not the whole of it.",
+"This ignores the safeguarding concern."
+],
+"e": "TEN-4-FACESp: bruising on the Torso, Ears, Neck, Frenulum, Angle of jaw, Cheeks, Eyelids, Subconjunctival, or patterned bruising in children < 4 years, or any bruising in infants < 4 months, raises concern. Evaluation includes a full skin exam, skeletal survey, head imaging in infants (CT or MRI per protocol), ophthalmology (retinal haemorrhages), FBC/coags and LFTs/lipase. Mandatory reporting obligations apply to doctors in all Australian states and territories. Document objectively, involve the child protection unit, and ensure the safety of siblings.",
+"p": [
+"Siblings and other children in the house may need assessment too.",
+"Document verbatim what carers say."
+],
+"r": [
+"Pierce MC et al. Validation of a clinical decision rule to predict abuse (TEN-4-FACESp). JAMA Netw Open 2021",
+"RCH Melbourne – Clinical Practice Guideline: Child abuse"
+]
+},
+{
+"id": "obs-01",
+"s": "og",
+"t": "Ruptured ectopic pregnancy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"scenario",
+"prioritisation",
+"imaging"
+],
+"q": "A 27-year-old with 7 weeks of amenorrhoea has abdominal pain, HR 128, BP 82/50. Urine hCG is positive. POCUS shows free fluid in Morison's pouch and no intrauterine pregnancy. What is the most appropriate management?",
+"o": [
+"Formal departmental ultrasound then a gynaecology review",
+"Serial beta-hCG at 48 hours",
+"Resuscitation (activate MTP, O-negative blood), anti-D if Rh-negative, and immediate transfer to theatre with gynaecology",
+"Intramuscular methotrexate",
+"CT abdomen to confirm"
+],
+"a": 2,
+"w": [
+"Delays to imaging in an unstable patient are dangerous.",
+"This is for stable pregnancy of unknown location.",
+null,
+"Methotrexate is only for stable, unruptured ectopic pregnancy with low hCG and no fetal heart activity.",
+"CT is inappropriate in haemorrhagic shock."
+],
+"e": "Positive hCG, an empty uterus and free fluid in a shocked patient means a ruptured ectopic until proven otherwise. Free fluid in Morison's pouch implies significant haemoperitoneum. Resuscitate with blood products and go straight to surgery (laparoscopy or laparotomy). Give anti-D (250 IU in the first trimester) if Rh-negative. Heterotopic pregnancy is more common with IVF.",
+"p": [
+"Morison's pouch fluid in suspected ectopic predicts the need for operative management.",
+"Discriminatory zone (hCG about 1500–3500 IU/L) for transvaginal ultrasound."
+],
+"r": [
+"RANZCOG – Early pregnancy resources; NICE NG126 Ectopic pregnancy and miscarriage (2019, updated 2023)",
+"Rosen's Emergency Medicine (10th ed.) – Complications of early pregnancy"
+]
+},
+{
+"id": "obs-02",
+"s": "og",
+"t": "Eclampsia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drug-dosing",
+"rapid"
+],
+"q": "A woman at 35 weeks' gestation has a generalised seizure. BP 170/112. What is the first-line anticonvulsant regimen?",
+"o": [
+"Diazepam 10 mg IV, then phenytoin",
+"Magnesium sulfate 4 g IV over 15–20 minutes, then infusion 1 g/hour (with a further 2 g for a recurrent seizure)",
+"Levetiracetam 60 mg/kg",
+"Phenytoin 20 mg/kg",
+"Midazolam infusion"
+],
+"a": 1,
+"w": [
+"The Collaborative Eclampsia Trial showed magnesium is superior to diazepam and phenytoin.",
+null,
+"Levetiracetam is not first-line for eclampsia.",
+"Phenytoin is inferior to magnesium.",
+"Benzodiazepines may be used for a seizure that is not stopping, but magnesium is first-line."
+],
+"e": "Magnesium sulfate is first-line for eclampsia and seizure prophylaxis in severe pre-eclampsia. Monitor reflexes, RR and urine output; toxicity (loss of reflexes, then respiratory depression, then arrest) is treated with calcium gluconate 10% 10 mL IV. Control BP to < 160/110 (e.g. labetalol IV, hydralazine IV, oral nifedipine). Definitive treatment is delivery once the woman is stabilised. Eclampsia can occur up to several weeks postpartum.",
+"p": [
+"Patellar reflexes disappear at about 3.5–5 mmol/L of magnesium, before respiratory depression.",
+"Postpartum eclampsia is real: ask about recent delivery."
+],
+"r": [
+"SOMANZ Guideline for the management of hypertensive disorders of pregnancy 2014 (and updates)",
+"Collaborative Eclampsia Trial. Lancet 1995"
+]
+},
+{
+"id": "obs-03",
+"s": "og",
+"t": "Postpartum haemorrhage",
+"y": "saq",
+"d": "advanced",
+"g": [
+"scenario",
+"management",
+"drug-dosing"
+],
+"q": "A woman who delivered at home 1 hour ago arrives with heavy ongoing PV bleeding, HR 130, BP 85/50. Outline your ED management (10 marks).",
+"m": [
+[
+"Resuscitation: call obstetrics, anaesthetics and haematology, two large-bore IV lines, activate the MTP, O-negative blood, warmed products",
+2,
+[
+"mtp",
+"massive",
+"blood",
+"large bore",
+"help"
+]
+],
+[
+"Assess the 4 Ts: Tone (uterine atony, about 70%), Trauma, Tissue (retained placenta), Thrombin",
+2,
+[
+"tone",
+"trauma",
+"tissue",
+"thrombin",
+"4 t"
+]
+],
+[
+"Uterine massage (fundal rub) and bimanual compression; empty the bladder (catheter)",
+2,
+[
+"massage",
+"bimanual",
+"fundal",
+"catheter",
+"bladder"
+]
+],
+[
+"Uterotonics: oxytocin 5–10 IU IV slowly or IM then infusion; ergometrine 250 mcg (avoid in hypertension); carboprost 250 mcg IM (avoid in asthma); misoprostol 800–1000 mcg PR",
+2,
+[
+"oxytocin",
+"ergometrine",
+"carboprost",
+"misoprostol",
+"syntocinon"
+]
+],
+[
+"Tranexamic acid 1 g IV within 3 hours of birth (WOMAN trial), repeat if ongoing; fibrinogen replacement (cryoprecipitate) targeting > 2 g/L; then intrauterine balloon tamponade or theatre",
+2,
+[
+"tranexamic",
+"txa",
+"fibrinogen",
+"cryo",
+"balloon",
+"bakri",
+"theatre"
+]
+]
+],
+"e": "Model answer: PPH is blood loss ≥ 500 mL; it is severe at ≥ 1000 mL or with shock. Resuscitate and treat the cause simultaneously. Atony is most common: massage, bimanual compression, then uterotonics in sequence. Inspect the placenta for completeness, examine for genital tract trauma, check fibrinogen (low fibrinogen predicts severe PPH), and give TXA early (WOMAN trial: reduces death from bleeding if given within 3 hours). Refractory bleeding needs theatre: balloon tamponade, B-Lynch suture, uterine artery embolisation or ligation, hysterectomy.",
+"p": [
+"Fibrinogen < 2 g/L in PPH predicts progression to severe haemorrhage.",
+"Shock index > 1 in a postpartum woman is a red flag."
+],
+"r": [
+"RANZCOG Statement – Management of postpartum haemorrhage (C-Obs 43)",
+"WOMAN Trial Collaborators. Lancet 2017"
+]
+},
+{
+"id": "obs-04",
+"s": "og",
+"t": "Anti-D prophylaxis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drug-dosing",
+"rapid"
+],
+"q": "An Rh D-negative woman at 18 weeks' gestation presents after a fall with abdominal trauma and minor PV spotting. What is the correct anti-D management?",
+"o": [
+"No anti-D needed before 20 weeks",
+"Anti-D 250 IU IM",
+"Anti-D 625 IU IM within 72 hours, with a Kleihauer test to quantify fetomaternal haemorrhage from 20 weeks",
+"Anti-D only if the partner is Rh-positive and confirmed",
+"Anti-D 5000 IU IV"
+],
+"a": 2,
+"w": [
+"Sensitising events after 12 weeks need anti-D.",
+"250 IU is the first-trimester dose (up to 12+6 weeks).",
+null,
+"Paternal status is rarely certain in ED; give anti-D unless the partner is known Rh-negative and paternity is certain, per guideline.",
+"This is not the standard dose or route."
+],
+"e": "Australian National Blood Authority / RANZCOG: first trimester 250 IU; ≥ 13 weeks 625 IU, given within 72 hours of a sensitising event (benefit is still possible up to 10 days). From 20 weeks, quantify fetomaternal haemorrhage (Kleihauer–Betke or flow cytometry) to determine whether additional doses are needed. Abdominal trauma in pregnancy also needs cardiotocography from about 20–24 weeks (at least 4 hours) to detect abruption.",
+"p": [
+"Minor abdominal trauma can still cause abruption: CTG monitoring for ≥ 4 hours after 20–24 weeks."
+],
+"r": [
+"National Blood Authority – Prophylactic use of Rh D immunoglobulin in pregnancy care (2021)",
+"RANZCOG – Guidelines for the use of Rh(D) immunoglobulin (C-Obs 6)"
+]
+},
+{
+"id": "obs-05",
+"s": "og",
+"t": "Ovarian torsion",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"imaging",
+"ddx"
+],
+"q": "A 24-year-old has sudden severe right iliac fossa pain with vomiting. Ultrasound shows a 6 cm right ovarian cyst with arterial Doppler flow present. What is true?",
+"o": [
+"Normal Doppler flow excludes torsion",
+"Torsion remains possible; if clinical suspicion is high, urgent gynaecological review for diagnostic laparoscopy is indicated",
+"CT is the gold standard for torsion",
+"Torsion only occurs in postmenopausal women",
+"Torsion only occurs with cysts > 10 cm"
+],
+"a": 1,
+"w": [
+"Doppler flow is present in a significant proportion of surgically confirmed torsions (dual blood supply, intermittent torsion).",
+null,
+"Diagnosis is clinical plus ultrasound; definitive diagnosis is laparoscopic.",
+"It is most common in reproductive-aged women and children.",
+"Masses of 5–10 cm carry the highest risk; very large masses can be fixed in place."
+],
+"e": "Ovarian torsion is a surgical emergency for ovarian salvage. Ultrasound findings: an enlarged oedematous ovary, peripherally displaced follicles, a whirlpool sign, and free fluid. Doppler flow does not exclude torsion. Detorsion (laparoscopic) is preferred even when the ovary looks dark, because function often recovers.",
+"p": [
+"Sudden-onset unilateral pain with vomiting plus an adnexal mass: think torsion.",
+"In pregnancy, torsion risk is higher in the first trimester (corpus luteum cyst)."
+],
+"r": [
+"Rosen's Emergency Medicine (10th ed.) – Gynecological disorders",
+"RANZCOG resources – Acute gynaecology"
+]
+},
+{
+"id": "obs-06",
+"s": "og",
+"t": "Imaging for suspected PE in pregnancy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"imaging",
+"ddx"
+],
+"q": "A 30-year-old at 28 weeks' gestation has pleuritic pain and tachycardia. No leg symptoms. CXR is normal. Which approach is most appropriate if PE remains suspected?",
+"o": [
+"D-dimer alone to exclude PE",
+"V/Q (or perfusion-only) scan is preferred with a normal CXR because of lower maternal breast radiation; CTPA is acceptable if V/Q is unavailable or the CXR is abnormal",
+"No imaging; treat empirically for 3 months",
+"MRI pulmonary angiography as first-line",
+"CT abdomen"
+],
+"a": 1,
+"w": [
+"D-dimer rises in normal pregnancy; pregnancy-adapted algorithms (YEARS, PEGeD) exist but standard D-dimer alone is not adequate.",
+null,
+"Empirical anticoagulation without diagnosis exposes the patient to bleeding risk and has implications for delivery and future pregnancies.",
+"MRPA has limited availability and accuracy.",
+"Abdominal CT doesn't image the pulmonary arteries and gives the fetus a higher radiation dose."
+],
+"e": "Both CTPA and V/Q are acceptable. Fetal radiation dose is low for both (well below thresholds for harm). CTPA delivers more maternal breast radiation; V/Q (perfusion-only) is often preferred with a normal CXR. Compression ultrasound of the legs first if there are leg symptoms (a positive scan means treat without chest imaging). Treatment is LMWH (warfarin is teratogenic and DOACs are contraindicated). Pregnancy-adapted YEARS (Artemis study) safely reduced imaging.",
+"p": [
+"Pregnancy-adapted YEARS: clinical DVT signs, haemoptysis, PE most likely; D-dimer thresholds 1000 or 500 ng/mL."
+],
+"r": [
+"van der Pol LM et al. Pregnancy-adapted YEARS algorithm (Artemis). NEJM 2019",
+"Konstantinides SV et al. ESC Guidelines for acute PE 2019"
+]
+},
+{
+"id": "inf-01",
+"s": "id",
+"t": "Septic shock – vasopressor",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"management",
+"rapid"
+],
+"q": "In adult septic shock with persistent hypotension after initial fluid resuscitation, what is the first-line vasopressor and target?",
+"o": [
+"Dopamine, target MAP 75",
+"Noradrenaline, target MAP ≥ 65 mmHg",
+"Adrenaline, target SBP 120",
+"Vasopressin as sole first-line agent, MAP 80",
+"Phenylephrine, MAP 60"
+],
+"a": 1,
+"w": [
+"Dopamine causes more arrhythmias than noradrenaline (SOAP II).",
+null,
+"Adrenaline is a second-line addition.",
+"Vasopressin is added to noradrenaline (VASST) rather than used first-line.",
+"MAP 60 is below the recommended target; phenylephrine is not first-line."
+],
+"e": "Surviving Sepsis 2021: noradrenaline first-line; add vasopressin (0.03 U/min) if MAP is inadequate on moderate-dose noradrenaline (about 0.25–0.5 mcg/kg/min), then adrenaline. Target MAP 65 (the 65 trial supports permissive targets in older patients). Peripheral noradrenaline is acceptable to avoid delay. Consider hydrocortisone 200 mg/day for ongoing vasopressor requirement (ADRENAL, APROCCHSS). Give antibiotics within 1 hour for shock, use balanced crystalloids, and reassess fluid responsiveness dynamically.",
+"p": [
+"Start peripheral noradrenaline early rather than drowning the patient in crystalloid.",
+"Lactate ≥ 2 with vasopressor requirement defines septic shock (Sepsis-3)."
+],
+"r": [
+"Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021",
+"Venkatesh B et al. ADRENAL trial. NEJM 2018"
+]
+},
+{
+"id": "inf-02",
+"s": "id",
+"t": "Adult bacterial meningitis – empiric therapy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"drug-dosing",
+"management"
+],
+"q": "A 67-year-old with fever, neck stiffness and confusion is suspected to have bacterial meningitis. LP will be delayed for CT. What is the most appropriate immediate empirical therapy (eTG)?",
+"o": [
+"Ceftriaxone 1 g IV daily alone",
+"Dexamethasone 10 mg IV just before or with the first antibiotic dose, plus ceftriaxone 2 g IV 12-hourly and amoxicillin or ampicillin 2 g IV 4-hourly (Listeria coverage over 50 years)",
+"Vancomycin alone",
+"Benzylpenicillin 1.2 g IV alone",
+"Wait for CSF results before antibiotics"
+],
+"a": 1,
+"w": [
+"The meningitic dose of ceftriaxone is 2 g 12-hourly; Listeria is not covered.",
+null,
+"Vancomycin is an add-on for suspected resistant pneumococcus, not monotherapy.",
+"This is inadequate empirical coverage.",
+"Delaying antibiotics increases mortality; take blood cultures and treat immediately."
+],
+"e": "Therapeutic Guidelines: dexamethasone 10 mg IV 6-hourly for 4 days, starting before or with the first antibiotic dose (de Gans trial: reduced unfavourable outcome and mortality in pneumococcal meningitis). Ceftriaxone 2 g 12-hourly (or cefotaxime 2 g 6-hourly). Add amoxicillin or ampicillin for Listeria in those > 50 years, immunocompromised, pregnant or alcohol-dependent. Add vancomycin if Gram-positive diplococci are seen or there are resistance concerns. Do not delay antibiotics for CT or LP. Give household contacts of meningococcal disease prophylaxis (ciprofloxacin, rifampicin or ceftriaxone), and notify public health.",
+"p": [
+"CT before LP if: focal deficit, new seizure, papilloedema, GCS < 10–12, immunocompromise.",
+"Stop dexamethasone if the pathogen is not pneumococcus (or per eTG)."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Meningitis (eTG complete)",
+"de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. NEJM 2002"
+]
+},
+{
+"id": "inf-03",
+"s": "id",
+"t": "Necrotising soft tissue infection",
+"y": "saq",
+"d": "advanced",
+"g": [
+"scenario",
+"management",
+"ddx"
+],
+"q": "A 52-year-old diabetic has rapidly progressive thigh pain, HR 125, BP 90/55, with tense oedema and skin that looks only mildly erythematous. Outline the clinical features that suggest necrotising fasciitis and your management (10 marks).",
+"m": [
+[
+"Pain out of proportion to signs, tenderness beyond erythema, rapid progression",
+2,
+[
+"out of proportion",
+"beyond",
+"rapid"
+]
+],
+[
+"Late signs: bullae (haemorrhagic), skin necrosis or dusky skin, crepitus, anaesthesia of the skin, systemic toxicity",
+2,
+[
+"bullae",
+"crepitus",
+"necrosis",
+"anaesthesia",
+"dusky"
+]
+],
+[
+"Investigations must not delay surgery: LRINEC has poor sensitivity; CT may show gas or fascial fluid; surgical exploration is diagnostic (finger test)",
+2,
+[
+"lrinec",
+"ct",
+"surgical",
+"explor",
+"finger"
+]
+],
+[
+"Urgent surgical debridement (the definitive treatment); repeat look within 24 hours",
+2,
+[
+"debridement",
+"surgery",
+"surgical"
+]
+],
+[
+"Empiric antibiotics: meropenem 1 g IV 8-hourly plus clindamycin 600 mg IV 8-hourly (toxin suppression) ± vancomycin for MRSA risk; IVIG for streptococcal toxic shock; resuscitation and ICU",
+2,
+[
+"meropenem",
+"clindamycin",
+"vancomycin",
+"ivig",
+"piperacillin"
+]
+]
+],
+"e": "Necrotising soft tissue infections have high mortality, and delay to debridement is the main modifiable factor. Types: polymicrobial (type I, diabetics, perineum or Fournier's) and monomicrobial (type II, group A strep ± toxic shock). Model answer: recognise early clinical clues, resuscitate, give eTG empirical therapy (meropenem plus clindamycin; add vancomycin if MRSA risk), get immediate surgical consult for exploration and debridement, consider IVIG in streptococcal TSS, and ICU. Do not let a normal CK, CT or LRINEC delay theatre when suspicion is high.",
+"p": [
+"LRINEC < 6 does not exclude necrotising fasciitis.",
+"Clindamycin suppresses toxin production (Eagle effect)."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Necrotising skin and soft tissue infections",
+"Stevens DL et al. IDSA practice guideline for skin and soft tissue infections. Clin Infect Dis 2014"
+]
+},
+{
+"id": "inf-04",
+"s": "id",
+"t": "Febrile neutropenia",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drug-dosing",
+"rapid"
+],
+"q": "A patient 10 days after chemotherapy has temperature 38.6 °C, neutrophils 0.2 × 10⁹/L, BP 110/70. What is the most appropriate initial antibiotic and timing?",
+"o": [
+"Oral amoxicillin–clavulanate after results",
+"Piperacillin–tazobactam 4.5 g IV within 60 minutes of presentation (door to needle), after blood cultures",
+"Vancomycin alone",
+"Ceftriaxone 1 g IV daily",
+"Wait for a culture result before starting antibiotics"
+],
+"a": 1,
+"w": [
+"Oral therapy is only for carefully selected low-risk patients (MASCC ≥ 21) after assessment.",
+null,
+"Vancomycin is only added for specific indications (line infection, MRSA, haemodynamic instability).",
+"Ceftriaxone lacks anti-pseudomonal cover.",
+"Delay increases mortality."
+],
+"e": "eTG and ANZ consensus: empirical anti-pseudomonal beta-lactam (piperacillin–tazobactam 4.5 g IV 6-hourly, or cefepime) within 60 minutes. Add gentamicin or vancomycin if septic shock or specific risks. Meropenem if there is known ESBL colonisation. MASCC score for risk stratification. Avoid PR exam and rectal temperatures.",
+"p": [
+"Febrile neutropenia: temp ≥ 38 °C and neutrophils < 1.0 × 10⁹/L (or < 0.5 expected).",
+"Door-to-antibiotic time is the key performance indicator."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Febrile neutropenia",
+"Lingaratnam S et al. Consensus guidelines for antimicrobial management of neutropenic fever. Intern Med J 2011 (and eviQ resources)"
+]
+},
+{
+"id": "inf-05",
+"s": "id",
+"t": "Severe falciparum malaria",
+"y": "scq",
+"d": "advanced",
+"g": [
+"scenario",
+"drug-dosing"
+],
+"q": "A 34-year-old returned from Papua New Guinea 10 days ago with fever and confusion. Thick and thin films show P. falciparum with 6% parasitaemia. Creatinine 220 µmol/L. What is the correct treatment?",
+"o": [
+"Oral artemether–lumefantrine",
+"IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until able to take oral therapy (then a full oral course)",
+"Chloroquine",
+"Oral doxycycline only",
+"IV quinine as first-line in all cases"
+],
+"a": 1,
+"w": [
+"Oral therapy is for uncomplicated malaria; this is severe malaria (cerebral involvement, parasitaemia > 2–5%, AKI).",
+null,
+"Widespread chloroquine resistance exists for falciparum.",
+"Doxycycline is a partner drug, not monotherapy for severe disease.",
+"Artesunate reduced mortality versus quinine (SEAQUAMAT, AQUAMAT); quinine is only a backup."
+],
+"e": "Severe malaria criteria: impaired consciousness, seizures, prostration, shock, pulmonary oedema or ARDS, acidosis, hypoglycaemia, severe anaemia, AKI, jaundice, hyperparasitaemia (thresholds vary: commonly > 2–5% in non-immune travellers; WHO uses > 10%). Treatment: IV artesunate (available from hospital pharmacies or the National Medical Stockpile pathway), ICU support, glucose monitoring, and follow with a full course of oral artemether–lumefantrine. Monitor for post-artesunate delayed haemolysis (1–3 weeks).",
+"p": [
+"Any febrile traveller from an endemic area: malaria smears times three before excluding.",
+"P. knowlesi (Southeast Asia) can be severe as well."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Malaria",
+"Dondorp AM et al. AQUAMAT. Lancet 2010"
+]
+},
+{
+"id": "inf-06",
+"s": "id",
+"t": "Melioidosis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"scenario",
+"ddx"
+],
+"q": "In the wet season in Darwin, a 55-year-old man with diabetes and heavy alcohol use presents with pneumonia and septic shock. Which empirical antibiotic regimen best covers the most important regional pathogen?",
+"o": [
+"Ceftriaxone plus azithromycin",
+"Meropenem (plus additional cover per local guideline, e.g. for MRSA or atypicals)",
+"Amoxicillin",
+"Doxycycline alone",
+"Gentamicin alone"
+],
+"a": 1,
+"w": [
+"Burkholderia pseudomallei is intrinsically resistant to ceftriaxone, so ceftriaxone is not reliable.",
+null,
+"Amoxicillin lacks activity.",
+"Doxycycline is used in eradication with TMP-SMX, not in acute severe sepsis.",
+"B. pseudomallei is resistant to aminoglycosides."
+],
+"e": "Melioidosis (Burkholderia pseudomallei) is endemic in tropical northern Australia; risk factors are diabetes, hazardous alcohol use, CKD and immunosuppression, with exposure to soil and water in the wet season. It presents as pneumonia, sepsis, abscesses (prostate, spleen, liver), or neurological disease. Empirical therapy in the Top End for severe community-acquired pneumonia or sepsis in the wet season includes meropenem (or ceftazidime). The intensive phase is at least 2 weeks IV, then eradication with TMP-SMX for 3–6 months.",
+"p": [
+"Gentamicin resistance and colistin resistance are microbiology clues.",
+"Prostatic abscess is common in men: image if bacteraemic."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Melioidosis",
+"Currie BJ et al. Darwin Prospective Melioidosis Study. Lancet Glob Health 2021"
+]
+},
+{
+"id": "inf-07",
+"s": "id",
+"t": "Occupational HIV PEP",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"rapid",
+"management"
+],
+"q": "A nurse sustains a deep needlestick injury from a patient known to have HIV with a detectable viral load. When should post-exposure prophylaxis be started?",
+"o": [
+"Within 7 days",
+"As soon as possible, ideally within 2 hours and no later than 72 hours, continued for 28 days",
+"Only after the nurse's HIV test returns",
+"Only if the source patient's CD4 count is low",
+"PEP is not recommended for percutaneous injury"
+],
+"a": 1,
+"w": [
+"Efficacy declines with time; there is no benefit after 72 hours.",
+null,
+"Do baseline testing, but don't delay PEP.",
+"The source CD4 count is irrelevant; viral load matters.",
+"Deep percutaneous injury from a viraemic source is the highest-risk occupational exposure."
+],
+"e": "ASHM national PEP guidelines: start as soon as possible (ideally within 2 hours, within 72 hours), with a 3-drug regimen (e.g. tenofovir/emtricitabine plus dolutegravir) for high-risk exposures, for 28 days. Do baseline HIV, HBV and HCV serology in the exposed person and test the source with consent. Hepatitis B: check vaccination status and anti-HBs, and give HBIG with or without vaccine as needed. No PEP exists for HCV, so monitor. If the source viral load is undetectable on treatment, PEP may not be required; discuss with an expert.",
+"p": [
+"Percutaneous HIV transmission risk is about 0.3% (higher with deep injury, visible blood, hollow-bore needle)."
+],
+"r": [
+"ASHM – National guidelines for post-exposure prophylaxis after non-occupational and occupational exposure to HIV (2nd ed.)",
+"Australian Immunisation Handbook – Hepatitis B"
+]
+},
+{
+"id": "inf-08",
+"s": "id",
+"t": "Fever in the returned traveller",
+"y": "saq",
+"d": "intermediate",
+"g": [
+"ddx",
+"scenario"
+],
+"q": "A 30-year-old has a fever 12 days after returning from Bali. List four important differential diagnoses and your initial investigations (8 marks).",
+"m": [
+[
+"Malaria (must be excluded in anyone who travelled to an endemic area; Bali is low-risk but Indonesia overall is endemic)",
+1,
+[
+"malaria"
+]
+],
+[
+"Dengue (common in Bali; leukopenia, thrombocytopenia, rash; warning signs)",
+1,
+[
+"dengue"
+]
+],
+[
+"Enteric fever (typhoid or paratyphoid)",
+1,
+[
+"typhoid",
+"enteric",
+"paratyphoid"
+]
+],
+[
+"Others: rickettsial infection, leptospirosis, influenza or COVID-19, measles, HIV seroconversion, chikungunya, Zika",
+1,
+[
+"rickett",
+"lepto",
+"influenza",
+"covid",
+"measles",
+"hiv",
+"chikungunya",
+"zika"
+]
+],
+[
+"Thick and thin blood films ± rapid antigen test (repeat if negative, at least 3 sets over 24–48 hours)",
+2,
+[
+"film",
+"smear",
+"thick",
+"rapid antigen"
+]
+],
+[
+"FBC, LFTs, U&E, blood cultures, dengue NS1 antigen and serology, urinalysis, CXR as indicated",
+2,
+[
+"fbc",
+"blood culture",
+"ns1",
+"serology",
+"lft"
+]
+]
+],
+"e": "Take a structured travel history: destination, dates, activities (freshwater, animals, sexual contacts, rural stays), vaccination and malaria prophylaxis. Incubation periods help: dengue is under 14 days, while malaria can present months later. Also consider non-travel causes. Notify public health for notifiable diseases. In dengue, avoid NSAIDs and monitor for warning signs.",
+"p": [
+"Fever plus thrombocytopenia in a returned traveller: dengue or malaria first."
+],
+"r": [
+"Therapeutic Guidelines: Antibiotic – Fever in the returned traveller",
+"CDC Yellow Book – Post-travel evaluation"
+]
+},
+{
+"id": "ren-01",
+"s": "renal",
+"t": "Hyperkalaemia – insulin–dextrose",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drug-dosing",
+"management"
+],
+"q": "A 60 kg patient with AKI has K+ 7.1 mmol/L and peaked T waves. After IV calcium, you give 10 units of short-acting insulin with 50 mL of 50% glucose. Pre-treatment BGL is 5.2. What is the most important ongoing consideration?",
+"o": [
+"No further monitoring needed",
+"Hourly glucose monitoring for at least 4–6 hours (hypoglycaemia occurs in up to 20%, especially in renal impairment), considering a dextrose infusion; recheck K+ at 1–2 hours; arrange definitive removal",
+"Repeat insulin every 30 minutes",
+"Give furosemide 500 mg IV",
+"Give potassium-binding resin as the sole therapy"
+],
+"a": 1,
+"w": [
+"Hypoglycaemia is common and dangerous.",
+null,
+"Repeated insulin without glucose risks severe hypoglycaemia.",
+"Diuretics may help where kidney function permits but do not replace definitive therapy in oliguric AKI.",
+"Binders are slow (hours to days) and adjunctive."
+],
+"e": "UK Kidney Association 2023: insulin–glucose (10 units with 25 g glucose) lowers K+ by about 0.6–1.0 mmol/L within 15–30 minutes, lasting 4–6 hours. If pre-treatment glucose is < 7 mmol/L, give a 10% glucose infusion at 50 mL/hour for 5 hours. Salbutamol 10–20 mg nebulised adds about 0.5–1 mmol/L. Removal: dialysis, binders (sodium zirconium cyclosilicate, patiromer), diuretics if appropriate, and treating the cause. Recheck K+ at 1, 2, 4 and 6 hours, then 24 hours.",
+"p": [
+"Rebound hyperkalaemia after 4–6 hours is common: plan removal."
+],
+"r": [
+"UK Kidney Association – Clinical practice guidelines: Treatment of acute hyperkalaemia in adults (2023)"
+]
+},
+{
+"id": "ren-02",
+"s": "renal",
+"t": "Symptomatic hyponatraemia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"drug-dosing",
+"scenario"
+],
+"q": "A 70 kg woman, after a marathon, is seizing with Na+ 118 mmol/L. What is the most appropriate treatment?",
+"o": [
+"0.9% saline at 100 mL/hour",
+"3% hypertonic saline 150 mL (about 2 mL/kg) IV over 10–20 minutes, repeated up to twice until symptoms improve (aim for a 4–6 mmol/L rise), limiting correction to < 10 mmol/L in the first 24 hours",
+"Fluid restriction",
+"Tolvaptan",
+"Desmopressin"
+],
+"a": 1,
+"w": [
+"Isotonic saline will not rapidly increase Na+ and may worsen hyponatraemia in SIADH-like states.",
+null,
+"Fluid restriction is too slow for life-threatening symptoms.",
+"Vaptans are not used for emergency treatment and risk overcorrection.",
+"Desmopressin is used in 'clamp' strategies to prevent overcorrection, not as initial therapy here."
+],
+"e": "Severe symptomatic hyponatraemia (seizures, coma, cardiorespiratory distress) means cerebral oedema, and hypertonic saline boluses are lifesaving. Raising Na+ by 4–6 mmol/L typically resolves symptoms. Limit correction to 8–10 mmol/L in 24 hours (8 mmol/L in high-risk ODS patients: alcohol, malnutrition, hypokalaemia, liver disease). Exercise-associated hyponatraemia often involves a non-osmotic ADH effect with overdrinking. The SALSA trial supports rapid intermittent bolus over slow continuous infusion.",
+"p": [
+"Monitor sodium every 2–4 hours; overcorrection risks osmotic demyelination.",
+"Watch for aquaresis after the cause resolves, which causes a rapid rise."
+],
+"r": [
+"Spasovski G et al. European clinical practice guideline on hyponatraemia. Eur J Endocrinol 2014",
+"Baek SH et al. SALSA trial. JAMA Intern Med 2021"
+]
+},
+{
+"id": "ren-03",
+"s": "renal",
+"t": "Rhabdomyolysis",
+"y": "saq",
+"d": "intermediate",
+"g": [
+"management",
+"scenario"
+],
+"q": "A 40-year-old found on the floor after 18 hours has CK 85,000 U/L. Outline the key investigations and management (8 marks).",
+"m": [
+[
+"Investigations: CK, U&E and creatinine, K+, calcium, phosphate, urinalysis (blood positive without red cells suggests myoglobin), ECG, VBG with lactate and pH",
+2,
+[
+"ck",
+"potassium",
+"k+",
+"calcium",
+"phosphate",
+"urinalysis",
+"myoglobin",
+"ecg"
+]
+],
+[
+"Aggressive IV crystalloid (isotonic) targeting urine output about 200–300 mL/hour (around 2–3 mL/kg/hour) while monitoring for fluid overload",
+2,
+[
+"fluid",
+"crystalloid",
+"urine output",
+"200",
+"300"
+]
+],
+[
+"Treat hyperkalaemia urgently; avoid treating hypocalcaemia unless symptomatic or with hyperkalaemic ECG changes (rebound hypercalcaemia)",
+2,
+[
+"hyperkal",
+"hypocalc",
+"calcium"
+]
+],
+[
+"Assess for compartment syndrome, the cause (drugs, toxins, seizures, hypothermia, sepsis, trauma), and indications for dialysis (refractory K+, acidosis, fluid overload, anuric AKI)",
+2,
+[
+"compartment",
+"cause",
+"dialysis",
+"seizure",
+"drug"
+]
+]
+],
+"e": "Myoglobin causes AKI through tubular obstruction, direct toxicity and vasoconstriction. Early volume expansion is the key intervention; bicarbonate and mannitol lack evidence of benefit (no outcome difference). Look for compartment syndrome (pressure injury from a long lie). CK > 5000 U/L carries a higher AKI risk; the McMahon score predicts the risk of dialysis or death.",
+"p": [
+"Long lie: check for pressure areas, hypothermia, and the cause of the fall (stroke, sepsis, arrhythmia)."
+],
+"r": [
+"Bosch X et al. Rhabdomyolysis and acute kidney injury. NEJM 2009",
+"Rosen's Emergency Medicine (10th ed.) – Rhabdomyolysis"
+]
+},
+{
+"id": "ren-04",
+"s": "renal",
+"t": "Hypercalcaemia of malignancy",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"management"
+],
+"q": "A 65-year-old with metastatic breast cancer is confused and polyuric. Corrected calcium 3.6 mmol/L, eGFR 55. What is the most appropriate initial treatment?",
+"o": [
+"Furosemide 80 mg IV first",
+"IV 0.9% saline rehydration, then IV zoledronic acid 4 mg (dose adjusted to renal function) once rehydrated",
+"Calcium-free diet only",
+"Oral prednisolone as first-line",
+"Haemodialysis"
+],
+"a": 1,
+"w": [
+"Loop diuretics before volume repletion worsen dehydration; they are only for fluid overload.",
+null,
+"Diet has no role in acute management.",
+"Steroids are useful for vitamin D-mediated causes (lymphoma, granulomatous disease) but not here first-line.",
+"Dialysis is reserved for refractory cases or renal failure."
+],
+"e": "Hypercalcaemia causes nephrogenic diabetes insipidus and volume depletion. Rehydrate with saline (e.g. 3–4 L over 24 hours as tolerated). Bisphosphonates act within 2–4 days; calcitonin acts in hours (adjunct, with tachyphylaxis); denosumab is used in refractory cases or renal impairment. Malignancy causes include PTHrP, osteolytic metastases and calcitriol.",
+"p": [
+"Symptoms: 'bones, stones, groans, thrones and psychiatric overtones'.",
+"ECG: short QT."
+],
+"r": [
+"eviQ – Hypercalcaemia of malignancy (Cancer Institute NSW)",
+"Therapeutic Guidelines: Endocrinology – Hypercalcaemia"
+]
+},
+{
+"id": "ren-05",
+"s": "renal",
+"t": "Mixed acid–base disorder",
+"y": "scq",
+"d": "fellowship",
+"g": [
+"ddx"
+],
+"q": "A patient with DKA who has been vomiting for 3 days has Na+ 140, Cl− 90, HCO3− 20 mmol/L, pH 7.36, PaCO2 35 mmHg. What is the best interpretation?",
+"o": [
+"Normal anion gap metabolic acidosis",
+"Pure high anion gap metabolic acidosis",
+"High anion gap metabolic acidosis with a concurrent metabolic alkalosis",
+"Respiratory alkalosis",
+"Normal acid–base status"
+],
+"a": 2,
+"w": [
+"The anion gap is 30, which is high.",
+"The delta ratio is well above 2, indicating an additional process.",
+null,
+"PaCO2 is near the expected compensation range; the primary picture is metabolic.",
+"A near-normal pH hides two opposing processes."
+],
+"e": "Anion gap = Na − (Cl + HCO3) = 140 − 110 = 30 (normal about 12). ΔAG = 18. ΔHCO3 = 24 − 20 = 4. Delta ratio = ΔAG/ΔHCO3 = 4.5, and > 2 suggests a concurrent metabolic alkalosis (vomiting: loss of HCl). Expected PaCO2 by Winter's formula for a pure acidosis would be about 1.5 × 20 + 8 = 38 ± 2, so respiratory compensation is appropriate. A normal pH can mask life-threatening ketoacidosis.",
+"p": [
+"Delta ratio < 0.4: hyperchloraemic NAGMA; 0.4–0.8: mixed; 1–2: pure HAGMA; > 2: concurrent metabolic alkalosis or chronic respiratory acidosis.",
+"Correct the anion gap for albumin: add 2.5 for every 10 g/L below 40."
+],
+"r": [
+"Rosen's Emergency Medicine (10th ed.) – Acid–base disorders",
+"Kraut JA, Madias NE. Serum anion gap. Clin J Am Soc Nephrol 2007"
+]
+},
+{
+"id": "ren-06",
+"s": "renal",
+"t": "Urgent dialysis indications",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"rapid"
+],
+"q": "Which of the following is an indication for urgent renal replacement therapy in AKI?",
+"o": [
+"Creatinine 350 µmol/L, asymptomatic",
+"Uraemic pericarditis",
+"Urea 18 mmol/L",
+"K+ 5.8 mmol/L without ECG changes",
+"Mild peripheral oedema"
+],
+"a": 1,
+"w": [
+"The absolute creatinine alone is not an indication.",
+null,
+"Moderate uraemia without complications is not an indication.",
+"Mild hyperkalaemia responding to medical therapy is not an indication.",
+"Mild oedema is managed medically."
+],
+"e": "Urgent indications ('AEIOU'): refractory Acidosis, Electrolytes (refractory hyperkalaemia), Intoxications (dialysable toxins: lithium, toxic alcohols, salicylates, metformin, valproate), refractory fluid Overload, Uraemic complications (pericarditis, encephalopathy, bleeding). STARRT-AKI and AKIKI found no benefit from accelerated RRT initiation without these indications.",
+"p": [
+"Dialysable drugs: 'I STUMBLE': isopropanol, salicylates, theophylline, uraemia, methanol, barbiturates, lithium, ethylene glycol."
+],
+"r": [
+"STARRT-AKI Investigators. NEJM 2020",
+"KDIGO Clinical Practice Guideline for Acute Kidney Injury"
+]
+},
+{
+"id": "end-01",
+"s": "endo",
+"t": "DKA – potassium before insulin",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"scenario",
+"management"
+],
+"q": "An adult in DKA has pH 7.05, BGL 32 mmol/L, ketones 6.5 mmol/L and K+ 3.1 mmol/L. What is the most appropriate step regarding insulin?",
+"o": [
+"Start fixed-rate insulin infusion at 0.1 U/kg/hour immediately",
+"Withhold insulin until K+ is ≥ 3.5 mmol/L while giving IV fluid with potassium replacement",
+"Give a 10 U IV insulin bolus",
+"Give sodium bicarbonate",
+"Start subcutaneous insulin"
+],
+"a": 1,
+"w": [
+"Insulin will drive potassium intracellularly, causing life-threatening hypokalaemia.",
+null,
+"Boluses add to hypokalaemia risk and are not needed with fixed-rate infusion.",
+"Bicarbonate is not indicated at pH 7.05 and worsens hypokalaemia.",
+"SC insulin is unreliable in DKA with poor perfusion."
+],
+"e": "Despite total body potassium depletion, serum K+ is often normal or high in DKA. With K+ < 3.5, replace potassium (e.g. 20–40 mmol/hour via central or monitored line) before starting insulin. When K+ is 3.5–5.5, add potassium to fluids. Insulin fixed rate 0.1 U/kg/hour (continue basal long-acting insulin). Add 5–10% glucose when BGL < 14 mmol/L. Resolution: pH > 7.3, ketones < 0.6 mmol/L.",
+"p": [
+"Cerebral oedema is rare in adults but occurs; avoid overly rapid osmolality shifts.",
+"Look for the precipitant: infection, missed insulin, MI, SGLT2 inhibitor."
+],
+"r": [
+"ADS / Australian Diabetes Society – DKA resources; Joint British Diabetes Societies – Management of DKA in adults (2023)"
+]
+},
+{
+"id": "end-02",
+"s": "endo",
+"t": "Euglycaemic DKA",
+"y": "scq",
+"d": "advanced",
+"g": [
+"scenario",
+"ddx"
+],
+"q": "A 58-year-old on empagliflozin is 2 days post-cholecystectomy with nausea and tachypnoea. BGL 9.2 mmol/L, ketones 5.4 mmol/L, pH 7.14, HCO3 9. What is the best management?",
+"o": [
+"Reassure, as glucose is normal",
+"Stop the SGLT2 inhibitor; treat as DKA with IV fluids plus insulin infusion and concurrent dextrose (e.g. 5–10% glucose) to allow adequate insulin delivery while maintaining glucose",
+"IV bicarbonate only",
+"Increase empagliflozin dose",
+"Give insulin without dextrose and observe"
+],
+"a": 1,
+"w": [
+"Euglycaemia does not exclude DKA; the acidosis is life-threatening.",
+null,
+"Bicarbonate does not address ketogenesis.",
+"The SGLT2 inhibitor is the precipitant and must be stopped.",
+"Insulin without dextrose at this BGL will cause hypoglycaemia; dextrose is required from the start."
+],
+"e": "SGLT2 inhibitors cause glycosuria and can lead to ketoacidosis with near-normal glucose, especially during fasting, surgery or acute illness. Ketones must be checked in any unwell patient on an SGLT2 inhibitor. The ADS advises withholding SGLT2 inhibitors before procedures and during acute illness; check current ADS periprocedural guidance for exact timing. Treatment: fluids, insulin infusion, dextrose from the outset, potassium, and endocrine input.",
+"p": [
+"Unexplained metabolic acidosis on an SGLT2 inhibitor: check ketones even if BGL < 14.",
+"Stop SGLT2 inhibitors before surgery or during acute illness ('sick day rules')."
+],
+"r": [
+"Australian Diabetes Society – Alert: Periprocedural diabetic ketoacidosis with SGLT2 inhibitor use (updated)",
+"Joint British Diabetes Societies – Management of DKA in adults"
+]
+},
+{
+"id": "end-03",
+"s": "endo",
+"t": "Adrenal crisis",
+"y": "saq",
+"d": "intermediate",
+"g": [
+"scenario",
+"management",
+"drug-dosing"
+],
+"q": "A 45-year-old with known Addison's disease has vomiting and diarrhoea, BP 75/40, Na+ 126, K+ 5.9, BGL 3.1. Outline your management (8 marks).",
+"m": [
+[
+"Hydrocortisone 100 mg IV or IM immediately",
+2,
+[
+"hydrocortisone",
+"100"
+]
+],
+[
+"Then hydrocortisone 50 mg IV 6-hourly (or 200 mg/24 hours infusion)",
+1,
+[
+"50 mg",
+"200 mg",
+"6-hourly",
+"infusion"
+]
+],
+[
+"Rapid IV fluid resuscitation: 1 L 0.9% saline over the first hour, then guided by response (cardiac monitoring)",
+2,
+[
+"saline",
+"fluid",
+"1 l",
+"1l"
+]
+],
+[
+"Treat hypoglycaemia (IV dextrose) and monitor electrolytes; hyperkalaemia usually corrects with steroid and fluid",
+1,
+[
+"dextrose",
+"glucose",
+"hypogly"
+]
+],
+[
+"Find and treat the precipitant (infection, gastroenteritis); do not delay treatment for cortisol testing; endocrinology review; sick day rules and emergency card education",
+2,
+[
+"precipitant",
+"infection",
+"sick day",
+"educat",
+"endocrin",
+"cortisol"
+]
+]
+],
+"e": "Adrenal crisis is life-threatening and steroid must not be delayed for investigations. Hydrocortisone at stress doses has adequate mineralocorticoid effect (fludrocortisone is not needed acutely when hydrocortisone is ≥ 50 mg/day). In undiagnosed suspected crisis, draw cortisol and ACTH if possible but do not wait. Patients should carry an emergency card and IM hydrocortisone kit and double or triple oral doses when unwell (sick day rules).",
+"p": [
+"Dexamethasone does not interfere with cortisol assays (but lacks mineralocorticoid effect).",
+"Think adrenal crisis in hypotension refractory to pressors in patients on long-term steroids."
+],
+"r": [
+"Endocrine Society of Australia / ANZSPED – Adrenal insufficiency resources",
+"Husebye ES et al. Adrenal insufficiency. Lancet 2021"
+]
+},
+{
+"id": "end-04",
+"s": "endo",
+"t": "Thyroid storm",
+"y": "scq",
+"d": "advanced",
+"g": [
+"management",
+"drug-dosing"
+],
+"q": "In thyroid storm, which statement about the sequence of therapy is correct?",
+"o": [
+"Iodine should be given before thionamides to quickly block hormone release",
+"A thionamide (PTU or carbimazole) should be given at least 1 hour before iodine, to prevent iodine being used as substrate for new hormone synthesis",
+"Aspirin is the preferred antipyretic",
+"Beta-blockers are contraindicated",
+"Steroids worsen thyroid storm"
+],
+"a": 1,
+"w": [
+"Iodine first can provide substrate for more hormone synthesis (Jod-Basedow).",
+null,
+"Aspirin displaces thyroid hormone from binding proteins, increasing free hormone; use paracetamol.",
+"Beta-blockade (propranolol) is a cornerstone (caution in heart failure; esmolol if decompensated).",
+"Hydrocortisone reduces T4 to T3 conversion and treats relative adrenal insufficiency."
+],
+"e": "Management: supportive care and cooling, propranolol (60–80 mg orally 4-hourly or IV) or esmolol, a thionamide (PTU 200–250 mg 4-hourly blocks T4 to T3 conversion as well; carbimazole is alternative outside the first trimester), iodine (Lugol's) 1 hour after the thionamide, hydrocortisone 100 mg IV 8-hourly, and treatment of the precipitant (infection, surgery, iodinated contrast, amiodarone, pregnancy). Burch–Wartofsky score > 45 is highly suggestive.",
+"p": [
+"Thyrotoxic periodic paralysis: hypokalaemic weakness in young Asian men; treat with potassium and a beta-blocker (beware rebound hyperkalaemia)."
+],
+"r": [
+"Ross DS et al. ATA Guidelines for the diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis 2016",
+"Therapeutic Guidelines: Endocrinology – Thyroid storm"
+]
+},
+{
+"id": "end-05",
+"s": "endo",
+"t": "Myxoedema coma",
+"y": "scq",
+"d": "advanced",
+"g": [
+"management"
+],
+"q": "An 82-year-old woman is found hypothermic (32 °C), bradycardic and obtunded, with hyponatraemia and hypercapnia. TSH is markedly raised. What is the critical treatment principle?",
+"o": [
+"Thyroxine alone at a standard oral dose",
+"Give IV hydrocortisone (e.g. 100 mg) before or with IV thyroid hormone replacement, alongside supportive care (passive rewarming, ventilatory support, cautious fluids)",
+"Rapid active external rewarming as the priority",
+"Withhold all thyroid hormone until endocrine review",
+"Fluid restriction alone for hyponatraemia"
+],
+"a": 1,
+"w": [
+"Oral absorption is unreliable in myxoedema (gut oedema, ileus); IV therapy is preferred.",
+null,
+"Aggressive active rewarming can cause vasodilation and cardiovascular collapse; passive rewarming is preferred.",
+"Delay increases mortality; treat on clinical suspicion.",
+"Hyponatraemia may need hypertonic saline if severe; fluid restriction alone is inadequate for critical illness."
+],
+"e": "Myxoedema coma has high mortality (20–50%). Co-existing adrenal insufficiency is possible, and thyroid hormone increases cortisol metabolism, which can precipitate adrenal crisis, so give hydrocortisone first. Thyroid hormone: IV levothyroxine loading (e.g. 200–400 mcg) then daily, reduced in older or cardiac patients, with or without liothyronine. Supportive care: ventilation for hypercapnia, glucose, sodium, passive rewarming, and treatment of the precipitant (infection, drugs, cold).",
+"p": [
+"Precipitants: infection, cold exposure, sedatives, amiodarone, lithium, stroke."
+],
+"r": [
+"Jonklaas J et al. ATA Guidelines for the treatment of hypothyroidism 2014",
+"Rosen's Emergency Medicine (10th ed.) – Thyroid and adrenal disorders"
+]
+},
+{
+"id": "end-06",
+"s": "endo",
+"t": "Sulfonylurea-induced hypoglycaemia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"drug-dosing",
+"rapid"
+],
+"q": "A patient has recurrent hypoglycaemia after a deliberate gliclazide overdose despite repeated IV dextrose. What is the specific antidote?",
+"o": [
+"Glucagon infusion",
+"Octreotide 50 mcg IV or SC (6-hourly), with ongoing dextrose and observation",
+"Hydrocortisone",
+"Diazoxide as first-line",
+"Naloxone"
+],
+"a": 1,
+"w": [
+"Glucagon gives a transient response and stimulates further insulin release.",
+null,
+"Steroids are not an effective antidote.",
+"Diazoxide is less effective and less used than octreotide.",
+"Naloxone has no role."
+],
+"e": "Sulfonylureas stimulate insulin release; dextrose triggers further insulin secretion and recurrent hypoglycaemia. Octreotide suppresses insulin release. Admit for prolonged observation (gliclazide MR can cause delayed or prolonged hypoglycaemia, at least 24 hours). Any sulfonylurea ingestion by a child is potentially serious ('one pill can kill').",
+"p": [
+"Feed the patient if conscious; avoid overly concentrated dextrose boluses where possible (use 10% infusion)."
+],
+"r": [
+"Murray L et al. Toxicology Handbook (4th ed.) – Sulfonylureas"
+]
+}
 ]

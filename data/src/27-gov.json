@@ -1,393 +1,1470 @@
 [
-{"id":"gov-07","s":"gov","t":"SnNout","y":"scq","d":"intermediate","g":["ebm"],
-"q":"A test has sensitivity 98% and specificity 60%. Which statement is correct?",
-"o":["A positive result rules the disease in","A negative result helps rule the disease out (SnNout)","It has a high positive predictive value regardless of prevalence","It's useless"],
-"a":1,
-"w":["Low specificity means many false positives.",null,"PPV depends on prevalence and specificity.","Useful for excluding disease."],
-"e":"Highly Sensitive tests, when Negative, rule Out. Highly Specific tests, when Positive, rule In (SpPin). D-dimer is a classic high-sensitivity, low-specificity test.",
-"p":["SnNout, SpPin."],
-"r":["Straus SE et al. Evidence-Based Medicine: How to Practice and Teach EBM, 5th ed. Elsevier 2018"]},
-
-{"id":"gov-08","s":"gov","t":"Likelihood ratios","y":"scq","d":"advanced","g":["ebm"],
-"q":"Pretest probability of a disease is 20%. A test with a positive likelihood ratio of 10 is positive. What is the approximate post-test probability?",
-"o":["30%","71%","90%","200%"],
-"a":1,
-"w":["Underestimate.",null,"Overestimate.","Impossible."],
-"e":"Pretest odds = 0.2/0.8 = 0.25. Post-test odds = 0.25 × 10 = 2.5. Probability = 2.5/3.5 ≈ 71%. LR above 10 or below 0.1 cause large shifts in probability.",
-"p":["Convert probability to odds before multiplying."],
-"r":["Jaeschke R et al. Users' guides to the medical literature: how to use an article about a diagnostic test. JAMA 1994","Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"]},
-
-{"id":"gov-09","s":"gov","t":"Relative vs absolute risk reduction","y":"scq","d":"intermediate","g":["ebm"],
-"q":"A drug reduces mortality from 10% to 6%. Which is correct?",
-"o":["ARR 40%, RRR 4%","ARR 4%, RRR 40%, NNT 25","ARR 6%, NNT 17","RRR 60%"],
-"a":1,
-"w":["Reversed.",null,"Wrong.","Wrong."],
-"e":"ARR = 10 − 6 = 4%. RRR = 4/10 = 40%. NNT = 1/0.04 = 25. Relative risk reductions sound impressive; absolute measures inform decisions.",
-"p":["Always ask for absolute numbers."],
-"r":["Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"]},
-
-{"id":"gov-10","s":"gov","t":"Intention-to-treat analysis","y":"scq","d":"intermediate","g":["ebm","research"],
-"q":"Why is intention-to-treat analysis used in RCTs?",
-"o":["To increase the treatment effect","To preserve randomisation by analysing patients in the groups they were assigned, regardless of adherence or crossover","To exclude dropouts","To make results significant"],
-"a":1,
-"w":["Usually gives a more conservative estimate.",null,"Excluding them introduces bias.","No."],
-"e":"Per-protocol analysis may overestimate benefit. For non-inferiority trials, both ITT and per-protocol results are examined.",
-"p":["Analyse as randomised."],
-"r":["Moher D et al. CONSORT 2010 explanation and elaboration. BMJ 2010"]},
-
-{"id":"gov-11","s":"gov","t":"Confounding","y":"scq","d":"intermediate","g":["ebm","research"],
-"q":"An observational study finds coffee drinkers have more lung cancer. What is the likely explanation?",
-"o":["Coffee causes cancer","Confounding by smoking (associated with both coffee drinking and lung cancer)","Random error only","Selection bias only"],
-"a":1,
-"w":["Association isn't causation.",null,"Possible but confounding is likely.","Possible but not the main issue."],
-"e":"Confounders are associated with both exposure and outcome. Randomisation balances known and unknown confounders; observational studies use adjustment, matching or stratification.",
-"p":["Randomisation is the cure for confounding."],
-"r":["Grimes DA, Schulz KF. Bias and causal associations in observational research. Lancet 2002"]},
-
-{"id":"gov-12","s":"gov","t":"Spectrum bias","y":"scq","d":"advanced","g":["ebm"],
-"q":"A new test for appendicitis was validated in patients with obvious appendicitis vs healthy volunteers. What bias is likely?",
-"o":["Recall bias","Spectrum bias: sensitivity and specificity overestimated compared with real ED patients with undifferentiated pain","Lead-time bias","Publication bias"],
-"a":1,
-"w":["Not relevant.",null,"Screening.","Not the main issue."],
-"e":"Diagnostic studies should use a consecutive sample of the target population with the same diagnostic uncertainty. Also consider verification (work-up) bias and incorporation bias.",
-"p":["Test it on the patients you'd actually use it on."],
-"r":["Bossuyt PM et al. STARD 2015. BMJ 2015","Jaeschke R et al. Users' guides: diagnostic tests. JAMA 1994"]},
-
-{"id":"gov-13","s":"gov","t":"Confidence intervals","y":"scq","d":"intermediate","g":["ebm"],
-"q":"A trial reports a relative risk of 0.85 (95% CI 0.70–1.03). What is the correct interpretation?",
-"o":["Significant benefit","Not statistically significant: the CI crosses 1; results are compatible with benefit or slight harm","Proves no effect","Significant harm"],
-"a":1,
-"w":["CI includes 1.",null,"Absence of evidence isn't evidence of absence.","No."],
-"e":"For ratios, the null value is 1; for differences, 0. CIs show the precision and range of plausible effects. Consider clinical significance too.",
-"p":["Look at the whole interval, not just the p-value."],
-"r":["Altman DG, Bland JM. Absence of evidence is not evidence of absence. BMJ 1995"]},
-
-{"id":"gov-14","s":"gov","t":"Type II error and power","y":"scq","d":"intermediate","g":["ebm","research"],
-"q":"A small trial finds no difference between two treatments. What is a concern?",
-"o":["Type I error","Type II error (false negative) from inadequate power","Confounding","Publication bias only"],
-"a":1,
-"w":["False positive.",null,"Randomisation should address.","Not the main issue."],
-"e":"Power = 1 − β (usually 80–90%). Power depends on sample size, effect size, variability and α. Underpowered trials may miss real effects.",
-"p":["Small negative trials are often inconclusive."],
-"r":["Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"]},
-
-{"id":"gov-15","s":"gov","t":"Non-inferiority trials","y":"scq","d":"advanced","g":["ebm","research"],
-"q":"What is key to interpreting a non-inferiority trial?",
-"o":["P-value under 0.05 for superiority","Whether the confidence interval for the difference stays within a pre-specified, clinically justified margin","Using only ITT","Large effect sizes"],
-"a":1,
-"w":["Not the aim.",null,"Per-protocol is also examined.","Not required."],
-"e":"Non-inferiority trials test whether a new treatment (often cheaper or safer) isn't unacceptably worse. A generous margin can mislead.",
-"p":["Who chose the margin, and why?"],
-"r":["Piaggio G et al. Reporting of noninferiority and equivalence randomized trials (CONSORT extension). JAMA 2012"]},
-
-{"id":"gov-16","s":"gov","t":"Clinical decision rule validation","y":"scq","d":"intermediate","g":["ebm"],
-"q":"What is required before widely implementing a clinical decision rule?",
-"o":["Derivation only","Derivation, validation in a separate population, and ideally an impact analysis showing it changes practice and outcomes","Expert opinion","A single-centre audit"],
-"a":1,
-"w":["Overfit to the derivation data.",null,"Not enough.","Not enough."],
-"e":"Levels of evidence for decision rules (McGinn): derivation, narrow validation, broad validation, impact analysis. Examples: Canadian CT Head Rule, PECARN.",
-"p":["Rules support, not replace, judgement."],
-"r":["McGinn TG et al. Users' guides to the medical literature XXII: how to use articles about clinical decision rules. JAMA 2000"]},
-
-{"id":"gov-17","s":"gov","t":"Swiss cheese model","y":"scq","d":"intermediate","g":["patient-safety"],
-"q":"What does Reason's Swiss cheese model describe?",
-"o":["Individual blame","Adverse events result when weaknesses in multiple layers of defence line up; latent system failures combine with active errors","Random chance only","Equipment failure only"],
-"a":1,
-"w":["Model emphasises systems.",null,"No.","No."],
-"e":"Rosen's discusses Reason's model in patient safety. Focus on strengthening system defences rather than blaming individuals.",
-"p":["Fix the system, support the person."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507, 2509","Reason J. Human error: models and management. BMJ 2000"]},
-
-{"id":"gov-18","s":"gov","t":"Anchoring bias","y":"scq","d":"intermediate","g":["patient-safety","cognition"],
-"q":"A patient was triaged as 'intoxicated' and their confusion was attributed to alcohol. Later, a subdural haematoma is found. What cognitive bias is this?",
-"o":["Availability","Anchoring and premature closure: locking onto an initial impression and stopping the search","Hindsight bias","Overconfidence only"],
-"a":1,
-"w":["Overestimating recent or vivid cases.",null,"Judging after the fact.","Related but less specific."],
-"e":"Rosen's discusses cognitive errors and heuristics. Strategies:\n- Diagnostic time-outs ('what else could this be?')\n- Considering the worst case\n- Being aware of triage labels ('diagnosis momentum')",
-"p":["The drunk patient with a head injury is the classic trap."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507–2508","Croskerry P. The importance of cognitive errors in diagnosis. Acad Med 2003"]},
-
-{"id":"gov-19","s":"gov","t":"Closed-loop communication","y":"scq","d":"intermediate","g":["teamwork"],
-"q":"During a resuscitation, the leader says 'Give 1 mg adrenaline.' What is closed-loop communication?",
-"o":["Nurse gives it silently","Directed instruction to a named person, who repeats it back, performs it, and confirms completion","Shouting to the room","Writing it down only"],
-"a":1,
-"w":["No confirmation.",null,"Undirected instructions get missed.","Not enough."],
-"e":"Closed-loop communication reduces errors in high-stakes settings. It's part of crisis resource management with leadership, situational awareness and resource use. Rosen's discusses teamwork.",
-"p":["Name, task, read-back, done."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2506–2507"]},
-
-{"id":"gov-20","s":"gov","t":"ISBAR","y":"scq","d":"intermediate","g":["communication","handover"],
-"q":"What does the ISBAR handover framework stand for?",
-"o":["Introduce, Situation, Background, Assessment, Recommendation","Identify, Stabilise, Bleed, Airway, Resuscitate","Inform, Summarise, Brief, Act, Review","Investigate, Screen, Book, Admit, Refer"],
-"a":0,
-"w":[null,"No.","No.","No."],
-"e":"ISBAR is used widely in Australia and supports NSQHS Standard 6 (Communicating for Safety). Rosen's notes handovers are a high-risk point.",
-"p":["End with a clear request."],
-"r":["Australian Commission on Safety and Quality in Health Care. NSQHS Standards, 2nd ed – Communicating for Safety Standard","Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, p 2510"]},
-
-{"id":"gov-21","s":"gov","t":"Interruptions in ED","y":"scq","d":"intermediate","g":["patient-safety"],
-"q":"Which is true about interruptions in the ED?",
-"o":["They have no effect","They're frequent and associated with errors (e.g. medication errors); strategies include protected time and 'do not interrupt' zones","They improve efficiency","Only nurses are interrupted"],
-"a":1,
-"w":["They do.",null,"No.","All staff."],
-"e":"Rosen's notes ED physicians are frequently interrupted, which contributes to error. Westbrook et al. (2010) linked interruptions to medication administration errors.",
-"p":["Protect medication preparation time."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2505–2507, 2510","Westbrook JI et al. Association of interruptions with medication administration errors. Arch Intern Med 2010"]},
-
-{"id":"gov-22","s":"gov","t":"Plan-Do-Study-Act","y":"scq","d":"intermediate","g":["quality-improvement"],
-"q":"Your ED wants to improve time-to-antibiotics in sepsis. What is a PDSA approach?",
-"o":["A single large change across the hospital","Small, rapid cycles of change: plan, implement, measure (e.g. run charts), and adapt","A randomised trial first","Wait for a policy"],
-"a":1,
-"w":["High risk of failure.",null,"Not required for QI.","No."],
-"e":"The Model for Improvement asks: What are we trying to accomplish? How will we know a change is an improvement? What changes can we make? Use run charts to show change over time.",
-"p":["Small tests of change."],
-"r":["Langley GJ et al. The Improvement Guide, 2nd ed. 2009","Institute for Healthcare Improvement. Model for Improvement"]},
-
-{"id":"gov-23","s":"gov","t":"Root cause analysis","y":"scq","d":"intermediate","g":["patient-safety"],
-"q":"What is the main purpose of a root cause analysis after a serious adverse event?",
-"o":["Identify who to discipline","Identify system and process factors that contributed, and recommend changes to prevent recurrence","Legal defence","Media response"],
-"a":1,
-"w":["RCAs are non-punitive; individual performance is dealt with separately.",null,"Not the aim.","No."],
-"e":"In Australia, RCAs for serious incidents are often statutorily privileged (e.g. NSW Health Administration Act). Focus on systems, with strong actions (e.g. forcing functions) rather than weak ones (e.g. education).",
-"p":["Strong actions change systems; weak actions ask people to try harder."],
-"r":["Australian Commission on Safety and Quality in Health Care. Incident management guide (2021)","Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507–2509"]},
-
-{"id":"gov-24","s":"gov","t":"Just culture","y":"scq","d":"intermediate","g":["patient-safety"],
-"q":"In a just culture, how is an error due to a system-induced slip (e.g. look-alike drug ampoules) handled?",
-"o":["Disciplinary action","Console the person and fix the system; accountability is reserved for reckless behaviour","Ignore it","Report to police"],
-"a":1,
-"w":["Punishing honest errors stops reporting.",null,"Missed opportunity.","No."],
-"e":"Just culture distinguishes human error (console), at-risk behaviour (coach) and reckless behaviour (sanction). Encourage incident reporting.",
-"p":["Report the near misses: they're free lessons."],
-"r":["Marx D. Patient safety and the 'just culture': a primer for health care executives. 2001","Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507–2509"]},
-
-{"id":"gov-25","s":"gov","t":"Clinical audit vs research","y":"scq","d":"intermediate","g":["quality-improvement","research"],
-"q":"What distinguishes clinical audit from research?",
-"o":["Audit needs full ethics approval always","Audit measures practice against an established standard to improve care; research generates new knowledge. Low-risk QI often needs only local governance approval per NHMRC guidance","They're identical","Research doesn't need ethics"],
-"a":1,
-"w":["Not always.",null,"No.","Research needs ethics review."],
-"e":"The NHMRC guide 'Ethical considerations in quality assurance and evaluation activities' (2014) helps decide when HREC review is needed.",
-"p":["Audit: are we doing what we should? Research: what should we do?"],
-"r":["NHMRC. Ethical considerations in quality assurance and evaluation activities (2014)"]},
-
-{"id":"gov-26","s":"gov","t":"Australian Charter of Healthcare Rights","y":"scq","d":"intermediate","g":["professionalism"],
-"q":"Which is a right under the Australian Charter of Healthcare Rights?",
-"o":["Right to any requested test","Access, safety, respect, partnership, information, privacy, and the right to give feedback","Right to choose any doctor in ED","Right to free parking"],
-"a":1,
-"w":["Not a right.",null,"Not a right.","No."],
-"e":"The Charter (2nd ed, 2019) applies across Australian healthcare settings and supports NSQHS standards on partnering with consumers.",
-"p":["Patients can give feedback or complain."],
-"r":["Australian Commission on Safety and Quality in Health Care. Australian Charter of Healthcare Rights, 2nd ed (2019)"]},
-
-{"id":"gov-27","s":"gov","t":"Material risk disclosure","y":"scq","d":"advanced","g":["consent","legal"],
-"q":"Under Rogers v Whitaker (1992), what must a doctor disclose when obtaining consent?",
-"o":["Only common risks","Material risks: those a reasonable person in the patient's position would consider significant, or that this particular patient would consider significant","Whatever other doctors usually disclose","Nothing in emergencies ever"],
-"a":1,
-"w":["Rare but serious risks can be material.",null,"The Bolam principle was rejected for disclosure in Australia.","Emergency exceptions are limited."],
-"e":"Rogers v Whitaker: a 1 in 14,000 risk of sympathetic ophthalmia was material to that patient. Consent must be voluntary, informed, specific, and given by someone with capacity.",
-"p":["What would this patient want to know?"],
-"r":["Rogers v Whitaker (1992) 175 CLR 479 (High Court of Australia)"]},
-
-{"id":"gov-28","s":"gov","t":"Mature minor","y":"scq","d":"advanced","g":["consent","paediatric","legal"],
-"q":"A 15-year-old requests contraception without her parents' knowledge. What principle applies?",
-"o":["Parental consent is always required under 18","A minor can consent if they have sufficient understanding and maturity (Gillick competence); assess and document","Refuse","Inform parents automatically"],
-"a":1,
-"w":["Not in Australian common law (South Australia and NSW have specific statutes).",null,"Not appropriate.","Breaches confidentiality unless safety concerns."],
-"e":"Gillick v West Norfolk (1986) was adopted in Australia (Marion's case, 1992). Consider safeguarding: sexual abuse, age of partner, mandatory reporting obligations.",
-"p":["Assess competence and safety."],
-"r":["Gillick v West Norfolk and Wisbech Area Health Authority [1986] AC 112","Secretary, Department of Health and Community Services v JWB and SMB (Marion's case) (1992) 175 CLR 218"]},
-
-{"id":"gov-29","s":"gov","t":"Refusal of blood products","y":"scq","d":"advanced","g":["consent","legal"],
-"q":"An adult Jehovah's Witness with capacity refuses blood after major haemorrhage and has a valid advance directive. What is appropriate?",
-"o":["Transfuse anyway when unconscious","Respect the refusal; maximise alternatives (TXA, cell salvage, iron, erythropoiesis-stimulating agents, early surgery); clarify which fractions are acceptable","Seek a court order","Discharge"],
-"a":1,
-"w":["Unlawful (battery).",null,"Not for a competent adult.","Abandonment."],
-"e":"Hunter and New England Area Health Service v A (2009): a valid advance refusal of treatment is binding. For children, emergency treatment can be lawfully given under child protection legislation.",
-"p":["Ask specifically about albumin, cell salvage and other fractions."],
-"r":["Hunter and New England Area Health Service v A [2009] NSWSC 761"]},
-
-{"id":"gov-30","s":"gov","t":"Substitute decision-maker","y":"scq","d":"intermediate","g":["consent","legal"],
-"q":"An unconscious adult needs non-urgent treatment. There's no advance directive. Who can consent?",
-"o":["The treating doctor alone","The 'person responsible' under state guardianship law (e.g. guardian, spouse/partner, carer, close relative or friend), in order of priority","Any hospital staff member","Police"],
-"a":1,
-"w":["Only for emergency treatment to save life or prevent serious harm.",null,"No.","No."],
-"e":"Each state has a hierarchy (e.g. NSW Guardianship Act 1987, s 33A). Emergency treatment can proceed without consent under the doctrine of necessity.",
-"p":["Emergency treatment doesn't need consent; non-urgent treatment does."],
-"r":["Guardianship Act 1987 (NSW)","NSW Health. Consent to Medical and Healthcare Treatment Manual (2020)"]},
-
-{"id":"gov-31","s":"gov","t":"Confidentiality exceptions","y":"scq","d":"intermediate","g":["privacy","legal"],
-"q":"When can a doctor disclose confidential information without consent?",
-"o":["Whenever police ask","When required by law (e.g. notifiable diseases, child protection), or to prevent a serious threat to life, health or safety","Whenever family asks","Never"],
-"a":1,
-"w":["Requires a legal basis (warrant, subpoena, specific statutes).",null,"No.","There are exceptions."],
-"e":"Australian Privacy Principles and state laws set exceptions. Disclose the minimum necessary and document.",
-"p":["Minimum necessary, documented."],
-"r":["Privacy Act 1988 (Cth), Australian Privacy Principles","Medical Board of Australia. Good Medical Practice: a code of conduct for doctors in Australia (2020)"]},
-
-{"id":"gov-32","s":"gov","t":"Reportable deaths","y":"scq","d":"intermediate","g":["legal"],
-"q":"Which death in ED must be reported to the coroner?",
-"o":["Expected death from known terminal cancer with a death certificate","Unexpected death, violent or unnatural death, death from injury, or where the cause is unknown","All deaths","Deaths in patients over 90"],
-"a":1,
-"w":["Usually not reportable.",null,"No.","No."],
-"e":"Each state's Coroners Act defines reportable deaths. Also: deaths after medical procedures that were unexpected, deaths in custody, and deaths of children in care. Don't remove lines or tubes if reportable.",
-"p":["Leave tubes in."],
-"r":["Coroners Act 2009 (NSW), s 6","Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 829–830"]},
-
-{"id":"gov-33","s":"gov","t":"Fitness to drive","y":"scq","d":"intermediate","g":["legal"],
-"q":"A patient has a first unprovoked seizure. What driving advice applies in Australia?",
-"o":["No restriction","Shouldn't drive a private vehicle for a minimum period (generally 6 months) per Austroads 'Assessing Fitness to Drive'; longer for commercial licences; document advice","Drive only locally","Drive only in daytime"],
-"a":1,
-"w":["Unsafe.",null,"Not acceptable.","Not acceptable."],
-"e":"Austroads guidelines set national standards. The licence holder is responsible for notifying the licensing authority. Doctors may report in some states when public safety is at risk.",
-"p":["Document driving advice."],
-"r":["Austroads. Assessing Fitness to Drive (2022)"]},
-
-{"id":"gov-34","s":"gov","t":"Organ donation","y":"scq","d":"intermediate","g":["ethics"],
-"q":"A ventilated patient has catastrophic brain injury. What is best practice regarding organ donation?",
-"o":["Don't raise it","Early referral to the DonateLife team, with separation of the donation conversation from treating clinicians where possible","Ask the family immediately in ED","Only if the patient carries a card"],
-"a":1,
-"w":["Missed opportunity.",null,"Specialist conversations improve consent rates.","Check the Australian Organ Donor Register."],
-"e":"DonateLife coordinates donation. Early referral supports the family. Brain death and circulatory death pathways exist.",
-"p":["Refer early; don't ask yourself."],
-"r":["Australian Government Organ and Tissue Authority. Best Practice Guideline for Offering Organ and Tissue Donation in Australia (2021)"]},
-
-{"id":"gov-35","s":"gov","t":"Interpreters","y":"scq","d":"intermediate","g":["communication","cultural"],
-"q":"A non-English speaking patient needs consent for a procedure. Their 12-year-old son offers to interpret. What should you do?",
-"o":["Use the son","Use a professional interpreter (on-site or via TIS National phone/video)","Use gestures","Proceed without consent"],
-"a":1,
-"w":["Inaccuracy, burden on the child, and confidentiality issues.",null,"Inadequate.","Unlawful."],
-"e":"Professional interpreters reduce errors and improve outcomes. TIS National is free for medical practitioners in Australia. Document interpreter use.",
-"p":["Family isn't a substitute for an interpreter."],
-"r":["Karliner LS et al. Do professional interpreters improve clinical care? Health Serv Res 2007","TIS National Doctors Priority Line"]},
-
-{"id":"gov-36","s":"gov","t":"Cultural safety","y":"scq","d":"intermediate","g":["cultural","aboriginal-health"],
-"q":"What is cultural safety in Australian healthcare?",
-"o":["Learning facts about cultures","Clinicians critically reflecting on their own biases and power, with safety defined by the patient's experience; involving Aboriginal Liaison Officers and Aboriginal health workers","Treating everyone the same","A one-off training"],
-"a":1,
-"w":["Cultural awareness isn't the same thing.",null,"Equality isn't equity.","Ongoing."],
-"e":"AHPRA's definition of cultural safety (2019) and the Medical Board's code of conduct. Aboriginal and Torres Strait Islander people take their own discharge against medical advice at higher rates, often due to culturally unsafe care.",
-"p":["Offer Aboriginal Liaison Officer involvement."],
-"r":["AHPRA. National Scheme's Aboriginal and Torres Strait Islander Health and Cultural Safety Strategy 2020–2025","Medical Board of Australia. Good Medical Practice (2020)"]},
-
-{"id":"gov-37","s":"gov","t":"Intimate partner violence","y":"scq","d":"intermediate","g":["ipv"],
-"q":"A woman with facial injuries says she 'walked into a door' and her partner answers questions for her. What is appropriate?",
-"o":["Accept the explanation","Speak to her alone, ask directly and non-judgementally about violence, ask about strangulation, assess safety, document carefully, and offer support services (e.g. 1800RESPECT)","Confront the partner","Call police against her wishes in all cases"],
-"a":1,
-"w":["Missed opportunity.",null,"Escalates danger.","Adults with capacity decide (mandatory reporting varies; children at risk must be reported)."],
-"e":"Rosen's describes IPV screening. Non-fatal strangulation is a strong predictor of future homicide. Ask about children in the home.",
-"p":["Ask about strangulation: it predicts homicide."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 872–882"]},
-
-{"id":"gov-38","s":"gov","t":"Sentinel injuries in infants","y":"scq","d":"advanced","g":["child-protection"],
-"q":"A 4-month-old has a bruise on the ear. Parents give no explanation. What is the concern?",
-"o":["Normal","Sentinel injury: bruising in non-mobile infants or on the TEN-4 sites (torso, ears, neck) suggests abuse; skeletal survey, child protection and paediatric review","Coagulopathy only","Birthmark"],
-"a":1,
-"w":["Not normal.",null,"Consider, but don't miss abuse.","No."],
-"e":"Rosen's describes bruising patterns. 'Those who don't cruise rarely bruise.' TEN-4-FACESp rule. Classic metaphyseal lesions and posterior rib fractures are highly specific. Mandatory reporting applies.",
-"p":["A bruise on a baby is never 'just a bruise'."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 845–850","Pierce MC et al. Validation of a clinical decision rule to predict abuse in young children (TEN-4-FACESp). JAMA Netw Open 2021"]},
-
-{"id":"gov-39","s":"gov","t":"Fractures suggesting abuse","y":"scq","d":"advanced","g":["child-protection"],
-"q":"Which fracture is most specific for child abuse?",
-"o":["Clavicle fracture in a toddler","Classic metaphyseal lesion or posterior rib fractures in an infant","Toddler's fracture","Supracondylar fracture in a 6-year-old"],
-"a":1,
-"w":["Common accidental injury.",null,"Typical accidental.","Typical accidental."],
-"e":"Rosen's describes high-specificity fractures (metaphyseal corner/bucket-handle, posterior rib, scapular, spinous process, sternal) and multiple fractures of different ages.",
-"p":["Rib fractures in an infant: think squeezing."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 847, 852–854"]},
-
-{"id":"gov-40","s":"gov","t":"Abusive head trauma","y":"scq","d":"advanced","g":["child-protection"],
-"q":"An infant presents with lethargy and vomiting. CT shows subdural haematomas of different ages. What else should be done?",
-"o":["Nothing further","Ophthalmology review for retinal haemorrhages, skeletal survey, coagulation studies, child protection notification","MRI only","Discharge"],
-"a":1,
-"w":["Unsafe.",null,"Incomplete.","Unsafe."],
-"e":"Rosen's describes abusive head trauma: subdural haematoma, retinal haemorrhages and fractures. Presentations may be non-specific (vomiting, irritability, lethargy).",
-"p":["Non-specific symptoms in infants can hide abuse."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 848–849"]},
-
-{"id":"gov-41","s":"gov","t":"Elder abuse","y":"scq","d":"intermediate","g":["elder-abuse"],
-"q":"Which is a form of elder abuse?",
-"o":["Falls only","Physical, psychological, sexual, financial abuse, and neglect","Dementia","Ageing"],
-"a":1,
-"w":["Not necessarily.",null,"No.","No."],
-"e":"Rosen's describes elder abuse types and warning signs: unexplained injuries, delays in seeking care, poor hygiene, pressure sores, dehydration, inconsistent stories. Most abusers are family members. In Australia, aged care providers have mandatory reporting (Serious Incident Response Scheme).",
-"p":["Financial abuse is common."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 885–889"]},
-
-{"id":"gov-42","s":"gov","t":"Forensic evidence","y":"scq","d":"intermediate","g":["forensic"],
-"q":"A patient with a gunshot wound needs resuscitation. What should be done regarding forensic evidence?",
-"o":["Ignore it","Prioritise care, but cut clothing around (not through) bullet holes, bag clothes separately in paper, describe wounds rather than labelling entry/exit, and maintain chain of custody","Wash all wounds","Throw away clothing"],
-"a":1,
-"w":["Evidence may be lost.",null,"Destroys evidence.","Destroys evidence."],
-"e":"Rosen's describes forensic evidence preservation. Wound descriptions are often wrong about entry vs exit; describe and photograph them.",
-"p":["Paper bags, not plastic."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 829–834"]},
-
-{"id":"gov-43","s":"gov","t":"Mass casualty triage","y":"scq","d":"intermediate","g":["disaster"],
-"q":"In a mass casualty incident, a patient isn't breathing after airway repositioning. What triage category under START/SIEVE?",
-"o":["Immediate (red)","Dead/expectant (black)","Delayed (yellow)","Minor (green)"],
-"a":1,
-"w":["Only if they breathe after repositioning.",null,"No.","No."],
-"e":"Disaster triage does the greatest good for the greatest number. Rosen's describes triage systems. Retriage often. Australian prehospital services use triage sieve and sort.",
-"p":["Retriage frequently."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2459–2462"]},
-
-{"id":"gov-44","s":"gov","t":"Hospital decontamination","y":"scq","d":"advanced","g":["disaster","hazmat"],
-"q":"Contaminated patients from a chemical incident are arriving. What is the priority?",
-"o":["Bring them straight into resus","Decontaminate outside the ED (remove clothing: most decontamination), staff in appropriate PPE, and life-saving interventions as needed","No decontamination","Wash with bleach full strength"],
-"a":1,
-"w":["Contaminates the ED.",null,"Dangerous.","Harmful to skin."],
-"e":"Rosen's describes decontamination. Disrobing removes most contamination. Nerve agents need atropine and pralidoxime (may be given before full decontamination).",
-"p":["Disrobe = decontaminate."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2476–2478"]},
-
-{"id":"gov-45","s":"gov","t":"Nerve agent exposure","y":"scq","d":"advanced","g":["disaster","toxicology"],
-"q":"Multiple patients have miosis, rhinorrhoea, bronchorrhoea and fasciculations after a chemical release. What is the treatment?",
-"o":["Naloxone","Atropine titrated to drying of secretions, plus pralidoxime and benzodiazepines for seizures","Antihistamines","Steroids"],
-"a":1,
-"w":["Not opioid toxicity.",null,"No.","No."],
-"e":"Rosen's describes nerve agents (cholinesterase inhibitors). Large doses of atropine may be needed. Treat secretions, not pupils or heart rate.",
-"p":["Dry the lungs."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2476–2478"]},
-
-{"id":"gov-46","s":"gov","t":"Hospital surge and incident command","y":"scq","d":"intermediate","g":["disaster"],
-"q":"A hospital activates its disaster plan. What is a key early step?",
-"o":["Business as usual","Establish incident command (clear roles), create surge capacity (discharge, cancel elective activity), and communicate with ambulance and health services","Every doctor to the ambulance bay","Close the ED"],
-"a":1,
-"w":["No.",null,"Undirected response is chaotic.","No."],
-"e":"Rosen's describes incident command systems and surge capacity. In Australia, AIIMS-based structures and state health emergency plans apply.",
-"p":["Know your role card."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2457, 2461–2464"]},
-
-{"id":"gov-47","s":"gov","t":"Doctor wellbeing","y":"scq","d":"intermediate","g":["professionalism","wellbeing"],
-"q":"An ED registrar is exhausted, irritable and making minor errors. What is the best response?",
-"o":["Ignore","Supportive conversation; encourage leave, GP, and confidential services (e.g. Doctors' Health Advisory Service, employee assistance); address rostering and workload","Report to AHPRA immediately","Tell them to toughen up"],
-"a":1,
-"w":["Risks patient safety and the doctor's health.",null,"Not appropriate unless substantial risk to the public.","Harmful."],
-"e":"Burnout is common in emergency medicine. ACEM has wellbeing resources. Mandatory notification thresholds are high when the practitioner is seeking treatment.",
-"p":["Look after each other."],
-"r":["ACEM. Wellbeing resources (accessed 2026)","Medical Board of Australia. Guidelines: Mandatory notifications about registered health practitioners (2020)"]},
-
-{"id":"gov-48","s":"gov","t":"Professional boundaries and social media","y":"scq","d":"intermediate","g":["professionalism"],
-"q":"A colleague posts a de-identified photo of an unusual ED case on social media with a joke. What is the issue?",
-"o":["Fine if no name","Risk of identification and breach of privacy; unprofessional conduct; obtain consent and use institutional channels","Fine if funny","Only a problem if the patient complains"],
-"a":1,
-"w":["Context can identify patients.",null,"No.","No."],
-"e":"AHPRA's social media guidance (2019 and updates) and the Medical Board's code of conduct apply.",
-"p":["If you wouldn't say it to the patient, don't post it."],
-"r":["AHPRA. Social media: how to meet your obligations under the National Law","Medical Board of Australia. Good Medical Practice (2020)"]},
-
-{"id":"gov-49","s":"gov","t":"Diagnostic test interpretation SAQ","y":"saq","d":"advanced","g":["ebm"],
-"q":"A new point-of-care test for PE has sensitivity 90% and specificity 80%. In 1000 ED patients with 10% prevalence, calculate the 2×2 table, PPV and NPV, and comment on its usefulness.",
-"m":[["True positives 90, false negatives 10 (of 100 with PE)",1,["90","10"]],["True negatives 720, false positives 180 (of 900 without PE)",1,["720","180"]],["PPV = 90/270 = 33%",2,["33","ppv"]],["NPV = 720/730 = 98.6%",2,["98","npv"]],["Comment: LR− = 0.125 — useful to help exclude in low-risk only with other criteria; poor PPV; prevalence-dependent",2,["likelihood","prevalence","low-risk","exclude"]]],
-"e":"PPV and NPV depend on prevalence; sensitivity and specificity don't (in principle). LR+ = 0.9/0.2 = 4.5; LR− = 0.1/0.8 = 0.125.",
-"p":["Draw the 2×2 table."],
-"r":["Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"]},
-
-{"id":"gov-50","s":"gov","t":"Mass casualty SAQ","y":"saq","d":"advanced","g":["disaster"],
-"q":"You're the ED consultant when notified of a bus crash with 30 casualties arriving in 20 minutes. Outline your response.",
-"m":[["Activate hospital disaster plan; establish ED incident command/controller; notify executive",2,["disaster plan","incident command","executive"]],["Create capacity: expedite discharges/admissions, cancel electives, open resus bays, call in staff",2,["discharge","capacity","staff","elective"]],["Triage area at entrance (senior clinician) using triage sieve/sort; retriage",1,["triage","sieve","retriage"]],["Resources: blood bank (MTP), theatres, ICU, radiology; communication with ambulance control",2,["blood","theatre","icu","ambulance"]],["Documentation (disaster ID/labels), family liaison, media management, staff welfare and debrief",1,["identification","family","media","welfare"]]],
-"e":"Rosen's describes disaster preparedness and response. Practise with exercises.",
-"p":["The first hour sets the tone."],
-"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2457–2464"]}
+{
+"id": "gov-07",
+"s": "gov",
+"t": "SnNout",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm"
+],
+"q": "A test has sensitivity 98% and specificity 60%. Which statement is correct?",
+"o": [
+"A positive result rules the disease in",
+"A negative result helps rule the disease out (SnNout)",
+"It has a high positive predictive value regardless of prevalence",
+"It's useless"
+],
+"a": 1,
+"w": [
+"Low specificity means many false positives.",
+null,
+"PPV depends on prevalence and specificity.",
+"Useful for excluding disease."
+],
+"e": "Highly Sensitive tests, when Negative, rule Out. Highly Specific tests, when Positive, rule In (SpPin). D-dimer is a classic high-sensitivity, low-specificity test.",
+"p": [
+"SnNout, SpPin."
+],
+"r": [
+"Straus SE et al. Evidence-Based Medicine: How to Practice and Teach EBM, 5th ed. Elsevier 2018"
+]
+},
+{
+"id": "gov-08",
+"s": "gov",
+"t": "Likelihood ratios",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ebm"
+],
+"q": "Pretest probability of a disease is 20%. A test with a positive likelihood ratio of 10 is positive. What is the approximate post-test probability?",
+"o": [
+"30%",
+"71%",
+"90%",
+"200%"
+],
+"a": 1,
+"w": [
+"Pre-test odds 0.25 × LR 10 = post-test odds 2.5, which is a probability of 2.5/3.5 ≈ 71%. 30% under-uses the LR.",
+null,
+"90% would need post-test odds of 9, an LR of about 36.",
+"A probability can't exceed 100%. Convert to odds before multiplying by the LR."
+],
+"e": "Pretest odds = 0.2/0.8 = 0.25. Post-test odds = 0.25 × 10 = 2.5. Probability = 2.5/3.5 ≈ 71%. LR above 10 or below 0.1 cause large shifts in probability.",
+"p": [
+"Convert probability to odds before multiplying."
+],
+"r": [
+"Jaeschke R et al. Users' guides to the medical literature: how to use an article about a diagnostic test. JAMA 1994",
+"Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"
+]
+},
+{
+"id": "gov-09",
+"s": "gov",
+"t": "Relative vs absolute risk reduction",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm"
+],
+"q": "A drug reduces mortality from 10% to 6%. Which is correct?",
+"o": [
+"ARR 40%, RRR 4%",
+"ARR 4%, RRR 40%, NNT 25",
+"ARR 6%, NNT 17",
+"RRR 60%"
+],
+"a": 1,
+"w": [
+"Absolute and relative are swapped. ARR = 10 − 6 = 4%, RRR = 4/10 = 40%.",
+null,
+"6% is the treated-group event rate, not the ARR. NNT = 1/0.04 = 25.",
+"RRR = 4/10 = 40%. 60% is the relative risk (6/10)."
+],
+"e": "ARR = 10 − 6 = 4%. RRR = 4/10 = 40%. NNT = 1/0.04 = 25. Relative risk reductions sound impressive; absolute measures inform decisions.",
+"p": [
+"Always ask for absolute numbers."
+],
+"r": [
+"Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"
+]
+},
+{
+"id": "gov-10",
+"s": "gov",
+"t": "Intention-to-treat analysis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm",
+"research"
+],
+"q": "Why is intention-to-treat analysis used in RCTs?",
+"o": [
+"To increase the treatment effect",
+"To preserve randomisation by analysing patients in the groups they were assigned, regardless of adherence or crossover",
+"To exclude dropouts",
+"To make results significant"
+],
+"a": 1,
+"w": [
+"Usually gives a more conservative estimate.",
+null,
+"Excluding them introduces bias.",
+"ITT is conservative and protects randomisation. It doesn't inflate significance."
+],
+"e": "Per-protocol analysis may overestimate benefit. For non-inferiority trials, both ITT and per-protocol results are examined.",
+"p": [
+"Analyse as randomised."
+],
+"r": [
+"Moher D et al. CONSORT 2010 explanation and elaboration. BMJ 2010"
+]
+},
+{
+"id": "gov-11",
+"s": "gov",
+"t": "Confounding",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm",
+"research"
+],
+"q": "An observational study finds coffee drinkers have more lung cancer. What is the likely explanation?",
+"o": [
+"Coffee causes cancer",
+"Confounding by smoking (associated with both coffee drinking and lung cancer)",
+"Random error only",
+"Selection bias only"
+],
+"a": 1,
+"w": [
+"Association isn't causation.",
+null,
+"Possible but confounding is likely.",
+"Possible but not the main issue."
+],
+"e": "Confounders are associated with both exposure and outcome. Randomisation balances known and unknown confounders; observational studies use adjustment, matching or stratification.",
+"p": [
+"Randomisation is the cure for confounding."
+],
+"r": [
+"Grimes DA, Schulz KF. Bias and causal associations in observational research. Lancet 2002"
+]
+},
+{
+"id": "gov-12",
+"s": "gov",
+"t": "Spectrum bias",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ebm"
+],
+"q": "A new test for appendicitis was validated in patients with obvious appendicitis vs healthy volunteers. What bias is likely?",
+"o": [
+"Recall bias",
+"Spectrum bias: sensitivity and specificity overestimated compared with real ED patients with undifferentiated pain",
+"Lead-time bias",
+"Publication bias"
+],
+"a": 1,
+"w": [
+"Recall bias affects how exposures are reported in case–control studies.",
+null,
+"Lead-time bias affects screening survival estimates.",
+"Publication bias affects which studies get reported, not test accuracy within a study."
+],
+"e": "Diagnostic studies should use a consecutive sample of the target population with the same diagnostic uncertainty. Also consider verification (work-up) bias and incorporation bias.",
+"p": [
+"Test it on the patients you'd actually use it on."
+],
+"r": [
+"Bossuyt PM et al. STARD 2015. BMJ 2015",
+"Jaeschke R et al. Users' guides: diagnostic tests. JAMA 1994"
+]
+},
+{
+"id": "gov-13",
+"s": "gov",
+"t": "Confidence intervals",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm"
+],
+"q": "A trial reports a relative risk of 0.85 (95% CI 0.70–1.03). What is the correct interpretation?",
+"o": [
+"Significant benefit",
+"Not statistically significant: the CI crosses 1; results are compatible with benefit or slight harm",
+"Proves no effect",
+"Significant harm"
+],
+"a": 1,
+"w": [
+"The CI includes 1, so benefit isn't statistically demonstrated.",
+null,
+"Absence of evidence isn't evidence of absence.",
+"The point estimate favours benefit, and the CI includes 1, so no harm is shown."
+],
+"e": "For ratios, the null value is 1; for differences, 0. CIs show the precision and range of plausible effects. Consider clinical significance too.",
+"p": [
+"Look at the whole interval, not just the p-value."
+],
+"r": [
+"Altman DG, Bland JM. Absence of evidence is not evidence of absence. BMJ 1995"
+]
+},
+{
+"id": "gov-14",
+"s": "gov",
+"t": "Type II error and power",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm",
+"research"
+],
+"q": "A small trial finds no difference between two treatments. What is a concern?",
+"o": [
+"Type I error",
+"Type II error (false negative) from inadequate power",
+"Confounding",
+"Publication bias only"
+],
+"a": 1,
+"w": [
+"Type I error is a false positive. The concern with a small negative trial is a false negative.",
+null,
+"Randomisation should address.",
+"Publication bias affects the literature as a whole. The issue within this trial is power."
+],
+"e": "Power = 1 − β (usually 80–90%). Power depends on sample size, effect size, variability and α. Underpowered trials may miss real effects.",
+"p": [
+"Small negative trials are often inconclusive."
+],
+"r": [
+"Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"
+]
+},
+{
+"id": "gov-15",
+"s": "gov",
+"t": "Non-inferiority trials",
+"y": "scq",
+"d": "advanced",
+"g": [
+"ebm",
+"research"
+],
+"q": "What is key to interpreting a non-inferiority trial?",
+"o": [
+"P-value under 0.05 for superiority",
+"Whether the confidence interval for the difference stays within a pre-specified, clinically justified margin",
+"Using only ITT",
+"Large effect sizes"
+],
+"a": 1,
+"w": [
+"Non-inferiority trials test whether the CI excludes a pre-specified margin, not superiority.",
+null,
+"Per-protocol is also examined.",
+"They often show small or no differences. Large effects aren't required."
+],
+"e": "Non-inferiority trials test whether a new treatment (often cheaper or safer) isn't unacceptably worse. A generous margin can mislead.",
+"p": [
+"Who chose the margin, and why?"
+],
+"r": [
+"Piaggio G et al. Reporting of noninferiority and equivalence randomized trials (CONSORT extension). JAMA 2012"
+]
+},
+{
+"id": "gov-16",
+"s": "gov",
+"t": "Clinical decision rule validation",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ebm"
+],
+"q": "What is required before widely implementing a clinical decision rule?",
+"o": [
+"Derivation only",
+"Derivation, validation in a separate population, and ideally an impact analysis showing it changes practice and outcomes",
+"Expert opinion",
+"A single-centre audit"
+],
+"a": 1,
+"w": [
+"Overfit to the derivation data.",
+null,
+"Expert opinion is the lowest level of evidence. Rules need external validation and an impact analysis.",
+"A single-centre audit doesn't validate a rule's accuracy or impact in other settings."
+],
+"e": "Levels of evidence for decision rules (McGinn): derivation, narrow validation, broad validation, impact analysis. Examples: Canadian CT Head Rule, PECARN.",
+"p": [
+"Rules support, not replace, judgement."
+],
+"r": [
+"McGinn TG et al. Users' guides to the medical literature XXII: how to use articles about clinical decision rules. JAMA 2000"
+]
+},
+{
+"id": "gov-17",
+"s": "gov",
+"t": "Swiss cheese model",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"patient-safety"
+],
+"q": "What does Reason's Swiss cheese model describe?",
+"o": [
+"Individual blame",
+"Adverse events result when weaknesses in multiple layers of defence line up; latent system failures combine with active errors",
+"Random chance only",
+"Equipment failure only"
+],
+"a": 1,
+"w": [
+"Model emphasises systems.",
+null,
+"The model stresses that holes line up because of latent system conditions, not chance.",
+"It covers organisational, human and equipment layers, not only equipment."
+],
+"e": "Rosen's discusses Reason's model in patient safety. Focus on strengthening system defences rather than blaming individuals.",
+"p": [
+"Fix the system, support the person."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507, 2509",
+"Reason J. Human error: models and management. BMJ 2000"
+]
+},
+{
+"id": "gov-18",
+"s": "gov",
+"t": "Anchoring bias",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"patient-safety",
+"cognition"
+],
+"q": "A patient was triaged as 'intoxicated' and their confusion was attributed to alcohol. Later, a subdural haematoma is found. What cognitive bias is this?",
+"o": [
+"Availability",
+"Anchoring and premature closure: locking onto an initial impression and stopping the search",
+"Hindsight bias",
+"Overconfidence only"
+],
+"a": 1,
+"w": [
+"Overestimating recent or vivid cases.",
+null,
+"Judging after the fact.",
+"Related but less specific."
+],
+"e": "Rosen's discusses cognitive errors and heuristics. Strategies:\n- Diagnostic time-outs ('what else could this be?')\n- Considering the worst case\n- Being aware of triage labels ('diagnosis momentum')",
+"p": [
+"The drunk patient with a head injury is the classic trap."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507–2508",
+"Croskerry P. The importance of cognitive errors in diagnosis. Acad Med 2003"
+]
+},
+{
+"id": "gov-19",
+"s": "gov",
+"t": "Closed-loop communication",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"teamwork"
+],
+"q": "During a resuscitation, the leader says 'Give 1 mg adrenaline.' What is closed-loop communication?",
+"o": [
+"Nurse gives it silently",
+"Directed instruction to a named person, who repeats it back, performs it, and confirms completion",
+"Shouting to the room",
+"Writing it down only"
+],
+"a": 1,
+"w": [
+"Without verbal confirmation, the leader can't know the order was heard or done.",
+null,
+"Undirected instructions get missed.",
+"Documentation doesn't close the loop between the leader and the person giving the drug."
+],
+"e": "Closed-loop communication reduces errors in high-stakes settings. It's part of crisis resource management with leadership, situational awareness and resource use. Rosen's discusses teamwork.",
+"p": [
+"Name, task, read-back, done."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2506–2507"
+]
+},
+{
+"id": "gov-20",
+"s": "gov",
+"t": "ISBAR",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"communication",
+"handover"
+],
+"q": "What does the ISBAR handover framework stand for?",
+"o": [
+"Introduce, Situation, Background, Assessment, Recommendation",
+"Identify, Stabilise, Bleed, Airway, Resuscitate",
+"Inform, Summarise, Brief, Act, Review",
+"Investigate, Screen, Book, Admit, Refer"
+],
+"a": 0,
+"w": [
+null,
+"A made-up trauma mnemonic, not ISBAR.",
+"Not the ISBAR elements. ISBAR ends with a specific Recommendation.",
+"Not the ISBAR elements."
+],
+"e": "ISBAR is used widely in Australia and supports NSQHS Standard 6 (Communicating for Safety). Rosen's notes handovers are a high-risk point.",
+"p": [
+"End with a clear request."
+],
+"r": [
+"Australian Commission on Safety and Quality in Health Care. NSQHS Standards, 2nd ed – Communicating for Safety Standard",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, p 2510"
+]
+},
+{
+"id": "gov-21",
+"s": "gov",
+"t": "Interruptions in ED",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"patient-safety"
+],
+"q": "Which is true about interruptions in the ED?",
+"o": [
+"They have no effect",
+"They're frequent and associated with errors (e.g. medication errors); strategies include protected time and 'do not interrupt' zones",
+"They improve efficiency",
+"Only nurses are interrupted"
+],
+"a": 1,
+"w": [
+"Interruptions are linked to procedural and clinical errors (Westbrook 2010).",
+null,
+"Task-switching reduces efficiency and increases errors.",
+"Doctors are interrupted frequently too."
+],
+"e": "Rosen's notes ED physicians are frequently interrupted, which contributes to error. Westbrook et al. (2010) linked interruptions to medication administration errors.",
+"p": [
+"Protect medication preparation time."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2505–2507, 2510",
+"Westbrook JI et al. Association of interruptions with medication administration errors. Arch Intern Med 2010"
+]
+},
+{
+"id": "gov-22",
+"s": "gov",
+"t": "Plan-Do-Study-Act",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"quality-improvement"
+],
+"q": "Your ED wants to improve time-to-antibiotics in sepsis. What is a PDSA approach?",
+"o": [
+"A single large change across the hospital",
+"Small, rapid cycles of change: plan, implement, measure (e.g. run charts), and adapt",
+"A randomised trial first",
+"Wait for a policy"
+],
+"a": 1,
+"w": [
+"High risk of failure.",
+null,
+"Not required for QI.",
+"PDSA relies on small, rapid local tests of change, not waiting for top-down policy."
+],
+"e": "The Model for Improvement asks: What are we trying to accomplish? How will we know a change is an improvement? What changes can we make? Use run charts to show change over time.",
+"p": [
+"Small tests of change."
+],
+"r": [
+"Langley GJ et al. The Improvement Guide, 2nd ed. 2009",
+"Institute for Healthcare Improvement. Model for Improvement"
+]
+},
+{
+"id": "gov-23",
+"s": "gov",
+"t": "Root cause analysis",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"patient-safety"
+],
+"q": "What is the main purpose of a root cause analysis after a serious adverse event?",
+"o": [
+"Identify who to discipline",
+"Identify system and process factors that contributed, and recommend changes to prevent recurrence",
+"Legal defence",
+"Media response"
+],
+"a": 1,
+"w": [
+"RCAs are non-punitive; individual performance is dealt with separately.",
+null,
+"RCA is a systems-learning tool, not legal defence. Its findings are often privileged to encourage openness.",
+"Media management isn't its purpose."
+],
+"e": "In Australia, RCAs for serious incidents are often statutorily privileged (e.g. NSW Health Administration Act). Focus on systems, with strong actions (e.g. forcing functions) rather than weak ones (e.g. education).",
+"p": [
+"Strong actions change systems; weak actions ask people to try harder."
+],
+"r": [
+"Australian Commission on Safety and Quality in Health Care. Incident management guide (2021)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507–2509"
+]
+},
+{
+"id": "gov-24",
+"s": "gov",
+"t": "Just culture",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"patient-safety"
+],
+"q": "In a just culture, how is an error due to a system-induced slip (e.g. look-alike drug ampoules) handled?",
+"o": [
+"Disciplinary action",
+"Console the person and fix the system; accountability is reserved for reckless behaviour",
+"Ignore it",
+"Report to police"
+],
+"a": 1,
+"w": [
+"Punishing honest errors stops reporting.",
+null,
+"Ignoring it misses the chance to fix a latent system hazard that will recur.",
+"A system-induced slip isn't reckless or criminal conduct."
+],
+"e": "Just culture distinguishes human error (console), at-risk behaviour (coach) and reckless behaviour (sanction). Encourage incident reporting.",
+"p": [
+"Report the near misses: they're free lessons."
+],
+"r": [
+"Marx D. Patient safety and the 'just culture': a primer for health care executives. 2001",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, pp 2507–2509"
+]
+},
+{
+"id": "gov-25",
+"s": "gov",
+"t": "Clinical audit vs research",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"quality-improvement",
+"research"
+],
+"q": "What distinguishes clinical audit from research?",
+"o": [
+"Audit needs full ethics approval always",
+"Audit measures practice against an established standard to improve care; research generates new knowledge. Low-risk QI often needs only local governance approval per NHMRC guidance",
+"They're identical",
+"Research doesn't need ethics"
+],
+"a": 1,
+"w": [
+"Audit usually needs only a quality approval, not full HREC review, unless it involves research elements.",
+null,
+"Audit measures against a standard. Research generates new knowledge.",
+"Research needs ethics review."
+],
+"e": "The NHMRC guide 'Ethical considerations in quality assurance and evaluation activities' (2014) helps decide when HREC review is needed.",
+"p": [
+"Audit: are we doing what we should? Research: what should we do?"
+],
+"r": [
+"NHMRC. Ethical considerations in quality assurance and evaluation activities (2014)"
+]
+},
+{
+"id": "gov-26",
+"s": "gov",
+"t": "Australian Charter of Healthcare Rights",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"professionalism"
+],
+"q": "Which is a right under the Australian Charter of Healthcare Rights?",
+"o": [
+"Right to any requested test",
+"Access, safety, respect, partnership, information, privacy, and the right to give feedback",
+"Right to choose any doctor in ED",
+"Right to free parking"
+],
+"a": 1,
+"w": [
+"Patients have a right to safe, appropriate care, not to any test they request.",
+null,
+"ED care is allocated by clinical need, not patient choice of clinician.",
+"Not part of the Charter."
+],
+"e": "The Charter (2nd ed, 2019) applies across Australian healthcare settings and supports NSQHS standards on partnering with consumers.",
+"p": [
+"Patients can give feedback or complain."
+],
+"r": [
+"Australian Commission on Safety and Quality in Health Care. Australian Charter of Healthcare Rights, 2nd ed (2019)"
+]
+},
+{
+"id": "gov-27",
+"s": "gov",
+"t": "Material risk disclosure",
+"y": "scq",
+"d": "advanced",
+"g": [
+"consent",
+"legal"
+],
+"q": "Under Rogers v Whitaker (1992), what must a doctor disclose when obtaining consent?",
+"o": [
+"Only common risks",
+"Material risks: those a reasonable person in the patient's position would consider significant, or that this particular patient would consider significant",
+"Whatever other doctors usually disclose",
+"Only risks that a responsible body of doctors would disclose (the Bolam test)"
+],
+"a": 1,
+"w": [
+"Rare but serious risks can be material.",
+null,
+"The Bolam principle was rejected for disclosure in Australia.",
+"Rogers v Whitaker rejected the Bolam standard for disclosure in Australia. The test is materiality to the patient."
+],
+"e": "Rogers v Whitaker: a 1 in 14,000 risk of sympathetic ophthalmia was material to that patient. Consent must be voluntary, informed, specific, and given by someone with capacity.",
+"p": [
+"What would this patient want to know?"
+],
+"r": [
+"Rogers v Whitaker (1992) 175 CLR 479 (High Court of Australia)"
+]
+},
+{
+"id": "gov-28",
+"s": "gov",
+"t": "Mature minor",
+"y": "scq",
+"d": "advanced",
+"g": [
+"consent",
+"paediatric",
+"legal"
+],
+"q": "A 15-year-old requests contraception without her parents' knowledge. What principle applies?",
+"o": [
+"Parental consent is always required under 18",
+"A minor can consent if they have sufficient understanding and maturity (Gillick competence); assess and document",
+"Refuse",
+"Inform parents automatically"
+],
+"a": 1,
+"w": [
+"Not in Australian common law (South Australia and NSW have specific statutes).",
+null,
+"Refusal ignores the mature-minor principle (Gillick competence) and may push the patient away from care.",
+"Breaches confidentiality unless safety concerns."
+],
+"e": "Gillick v West Norfolk (1986) was adopted in Australia (Marion's case, 1992). Consider safeguarding: sexual abuse, age of partner, mandatory reporting obligations.",
+"p": [
+"Assess competence and safety."
+],
+"r": [
+"Gillick v West Norfolk and Wisbech Area Health Authority [1986] AC 112",
+"Secretary, Department of Health and Community Services v JWB and SMB (Marion's case) (1992) 175 CLR 218"
+]
+},
+{
+"id": "gov-29",
+"s": "gov",
+"t": "Refusal of blood products",
+"y": "scq",
+"d": "advanced",
+"g": [
+"consent",
+"legal"
+],
+"q": "An adult Jehovah's Witness with capacity refuses blood after major haemorrhage and has a valid advance directive. What is appropriate?",
+"o": [
+"Transfuse anyway when unconscious",
+"Respect the refusal; maximise alternatives (TXA, cell salvage, iron, erythropoiesis-stimulating agents, early surgery); clarify which fractions are acceptable",
+"Seek a court order",
+"Seek an urgent court order to transfuse"
+],
+"a": 1,
+"w": [
+"A valid advance refusal stays binding when the patient loses consciousness. Transfusion would be battery.",
+null,
+"Not for a competent adult.",
+"Courts don't override a competent adult's valid refusal."
+],
+"e": "Hunter and New England Area Health Service v A (2009): a valid advance refusal of treatment is binding. For children, emergency treatment can be lawfully given under child protection legislation.",
+"p": [
+"Ask specifically about albumin, cell salvage and other fractions."
+],
+"r": [
+"Hunter and New England Area Health Service v A [2009] NSWSC 761"
+]
+},
+{
+"id": "gov-30",
+"s": "gov",
+"t": "Substitute decision-maker",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"consent",
+"legal"
+],
+"q": "An unconscious adult needs non-urgent treatment. There's no advance directive. Who can consent?",
+"o": [
+"The treating doctor alone",
+"The 'person responsible' under state guardianship law (e.g. guardian, spouse/partner, carer, close relative or friend), in order of priority",
+"Any hospital staff member",
+"Police"
+],
+"a": 1,
+"w": [
+"Only for emergency treatment to save life or prevent serious harm.",
+null,
+"Hospital staff aren't substitute decision-makers.",
+"Police have no role in consent for medical treatment."
+],
+"e": "Each state has a hierarchy (e.g. NSW Guardianship Act 1987, s 33A). Emergency treatment can proceed without consent under the doctrine of necessity.",
+"p": [
+"Emergency treatment doesn't need consent; non-urgent treatment does."
+],
+"r": [
+"Guardianship Act 1987 (NSW)",
+"NSW Health. Consent to Medical and Healthcare Treatment Manual (2020)"
+]
+},
+{
+"id": "gov-31",
+"s": "gov",
+"t": "Confidentiality exceptions",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"privacy",
+"legal"
+],
+"q": "When can a doctor disclose confidential information without consent?",
+"o": [
+"Whenever police ask",
+"When required by law (e.g. notifiable diseases, child protection), or to prevent a serious threat to life, health or safety",
+"Whenever family asks",
+"Only with a court order"
+],
+"a": 1,
+"w": [
+"Requires a legal basis (warrant, subpoena, specific statutes).",
+null,
+"Family requests don't override confidentiality without patient consent.",
+"Mandatory reporting and serious-threat exceptions allow disclosure without a court order."
+],
+"e": "Australian Privacy Principles and state laws set exceptions. Disclose the minimum necessary and document.",
+"p": [
+"Minimum necessary, documented."
+],
+"r": [
+"Privacy Act 1988 (Cth), Australian Privacy Principles",
+"Medical Board of Australia. Good Medical Practice: a code of conduct for doctors in Australia (2020)"
+]
+},
+{
+"id": "gov-32",
+"s": "gov",
+"t": "Reportable deaths",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"legal"
+],
+"q": "Which death in ED must be reported to the coroner?",
+"o": [
+"Expected death from known terminal cancer with a death certificate",
+"Unexpected death, violent or unnatural death, death from injury, or where the cause is unknown",
+"All deaths",
+"Deaths in patients over 90"
+],
+"a": 1,
+"w": [
+"Usually not reportable.",
+null,
+"Expected deaths from natural causes under a doctor's care aren't reportable.",
+"Age itself isn't a reporting criterion."
+],
+"e": "Each state's Coroners Act defines reportable deaths. Also: deaths after medical procedures that were unexpected, deaths in custody, and deaths of children in care. Don't remove lines or tubes if reportable.",
+"p": [
+"Leave tubes in."
+],
+"r": [
+"Coroners Act 2009 (NSW), s 6",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 829–830"
+]
+},
+{
+"id": "gov-33",
+"s": "gov",
+"t": "Fitness to drive",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"legal"
+],
+"q": "A patient has a first unprovoked seizure. What driving advice applies in Australia?",
+"o": [
+"No restriction",
+"Shouldn't drive a private vehicle for a minimum period (generally 6 months) per Austroads 'Assessing Fitness to Drive'; longer for commercial licences; document advice",
+"Drive only locally",
+"Drive only in daytime"
+],
+"a": 1,
+"w": [
+"Austroads guidance sets a minimum non-driving period after a first seizure.",
+null,
+"Short local trips are still driving and carry the same risk.",
+"Daylight doesn't reduce seizure risk."
+],
+"e": "Austroads guidelines set national standards. The licence holder is responsible for notifying the licensing authority. Doctors may report in some states when public safety is at risk.",
+"p": [
+"Document driving advice."
+],
+"r": [
+"Austroads. Assessing Fitness to Drive (2022)"
+]
+},
+{
+"id": "gov-34",
+"s": "gov",
+"t": "Organ donation",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ethics"
+],
+"q": "A ventilated patient has catastrophic brain injury. What is best practice regarding organ donation?",
+"o": [
+"Don't raise it",
+"Early referral to the DonateLife team, with separation of the donation conversation from treating clinicians where possible",
+"Ask the family immediately in ED",
+"Only if the patient carries a card"
+],
+"a": 1,
+"w": [
+"Not referring denies the family the option and contradicts national practice. DonateLife should be involved early.",
+null,
+"Specialist conversations improve consent rates.",
+"Check the Australian Organ Donor Register."
+],
+"e": "DonateLife coordinates donation. Early referral supports the family. Brain death and circulatory death pathways exist.",
+"p": [
+"Refer early; don't ask yourself."
+],
+"r": [
+"Australian Government Organ and Tissue Authority. Best Practice Guideline for Offering Organ and Tissue Donation in Australia (2021)"
+]
+},
+{
+"id": "gov-35",
+"s": "gov",
+"t": "Interpreters",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"communication",
+"cultural"
+],
+"q": "A non-English speaking patient needs consent for a procedure. Their 12-year-old son offers to interpret. What should you do?",
+"o": [
+"Use the son",
+"Use a professional interpreter (on-site or via TIS National phone/video)",
+"Use gestures",
+"Proceed without consent"
+],
+"a": 1,
+"w": [
+"Inaccuracy, burden on the child, and confidentiality issues.",
+null,
+"Gestures can't convey material risks, so consent wouldn't be valid.",
+"Proceeding without valid consent, outside an emergency, is unlawful."
+],
+"e": "Professional interpreters reduce errors and improve outcomes. TIS National is free for medical practitioners in Australia. Document interpreter use.",
+"p": [
+"Family isn't a substitute for an interpreter."
+],
+"r": [
+"Karliner LS et al. Do professional interpreters improve clinical care? Health Serv Res 2007",
+"TIS National Doctors Priority Line"
+]
+},
+{
+"id": "gov-36",
+"s": "gov",
+"t": "Cultural safety",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"cultural",
+"aboriginal-health"
+],
+"q": "What is cultural safety in Australian healthcare?",
+"o": [
+"Learning facts about cultures",
+"Clinicians critically reflecting on their own biases and power, with safety defined by the patient's experience; involving Aboriginal Liaison Officers and Aboriginal health workers",
+"Treating everyone the same",
+"A one-off training"
+],
+"a": 1,
+"w": [
+"Cultural awareness isn't the same thing.",
+null,
+"Equality isn't equity.",
+"Cultural safety is ongoing reflective practice defined by the patient's experience, not a one-off course."
+],
+"e": "AHPRA's definition of cultural safety (2019) and the Medical Board's code of conduct. Aboriginal and Torres Strait Islander people take their own discharge against medical advice at higher rates, often due to culturally unsafe care.",
+"p": [
+"Offer Aboriginal Liaison Officer involvement."
+],
+"r": [
+"AHPRA. National Scheme's Aboriginal and Torres Strait Islander Health and Cultural Safety Strategy 2020–2025",
+"Medical Board of Australia. Good Medical Practice (2020)"
+]
+},
+{
+"id": "gov-37",
+"s": "gov",
+"t": "Intimate partner violence",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"ipv"
+],
+"q": "A woman with facial injuries says she 'walked into a door' and her partner answers questions for her. What is appropriate?",
+"o": [
+"Accept the explanation",
+"Speak to her alone, ask directly and non-judgementally about violence, ask about strangulation, assess safety, document carefully, and offer support services (e.g. 1800RESPECT)",
+"Confront the partner",
+"Call police against her wishes in all cases"
+],
+"a": 1,
+"w": [
+"Accepting an implausible story with a controlling partner present misses a chance to disclose family violence.",
+null,
+"Confronting the partner can increase the danger to her.",
+"Adults with capacity decide (mandatory reporting varies; children at risk must be reported)."
+],
+"e": "Rosen's describes IPV screening. Non-fatal strangulation is a strong predictor of future homicide. Ask about children in the home.",
+"p": [
+"Ask about strangulation: it predicts homicide."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 68 Intimate Partner Violence, pp 872–882"
+]
+},
+{
+"id": "gov-38",
+"s": "gov",
+"t": "Sentinel injuries in infants",
+"y": "scq",
+"d": "advanced",
+"g": [
+"child-protection"
+],
+"q": "A 4-month-old has a bruise on the ear. Parents give no explanation. What is the concern?",
+"o": [
+"Normal",
+"Sentinel injury: bruising in non-mobile infants or on the TEN-4 sites (torso, ears, neck) suggests abuse; skeletal survey, child protection and paediatric review",
+"Coagulopathy only",
+"Birthmark"
+],
+"a": 1,
+"w": [
+"Bruising in a non-mobile infant isn't normal. 'Those who don't cruise rarely bruise.'",
+null,
+"Consider, but don't miss abuse.",
+"Birthmarks are present from birth and don't explain a new bruise on the ear."
+],
+"e": "Rosen's describes bruising patterns. 'Those who don't cruise rarely bruise.' TEN-4-FACESp rule. Classic metaphyseal lesions and posterior rib fractures are highly specific. Mandatory reporting applies.",
+"p": [
+"A bruise on a baby is never 'just a bruise'."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 845–850",
+"Pierce MC et al. Validation of a clinical decision rule to predict abuse in young children (TEN-4-FACESp). JAMA Netw Open 2021"
+]
+},
+{
+"id": "gov-39",
+"s": "gov",
+"t": "Fractures suggesting abuse",
+"y": "scq",
+"d": "advanced",
+"g": [
+"child-protection"
+],
+"q": "Which fracture is most specific for child abuse?",
+"o": [
+"Clavicle fracture in a toddler",
+"Classic metaphyseal lesion or posterior rib fractures in an infant",
+"Toddler's fracture",
+"Supracondylar fracture in a 6-year-old"
+],
+"a": 1,
+"w": [
+"Common accidental injury.",
+null,
+"Toddler's fractures are typical accidental injuries in newly walking children.",
+"Supracondylar fractures are common accidental injuries from falls."
+],
+"e": "Rosen's describes high-specificity fractures (metaphyseal corner/bucket-handle, posterior rib, scapular, spinous process, sternal) and multiple fractures of different ages.",
+"p": [
+"Rib fractures in an infant: think squeezing."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 847, 852–854"
+]
+},
+{
+"id": "gov-40",
+"s": "gov",
+"t": "Abusive head trauma",
+"y": "scq",
+"d": "advanced",
+"g": [
+"child-protection"
+],
+"q": "An infant presents with lethargy and vomiting. CT shows subdural haematomas of different ages. What else should be done?",
+"o": [
+"Neurosurgical review only",
+"Ophthalmology review for retinal haemorrhages, skeletal survey, coagulation studies, child protection notification",
+"MRI only",
+"Admit for observation without child protection involvement"
+],
+"a": 1,
+"w": [
+"Subdurals of different ages in an infant need a full abuse evaluation and child protection.",
+null,
+"Incomplete.",
+"Mandatory reporting applies, and siblings may be at risk."
+],
+"e": "Rosen's describes abusive head trauma: subdural haematoma, retinal haemorrhages and fractures. Presentations may be non-specific (vomiting, irritability, lethargy).",
+"p": [
+"Non-specific symptoms in infants can hide abuse."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 848–849"
+]
+},
+{
+"id": "gov-41",
+"s": "gov",
+"t": "Elder abuse",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"elder-abuse"
+],
+"q": "Which is a form of elder abuse?",
+"o": [
+"Falls only",
+"Physical, psychological, sexual, financial abuse, and neglect",
+"Dementia",
+"Ageing"
+],
+"a": 1,
+"w": [
+"Falls can follow neglect but aren't abuse in themselves.",
+null,
+"Dementia is a risk factor for abuse, not a form of it.",
+"Ageing isn't abuse."
+],
+"e": "Rosen's describes elder abuse types and warning signs: unexplained injuries, delays in seeking care, poor hygiene, pressure sores, dehydration, inconsistent stories. Most abusers are family members. In Australia, aged care providers have mandatory reporting (Serious Incident Response Scheme).",
+"p": [
+"Financial abuse is common."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 885–889"
+]
+},
+{
+"id": "gov-42",
+"s": "gov",
+"t": "Forensic evidence",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"forensic"
+],
+"q": "A patient with a gunshot wound needs resuscitation. What should be done regarding forensic evidence?",
+"o": [
+"Ignore it",
+"Prioritise care, but cut clothing around (not through) bullet holes, bag clothes separately in paper, describe wounds rather than labelling entry/exit, and maintain chain of custody",
+"Wash all wounds",
+"Throw away clothing"
+],
+"a": 1,
+"w": [
+"Evidence may be lost.",
+null,
+"Scrubbing wounds before documentation destroys gunshot residue and wound characteristics.",
+"Clothing should be bagged separately in paper bags for police."
+],
+"e": "Rosen's describes forensic evidence preservation. Wound descriptions are often wrong about entry vs exit; describe and photograph them.",
+"p": [
+"Paper bags, not plastic."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 65 Forensic Emergency Medicine, pp 829–834"
+]
+},
+{
+"id": "gov-43",
+"s": "gov",
+"t": "Mass casualty triage",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"disaster"
+],
+"q": "In a mass casualty incident, a patient isn't breathing after airway repositioning. What triage category under START/SIEVE?",
+"o": [
+"Immediate (red)",
+"Dead/expectant (black)",
+"Delayed (yellow)",
+"Minor (green)"
+],
+"a": 1,
+"w": [
+"Only if they breathe after repositioning.",
+null,
+"Patients who don't breathe after airway repositioning are categorised as dead or expectant in START/SALT.",
+"Green is for walking wounded."
+],
+"e": "Disaster triage does the greatest good for the greatest number. Rosen's describes triage systems. Retriage often. Australian prehospital services use triage sieve and sort.",
+"p": [
+"Retriage frequently."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2459–2462"
+]
+},
+{
+"id": "gov-44",
+"s": "gov",
+"t": "Hospital decontamination",
+"y": "scq",
+"d": "advanced",
+"g": [
+"disaster",
+"hazmat"
+],
+"q": "Contaminated patients from a chemical incident are arriving. What is the priority?",
+"o": [
+"Bring them straight into resus",
+"Decontaminate outside the ED (remove clothing: most decontamination), staff in appropriate PPE, and life-saving interventions as needed",
+"No decontamination",
+"Wash with bleach full strength"
+],
+"a": 1,
+"w": [
+"Contaminates the ED.",
+null,
+"Bringing contaminated patients in exposes staff and can close the ED.",
+"Full-strength bleach injures skin. Use water with or without mild soap."
+],
+"e": "Rosen's describes decontamination. Disrobing removes most contamination. Nerve agents need atropine and pralidoxime (may be given before full decontamination).",
+"p": [
+"Disrobe = decontaminate."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2476–2478"
+]
+},
+{
+"id": "gov-45",
+"s": "gov",
+"t": "Nerve agent exposure",
+"y": "scq",
+"d": "advanced",
+"g": [
+"disaster",
+"toxicology"
+],
+"q": "Multiple patients have miosis, rhinorrhoea, bronchorrhoea and fasciculations after a chemical release. What is the treatment?",
+"o": [
+"Naloxone",
+"Atropine titrated to drying of secretions, plus pralidoxime and benzodiazepines for seizures",
+"Antihistamines",
+"IV hydrocortisone and nebulised salbutamol"
+],
+"a": 1,
+"w": [
+"Not opioid toxicity.",
+null,
+"The picture is cholinergic (organophosphate or nerve agent), not histamine-mediated.",
+"The bronchorrhoea is cholinergic. Atropine dries secretions, and steroids don't help."
+],
+"e": "Rosen's describes nerve agents (cholinesterase inhibitors). Large doses of atropine may be needed. Treat secretions, not pupils or heart rate.",
+"p": [
+"Dry the lungs."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2476–2478"
+]
+},
+{
+"id": "gov-46",
+"s": "gov",
+"t": "Hospital surge and incident command",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"disaster"
+],
+"q": "A hospital activates its disaster plan. What is a key early step?",
+"o": [
+"Business as usual",
+"Establish incident command (clear roles), create surge capacity (discharge, cancel elective activity), and communicate with ambulance and health services",
+"Every doctor to the ambulance bay",
+"Close the ED"
+],
+"a": 1,
+"w": [
+"Normal operations will be overwhelmed. Surge capacity and command must be set up.",
+null,
+"Undirected response is chaotic.",
+"The ED is central to the response. Closing it isn't appropriate."
+],
+"e": "Rosen's describes incident command systems and surge capacity. In Australia, AIIMS-based structures and state health emergency plans apply.",
+"p": [
+"Know your role card."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2457, 2461–2464"
+]
+},
+{
+"id": "gov-47",
+"s": "gov",
+"t": "Doctor wellbeing",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"professionalism",
+"wellbeing"
+],
+"q": "An ED registrar is exhausted, irritable and making minor errors. What is the best response?",
+"o": [
+"Take no action unless an error causes harm",
+"Supportive conversation; encourage leave, GP, and confidential services (e.g. Doctors' Health Advisory Service, employee assistance); address rostering and workload",
+"Report to AHPRA immediately",
+"Tell them to toughen up"
+],
+"a": 1,
+"w": [
+"Risks patient safety and the doctor's health.",
+null,
+"Not appropriate unless substantial risk to the public.",
+"Dismissive responses worsen burnout and discourage help-seeking."
+],
+"e": "Burnout is common in emergency medicine. ACEM has wellbeing resources. Mandatory notification thresholds are high when the practitioner is seeking treatment.",
+"p": [
+"Look after each other."
+],
+"r": [
+"ACEM. Wellbeing resources (accessed 2026)",
+"Medical Board of Australia. Guidelines: Mandatory notifications about registered health practitioners (2020)"
+]
+},
+{
+"id": "gov-48",
+"s": "gov",
+"t": "Professional boundaries and social media",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"professionalism"
+],
+"q": "A colleague posts a de-identified photo of an unusual ED case on social media with a joke. What is the issue?",
+"o": [
+"Fine if no name",
+"Risk of identification and breach of privacy; unprofessional conduct; obtain consent and use institutional channels",
+"Fine if funny",
+"Only a problem if the patient complains"
+],
+"a": 1,
+"w": [
+"Context can identify patients.",
+null,
+"Humour doesn't excuse a privacy breach. Rare cases can be identifiable despite de-identification.",
+"Professional and privacy obligations apply whether or not anyone complains."
+],
+"e": "AHPRA's social media guidance (2019 and updates) and the Medical Board's code of conduct apply.",
+"p": [
+"If you wouldn't say it to the patient, don't post it."
+],
+"r": [
+"AHPRA. Social media: how to meet your obligations under the National Law",
+"Medical Board of Australia. Good Medical Practice (2020)"
+]
+},
+{
+"id": "gov-49",
+"s": "gov",
+"t": "Diagnostic test interpretation SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"ebm"
+],
+"q": "A new point-of-care test for PE has sensitivity 90% and specificity 80%. In 1000 ED patients with 10% prevalence, calculate the 2×2 table, PPV and NPV, and comment on its usefulness.",
+"m": [
+[
+"True positives 90, false negatives 10 (of 100 with PE)",
+1,
+[
+"90",
+"10"
+]
+],
+[
+"True negatives 720, false positives 180 (of 900 without PE)",
+1,
+[
+"720",
+"180"
+]
+],
+[
+"PPV = 90/270 = 33%",
+2,
+[
+"33",
+"ppv"
+]
+],
+[
+"NPV = 720/730 = 98.6%",
+2,
+[
+"98",
+"npv"
+]
+],
+[
+"Comment: LR− = 0.125 — useful to help exclude in low-risk only with other criteria; poor PPV; prevalence-dependent",
+2,
+[
+"likelihood",
+"prevalence",
+"low-risk",
+"exclude"
+]
+]
+],
+"e": "PPV and NPV depend on prevalence; sensitivity and specificity don't (in principle). LR+ = 0.9/0.2 = 4.5; LR− = 0.1/0.8 = 0.125.",
+"p": [
+"Draw the 2×2 table."
+],
+"r": [
+"Straus SE et al. Evidence-Based Medicine, 5th ed. 2018"
+]
+},
+{
+"id": "gov-50",
+"s": "gov",
+"t": "Mass casualty SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"disaster"
+],
+"q": "You're the ED consultant when notified of a bus crash with 30 casualties arriving in 20 minutes. Outline your response.",
+"m": [
+[
+"Activate hospital disaster plan; establish ED incident command/controller; notify executive",
+2,
+[
+"disaster plan",
+"incident command",
+"executive"
+]
+],
+[
+"Create capacity: expedite discharges/admissions, cancel electives, open resus bays, call in staff",
+2,
+[
+"discharge",
+"capacity",
+"staff",
+"elective"
+]
+],
+[
+"Triage area at entrance (senior clinician) using triage sieve/sort; retriage",
+1,
+[
+"triage",
+"sieve",
+"retriage"
+]
+],
+[
+"Resources: blood bank (MTP), theatres, ICU, radiology; communication with ambulance control",
+2,
+[
+"blood",
+"theatre",
+"icu",
+"ambulance"
+]
+],
+[
+"Documentation (disaster ID/labels), family liaison, media management, staff welfare and debrief",
+1,
+[
+"identification",
+"family",
+"media",
+"welfare"
+]
+]
+],
+"e": "Rosen's describes disaster preparedness and response. Practise with exercises.",
+"p": [
+"The first hour sets the tone."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 193 Disaster Preparedness, pp 2457–2464"
+]
+}
 ]

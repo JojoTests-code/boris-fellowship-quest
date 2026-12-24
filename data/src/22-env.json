@@ -1,43 +1,1507 @@
-[{"id":"env-08","s":"env","t":"Hypothermia ECG","y":"scq","d":"intermediate","g":["hypothermia","ecg"],"q":"A patient found outdoors has core temperature 29 °C. The ECG shows a positive deflection at the junction of the QRS and ST segment in the lateral leads. What is this?","o":["Delta wave","Osborn (J) wave","Epsilon wave","U wave"],"a":1,"w":["Pre-excitation.",null,"Seen in ARVC.","Seen in hypokalaemia."],"e":"Rosen's describes the Osborn (J) wave at the QRS–ST junction. It becomes more prominent as temperature falls but has no independent prognostic value. Other ECG changes in hypothermia include bradycardia, prolonged intervals, atrial fibrillation and shivering artefact.","p":["J waves resolve with rewarming."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1884"]},
-{"id":"env-09","s":"env","t":"Blood gas in hypothermia","y":"scq","d":"advanced","g":["hypothermia"],"q":"How should you interpret an arterial blood gas in a patient at 28 °C?","o":["Temperature-correct and aim for corrected pH 7.40","Use uncorrected values (alpha-stat), aiming for uncorrected pH about 7.40 and PaCO2 about 40 mmHg","Ignore the gas","Hyperventilate to pH 7.6"],"a":1,"w":["Rosen's notes that targeting corrected values reduces cerebral and coronary flow and increases VF.",null,"Gas is still useful.","Excess alkalosis is harmful."],"e":"Analysers warm the sample to 37 °C. The alpha-stat approach uses uncorrected values, which keeps the intracellular pH offset normal and protects the myocardium.","p":["Don't hyperventilate a hypothermic patient to 'normal' corrected values."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1888"]},
-{"id":"env-10","s":"env","t":"Hypothermic arrest – ECLS","y":"scq","d":"advanced","g":["hypothermia","resus"],"q":"A hiker in VF has a core temperature of 24 °C and serum K 4.5. What is the best rewarming strategy?","o":["Forced-air warming only","Continuous CPR (mechanical if available) and transfer to an ECLS/ECMO-capable centre for extracorporeal rewarming","Stop resuscitation","Warm IV fluids only"],"a":1,"w":["Too slow in arrest.",null,"Good neurological survival is possible.","Insufficient."],"e":"Rosen's describes extracorporeal rewarming as the most effective option for hypothermic arrest. Survival with good neurological outcome after prolonged CPR is well documented. The HOPE score helps predict survival with ECLS. ERC guidance suggests:\n- Up to 3 shocks for VF below 30 °C.\n- Withhold adrenaline below 30 °C.\n- Double the dosing interval between 30 and 35 °C.","p":["Hypothermia protects the brain; asphyxia before cooling does not."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1890–1894","Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances. Resuscitation 2021"]},
-{"id":"env-11","s":"env","t":"Hypothermia prognosis","y":"scq","d":"advanced","g":["hypothermia"],"q":"Which finding in a hypothermic arrest patient suggests futility (asphyxia or cell lysis before cooling)?","o":["Core temperature 22 °C","Serum potassium above 12 mmol/L","Fixed dilated pupils","Absence of shivering"],"a":1,"w":["Low temperature alone isn't a reason to stop.",null,"Unreliable in hypothermia.","Normal below about 30 °C."],"e":"Rosen's lists grave indicators: cell lysis (K above 10–12), intravascular thrombosis (fibrinogen under 50 mg/dL) and ammonia above 250. ERC uses K above 12 mmol/L as a reason to withhold ECLS. Asphyxia (e.g. avalanche burial with an obstructed airway) carries a worse prognosis.","p":["Fixed pupils aren't reliable in hypothermia."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1895","Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances"]},
-{"id":"env-12","s":"env","t":"Handling the hypothermic patient","y":"scq","d":"intermediate","g":["hypothermia"],"q":"Why should a severely hypothermic patient be handled gently and kept horizontal?","o":["To prevent shivering","Rough movement and upright posture can precipitate VF and hypotension; peripheral rewarming can worsen core afterdrop","To preserve warmth only","It doesn't matter"],"a":1,"w":["Not the reason.",null,"Incomplete.","It does matter."],"e":"The cold myocardium is irritable. Rosen's describes core temperature afterdrop: cold blood from the periphery returning to the core, worsened by rewarming the extremities first. Rewarm the trunk first and avoid thawing frostbite before core temperature is stabilised.","p":["Rewarm the trunk first."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1885"]},
-{"id":"env-13","s":"env","t":"Exertional heat stroke cooling","y":"scq","d":"intermediate","g":["heat"],"q":"A fun-runner collapses with temperature 41.8 °C and confusion. What is the most effective cooling method?","o":["Paracetamol","Cold-water (ice-water) immersion, started immediately (cool first, transport second)","Fanning only","Cooling blanket"],"a":1,"w":["Antipyretics don't work in heat stroke.",null,"Slower.","Slow."],"e":"Heat stroke is defined by hyperthermia (typically above 40 °C) plus CNS dysfunction. Rosen's notes mortality rises with the duration of hyperthermia. Cold-water immersion gives the fastest cooling rates. Stop at about 38.5–39 °C to avoid overshoot. Evaporative cooling (mist and fan) is an alternative.","p":["Mortality depends on time above 40 °C."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1902–1904","Roberts WO et al. ACSM expert consensus statement on exertional heat illness. Curr Sports Med Rep 2021"]},
-{"id":"env-14","s":"env","t":"Heat exhaustion vs heat stroke","y":"scq","d":"intermediate","g":["heat"],"q":"What distinguishes heat stroke from heat exhaustion?","o":["Sweating","CNS dysfunction (confusion, seizures, coma)","Temperature above 37.5 °C","Nausea"],"a":1,"w":["Sweating may persist in exertional heat stroke.",null,"Both may have raised temperature.","Common to both."],"e":"Heat exhaustion: fatigue, nausea, headache, temperature usually below 40 °C, normal mental status. Rosen's says if heat stroke can't be excluded, start cooling immediately. Classic heat stroke occurs in elderly and chronically ill patients, often on anticholinergics, diuretics or beta-blockers.","p":["When in doubt, cool."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1900–1902"]},
-{"id":"env-15","s":"env","t":"Antipyretics in heat stroke","y":"scq","d":"intermediate","g":["heat"],"q":"Why aren't antipyretics useful in heat stroke?","o":["They're toxic","The hypothalamic set point isn't raised; antipyretics act on pyrogen-mediated fever","They're too slow","They're contraindicated in all patients"],"a":1,"w":["Not the main reason (though paracetamol adds liver risk).",null,"Not the mechanism.","Not all patients."],"e":"Rosen's explains antipyretics block pyrogen action at the hypothalamus, which isn't the mechanism in heat stroke. Dantrolene hasn't proven effective outside malignant hyperthermia. Benzodiazepines help with shivering and agitation during cooling.","p":["Heat stroke = failed heat dissipation, not fever."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1898–1899"]},
-{"id":"env-16","s":"env","t":"Exercise-associated hyponatraemia","y":"scq","d":"advanced","g":["heat","sodium"],"q":"After a marathon, a runner who drank plenty of water is confused and vomiting. Na 124. What is the treatment?","o":["1 L normal saline","Hypertonic saline (3% NaCl 100 mL bolus, repeated up to twice if needed); restrict fluids","More water","Furosemide"],"a":1,"w":["Isotonic fluid may worsen hyponatraemia.",null,"Harmful.","Not first-line."],"e":"Exercise-associated hyponatraemia comes from overdrinking and non-osmotic ADH release. Symptomatic patients (confusion, seizures, vomiting) need hypertonic saline. Mild asymptomatic cases: fluid restriction.","p":["Check sodium in any confused endurance athlete."],"r":["Hew-Butler T et al. Statement of the 3rd International Exercise-Associated Hyponatremia Consensus Conference. Clin J Sport Med 2015"]},
-{"id":"env-17","s":"env","t":"Frostbite rewarming","y":"scq","d":"intermediate","g":["cold"],"q":"A climber has frozen fingers and is now in ED with no risk of refreezing. What is the management?","o":["Rub with snow","Rapid rewarming in circulating water at 37–39 °C until tissue is pliable and red/purple, with analgesia","Dry heat from a heater","Leave frozen"],"a":1,"w":["Causes further damage.",null,"Uneven heating risks burns.","Rewarm once refreezing can't occur."],"e":"Rapid rewarming is the key treatment (Rosen's). Thawing is painful: give opioids. Don't thaw if refreezing is possible: freeze–thaw–refreeze is worse. Elevate, use ibuprofen, tetanus prophylaxis. Demarcation takes weeks, so delay amputation.","p":["'Frostbite in January, amputate in July.'"],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1880–1882","McIntosh SE et al. Wilderness Medical Society Clinical Practice Guidelines for frostbite: 2024 update. Wilderness Environ Med 2024"]},
-{"id":"env-18","s":"env","t":"Severe frostbite – thrombolysis","y":"scq","d":"advanced","g":["cold"],"q":"A patient has severe frostbite with no perfusion on bone scan or angiography within 24 hours of rewarming. What can reduce amputation?","o":["Antibiotics","Thrombolysis (tPA) or IV iloprost, in specialist centres","Hyperbaric oxygen first","Early amputation"],"a":1,"w":["Not routine.",null,"Not established.","Delay amputation until demarcation."],"e":"Wilderness Medical Society guidance supports iloprost (within 48 h) or tPA (within 24 h) for deep frostbite. Contraindications to tPA include trauma and bleeding risk. Clear blisters may be drained; haemorrhagic blisters are left intact (Rosen's p 1881).","p":["Early referral matters."],"r":["McIntosh SE et al. WMS frostbite guideline 2024 update","Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1881–1882"]},
-{"id":"env-19","s":"env","t":"Low-voltage electrical injury","y":"scq","d":"intermediate","g":["electrical"],"q":"An adult had a brief 240 V household shock. They're asymptomatic, with normal ECG, no LOC and no burns. What is appropriate?","o":["24 h telemetry","Discharge with advice: no monitoring needed","Troponin and CK for all","Echo"],"a":1,"w":["Not needed.",null,"Not needed if asymptomatic.","Not needed."],"e":"Rosen's notes household current usually causes minimal injury. Asymptomatic patients with normal ECGs after low-voltage exposure don't need monitoring. Monitor if there was LOC, an abnormal ECG, chest pain, significant burns, or a transthoracic path with symptoms. Pregnant patients need fetal assessment.","p":["Late arrhythmias in asymptomatic patients are extremely rare."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1908, 1914"]},
-{"id":"env-20","s":"env","t":"High-voltage injury","y":"scq","d":"advanced","g":["electrical"],"q":"A linesman sustained an 11 kV injury with small entry and exit burns on the hand and foot. What must be anticipated?","o":["Minimal injury given small burns","Extensive deep tissue damage ('iceberg'), rhabdomyolysis, compartment syndrome needing fasciotomy, arrhythmias and associated trauma from falls","Only skin grafts","Discharge"],"a":1,"w":["Skin findings underestimate deep injury.",null,"Incomplete.","Unsafe."],"e":"Rosen's describes compartment syndromes and the need for fasciotomy or amputation. Check CK and urine myoglobin; give fluids aiming for urine output of 1 mL/kg/h if myoglobinuria. Burn formulas underestimate fluid needs. Look for spinal injury.","p":["Don't use TBSA formulas for electrical burns."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1909–1911"]},
-{"id":"env-21","s":"env","t":"Lightning – reverse triage","y":"scq","d":"advanced","g":["electrical","mass-casualty"],"q":"Several people are struck by lightning. Who is prioritised?","o":["Those who are conscious and injured","Those who appear dead (in arrest): reverse triage, because prompt CPR and ventilation often succeed","Children only","Those with burns"],"a":1,"w":["Those conscious are likely to survive.",null,"Not the principle.","Burns are usually superficial."],"e":"Lightning causes asystole (often with spontaneous ROSC) but respiratory arrest persists, causing secondary hypoxic arrest. Ventilate. Other features (Rosen's): Lichtenberg figures, tympanic membrane rupture, keraunoparalysis (transient limb paralysis with mottling).","p":["Lightning: ventilate the apparently dead."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1906–1911"]},
-{"id":"env-22","s":"env","t":"Lightning findings","y":"scq","d":"intermediate","g":["electrical"],"q":"Which finding is pathognomonic of a lightning strike?","o":["Deep entry burns","Lichtenberg figures (fern-like skin markings)","Ruptured spleen","Bradycardia"],"a":1,"w":["More typical of high-voltage injury.",null,"No.","No."],"e":"Lichtenberg figures are transient, not true burns, and fade within hours. Rosen's also notes tympanic membrane rupture and cataracts as lightning injuries; examine ears and eyes.","p":["Check ears and eyes."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1910–1911"]},
-{"id":"env-23","s":"env","t":"Arterial gas embolism","y":"scq","d":"advanced","g":["diving"],"q":"A diver makes a rapid ascent and, within 2 minutes of surfacing, develops hemiparesis and confusion. What is the likely diagnosis?","o":["Decompression sickness","Arterial gas embolism from pulmonary barotrauma","Nitrogen narcosis","Hypoglycaemia"],"a":1,"w":["Usually occurs over hours.",null,"Occurs at depth.","Check, but timing points to AGE."],"e":"AGE comes from lung overexpansion on ascent (breath-holding) and occurs within minutes of surfacing. Treatment: 100% oxygen, supine (not head-down), IV fluids and urgent recompression. Exclude pneumothorax (needs decompression before hyperbaric therapy).","p":["Symptoms within 10 minutes of surfacing = AGE."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1920–1923"]},
-{"id":"env-24","s":"env","t":"Flying after diving","y":"scq","d":"intermediate","g":["diving"],"q":"A diver wants to fly home today after several days of repetitive dives. What advice?","o":["Fly immediately","Wait at least 18 hours after repetitive dives (12 hours after a single no-decompression dive), longer after DCI treatment","No restrictions","Wait 2 hours"],"a":1,"w":["Cabin pressure reduction precipitates DCS.",null,"Unsafe.","Insufficient."],"e":"Lower cabin pressure causes nitrogen bubble formation. Rosen's discusses flying after diving and the need for aeromedical transport at low cabin altitude for treated patients.","p":["Retrieval of DCI patients needs sea-level cabin pressure."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1925–1926","Divers Alert Network. Flying after diving guidelines"]},
-{"id":"env-25","s":"env","t":"Middle ear barotrauma","y":"scq","d":"intermediate","g":["diving","ent"],"q":"A diver has ear pain on descent. Hearing is normal and there's no vertigo. Otoscopy shows haemorrhage behind the tympanic membrane. What is the diagnosis?","o":["Inner ear barotrauma","Middle ear barotrauma ('squeeze')","Otitis externa","Cerebral AGE"],"a":1,"w":["Causes vertigo and sensorineural hearing loss.",null,"No.","No."],"e":"Middle ear barotrauma (the most common diving injury) is from failure to equalise on descent. Rosen's describes the gradings. Treatment: decongestants, analgesia, no diving until healed. Vertigo, tinnitus or sensorineural loss suggest inner ear barotrauma or inner ear DCS; get ENT or hyperbaric advice.","p":["Vertigo after diving = urgent specialist advice."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1916–1918"]},
-{"id":"env-26","s":"env","t":"Acute mountain sickness","y":"scq","d":"intermediate","g":["altitude"],"q":"Which drug is used to prevent acute mountain sickness?","o":["Nifedipine","Acetazolamide","Sildenafil","Furosemide"],"a":1,"w":["Used for HAPE.",null,"Studied for HAPE.","Not recommended."],"e":"Acetazolamide speeds acclimatisation by inducing bicarbonate diuresis. Prophylaxis: 125 mg twice daily (WMS). Dexamethasone is an alternative. Gradual ascent is best. Rosen's details AMS treatment and prevention.","p":["Headache plus GI upset, fatigue or dizziness after ascent = AMS."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1932–1934","Luks AM et al. WMS Clinical Practice Guidelines for acute altitude illness: 2024 update. Wilderness Environ Med 2024"]},
-{"id":"env-27","s":"env","t":"HAPE","y":"scq","d":"advanced","g":["altitude"],"q":"A climber at 4500 m has dyspnoea at rest, cough and crackles. What is the treatment?","o":["Diuretic","Descent and oxygen; nifedipine if descent isn't possible","Dexamethasone alone","Antibiotics"],"a":1,"w":["Not effective (patients are hypovolaemic).",null,"For HACE.","Not the cause."],"e":"HAPE is non-cardiogenic pulmonary oedema from hypoxic pulmonary vasoconstriction. Descent is definitive. Nifedipine reduces pulmonary pressures. Portable hyperbaric bags are an option. Rosen's covers HAPE prevention and treatment.","p":["HAPE is the most common cause of altitude death."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1934–1939"]},
-{"id":"env-28","s":"env","t":"HACE","y":"scq","d":"advanced","g":["altitude"],"q":"A trekker with AMS becomes ataxic and confused. What is the treatment?","o":["Acetazolamide only","Immediate descent, oxygen and dexamethasone 8 mg then 4 mg every 6 hours","Nifedipine","Rest at altitude"],"a":1,"w":["Inadequate.",null,"For HAPE.","Dangerous."],"e":"HACE is the end stage of AMS. Ataxia is an early sign. Rosen's describes descent and dexamethasone. Don't delay descent.","p":["Ataxia at altitude = HACE until proven otherwise."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1936–1937"]},
-{"id":"env-29","s":"env","t":"Drowning resuscitation","y":"scq","d":"intermediate","g":["drowning","resus"],"q":"What is the main physiological problem in drowning?","o":["Electrolyte disturbance from water absorption","Hypoxaemia from aspiration and surfactant loss; oxygenation and ventilation are the priority","Fresh vs salt water","Cervical spine injury"],"a":1,"w":["Rarely clinically significant.",null,"Clinically insignificant.","Uncommon unless a diving mechanism."],"e":"Rosen's notes aspirated water destroys surfactant, causing atelectasis, shunt and non-cardiogenic pulmonary oedema. Resuscitation emphasises early ventilation. Don't attempt to drain water from the lungs. Hypothermia may be protective in icy water, especially in children.","p":["The airway and breathing come first."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 145 Drowning, pp 1942–1943","ANZCOR Guideline 9.3.2: Resuscitation of the drowning victim"]},
-{"id":"env-30","s":"env","t":"Drowning disposition","y":"scq","d":"intermediate","g":["drowning"],"q":"A child is pulled from a pool, briefly coughs, and is now asymptomatic with normal SpO2 and chest examination. What is appropriate?","o":["Admit for 48 h","Observe for about 4–6 hours; discharge if remains asymptomatic with normal oxygenation, with return advice","Discharge immediately","CT chest"],"a":1,"w":["Unnecessary.",null,"Too early: deterioration typically occurs within hours.","Not indicated."],"e":"Rosen's: asymptomatic patients can be discharged after a period of observation, with instructions about delayed pulmonary symptoms. Cervical spine imaging is needed only with a suggestive mechanism (diving, high-energy).","p":["Consider child supervision and safety issues."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 145 Drowning, pp 1943–1944"]},
-{"id":"env-31","s":"env","t":"Carbon monoxide – pulse oximetry","y":"scq","d":"intermediate","g":["co","toxic-gas"],"q":"A family has headaches in winter. One patient has SpO2 99% on room air. What is true?","o":["CO poisoning excluded","Standard pulse oximetry can't distinguish carboxyhaemoglobin; measure COHb by co-oximetry","They're well oxygenated","Use ABG PaO2"],"a":1,"w":["Doesn't exclude CO poisoning.",null,"Not necessarily.","PaO2 is normal in CO poisoning."],"e":"Rosen's discusses co-oximetry for carboxyhaemoglobin. COHb levels correlate poorly with symptoms. Treat with high-flow oxygen: half-life falls from about 4–6 hours on room air to about 1 hour on 100% O2 (Rosen's).","p":["Multiple household members with headache = think CO."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2039–2042"]},
-{"id":"env-32","s":"env","t":"Hyperbaric oxygen for CO","y":"scq","d":"advanced","g":["co"],"q":"Which is a commonly accepted indication to discuss hyperbaric oxygen in CO poisoning?","o":["Headache only","Loss of consciousness, neurological deficit, pregnancy with significant exposure, or very high COHb","COHb 8% in a smoker","Nausea"],"a":1,"w":["Treat with normobaric oxygen.",null,"Baseline for smokers.","Not alone."],"e":"HBO further shortens the COHb half-life (Rosen's). It may reduce delayed neurological sequelae, though evidence is mixed. Practice varies: discuss with the regional hyperbaric unit. Consider cyanide co-poisoning in fires.","p":["Delayed neurocognitive sequelae can appear weeks later."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2042–2043","Weaver LK et al. Hyperbaric oxygen for acute carbon monoxide poisoning. NEJM 2002"]},
-{"id":"env-33","s":"env","t":"Cyanide in smoke inhalation","y":"scq","d":"advanced","g":["burns","toxic-gas"],"q":"A house-fire victim is unconscious and hypotensive with lactate 12 mmol/L. What antidote should be given?","o":["Methylene blue","Hydroxocobalamin 5 g IV","Sodium bicarbonate","Atropine"],"a":1,"w":["For methaemoglobinaemia.",null,"Supportive only.","No."],"e":"Combustion of plastics releases hydrogen cyanide. A high lactate (over 8–10) suggests cyanide toxicity. Hydroxocobalamin binds cyanide to form cyanocobalamin. It turns skin and urine red and interferes with colorimetric lab tests and co-oximetry; draw bloods first if possible.","p":["Fire victim + shock + high lactate = cyanide."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2038–2041","Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, p 2037"]},
-{"id":"env-34","s":"env","t":"Hydrofluoric acid burn","y":"scq","d":"advanced","g":["chemical","burns"],"q":"A worker has a hydrofluoric acid splash to the fingers with severe pain despite minimal visible injury. What is the specific treatment?","o":["Neutralise with sodium bicarbonate","Copious irrigation, then topical calcium gluconate gel; intra-arterial or regional calcium if pain persists; check for hypocalcaemia","Silver sulfadiazine","Ice only"],"a":1,"w":["Neutralisation generates heat and delays irrigation.",null,"Doesn't bind fluoride.","Inadequate."],"e":"Fluoride ions penetrate tissue and bind calcium and magnesium. This causes deep pain out of proportion to the visible injury and, with large exposures, systemic hypocalcaemia, hypomagnesaemia, hyperkalaemia and VF. Rosen's describes calcium gluconate treatment. Pain relief is the endpoint for calcium therapy. Monitor ECG and electrolytes with significant exposures.","p":["Pain out of proportion after a chemical splash = think HF."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 820–821"]},
-{"id":"env-35","s":"env","t":"Bluebottle sting","y":"scq","d":"intermediate","g":["envenomation","marine"],"q":"A child at a Sydney beach is stung by a bluebottle (Physalia). What is the recommended first aid?","o":["Vinegar","Pick off remaining tentacles, rinse with sea water, then hot water immersion (about 45 °C) for 20 minutes; ice if hot water unavailable","Pressure bandage","Urine"],"a":1,"w":["Vinegar is for tropical box jellyfish and Irukandji, not bluebottles.",null,"Not recommended.","Not effective."],"e":"ANZCOR recommends hot water for bluebottle stings in non-tropical waters. In tropical waters, vinegar is used because of the risk of dangerous box jellyfish. Systemic reactions are rare.","p":["Tropical waters: vinegar. Bluebottle elsewhere: hot water."],"r":["ANZCOR Guideline 9.4.6: Envenomation – jellyfish stings in non-tropical waters"]},
-{"id":"env-36","s":"env","t":"Mild hypothermia rewarming","y":"scq","d":"intermediate","g":["hypothermia"],"q":"A shivering, alert patient has core temperature 34 °C. What is the appropriate rewarming?","o":["ECMO","Passive external rewarming (remove wet clothing, insulate) with active external rewarming (forced-air blankets) as needed, plus warm drinks if alert","Peritoneal lavage","Thoracic lavage"],"a":1,"w":["For arrest or unstable severe hypothermia.",null,"Invasive: for severe hypothermia.","For severe hypothermia."],"e":"Shivering generates heat in mild hypothermia (32–35 °C). Rosen's describes passive external rewarming as appropriate for mild cases. Look for causes: hypoglycaemia, sepsis, hypothyroidism, intoxication, trauma, adrenal insufficiency.","p":["Secondary hypothermia: look for the cause."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1889–1891"]},
-{"id":"env-37","s":"env","t":"CO poisoning in pregnancy","y":"scq","d":"advanced","g":["co","pregnancy"],"q":"Why is CO poisoning particularly dangerous in pregnancy?","o":["CO doesn't cross the placenta","Fetal haemoglobin binds CO more avidly and eliminates it slowly; fetal COHb can exceed maternal levels, so a lower threshold for hyperbaric oxygen is used","Pregnancy protects against CO","Maternal COHb reflects fetal levels exactly"],"a":1,"w":["It does cross.",null,"No.","Fetal levels are higher and lag."],"e":"Rosen's discusses pregnancy as a consideration for hyperbaric therapy. Give 100% oxygen for longer than in non-pregnant patients and discuss HBO with the hyperbaric unit.","p":["Maternal COHb underestimates fetal exposure."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2041–2042"]},
-{"id":"env-38","s":"env","t":"Snakebite first aid","y":"scq","d":"intermediate","g":["envenomation","snake"],"q":"A man is bitten on the leg by a suspected snake in Victoria. What is correct first aid?","o":["Tourniquet and incision","Pressure-immobilisation bandage (broad elastic bandage over the bite then the whole limb, plus splint) and keep the patient still","Wash the bite and apply ice","Suck out venom"],"a":1,"w":["Harmful.",null,"Don't wash: venom on the skin may be needed for a venom detection kit.","Harmful."],"e":"Pressure-immobilisation slows lymphatic venom transport. Leave the bandage on until the patient is at a hospital with antivenom and initial blood tests are done; remove only if there's no evidence of envenomation. Rosen's (US-focused) also advises against tourniquets and incision.","p":["Immobilise the patient, not just the limb."],"r":["Australian Resuscitation Council / ANZCOR Guideline 9.4.8: Envenomation – pressure immobilisation technique","Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 797–798"]},
-{"id":"env-39","s":"env","t":"Snake venom detection kit","y":"scq","d":"advanced","g":["envenomation","snake"],"q":"What is the role of the snake venom detection kit (SVDK) in Australia?","o":["Decide whether to give antivenom","Swab of the bite site may help choose the antivenom type in an envenomed patient where the snake is unknown; it doesn't diagnose envenomation","Test urine to diagnose envenomation","Not useful at all"],"a":1,"w":["A positive SVDK doesn't mean envenomation; a negative doesn't exclude it.",null,"Not recommended.","It has a limited role."],"e":"Antivenom is given for evidence of envenomation (clinical or lab: coagulopathy, neurotoxicity, myotoxicity), not because of SVDK results. Many centres use polyvalent or regional antivenom combinations. Serial bloods: INR, aPTT, fibrinogen, CK, FBC, creatinine. Repeat 1 h after bandage removal, then 6 h and 12 h.","p":["Treat the patient, not the kit."],"r":["Isbister GK et al. Australian snakebite guidelines. Med J Aust 2013 and updates","Johnston CI et al. ASP-25. Med J Aust 2017"]},
-{"id":"env-40","s":"env","t":"Antivenom dosing","y":"scq","d":"advanced","g":["envenomation","snake"],"q":"A brown snake bite has caused venom-induced consumptive coagulopathy. How much antivenom?","o":["10 vials","One vial (based on evidence that one vial binds all circulating venom), without routine premedication","Antivenom isn't helpful","Dose by weight"],"a":1,"w":["Additional vials don't speed recovery of the coagulopathy.",null,"Indicated in envenomation.","Same dose for children and adults."],"e":"Australian Snakebite Project data show one vial is sufficient for all Australian snakes. Coagulopathy takes 12–18 hours to recover (factor resynthesis); it's not a reason for more antivenom. Prepare adrenaline for anaphylaxis; routine premedication isn't recommended. Warn about serum sickness (Rosen's p 801).","p":["Recovery of INR depends on factor synthesis, not more antivenom."],"r":["Isbister GK et al. Australian Snakebite Project (ASP). Med J Aust 2013","Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 801"]},
-{"id":"env-41","s":"env","t":"Irukandji syndrome","y":"scq","d":"advanced","g":["envenomation","marine"],"q":"A swimmer in north Queensland has a minor sting followed 30 minutes later by severe back pain, sweating, agitation and hypertension. What is this?","o":["Box jellyfish sting","Irukandji syndrome (catecholamine excess)","Bluebottle sting","Stingray injury"],"a":1,"w":["Causes immediate severe pain and rapid collapse.",null,"Local pain only.","No."],"e":"Irukandji syndrome comes from small jellyfish (e.g. Carukia barnesi). Treatment:\n- Vinegar to the sting site.\n- Titrated IV opioids (fentanyl).\n- Treat hypertension (phentolamine or GTN).\nMagnesium has limited evidence. Look for cardiomyopathy with troponin and echo.","p":["Small sting, big syndrome."],"r":["ANZCOR Guideline 9.4.5: Envenomation – jellyfish stings in tropical waters","Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 807"]},
-{"id":"env-42","s":"env","t":"Stingray and stonefish","y":"scq","d":"intermediate","g":["envenomation","marine"],"q":"A fisherman has a painful stingray wound to the ankle. What is the treatment?","o":["Ice","Hot water immersion (as hot as tolerated, about 45 °C) for analgesia; explore and image for retained barb; tetanus; antibiotics if infection","Vinegar","Pressure bandage"],"a":1,"w":["Worsens pain.",null,"For box jellyfish.","Not indicated."],"e":"Heat denatures heat-labile venom. Rosen's mentions hot water for stingray and stonefish envenomations. Stingray wounds to chest or abdomen can be fatal: surgical assessment. Stonefish: hot water, regional anaesthesia.","p":["Test water temperature on an unaffected limb."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 806–807"]},
-{"id":"env-43","s":"env","t":"Blue-ringed octopus","y":"scq","d":"advanced","g":["envenomation","marine"],"q":"A child handled a blue-ringed octopus and now has perioral numbness and weakness. What is the main treatment?","o":["Antivenom","Pressure-immobilisation first aid and ventilatory support until tetrodotoxin wears off (usually hours)","Hot water","Neostigmine"],"a":1,"w":["None exists.",null,"Not useful.","Not established."],"e":"Tetrodotoxin blocks sodium channels, causing paralysis and respiratory failure. Consciousness may be preserved: sedate if ventilated. Rosen's describes blue-ringed octopus envenomation.","p":["Paralysed patients may be awake: sedate them."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 806","ANZCOR Guideline 9.4.8: Pressure immobilisation technique"]},
-{"id":"env-44","s":"env","t":"Bee sting reactions","y":"scq","d":"intermediate","g":["envenomation","anaphylaxis"],"q":"An adult had generalised urticaria and wheeze after a bee sting, settled with IM adrenaline. What should happen on discharge?","o":["No follow-up needed","Adrenaline autoinjector prescription and training, ASCIA action plan, and referral to an allergist/immunologist for venom immunotherapy assessment","Oral antihistamines only","Avoid all insects"],"a":1,"w":["High risk of recurrence.",null,"Insufficient.","Impractical; doesn't treat risk."],"e":"Venom immunotherapy greatly reduces the risk of future systemic reactions. Scrape or flick out the honeybee sting quickly (speed matters more than method). Large local reactions don't usually need autoinjectors. Rosen's describes Hymenoptera stings.","p":["Systemic sting reaction = refer for venom immunotherapy."],"r":["ASCIA. Guidelines for acute management of anaphylaxis (2024) and Insect allergy information","Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 801"]},
-{"id":"env-45","s":"env","t":"Dog bite wound closure","y":"scq","d":"intermediate","g":["bites"],"q":"A child has a clean 3 cm dog bite laceration on the cheek, presenting 2 hours after injury. What is appropriate?","o":["Leave open to heal by secondary intention","Thorough irrigation and debridement, then primary closure for cosmesis; consider prophylactic antibiotics; tetanus","Close without irrigation","Antibiotics only"],"a":1,"w":["Poor cosmetic result; the face has good blood supply.",null,"Increases infection risk.","Inadequate."],"e":"Rosen's notes controlled studies of dog bites showed similar infection rates with suturing. Facial wounds have a low infection rate and benefit from primary closure. Hand and puncture wounds are high risk and are usually left open. Report dog attacks as required by local law.","p":["Face: close. Hand: usually leave open."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 788–789"]},
-{"id":"env-46","s":"env","t":"Cat bite","y":"scq","d":"intermediate","g":["bites","infection"],"q":"A woman has a puncture wound from a cat bite on her hand. What is appropriate?","o":["Primary closure and no antibiotics","Irrigation, leave open, prophylactic amoxicillin–clavulanate, tetanus, and review in 24–48 h","Topical antibiotics","Doxycycline alone for all"],"a":1,"w":["High infection risk.",null,"Inadequate.","Alternative for penicillin allergy only."],"e":"Cat bites have high infection rates (Pasteurella multocida). Hand bites are high risk (tenosynovitis, septic arthritis). Rosen's discusses the microbiology and prophylaxis.","p":["Cat bite hand = antibiotics."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 786–790","Therapeutic Guidelines: Antibiotic – Bite wounds"]},
-{"id":"env-47","s":"env","t":"Decompression illness first aid","y":"scq","d":"intermediate","g":["diving"],"q":"While awaiting retrieval for DCI, how should the diver be managed?","o":["Head-down position","100% oxygen via non-rebreather or demand valve, supine, IV or oral fluids, and contact the hyperbaric unit (DES Australia)","Nitrous oxide analgesia","Fly commercially to the chamber"],"a":1,"w":["No longer recommended.",null,"Contraindicated: expands bubbles.","Altitude worsens DCI."],"e":"Oxygen accelerates nitrogen washout. Recompression is definitive. Rosen's describes hyperbaric recompression. Diving Emergency Service (DES) Australia gives 24-hour advice.","p":["Retrieve at sea-level cabin pressure."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1922–1926"]},
-{"id":"env-48","s":"env","t":"Heat stroke SAQ","y":"saq","d":"advanced","g":["heat"],"q":"A 75-year-old on an anticholinergic and diuretic is found at home during a heatwave: confused, temperature 41.5 °C. Outline your management.","m":[["Immediate active cooling: evaporative (mist + fan), ice packs; cold water immersion if feasible; stop at about 38.5–39 °C",2,["cool","evaporat","immersion","39"]],["ABC, airway protection if GCS low; benzodiazepines for seizures/shivering",1,["airway","benzodiazep","seizure"]],["Cautious fluids (elderly risk overload); check UEC, CK, LFTs, coagulation (DIC), glucose",2,["fluid","ck","coag","liver","glucose"]],["Avoid antipyretics; dantrolene not indicated",1,["antipyretic","paracetamol","dantrolene"]],["Look for alternative/precipitating causes: sepsis, drugs (anticholinergic, serotonin, NMS), thyroid storm",1,["sepsis","drug","thyroid"]],["Monitor for complications: rhabdomyolysis, AKI, liver failure, DIC; ICU",1,["rhabdo","aki","dic","icu"]]],"e":"Rosen's notes classic heat stroke mortality is high and rises with duration. Cool first.","p":["Classic heat stroke patients often aren't sweating."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1902–1905"]},
-{"id":"env-49","s":"env","t":"Snakebite SAQ","y":"saq","d":"advanced","g":["envenomation","snake"],"q":"A 30-year-old is bitten by an unknown snake in rural NSW and arrives with a pressure bandage in place. Describe your assessment and management.","m":[["Keep bandage on; resuscitation area with antivenom available; IV access in the other limb",1,["bandage","antivenom","iv"]],["Assess for envenomation: coagulopathy (bleeding), neurotoxicity (ptosis, diplopia, bulbar), myotoxicity, AKI, headache/collapse",2,["ptosis","neuro","coagul","myotox","collapse"]],["Bloods: INR, aPTT, fibrinogen, D-dimer, FBC/film, CK, UEC; repeat 1 h after bandage removal, 6 h, 12 h",2,["inr","fibrinogen","ck","12"]],["Antivenom one vial of appropriate type (regional/polyvalent) if envenomed; adrenaline ready for anaphylaxis",2,["one vial","antivenom","adrenaline"]],["Observe at least 12 h after bandage removal; serum sickness advice; tetanus",1,["12","serum sickness","tetanus"]]],"e":"Australian snakebite guidelines (Isbister). Don't remove the bandage until bloods are done and antivenom is available.","p":["Collapse is a sign of envenomation (brown snake)."],"r":["Isbister GK et al. Snakebite in Australia: a practical approach. Med J Aust 2013","ANZCOR Guideline 9.4.8"]},
-{"id":"env-50","s":"env","t":"Severe hypothermia SAQ","y":"saq","d":"advanced","g":["hypothermia"],"q":"An elderly man is found outdoors in winter, GCS 8, core temperature 26 °C, HR 32 sinus bradycardia, BP 75/40. Outline your management.","m":[["Gentle handling, horizontal; remove wet clothing; core temperature monitoring (oesophageal)",1,["gentle","horizontal","wet","oesophag"]],["Airway: intubate if needed (gentle; doesn't cause VF if pre-oxygenated); warm humidified oxygen",1,["intubat","oxygen","humidif"]],["Active rewarming: forced-air warming, warmed IV fluids (40–42 °C); consider active internal (bladder/peritoneal/thoracic lavage) or ECLS if unstable",2,["forced-air","warm","ecls","ecmo","lavage"]],["Avoid treating bradycardia with pacing/atropine (physiological); avoid rough handling",1,["bradycardia","atropine","pacing"]],["Investigations: glucose, electrolytes (K), CK, lipase, coagulation (corrected in lab), alpha-stat ABG; look for underlying cause (sepsis, hypothyroid, trauma, drugs)",2,["glucose","potassium","alpha","cause","sepsis"]],["If arrest: CPR, up to 3 shocks below 30 °C, withhold adrenaline until >30 °C; ECLS centre",1,["arrest","shock","adrenaline","ecls"]]],"e":"Rosen's notes bradycardia is physiological in hypothermia and resolves with rewarming. Coagulopathy is under-represented by labs, which warm samples to 37 °C.","p":["Bradycardia in hypothermia is a feature, not a target."],"r":["Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1884–1895","Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances"]}]
+[
+{
+"id": "env-08",
+"s": "env",
+"t": "Hypothermia ECG",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"hypothermia",
+"ecg"
+],
+"q": "A patient found outdoors has core temperature 29 °C. The ECG shows a positive deflection at the junction of the QRS and ST segment in the lateral leads. What is this?",
+"o": [
+"Delta wave",
+"Osborn (J) wave",
+"Epsilon wave",
+"U wave"
+],
+"a": 1,
+"w": [
+"A delta wave is the slurred upstroke of pre-excitation (WPW), not a J-point deflection.",
+null,
+"The epsilon wave is a terminal QRS notch in V1–V3 in ARVC.",
+"Seen in hypokalaemia."
+],
+"e": "Rosen's describes the Osborn (J) wave at the QRS–ST junction. It becomes more prominent as temperature falls but has no independent prognostic value. Other ECG changes in hypothermia include bradycardia, prolonged intervals, atrial fibrillation and shivering artefact.",
+"p": [
+"J waves resolve with rewarming."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1884"
+]
+},
+{
+"id": "env-09",
+"s": "env",
+"t": "Blood gas in hypothermia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hypothermia"
+],
+"q": "How should you interpret an arterial blood gas in a patient at 28 °C?",
+"o": [
+"Temperature-correct and aim for corrected pH 7.40",
+"Use uncorrected values (alpha-stat), aiming for uncorrected pH about 7.40 and PaCO2 about 40 mmHg",
+"Ignore the gas",
+"Hyperventilate to pH 7.6"
+],
+"a": 1,
+"w": [
+"Rosen's notes that targeting corrected values reduces cerebral and coronary flow and increases VF.",
+null,
+"Gas is still useful.",
+"Excess alkalosis is harmful."
+],
+"e": "Analysers warm the sample to 37 °C. The alpha-stat approach uses uncorrected values, which keeps the intracellular pH offset normal and protects the myocardium.",
+"p": [
+"Don't hyperventilate a hypothermic patient to 'normal' corrected values."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1888"
+]
+},
+{
+"id": "env-10",
+"s": "env",
+"t": "Hypothermic arrest – ECLS",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hypothermia",
+"resus"
+],
+"q": "A hiker in VF has a core temperature of 24 °C and serum K 4.5. What is the best rewarming strategy?",
+"o": [
+"Forced-air warming only",
+"Continuous CPR (mechanical if available) and transfer to an ECLS/ECMO-capable centre for extracorporeal rewarming",
+"Stop resuscitation",
+"Warm IV fluids only"
+],
+"a": 1,
+"w": [
+"External warming alone is too slow at 24 °C in arrest. ECLS rewarms at several degrees per hour.",
+null,
+"Good neurological survival is possible.",
+"Warm IV fluids add little heat."
+],
+"e": "Rosen's describes extracorporeal rewarming as the most effective option for hypothermic arrest. Survival with good neurological outcome after prolonged CPR is well documented. The HOPE score helps predict survival with ECLS. ERC guidance suggests:\n- Up to 3 shocks for VF below 30 °C.\n- Withhold adrenaline below 30 °C.\n- Double the dosing interval between 30 and 35 °C.",
+"p": [
+"Hypothermia protects the brain; asphyxia before cooling does not."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1890–1894",
+"Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances. Resuscitation 2021"
+]
+},
+{
+"id": "env-11",
+"s": "env",
+"t": "Hypothermia prognosis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"hypothermia"
+],
+"q": "Which finding in a hypothermic arrest patient suggests futility (asphyxia or cell lysis before cooling)?",
+"o": [
+"Core temperature 22 °C",
+"Serum potassium above 12 mmol/L",
+"Fixed dilated pupils",
+"Absence of shivering"
+],
+"a": 1,
+"w": [
+"Low temperature alone isn't a reason to stop.",
+null,
+"Unreliable in hypothermia.",
+"Normal below about 30 °C."
+],
+"e": "Rosen's lists grave indicators: cell lysis (K above 10–12), intravascular thrombosis (fibrinogen under 50 mg/dL) and ammonia above 250. ERC uses K above 12 mmol/L as a reason to withhold ECLS. Asphyxia (e.g. avalanche burial with an obstructed airway) carries a worse prognosis.",
+"p": [
+"Fixed pupils aren't reliable in hypothermia."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1895",
+"Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances"
+]
+},
+{
+"id": "env-12",
+"s": "env",
+"t": "Handling the hypothermic patient",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"hypothermia"
+],
+"q": "Why should a severely hypothermic patient be handled gently and kept horizontal?",
+"o": [
+"To prevent shivering",
+"Rough movement and upright posture can precipitate VF and hypotension; peripheral rewarming can worsen core afterdrop",
+"To preserve warmth only",
+"It doesn't matter"
+],
+"a": 1,
+"w": [
+"Shivering is usually absent below about 32 °C.",
+null,
+"The main reason is to avoid triggering VF in an irritable cold myocardium.",
+"Rough handling can precipitate VF."
+],
+"e": "The cold myocardium is irritable. Rosen's describes core temperature afterdrop: cold blood from the periphery returning to the core, worsened by rewarming the extremities first. Rewarm the trunk first and avoid thawing frostbite before core temperature is stabilised.",
+"p": [
+"Rewarm the trunk first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1885"
+]
+},
+{
+"id": "env-13",
+"s": "env",
+"t": "Exertional heat stroke cooling",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"heat"
+],
+"q": "A fun-runner collapses with temperature 41.8 °C and confusion. What is the most effective cooling method?",
+"o": [
+"Paracetamol",
+"Cold-water (ice-water) immersion, started immediately (cool first, transport second)",
+"Fanning only",
+"Cooling blanket"
+],
+"a": 1,
+"w": [
+"Antipyretics don't work in heat stroke.",
+null,
+"Fanning alone cools too slowly. Ice-water immersion is fastest.",
+"Cooling blankets cool too slowly for exertional heat stroke."
+],
+"e": "Heat stroke is defined by hyperthermia (typically above 40 °C) plus CNS dysfunction. Rosen's notes mortality rises with the duration of hyperthermia. Cold-water immersion gives the fastest cooling rates. Stop at about 38.5–39 °C to avoid overshoot. Evaporative cooling (mist and fan) is an alternative.",
+"p": [
+"Mortality depends on time above 40 °C."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1902–1904",
+"Roberts WO et al. ACSM expert consensus statement on exertional heat illness. Curr Sports Med Rep 2021"
+]
+},
+{
+"id": "env-14",
+"s": "env",
+"t": "Heat exhaustion vs heat stroke",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"heat"
+],
+"q": "What distinguishes heat stroke from heat exhaustion?",
+"o": [
+"Sweating",
+"CNS dysfunction (confusion, seizures, coma)",
+"Temperature above 37.5 °C",
+"Nausea"
+],
+"a": 1,
+"w": [
+"Sweating may persist in exertional heat stroke.",
+null,
+"Both may have raised temperature.",
+"Nausea occurs in both and doesn't discriminate."
+],
+"e": "Heat exhaustion: fatigue, nausea, headache, temperature usually below 40 °C, normal mental status. Rosen's says if heat stroke can't be excluded, start cooling immediately. Classic heat stroke occurs in elderly and chronically ill patients, often on anticholinergics, diuretics or beta-blockers.",
+"p": [
+"When in doubt, cool."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1900–1902"
+]
+},
+{
+"id": "env-15",
+"s": "env",
+"t": "Antipyretics in heat stroke",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"heat"
+],
+"q": "Why aren't antipyretics useful in heat stroke?",
+"o": [
+"They're toxic",
+"The hypothalamic set point isn't raised; antipyretics act on pyrogen-mediated fever",
+"They're too slow",
+"They're contraindicated in all patients"
+],
+"a": 1,
+"w": [
+"Not the main reason (though paracetamol adds liver risk).",
+null,
+"Speed isn't the issue. The set point isn't raised.",
+"They're not contraindicated in all patients, just ineffective."
+],
+"e": "Rosen's explains antipyretics block pyrogen action at the hypothalamus, which isn't the mechanism in heat stroke. Dantrolene hasn't proven effective outside malignant hyperthermia. Benzodiazepines help with shivering and agitation during cooling.",
+"p": [
+"Heat stroke = failed heat dissipation, not fever."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1898–1899"
+]
+},
+{
+"id": "env-16",
+"s": "env",
+"t": "Exercise-associated hyponatraemia",
+"y": "scq",
+"d": "advanced",
+"g": [
+"heat",
+"sodium"
+],
+"q": "After a marathon, a runner who drank plenty of water is confused and vomiting. Na 124. What is the treatment?",
+"o": [
+"1 L normal saline",
+"Hypertonic saline (3% NaCl 100 mL bolus, repeated up to twice if needed); restrict fluids",
+"More water",
+"Furosemide"
+],
+"a": 1,
+"w": [
+"Isotonic fluid may worsen hyponatraemia.",
+null,
+"Water worsens hyponatraemia and cerebral oedema.",
+"Furosemide isn't first-line for symptomatic acute hyponatraemia."
+],
+"e": "Exercise-associated hyponatraemia comes from overdrinking and non-osmotic ADH release. Symptomatic patients (confusion, seizures, vomiting) need hypertonic saline. Mild asymptomatic cases: fluid restriction.",
+"p": [
+"Check sodium in any confused endurance athlete."
+],
+"r": [
+"Hew-Butler T et al. Statement of the 3rd International Exercise-Associated Hyponatremia Consensus Conference. Clin J Sport Med 2015"
+]
+},
+{
+"id": "env-17",
+"s": "env",
+"t": "Frostbite rewarming",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"cold"
+],
+"q": "A climber has frozen fingers and is now in ED with no risk of refreezing. What is the management?",
+"o": [
+"Rub with snow",
+"Rapid rewarming in circulating water at 37–39 °C until tissue is pliable and red/purple, with analgesia",
+"Dry heat from a heater",
+"Leave frozen"
+],
+"a": 1,
+"w": [
+"Causes further damage.",
+null,
+"Uneven heating risks burns.",
+"Rewarm once refreezing can't occur."
+],
+"e": "Rapid rewarming is the key treatment (Rosen's). Thawing is painful: give opioids. Don't thaw if refreezing is possible: freeze–thaw–refreeze is worse. Elevate, use ibuprofen, tetanus prophylaxis. Demarcation takes weeks, so delay amputation.",
+"p": [
+"'Frostbite in January, amputate in July.'"
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1880–1882",
+"McIntosh SE et al. Wilderness Medical Society Clinical Practice Guidelines for frostbite: 2024 update. Wilderness Environ Med 2024"
+]
+},
+{
+"id": "env-18",
+"s": "env",
+"t": "Severe frostbite – thrombolysis",
+"y": "scq",
+"d": "advanced",
+"g": [
+"cold"
+],
+"q": "A patient has severe frostbite with no perfusion on bone scan or angiography within 24 hours of rewarming. What can reduce amputation?",
+"o": [
+"Early surgical amputation within 48 hours",
+"Thrombolysis (tPA) or IV iloprost, in specialist centres",
+"Hyperbaric oxygen first",
+"Early amputation"
+],
+"a": 1,
+"w": [
+"Demarcation takes weeks. Early amputation removes salvageable tissue.",
+null,
+"HBOT isn't established for frostbite.",
+"Delay amputation until demarcation."
+],
+"e": "Wilderness Medical Society guidance supports iloprost (within 48 h) or tPA (within 24 h) for deep frostbite. Contraindications to tPA include trauma and bleeding risk. Clear blisters may be drained; haemorrhagic blisters are left intact (Rosen's p 1881).",
+"p": [
+"Early referral matters."
+],
+"r": [
+"McIntosh SE et al. WMS frostbite guideline 2024 update",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 139 Frostbite, pp 1881–1882"
+]
+},
+{
+"id": "env-19",
+"s": "env",
+"t": "Low-voltage electrical injury",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"electrical"
+],
+"q": "An adult had a brief 240 V household shock. They're asymptomatic, with normal ECG, no LOC and no burns. What is appropriate?",
+"o": [
+"24 h telemetry",
+"Discharge with advice: no monitoring needed",
+"Troponin and CK for all",
+"Echo"
+],
+"a": 1,
+"w": [
+"Asymptomatic low-voltage shocks with a normal ECG don't need monitoring.",
+null,
+"Not needed if asymptomatic.",
+"An echo isn't needed in asymptomatic patients."
+],
+"e": "Rosen's notes household current usually causes minimal injury. Asymptomatic patients with normal ECGs after low-voltage exposure don't need monitoring. Monitor if there was LOC, an abnormal ECG, chest pain, significant burns, or a transthoracic path with symptoms. Pregnant patients need fetal assessment.",
+"p": [
+"Late arrhythmias in asymptomatic patients are extremely rare."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1908, 1914"
+]
+},
+{
+"id": "env-20",
+"s": "env",
+"t": "High-voltage injury",
+"y": "scq",
+"d": "advanced",
+"g": [
+"electrical"
+],
+"q": "A linesman sustained an 11 kV injury with small entry and exit burns on the hand and foot. What must be anticipated?",
+"o": [
+"Minimal injury given small burns",
+"Extensive deep tissue damage ('iceberg'), rhabdomyolysis, compartment syndrome needing fasciotomy, arrhythmias and associated trauma from falls",
+"Only skin grafts",
+"Discharge after dressing the small entry and exit burns"
+],
+"a": 1,
+"w": [
+"Skin findings underestimate deep injury.",
+null,
+"Skin grafts alone miss the deep tissue damage, rhabdomyolysis and compartment syndrome.",
+"High-voltage injuries cause hidden deep muscle damage, rhabdomyolysis and arrhythmia despite small skin wounds."
+],
+"e": "Rosen's describes compartment syndromes and the need for fasciotomy or amputation. Check CK and urine myoglobin; give fluids aiming for urine output of 1 mL/kg/h if myoglobinuria. Burn formulas underestimate fluid needs. Look for spinal injury.",
+"p": [
+"Don't use TBSA formulas for electrical burns."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1909–1911"
+]
+},
+{
+"id": "env-21",
+"s": "env",
+"t": "Lightning – reverse triage",
+"y": "scq",
+"d": "advanced",
+"g": [
+"electrical",
+"mass-casualty"
+],
+"q": "Several people are struck by lightning. Who is prioritised?",
+"o": [
+"Those who are conscious and injured",
+"Those who appear dead (in arrest): reverse triage, because prompt CPR and ventilation often succeed",
+"Children only",
+"Those with burns"
+],
+"a": 1,
+"w": [
+"Those conscious are likely to survive.",
+null,
+"Reverse triage prioritises those in arrest, not by age.",
+"Burns are usually superficial."
+],
+"e": "Lightning causes asystole (often with spontaneous ROSC) but respiratory arrest persists, causing secondary hypoxic arrest. Ventilate. Other features (Rosen's): Lichtenberg figures, tympanic membrane rupture, keraunoparalysis (transient limb paralysis with mottling).",
+"p": [
+"Lightning: ventilate the apparently dead."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1906–1911"
+]
+},
+{
+"id": "env-22",
+"s": "env",
+"t": "Lightning findings",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"electrical"
+],
+"q": "Which finding is pathognomonic of a lightning strike?",
+"o": [
+"Deep entry burns",
+"Lichtenberg figures (fern-like skin markings)",
+"Ruptured spleen",
+"Bradycardia"
+],
+"a": 1,
+"w": [
+"More typical of high-voltage injury.",
+null,
+"Splenic rupture isn't specific to lightning.",
+"Bradycardia isn't pathognomonic."
+],
+"e": "Lichtenberg figures are transient, not true burns, and fade within hours. Rosen's also notes tympanic membrane rupture and cataracts as lightning injuries; examine ears and eyes.",
+"p": [
+"Check ears and eyes."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 142 Electrical and Lightning Injuries, pp 1910–1911"
+]
+},
+{
+"id": "env-23",
+"s": "env",
+"t": "Arterial gas embolism",
+"y": "scq",
+"d": "advanced",
+"g": [
+"diving"
+],
+"q": "A diver makes a rapid ascent and, within 2 minutes of surfacing, develops hemiparesis and confusion. What is the likely diagnosis?",
+"o": [
+"Decompression sickness",
+"Arterial gas embolism from pulmonary barotrauma",
+"Nitrogen narcosis",
+"Hypoglycaemia"
+],
+"a": 1,
+"w": [
+"Usually occurs over hours.",
+null,
+"Narcosis occurs at depth and resolves on ascent.",
+"Check, but timing points to AGE."
+],
+"e": "AGE comes from lung overexpansion on ascent (breath-holding) and occurs within minutes of surfacing. Treatment: 100% oxygen, supine (not head-down), IV fluids and urgent recompression. Exclude pneumothorax (needs decompression before hyperbaric therapy).",
+"p": [
+"Symptoms within 10 minutes of surfacing = AGE."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1920–1923"
+]
+},
+{
+"id": "env-24",
+"s": "env",
+"t": "Flying after diving",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diving"
+],
+"q": "A diver wants to fly home today after several days of repetitive dives. What advice?",
+"o": [
+"Fly immediately",
+"Wait at least 18 hours after repetitive dives (12 hours after a single no-decompression dive), longer after DCI treatment",
+"No restrictions",
+"Wait 2 hours"
+],
+"a": 1,
+"w": [
+"Cabin pressure reduction precipitates DCS.",
+null,
+"Flying soon after diving risks decompression sickness.",
+"Two hours is far too short."
+],
+"e": "Lower cabin pressure causes nitrogen bubble formation. Rosen's discusses flying after diving and the need for aeromedical transport at low cabin altitude for treated patients.",
+"p": [
+"Retrieval of DCI patients needs sea-level cabin pressure."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1925–1926",
+"Divers Alert Network. Flying after diving guidelines"
+]
+},
+{
+"id": "env-25",
+"s": "env",
+"t": "Middle ear barotrauma",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diving",
+"ent"
+],
+"q": "A diver has ear pain on descent. Hearing is normal and there's no vertigo. Otoscopy shows haemorrhage behind the tympanic membrane. What is the diagnosis?",
+"o": [
+"Inner ear barotrauma",
+"Middle ear barotrauma ('squeeze')",
+"Otitis externa",
+"Cerebral AGE"
+],
+"a": 1,
+"w": [
+"Causes vertigo and sensorineural hearing loss.",
+null,
+"Otitis externa isn't related to descent.",
+"AGE presents with neurological signs after ascent."
+],
+"e": "Middle ear barotrauma (the most common diving injury) is from failure to equalise on descent. Rosen's describes the gradings. Treatment: decongestants, analgesia, no diving until healed. Vertigo, tinnitus or sensorineural loss suggest inner ear barotrauma or inner ear DCS; get ENT or hyperbaric advice.",
+"p": [
+"Vertigo after diving = urgent specialist advice."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1916–1918"
+]
+},
+{
+"id": "env-26",
+"s": "env",
+"t": "Acute mountain sickness",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"altitude"
+],
+"q": "Which drug is used to prevent acute mountain sickness?",
+"o": [
+"Nifedipine",
+"Acetazolamide",
+"Sildenafil",
+"Furosemide"
+],
+"a": 1,
+"w": [
+"Nifedipine is used for HAPE.",
+null,
+"Sildenafil has been studied for HAPE.",
+"Furosemide isn't recommended."
+],
+"e": "Acetazolamide speeds acclimatisation by inducing bicarbonate diuresis. Prophylaxis: 125 mg twice daily (WMS). Dexamethasone is an alternative. Gradual ascent is best. Rosen's details AMS treatment and prevention.",
+"p": [
+"Headache plus GI upset, fatigue or dizziness after ascent = AMS."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1932–1934",
+"Luks AM et al. WMS Clinical Practice Guidelines for acute altitude illness: 2024 update. Wilderness Environ Med 2024"
+]
+},
+{
+"id": "env-27",
+"s": "env",
+"t": "HAPE",
+"y": "scq",
+"d": "advanced",
+"g": [
+"altitude"
+],
+"q": "A climber at 4500 m has dyspnoea at rest, cough and crackles. What is the treatment?",
+"o": [
+"Diuretic",
+"Descent and oxygen; nifedipine if descent isn't possible",
+"Dexamethasone alone",
+"Empirical antibiotics for community-acquired pneumonia"
+],
+"a": 1,
+"w": [
+"Not effective (patients are hypovolaemic).",
+null,
+"Dexamethasone treats HACE and AMS. HAPE needs descent, oxygen and nifedipine.",
+"The cause is altitude-related pulmonary oedema."
+],
+"e": "HAPE is non-cardiogenic pulmonary oedema from hypoxic pulmonary vasoconstriction. Descent is definitive. Nifedipine reduces pulmonary pressures. Portable hyperbaric bags are an option. Rosen's covers HAPE prevention and treatment.",
+"p": [
+"HAPE is the most common cause of altitude death."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1934–1939"
+]
+},
+{
+"id": "env-28",
+"s": "env",
+"t": "HACE",
+"y": "scq",
+"d": "advanced",
+"g": [
+"altitude"
+],
+"q": "A trekker with AMS becomes ataxic and confused. What is the treatment?",
+"o": [
+"Acetazolamide only",
+"Immediate descent, oxygen and dexamethasone 8 mg then 4 mg every 6 hours",
+"Nifedipine",
+"Rest at altitude"
+],
+"a": 1,
+"w": [
+"HACE needs dexamethasone and descent.",
+null,
+"Nifedipine treats HAPE.",
+"Staying at altitude with HACE is dangerous."
+],
+"e": "HACE is the end stage of AMS. Ataxia is an early sign. Rosen's describes descent and dexamethasone. Don't delay descent.",
+"p": [
+"Ataxia at altitude = HACE until proven otherwise."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 144 High-Altitude Medicine, pp 1936–1937"
+]
+},
+{
+"id": "env-29",
+"s": "env",
+"t": "Drowning resuscitation",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drowning",
+"resus"
+],
+"q": "What is the main physiological problem in drowning?",
+"o": [
+"Electrolyte disturbance from water absorption",
+"Hypoxaemia from aspiration and surfactant loss; oxygenation and ventilation are the priority",
+"Fresh vs salt water",
+"Cervical spine injury"
+],
+"a": 1,
+"w": [
+"Rarely clinically significant.",
+null,
+"Clinically insignificant.",
+"Uncommon unless a diving mechanism."
+],
+"e": "Rosen's notes aspirated water destroys surfactant, causing atelectasis, shunt and non-cardiogenic pulmonary oedema. Resuscitation emphasises early ventilation. Don't attempt to drain water from the lungs. Hypothermia may be protective in icy water, especially in children.",
+"p": [
+"The airway and breathing come first."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 145 Drowning, pp 1942–1943",
+"ANZCOR Guideline 9.3.2: Resuscitation of the drowning victim"
+]
+},
+{
+"id": "env-30",
+"s": "env",
+"t": "Drowning disposition",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"drowning"
+],
+"q": "A child is pulled from a pool, briefly coughs, and is now asymptomatic with normal SpO2 and chest examination. What is appropriate?",
+"o": [
+"Admit for 48 h",
+"Observe for about 4–6 hours; discharge if remains asymptomatic with normal oxygenation, with return advice",
+"Discharge immediately",
+"CT chest"
+],
+"a": 1,
+"w": [
+"Asymptomatic children can be discharged after 4–6 hours of observation.",
+null,
+"Too early: deterioration typically occurs within hours.",
+"Not indicated in asymptomatic children."
+],
+"e": "Rosen's: asymptomatic patients can be discharged after a period of observation, with instructions about delayed pulmonary symptoms. Cervical spine imaging is needed only with a suggestive mechanism (diving, high-energy).",
+"p": [
+"Consider child supervision and safety issues."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 145 Drowning, pp 1943–1944"
+]
+},
+{
+"id": "env-31",
+"s": "env",
+"t": "Carbon monoxide – pulse oximetry",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"co",
+"toxic-gas"
+],
+"q": "A family has headaches in winter. One patient has SpO2 99% on room air. What is true?",
+"o": [
+"CO poisoning excluded",
+"Standard pulse oximetry can't distinguish carboxyhaemoglobin; measure COHb by co-oximetry",
+"They're well oxygenated",
+"Use ABG PaO2"
+],
+"a": 1,
+"w": [
+"Doesn't exclude CO poisoning.",
+null,
+"Pulse oximetry reads COHb as oxyhaemoglobin. Saturation may be normal despite poisoning.",
+"PaO2 is normal in CO poisoning."
+],
+"e": "Rosen's discusses co-oximetry for carboxyhaemoglobin. COHb levels correlate poorly with symptoms. Treat with high-flow oxygen: half-life falls from about 4–6 hours on room air to about 1 hour on 100% O2 (Rosen's).",
+"p": [
+"Multiple household members with headache = think CO."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2039–2042"
+]
+},
+{
+"id": "env-32",
+"s": "env",
+"t": "Hyperbaric oxygen for CO",
+"y": "scq",
+"d": "advanced",
+"g": [
+"co"
+],
+"q": "Which is a commonly accepted indication to discuss hyperbaric oxygen in CO poisoning?",
+"o": [
+"Headache only",
+"Loss of consciousness, neurological deficit, pregnancy with significant exposure, or very high COHb",
+"COHb 8% in a smoker",
+"Nausea"
+],
+"a": 1,
+"w": [
+"Treat with normobaric oxygen.",
+null,
+"Baseline for smokers.",
+"Nausea alone isn't an indication."
+],
+"e": "HBO further shortens the COHb half-life (Rosen's). It may reduce delayed neurological sequelae, though evidence is mixed. Practice varies: discuss with the regional hyperbaric unit. Consider cyanide co-poisoning in fires.",
+"p": [
+"Delayed neurocognitive sequelae can appear weeks later."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2042–2043",
+"Weaver LK et al. Hyperbaric oxygen for acute carbon monoxide poisoning. NEJM 2002"
+]
+},
+{
+"id": "env-33",
+"s": "env",
+"t": "Cyanide in smoke inhalation",
+"y": "scq",
+"d": "advanced",
+"g": [
+"burns",
+"toxic-gas"
+],
+"q": "A house-fire victim is unconscious and hypotensive with lactate 12 mmol/L. What antidote should be given?",
+"o": [
+"Methylene blue",
+"Hydroxocobalamin 5 g IV",
+"Sodium bicarbonate",
+"Atropine"
+],
+"a": 1,
+"w": [
+"For methaemoglobinaemia.",
+null,
+"Bicarbonate treats acidosis but not cyanide's mechanism.",
+"Atropine isn't a cyanide antidote."
+],
+"e": "Combustion of plastics releases hydrogen cyanide. A high lactate (over 8–10) suggests cyanide toxicity. Hydroxocobalamin binds cyanide to form cyanocobalamin. It turns skin and urine red and interferes with colorimetric lab tests and co-oximetry; draw bloods first if possible.",
+"p": [
+"Fire victim + shock + high lactate = cyanide."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2038–2041",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, p 2037"
+]
+},
+{
+"id": "env-34",
+"s": "env",
+"t": "Hydrofluoric acid burn",
+"y": "scq",
+"d": "advanced",
+"g": [
+"chemical",
+"burns"
+],
+"q": "A worker has a hydrofluoric acid splash to the fingers with severe pain despite minimal visible injury. What is the specific treatment?",
+"o": [
+"Neutralise with sodium bicarbonate",
+"Copious irrigation, then topical calcium gluconate gel; intra-arterial or regional calcium if pain persists; check for hypocalcaemia",
+"Silver sulfadiazine",
+"Ice only"
+],
+"a": 1,
+"w": [
+"Neutralisation generates heat and delays irrigation.",
+null,
+"Doesn't bind fluoride.",
+"Ice doesn't neutralise fluoride ions. Calcium gluconate is needed."
+],
+"e": "Fluoride ions penetrate tissue and bind calcium and magnesium. This causes deep pain out of proportion to the visible injury and, with large exposures, systemic hypocalcaemia, hypomagnesaemia, hyperkalaemia and VF. Rosen's describes calcium gluconate treatment. Pain relief is the endpoint for calcium therapy. Monitor ECG and electrolytes with significant exposures.",
+"p": [
+"Pain out of proportion after a chemical splash = think HF."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 820–821"
+]
+},
+{
+"id": "env-35",
+"s": "env",
+"t": "Bluebottle sting",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"envenomation",
+"marine"
+],
+"q": "A child at a Sydney beach is stung by a bluebottle (Physalia). What is the recommended first aid?",
+"o": [
+"Vinegar",
+"Pick off remaining tentacles, rinse with sea water, then hot water immersion (about 45 °C) for 20 minutes; ice if hot water unavailable",
+"Pressure bandage",
+"Urine"
+],
+"a": 1,
+"w": [
+"Vinegar is for tropical box jellyfish and Irukandji, not bluebottles.",
+null,
+"Pressure bandaging isn't recommended for bluebottle stings.",
+"Urine has no benefit."
+],
+"e": "ANZCOR recommends hot water for bluebottle stings in non-tropical waters. In tropical waters, vinegar is used because of the risk of dangerous box jellyfish. Systemic reactions are rare.",
+"p": [
+"Tropical waters: vinegar. Bluebottle elsewhere: hot water."
+],
+"r": [
+"ANZCOR Guideline 9.4.6: Envenomation – jellyfish stings in non-tropical waters"
+]
+},
+{
+"id": "env-36",
+"s": "env",
+"t": "Mild hypothermia rewarming",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"hypothermia"
+],
+"q": "A shivering, alert patient has core temperature 34 °C. What is the appropriate rewarming?",
+"o": [
+"ECMO",
+"Passive external rewarming (remove wet clothing, insulate) with active external rewarming (forced-air blankets) as needed, plus warm drinks if alert",
+"Peritoneal lavage",
+"Thoracic lavage"
+],
+"a": 1,
+"w": [
+"For arrest or unstable severe hypothermia.",
+null,
+"Invasive: for severe hypothermia.",
+"For severe hypothermia."
+],
+"e": "Shivering generates heat in mild hypothermia (32–35 °C). Rosen's describes passive external rewarming as appropriate for mild cases. Look for causes: hypoglycaemia, sepsis, hypothyroidism, intoxication, trauma, adrenal insufficiency.",
+"p": [
+"Secondary hypothermia: look for the cause."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1889–1891"
+]
+},
+{
+"id": "env-37",
+"s": "env",
+"t": "CO poisoning in pregnancy",
+"y": "scq",
+"d": "advanced",
+"g": [
+"co",
+"pregnancy"
+],
+"q": "Why is CO poisoning particularly dangerous in pregnancy?",
+"o": [
+"CO doesn't cross the placenta",
+"Fetal haemoglobin binds CO more avidly and eliminates it slowly; fetal COHb can exceed maternal levels, so a lower threshold for hyperbaric oxygen is used",
+"Pregnancy protects against CO",
+"Maternal COHb reflects fetal levels exactly"
+],
+"a": 1,
+"w": [
+"CO crosses the placenta.",
+null,
+"Pregnancy doesn't protect against CO. The fetus is more vulnerable.",
+"Fetal levels are higher and lag."
+],
+"e": "Rosen's discusses pregnancy as a consideration for hyperbaric therapy. Give 100% oxygen for longer than in non-pregnant patients and discuss HBO with the hyperbaric unit.",
+"p": [
+"Maternal COHb underestimates fetal exposure."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2041–2042"
+]
+},
+{
+"id": "env-38",
+"s": "env",
+"t": "Snakebite first aid",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"envenomation",
+"snake"
+],
+"q": "A man is bitten on the leg by a suspected snake in Victoria. What is correct first aid?",
+"o": [
+"Tourniquet and incision",
+"Pressure-immobilisation bandage (broad elastic bandage over the bite then the whole limb, plus splint) and keep the patient still",
+"Wash the bite and apply ice",
+"Suck out venom"
+],
+"a": 1,
+"w": [
+"Tourniquets and incision are harmful.",
+null,
+"Don't wash: venom on the skin may be needed for a venom detection kit.",
+"Sucking out venom is harmful and ineffective."
+],
+"e": "Pressure-immobilisation slows lymphatic venom transport. Leave the bandage on until the patient is at a hospital with antivenom and initial blood tests are done; remove only if there's no evidence of envenomation. Rosen's (US-focused) also advises against tourniquets and incision.",
+"p": [
+"Immobilise the patient, not just the limb."
+],
+"r": [
+"Australian Resuscitation Council / ANZCOR Guideline 9.4.8: Envenomation – pressure immobilisation technique",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 797–798"
+]
+},
+{
+"id": "env-39",
+"s": "env",
+"t": "Snake venom detection kit",
+"y": "scq",
+"d": "advanced",
+"g": [
+"envenomation",
+"snake"
+],
+"q": "What is the role of the snake venom detection kit (SVDK) in Australia?",
+"o": [
+"Decide whether to give antivenom",
+"Swab of the bite site may help choose the antivenom type in an envenomed patient where the snake is unknown; it doesn't diagnose envenomation",
+"Test urine to diagnose envenomation",
+"Not useful at all"
+],
+"a": 1,
+"w": [
+"A positive SVDK doesn't mean envenomation; a negative doesn't exclude it.",
+null,
+"The SVDK isn't used to diagnose envenomation. Clinical and laboratory features decide that.",
+"It has a limited role."
+],
+"e": "Antivenom is given for evidence of envenomation (clinical or lab: coagulopathy, neurotoxicity, myotoxicity), not because of SVDK results. Many centres use polyvalent or regional antivenom combinations. Serial bloods: INR, aPTT, fibrinogen, CK, FBC, creatinine. Repeat 1 h after bandage removal, then 6 h and 12 h.",
+"p": [
+"Treat the patient, not the kit."
+],
+"r": [
+"Isbister GK et al. Australian snakebite guidelines. Med J Aust 2013 and updates",
+"Johnston CI et al. ASP-25. Med J Aust 2017"
+]
+},
+{
+"id": "env-40",
+"s": "env",
+"t": "Antivenom dosing",
+"y": "scq",
+"d": "advanced",
+"g": [
+"envenomation",
+"snake"
+],
+"q": "A brown snake bite has caused venom-induced consumptive coagulopathy. How much antivenom?",
+"o": [
+"10 vials",
+"One vial (based on evidence that one vial binds all circulating venom), without routine premedication",
+"Antivenom isn't helpful",
+"Dose by weight"
+],
+"a": 1,
+"w": [
+"Additional vials don't speed recovery of the coagulopathy.",
+null,
+"Indicated in envenomation.",
+"Same dose for children and adults."
+],
+"e": "Australian Snakebite Project data show one vial is sufficient for all Australian snakes. Coagulopathy takes 12–18 hours to recover (factor resynthesis); it's not a reason for more antivenom. Prepare adrenaline for anaphylaxis; routine premedication isn't recommended. Warn about serum sickness (Rosen's p 801).",
+"p": [
+"Recovery of INR depends on factor synthesis, not more antivenom."
+],
+"r": [
+"Isbister GK et al. Australian Snakebite Project (ASP). Med J Aust 2013",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 801"
+]
+},
+{
+"id": "env-41",
+"s": "env",
+"t": "Irukandji syndrome",
+"y": "scq",
+"d": "advanced",
+"g": [
+"envenomation",
+"marine"
+],
+"q": "A swimmer in north Queensland has a minor sting followed 30 minutes later by severe back pain, sweating, agitation and hypertension. What is this?",
+"o": [
+"Box jellyfish sting",
+"Irukandji syndrome (catecholamine excess)",
+"Bluebottle sting",
+"Stingray injury"
+],
+"a": 1,
+"w": [
+"Causes immediate severe pain and rapid collapse.",
+null,
+"Bluebottle stings cause local pain only.",
+"Stingray injuries cause local wounds."
+],
+"e": "Irukandji syndrome comes from small jellyfish (e.g. Carukia barnesi). Treatment:\n- Vinegar to the sting site.\n- Titrated IV opioids (fentanyl).\n- Treat hypertension (phentolamine or GTN).\nMagnesium has limited evidence. Look for cardiomyopathy with troponin and echo.",
+"p": [
+"Small sting, big syndrome."
+],
+"r": [
+"ANZCOR Guideline 9.4.5: Envenomation – jellyfish stings in tropical waters",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 807"
+]
+},
+{
+"id": "env-42",
+"s": "env",
+"t": "Stingray and stonefish",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"envenomation",
+"marine"
+],
+"q": "A fisherman has a painful stingray wound to the ankle. What is the treatment?",
+"o": [
+"Ice",
+"Hot water immersion (as hot as tolerated, about 45 °C) for analgesia; explore and image for retained barb; tetanus; antibiotics if infection",
+"Vinegar",
+"Pressure bandage"
+],
+"a": 1,
+"w": [
+"Ice worsens pain. Hot water denatures the heat-labile venom.",
+null,
+"Vinegar is for box jellyfish.",
+"Pressure bandaging isn't indicated for stingray injury."
+],
+"e": "Heat denatures heat-labile venom. Rosen's mentions hot water for stingray and stonefish envenomations. Stingray wounds to chest or abdomen can be fatal: surgical assessment. Stonefish: hot water, regional anaesthesia.",
+"p": [
+"Test water temperature on an unaffected limb."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 806–807"
+]
+},
+{
+"id": "env-43",
+"s": "env",
+"t": "Blue-ringed octopus",
+"y": "scq",
+"d": "advanced",
+"g": [
+"envenomation",
+"marine"
+],
+"q": "A child handled a blue-ringed octopus and now has perioral numbness and weakness. What is the main treatment?",
+"o": [
+"Antivenom",
+"Pressure-immobilisation first aid and ventilatory support until tetrodotoxin wears off (usually hours)",
+"Hot water",
+"Neostigmine"
+],
+"a": 1,
+"w": [
+"No antivenom exists for tetrodotoxin.",
+null,
+"Hot water doesn't help tetrodotoxin.",
+"Neostigmine isn't established for TTX."
+],
+"e": "Tetrodotoxin blocks sodium channels, causing paralysis and respiratory failure. Consciousness may be preserved: sedate if ventilated. Rosen's describes blue-ringed octopus envenomation.",
+"p": [
+"Paralysed patients may be awake: sedate them."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 806",
+"ANZCOR Guideline 9.4.8: Pressure immobilisation technique"
+]
+},
+{
+"id": "env-44",
+"s": "env",
+"t": "Bee sting reactions",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"envenomation",
+"anaphylaxis"
+],
+"q": "An adult had generalised urticaria and wheeze after a bee sting, settled with IM adrenaline. What should happen on discharge?",
+"o": [
+"No follow-up needed",
+"Adrenaline autoinjector prescription and training, ASCIA action plan, and referral to an allergist/immunologist for venom immunotherapy assessment",
+"Oral antihistamines only",
+"Avoid all insects"
+],
+"a": 1,
+"w": [
+"High risk of recurrence.",
+null,
+"Antihistamines alone don't prevent fatal anaphylaxis. An autoinjector and action plan are needed.",
+"Impractical; doesn't treat risk."
+],
+"e": "Venom immunotherapy greatly reduces the risk of future systemic reactions. Scrape or flick out the honeybee sting quickly (speed matters more than method). Large local reactions don't usually need autoinjectors. Rosen's describes Hymenoptera stings.",
+"p": [
+"Systemic sting reaction = refer for venom immunotherapy."
+],
+"r": [
+"ASCIA. Guidelines for acute management of anaphylaxis (2024) and Insect allergy information",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, p 801"
+]
+},
+{
+"id": "env-45",
+"s": "env",
+"t": "Dog bite wound closure",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"bites"
+],
+"q": "A child has a clean 3 cm dog bite laceration on the cheek, presenting 2 hours after injury. What is appropriate?",
+"o": [
+"Leave open to heal by secondary intention",
+"Thorough irrigation and debridement, then primary closure for cosmesis; consider prophylactic antibiotics; tetanus",
+"Close without irrigation",
+"Antibiotics only"
+],
+"a": 1,
+"w": [
+"Poor cosmetic result; the face has good blood supply.",
+null,
+"Increases infection risk.",
+"Antibiotics alone don't address wound management. Irrigation and closure are key."
+],
+"e": "Rosen's notes controlled studies of dog bites showed similar infection rates with suturing. Facial wounds have a low infection rate and benefit from primary closure. Hand and puncture wounds are high risk and are usually left open. Report dog attacks as required by local law.",
+"p": [
+"Face: close. Hand: usually leave open."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 788–789"
+]
+},
+{
+"id": "env-46",
+"s": "env",
+"t": "Cat bite",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"bites",
+"infection"
+],
+"q": "A woman has a puncture wound from a cat bite on her hand. What is appropriate?",
+"o": [
+"Primary closure and no antibiotics",
+"Irrigation, leave open, prophylactic amoxicillin–clavulanate, tetanus, and review in 24–48 h",
+"Topical antibiotics",
+"Doxycycline alone for all"
+],
+"a": 1,
+"w": [
+"High infection risk.",
+null,
+"Topical antibiotics don't prevent deep infection from a cat bite.",
+"Alternative for penicillin allergy only."
+],
+"e": "Cat bites have high infection rates (Pasteurella multocida). Hand bites are high risk (tenosynovitis, septic arthritis). Rosen's discusses the microbiology and prophylaxis.",
+"p": [
+"Cat bite hand = antibiotics."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 786–790",
+"Therapeutic Guidelines: Antibiotic – Bite wounds"
+]
+},
+{
+"id": "env-47",
+"s": "env",
+"t": "Decompression illness first aid",
+"y": "scq",
+"d": "intermediate",
+"g": [
+"diving"
+],
+"q": "While awaiting retrieval for DCI, how should the diver be managed?",
+"o": [
+"Head-down position",
+"100% oxygen via non-rebreather or demand valve, supine, IV or oral fluids, and contact the hyperbaric unit (DES Australia)",
+"Nitrous oxide analgesia",
+"Fly commercially to the chamber"
+],
+"a": 1,
+"w": [
+"No longer recommended.",
+null,
+"Contraindicated: expands bubbles.",
+"Altitude worsens DCI."
+],
+"e": "Oxygen accelerates nitrogen washout. Recompression is definitive. Rosen's describes hyperbaric recompression. Diving Emergency Service (DES) Australia gives 24-hour advice.",
+"p": [
+"Retrieve at sea-level cabin pressure."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1922–1926"
+]
+},
+{
+"id": "env-48",
+"s": "env",
+"t": "Heat stroke SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"heat"
+],
+"q": "A 75-year-old on an anticholinergic and diuretic is found at home during a heatwave: confused, temperature 41.5 °C. Outline your management.",
+"m": [
+[
+"Immediate active cooling: evaporative (mist + fan), ice packs; cold water immersion if feasible; stop at about 38.5–39 °C",
+2,
+[
+"cool",
+"evaporat",
+"immersion",
+"39"
+]
+],
+[
+"ABC, airway protection if GCS low; benzodiazepines for seizures/shivering",
+1,
+[
+"airway",
+"benzodiazep",
+"seizure"
+]
+],
+[
+"Cautious fluids (elderly risk overload); check UEC, CK, LFTs, coagulation (DIC), glucose",
+2,
+[
+"fluid",
+"ck",
+"coag",
+"liver",
+"glucose"
+]
+],
+[
+"Avoid antipyretics; dantrolene not indicated",
+1,
+[
+"antipyretic",
+"paracetamol",
+"dantrolene"
+]
+],
+[
+"Look for alternative/precipitating causes: sepsis, drugs (anticholinergic, serotonin, NMS), thyroid storm",
+1,
+[
+"sepsis",
+"drug",
+"thyroid"
+]
+],
+[
+"Monitor for complications: rhabdomyolysis, AKI, liver failure, DIC; ICU",
+1,
+[
+"rhabdo",
+"aki",
+"dic",
+"icu"
+]
+]
+],
+"e": "Rosen's notes classic heat stroke mortality is high and rises with duration. Cool first.",
+"p": [
+"Classic heat stroke patients often aren't sweating."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1902–1905"
+]
+},
+{
+"id": "env-49",
+"s": "env",
+"t": "Snakebite SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"envenomation",
+"snake"
+],
+"q": "A 30-year-old is bitten by an unknown snake in rural NSW and arrives with a pressure bandage in place. Describe your assessment and management.",
+"m": [
+[
+"Keep bandage on; resuscitation area with antivenom available; IV access in the other limb",
+1,
+[
+"bandage",
+"antivenom",
+"iv"
+]
+],
+[
+"Assess for envenomation: coagulopathy (bleeding), neurotoxicity (ptosis, diplopia, bulbar), myotoxicity, AKI, headache/collapse",
+2,
+[
+"ptosis",
+"neuro",
+"coagul",
+"myotox",
+"collapse"
+]
+],
+[
+"Bloods: INR, aPTT, fibrinogen, D-dimer, FBC/film, CK, UEC; repeat 1 h after bandage removal, 6 h, 12 h",
+2,
+[
+"inr",
+"fibrinogen",
+"ck",
+"12"
+]
+],
+[
+"Antivenom one vial of appropriate type (regional/polyvalent) if envenomed; adrenaline ready for anaphylaxis",
+2,
+[
+"one vial",
+"antivenom",
+"adrenaline"
+]
+],
+[
+"Observe at least 12 h after bandage removal; serum sickness advice; tetanus",
+1,
+[
+"12",
+"serum sickness",
+"tetanus"
+]
+]
+],
+"e": "Australian snakebite guidelines (Isbister). Don't remove the bandage until bloods are done and antivenom is available.",
+"p": [
+"Collapse is a sign of envenomation (brown snake)."
+],
+"r": [
+"Isbister GK et al. Snakebite in Australia: a practical approach. Med J Aust 2013",
+"ANZCOR Guideline 9.4.8"
+]
+},
+{
+"id": "env-50",
+"s": "env",
+"t": "Severe hypothermia SAQ",
+"y": "saq",
+"d": "advanced",
+"g": [
+"hypothermia"
+],
+"q": "An elderly man is found outdoors in winter, GCS 8, core temperature 26 °C, HR 32 sinus bradycardia, BP 75/40. Outline your management.",
+"m": [
+[
+"Gentle handling, horizontal; remove wet clothing; core temperature monitoring (oesophageal)",
+1,
+[
+"gentle",
+"horizontal",
+"wet",
+"oesophag"
+]
+],
+[
+"Airway: intubate if needed (gentle; doesn't cause VF if pre-oxygenated); warm humidified oxygen",
+1,
+[
+"intubat",
+"oxygen",
+"humidif"
+]
+],
+[
+"Active rewarming: forced-air warming, warmed IV fluids (40–42 °C); consider active internal (bladder/peritoneal/thoracic lavage) or ECLS if unstable",
+2,
+[
+"forced-air",
+"warm",
+"ecls",
+"ecmo",
+"lavage"
+]
+],
+[
+"Avoid treating bradycardia with pacing/atropine (physiological); avoid rough handling",
+1,
+[
+"bradycardia",
+"atropine",
+"pacing"
+]
+],
+[
+"Investigations: glucose, electrolytes (K), CK, lipase, coagulation (corrected in lab), alpha-stat ABG; look for underlying cause (sepsis, hypothyroid, trauma, drugs)",
+2,
+[
+"glucose",
+"potassium",
+"alpha",
+"cause",
+"sepsis"
+]
+],
+[
+"If arrest: CPR, up to 3 shocks below 30 °C, withhold adrenaline until >30 °C; ECLS centre",
+1,
+[
+"arrest",
+"shock",
+"adrenaline",
+"ecls"
+]
+]
+],
+"e": "Rosen's notes bradycardia is physiological in hypothermia and resolves with rewarming. Coagulopathy is under-represented by labs, which warm samples to 37 °C.",
+"p": [
+"Bradycardia in hypothermia is a feature, not a target."
+],
+"r": [
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1884–1895",
+"Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances"
+]
+}
+]

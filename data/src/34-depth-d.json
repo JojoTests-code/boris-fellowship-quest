@@ -56,7 +56,7 @@ null,
 "Endoscopy risks rupturing packets.",
 null,
 "Appropriate for asymptomatic packers, but not with rupture and cocaine toxicity.",
-"For heroin packers."
+"Naloxone reverses opioids, not cocaine."
 ],
 "e": "Rosen's describes body packers (large, well-wrapped packets) and stuffers (small, hastily swallowed). Asymptomatic packers are managed conservatively, with WBI and observation until all packets have passed (confirm with imaging). A symptomatic cocaine packer needs surgery. A heroin packer can be managed with a naloxone infusion while the packets pass.",
 "p": [
@@ -121,10 +121,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Rarely sufficient.",
+"Atropine rarely reverses beta-blocker toxicity on its own.",
 null,
 "Glucagon has a limited role (nausea, tachyphylaxis, limited supply).",
-"Ineffective."
+"Nebulised beta-agonists don't produce enough systemic effect."
 ],
 "e": "Propranolol is the most toxic beta-blocker. Rosen's explains that its lipophilicity and membrane-stabilising (sodium-channel blocking) activity cause seizures and QRS widening, as in TCA toxicity. Treat each toxic mechanism.",
 "p": [
@@ -157,7 +157,7 @@ null,
 "Beta-agonism worsens vasodilation and tachycardia.",
 null,
 "Less reliable, and an indirect agent.",
-"Vasodilatory."
+"Dobutamine's beta-2 vasodilation worsens hypotension from alpha-blockade."
 ],
 "e": "Quetiapine causes sedation (H1 blockade), tachycardia (antimuscarinic effects) and hypotension (alpha-1 blockade). Large ingestions (above about 3 g) predict the need for intubation. Rosen's covers antipsychotic toxicity. Torsades is rare. Manage the airway and use a direct alpha-agonist.",
 "p": [
@@ -419,7 +419,7 @@ null,
 "The primary outcome was not met.",
 null,
 "No significant increase in thrombotic events.",
-"Not shown."
+"PATCH-Trauma didn't show specific harm in TBI."
 ],
 "e": "PATCH-Trauma (Gruen et al., NEJM 2023, n=1,310) found more deaths at 24 hours and 28 days in the placebo group, but no difference in favourable functional outcome. CRASH-2 established TXA within 3 hours for bleeding trauma (1 g over 10 minutes, then 1 g over 8 hours). Rosen's discusses TXA in haemorrhage.",
 "p": [
@@ -450,7 +450,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"CRASH-3 showed benefit in mild–moderate TBI, not harm.",
 null,
 "The benefit was seen in mild to moderate TBI.",
 "A benefit was seen in a prespecified subgroup."
@@ -477,17 +477,17 @@ null,
 ],
 "q": "A restrained driver in a high-speed crash has a C2 fracture through the transverse foramen and a GCS of 15. He has no neurological deficit. What further investigation is indicated?",
 "o": [
-"None",
+"No vascular imaging; it is clinically silent",
 "CT angiography of the neck vessels to screen for blunt cerebrovascular injury (vertebral/carotid), as fractures involving the transverse foramen or C1–C3 meet screening criteria (e.g. Denver/expanded criteria)",
 "MRI lumbar spine",
 "Carotid duplex in 1 week"
 ],
 "a": 1,
 "w": [
-"BCVI is often clinically silent before stroke.",
+"BCVI is often silent until stroke. A fracture through the transverse foramen is a screening indication.",
 null,
-"Irrelevant.",
-"Too late."
+"The lumbar spine isn't relevant to the cervical vascular risk.",
+"Most BCVI strokes occur within 72 hours. Screening must be early."
 ],
 "e": "BCVI screening criteria include cervical spine fractures (especially C1–C3, or those through the transverse foramen), Le Fort II/III fractures, basilar skull fractures involving the carotid canal, DAI with GCS under 6, near-hanging, and a seatbelt sign with neck swelling. Early antithrombotic treatment reduces stroke. Rosen's discusses carotid and vertebral injury in blunt neck trauma.",
 "p": [
@@ -520,7 +520,7 @@ null,
 "w": [
 "Delays definitive care in an unstable patient.",
 null,
-"Unsafe.",
+"Tamponade with shock needs immediate surgical decompression.",
 "Does not address tamponade."
 ],
 "e": "Rosen's describes the 'cardiac box' and the use of ultrasound to detect pericardial blood. A positive pericardial FAST in an unstable patient with a precordial wound is a surgical emergency. Pericardiocentesis often fails because the blood is clotted. ED thoracotomy for penetrating cardiac injury with signs of life has the best survival of any indication.",
@@ -584,10 +584,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"Beta-blockade masks tachycardia. Older patients can be hypoperfused with normal-looking vital signs.",
 null,
 "Assume haemorrhage first.",
-"Unsafe."
+"Occult hypoperfusion needs lactate or base deficit and admission."
 ],
 "e": "Older patients are under-triaged. Rosen's describes how medications (beta-blockers, anticoagulants) and comorbidities mask shock. Elevated lactate and base deficit identify occult hypoperfusion. Many systems use SBP below 110 mmHg as the hypotension threshold in patients over 65, and activate the trauma team for low-energy falls with high-risk features.",
 "p": [
@@ -759,10 +759,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"COCA showed no improvement in ROSC.",
 null,
-"Not supported.",
-"Not shown."
+"Calcium doesn't replace adrenaline.",
+"COCA showed a trend to harm, not benefit."
 ],
 "e": "The COCA trial (Vallentin et al., JAMA 2021) found no benefit from calcium in OHCA, with a trend toward harm. Give calcium for hyperkalaemia, hypocalcaemia, hypermagnesaemia or CCB toxicity.",
 "p": [
@@ -794,8 +794,8 @@ null,
 "w": [
 "It increased survival and ROSC.",
 null,
-"Not shown.",
-"ROSC increased."
+"Favourable neurological survival wasn't significantly different.",
+"ROSC increased with adrenaline."
 ],
 "e": "PARAMEDIC2 (Perkins et al., NEJM 2018, n=8,014) found 30-day survival of 3.2% with adrenaline versus 2.4% with placebo. Favourable neurological outcome was 2.2% versus 1.9%, not significant. Adrenaline remains in ALS algorithms, and its timing matters (early in non-shockable rhythms). Rosen's discusses vasopressors in arrest.",
 "p": [
@@ -825,10 +825,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown.",
+"LINC and PARAMEDIC showed no survival benefit.",
 null,
 "They have a role in specific settings.",
-"Not shown."
+"No trial showed consistent harm."
 ],
 "e": "LINC (Rubertsson et al., JAMA 2014) and PARAMEDIC (Perkins et al., Lancet 2015) showed equivalent outcomes. Deploy the device quickly to limit pauses. Rosen's describes mechanical CPR devices.",
 "p": [
@@ -854,14 +854,14 @@ null,
 "o": [
 "Continuous scanning with compressions paused as needed",
 "Only during planned rhythm checks (pause <10 s), ideally recording a clip for review; use it to identify reversible causes (tamponade, massive PE, hypovolaemia) and cardiac activity, recognising that cardiac standstill predicts poor outcome but is not absolute",
-"Never",
+"Continuously during compressions",
 "Only after ROSC"
 ],
 "a": 1,
 "w": [
 "Prolongs pauses and harms perfusion.",
 null,
-"Ultrasound can identify reversible causes.",
+"Scanning during compressions or prolonging pauses increases no-flow time.",
 "Misses causes during the arrest."
 ],
 "e": "Studies show ultrasound use is associated with longer compression pauses. Have a dedicated sonographer, a subxiphoid or TOE view, and clip recording. In REASON (Gaspari et al.), cardiac activity predicted ROSC and survival, but some patients with standstill still survived. Rosen's mentions ultrasound in arrest.",
@@ -896,7 +896,7 @@ null,
 "w": [
 "Invalid with spontaneous breathing and AF.",
 null,
-"A poor predictor.",
+"Static CVP poorly predicts fluid responsiveness.",
 "Limited accuracy, especially with spontaneous breathing."
 ],
 "e": "A passive leg raise gives a reversible autotransfusion of about 300 mL. It must be judged by a direct measure of cardiac output, not by BP alone. Many patients are not fluid-responsive after initial resuscitation, so avoiding further unnecessary fluid reduces harm.",
@@ -928,9 +928,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Not supported.",
+"Evidence (Jabre 2013) shows benefit to families and no impairment of resuscitation.",
 null,
-"Misses the benefit.",
+"The psychological benefit comes from witnessing the resuscitation.",
 "Should be collaborative."
 ],
 "e": "In the French RCT (NEJM 2013), relatives offered the chance to witness CPR had fewer PTSD symptoms at 90 days, and resuscitation characteristics did not change. Assign a staff member to support the family. Rosen's notes the importance of informing family members.",

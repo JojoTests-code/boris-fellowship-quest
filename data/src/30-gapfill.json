@@ -112,7 +112,7 @@ null,
 ],
 "q": "You are preparing an intubated trauma patient with a small traumatic pneumothorax (no drain) for fixed-wing transfer. Which preparation is most important because of the effect of altitude on trapped gas?",
 "o": [
-"Nothing; pressurised cabins remove all risk",
+"No drain; cabin pressurisation keeps gas volume unchanged",
 "Insert an intercostal catheter before flight, and monitor or fill the ETT cuff with saline; use an NG tube and check air-filled devices",
 "Increase the tidal volume",
 "Give prophylactic antibiotics"
@@ -285,7 +285,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Inadequate for PID.",
+"A single dose doesn't treat PID. It needs a 14-day regimen covering gonorrhoea, chlamydia and anaerobes.",
 null,
 "Not needed for mild–moderate PID.",
 "Treat empirically. A low threshold prevents infertility and ectopic pregnancy."
@@ -322,7 +322,7 @@ null,
 "w": [
 "Palm and sole involvement plus a previous chancre suggests syphilis.",
 null,
-"No drug history.",
+"With no new drug exposure, a palmar–plantar rash should prompt syphilis serology.",
 "Not itchy, and no burrows."
 ],
 "e": "Rosen's describes secondary syphilis with a palm and sole rash and lymphadenopathy, and recommends benzathine penicillin for early syphilis. Australia has had an ongoing syphilis outbreak, centred on young Aboriginal and Torres Strait Islander people in northern and central Australia, with cases of congenital syphilis. Test every patient with a suggestive rash, and screen in pregnancy. Syphilis is notifiable.",
@@ -459,7 +459,7 @@ null,
 "That is the profile after 6 months, in a patient doing well.",
 null,
 "Typical of the first month.",
-"Too narrow."
+"At 1–6 months post-transplant, CMV, PJP and other opportunists dominate. Varicella is only one possibility."
 ],
 "e": "Rosen's describes a timeline for post-transplant infection. The first month is dominated by nosocomial and surgical infections. Months 1–6 bring opportunistic infections such as CMV, PJP, fungi and nocardia, especially once prophylaxis stops. After 6 months, community pathogens predominate, unless rejection therapy has intensified immunosuppression. Immunosuppression blunts fever and other signs. Do not adjust immunosuppressants without the transplant team.",
 "p": [
@@ -621,9 +621,9 @@ null,
 ],
 "a": 1,
 "w": [
-"Unsafe.",
+"Austroads standards require a non-driving period after a first unprovoked seizure.",
 null,
-"Not permitted.",
+"A supervising passenger doesn't reduce seizure risk. This isn't permitted.",
 "A normal EEG does not remove the standard."
 ],
 "e": "Assessing Fitness to Drive sets the medical standards for driving in Australia. After a first seizure, a private licence holder generally must not drive for at least 6 months, with stricter standards for commercial vehicles. Doctors must advise and document. In most jurisdictions the patient is responsible for notifying the licensing authority, but reporting laws differ (for example, mandatory reporting in SA and the NT). Rosen's discusses driving advice after seizures.",
@@ -688,7 +688,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Doses are capped.",
+"Doses are capped (about 6 mL/day, 15 mL/week) because of nephrotoxicity risk.",
 null,
 "It is a volatile anaesthetic and a malignant hyperthermia trigger.",
 "Onset and offset are rapid, over minutes."
@@ -724,7 +724,7 @@ null,
 "That is a dissociative or induction dose.",
 null,
 "That is an IM dissociative dose.",
-"A toxic dose."
+"10 mg/kg is a toxic dose. Analgesic ketamine is 0.1–0.3 mg/kg."
 ],
 "e": "Rosen's describes low-dose ketamine as an analgesic adjunct that spares opioids and maintains airway reflexes and blood pressure. Slow administration reduces dysphoria. It works well alongside a fascia iliaca or femoral nerve block for femoral fractures.",
 "p": [
@@ -887,7 +887,7 @@ null,
 "w": [
 "An outdated and unsafe model.",
 null,
-"Lacks scaffolding.",
+"Reading a manual lacks the staged scaffolding of Peyton's method.",
 "Lacks practice and feedback."
 ],
 "e": "Peyton's four-step approach scaffolds skill acquisition: demonstration, deconstruction, comprehension and performance. It is commonly used in procedural teaching and simulation courses. Watch the learner's performance and give feedback.",
@@ -1055,7 +1055,7 @@ null,
 "w": [
 "Top-down mandates without buy-in rarely last.",
 null,
-"Passive.",
+"Waiting passively rarely produces change. Kotter's model needs active urgency and coalition-building.",
 "Fear damages culture and reporting."
 ],
 "e": "Kotter's change model (urgency, coalition, vision, communication, removing barriers, short-term wins, consolidation, anchoring in culture) and PDSA cycles from improvement science are the standard frameworks. Rosen's describes PDSA and process improvement in emergency care.",
@@ -1122,7 +1122,7 @@ null,
 "w": [
 "Unproductive and delays care.",
 null,
-"Unsafe.",
+"Discharging a patient with suspected mesenteric ischaemia is unsafe. Escalate to the consultant instead.",
 "Does not get the patient the definitive care needed."
 ],
 "e": "Disagreement between teams should be resolved quickly, respectfully and with the patient at the centre. A specific request with clear clinical reasoning works better than a vague one. Escalate early to senior clinicians and, if needed, through hospital escalation pathways. Document times and conversations.",

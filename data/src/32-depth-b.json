@@ -44,7 +44,7 @@ null,
 ],
 "q": "A trial reports a 25% relative reduction in a composite of 'death, MI, or unplanned ED revisit'. Almost all of the benefit came from fewer ED revisits. What is the main problem?",
 "o": [
-"None; composite outcomes increase power",
+"No concern; composite outcomes always increase statistical power without drawbacks",
 "The components differ greatly in importance and the effect is driven by the least important one, so the headline result overstates benefit on hard outcomes",
 "Composites are always invalid",
 "The trial needed a larger sample to detect revisits"
@@ -374,7 +374,7 @@ null,
 "Persistent coagulopathy is not a sign of insufficient antivenom.",
 null,
 "Factor replacement before neutralisation is likely futile.",
-"Ineffective."
+"VICC is a consumptive coagulopathy, not vitamin K deficiency."
 ],
 "e": "Australian research (ASP, Isbister et al.) shows one vial of antivenom neutralises circulating venom. Clotting factors recover over 12–18 hours regardless. In ASP-18, FFP after antivenom gave faster recovery without improving clinical outcomes, so use it selectively (active bleeding, urgent procedures). Rosen's also advises giving blood products after antivenom.",
 "p": [
@@ -408,7 +408,7 @@ null,
 "w": [
 "No demonstrated benefit in snake TMA (unlike TTP).",
 null,
-"Does not alter TMA.",
+"TMA after envenoming isn't reversed by further antivenom.",
 "No evidence of benefit."
 ],
 "e": "TMA occurs in a minority of brown snake and other Australian elapid envenomings and can cause AKI that needs dialysis. Australian cohort data found no benefit from therapeutic plasma exchange. Monitor platelets, haemolysis and renal function after VICC. Rosen's notes that renal failure can complicate envenomation.",
@@ -442,7 +442,7 @@ null,
 "w": [
 "Antipyretics do not work in heat stroke, and dantrolene is not indicated.",
 null,
-"An adjunct only.",
+"Cold fluids alone cool too slowly. Use them as an adjunct to evaporative cooling.",
 "Delaying cooling increases mortality."
 ],
 "e": "Classic heat stroke affects elderly patients and those with chronic disease or drugs that impair thermoregulation, during heatwaves. Rosen's describes evaporative cooling as effective and practical. Cold-water immersion has the fastest cooling rate and is the gold standard in young exertional cases. Stop cooling around 38.5–39 °C to avoid overshoot. Watch for coagulopathy, rhabdomyolysis and liver injury.",
@@ -613,7 +613,7 @@ null,
 "The mechanism is ciliochoroidal effusion with forward rotation of the lens–iris diaphragm, not pupil block. Miotics can worsen it, and iridotomy is ineffective.",
 null,
 "No orbital compartment syndrome.",
-"Inadequate alone."
+"Angle closure from ciliary effusion needs topiramate stopped and pressure lowered. Steroids alone are inadequate."
 ],
 "e": "Bilateral angle closure in a young person suggests a drug cause: topiramate and other sulfonamide-type drugs. Management differs from primary pupil-block angle closure. The key step is stopping the drug. Cycloplegia helps by pulling the lens–iris diaphragm back.",
 "p": [
@@ -645,8 +645,8 @@ null,
 "w": [
 "Common and non-specific. Paradoxically, a white eye is the worse sign.",
 null,
-"Non-specific.",
-"Non-specific."
+"Tearing is non-specific and doesn't grade severity.",
+"Photophobia is non-specific and doesn't predict outcome."
 ],
 "e": "Roper-Hall and Dua classifications grade severity by corneal clarity and the extent of limbal ischaemia. Limbal stem cell loss drives poor healing. Rosen's describes copious irrigation, pH checks, and examination for limbal blanching after alkali burns. Severe burns need same-day ophthalmology.",
 "p": [
@@ -676,10 +676,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Insufficient.",
+"Plain films can't assess mediastinal extension.",
 null,
 "Not the primary issue.",
-"Dangerous delay."
+"Descending mediastinitis has high mortality. Delay is dangerous."
 ],
 "e": "Deep neck infections can track down fascial planes, especially the retropharyngeal 'danger space', into the mediastinum. Mortality is high. CT must include the chest. Treatment is broad-spectrum antibiotics plus surgical drainage, with airway assessment.",
 "p": [
@@ -824,7 +824,7 @@ null,
 "Useful for apnoeic oxygenation, but the PREOXI comparison was NIV versus facemask.",
 null,
 "Less effective without a seal and a PEEP valve.",
-"Dangerous."
+"Skipping preoxygenation in a hypoxaemic patient risks rapid desaturation and arrest."
 ],
 "e": "PREOXI (Gibbs et al., NEJM 2024) found that NIV preoxygenation reduced hypoxaemia during intubation versus an oxygen mask in critically ill adults. Combine it with apnoeic oxygenation (nasal cannula), head-up positioning and haemodynamic optimisation. Rosen's covers preoxygenation and NIV.",
 "p": [
@@ -854,7 +854,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Opposite to DEVICE.",
+"DEVICE showed higher first-pass success with video laryngoscopy.",
 null,
 "First-pass success differed.",
 "DEVICE supports VL as a first-line device."
@@ -889,7 +889,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Far too late.",
+"Hysterotomy aims for delivery within about 5 minutes of arrest. 30 minutes is far too late.",
 null,
 "Do not delay for fetal assessment. The main purpose is maternal benefit.",
 "Performed in the ED/at the resus location."
@@ -1031,7 +1031,7 @@ null,
 "w": [
 "Not supported by recent data.",
 null,
-"No role.",
+"Colloids have no role in DKA fluid resuscitation.",
 "Risk of cerebral oedema and of worsening hypovolaemia early on."
 ],
 "e": "Secondary analyses of the SMART and SALT-ED trials, and subsequent meta-analyses, suggest faster DKA resolution with balanced crystalloids. Saline's chloride load causes a normal anion gap acidosis that can be confused with persisting DKA. Use the anion gap and ketones to track resolution. Rosen's discusses fluid choice.",
@@ -1201,7 +1201,7 @@ null,
 ],
 "a": 1,
 "w": [
-"Not shown overall.",
+"BICAR-ICU showed no overall survival benefit. Benefit appeared only in the AKI subgroup.",
 null,
 "No overall harm was shown.",
 "Not recommended in DKA unless pH is very low."
@@ -1237,7 +1237,7 @@ null,
 "w": [
 "Not first-line in suspected hyperkalaemic arrest.",
 null,
-"Insufficient.",
+"Atropine doesn't stabilise the myocardium in hyperkalaemic arrest. Calcium does.",
 "Not indicated without suspicion of PE."
 ],
 "e": "Hyperkalaemia is the leading reversible cause of arrest in dialysis patients. Give calcium empirically. Rosen's notes the cardiac arrest risk in renal failure. Intradialytic arrests can be treated with dialysis, and some centres continue dialysis during CPR. The fistula is a lifeline, so protect it, but in arrest any access is acceptable.",
@@ -1271,7 +1271,7 @@ null,
 "w": [
 "Unsafe with a solitary kidney and AKI.",
 null,
-"Dangerous delay.",
+"Obstruction of a solitary kidney with AKI needs urgent decompression.",
 "Forcing fluids does not relieve obstruction."
 ],
 "e": "Indications for urgent decompression include infection behind an obstruction, obstruction of a solitary or transplanted kidney, bilateral obstruction, AKI and intractable pain. Rosen's describes obstructive causes of AKI.",

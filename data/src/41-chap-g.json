@@ -423,35 +423,33 @@ null,
 {
 "id": "psy-70",
 "s": "psych",
-"t": "Postpartum psychosis",
+"t": "Depression presenting as cognitive decline",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"mood",
-"postpartum",
-"perinatal"
+"depression",
+"older adult"
 ],
-"q": "A woman 10 days postpartum has insomnia, confusion, rapidly fluctuating mood and delusions about her baby. What is the appropriate management?",
+"q": "A 78-year-old is brought in by family with 2 months of poor memory, withdrawal, poor self-care and early morning waking. What diagnosis must be considered?",
 "o": [
-"Postnatal 'blues'; reassure",
-"Postpartum psychosis is a psychiatric emergency (risk of suicide/infanticide): exclude organic causes (infection, thyroid, eclampsia), ensure safety of mother and infant, urgent psychiatric admission (mother–baby unit where possible)",
-"Discharge with GP follow-up",
-"Start SSRI and discharge"
+"Rapidly progressive dementia, for which nothing can be done",
+"Depression presenting as pseudodementia, which is treatable and must be distinguished from dementia",
+"Normal ageing",
+"Malingering"
 ],
 "a": 1,
 "w": [
-"The blues are mild and self-limiting.",
+"Assuming dementia without considering depression misses a reversible condition.",
 null,
-"Postpartum psychosis is an emergency.",
-"An SSRI doesn't treat psychosis."
+"Functional withdrawal and sleep changes over weeks aren't normal ageing.",
+"There is no external incentive, and the pattern fits depression."
 ],
-"e": "Rosen's describes postpartum mood disorders. A history of bipolar disorder is the strongest risk factor.",
+"e": "Rosen's notes that older adults with depression often report somatic complaints. They can present with memory loss, inattention, withdrawal, confusion and poor self-care that suggest dementia; this is pseudodementia. Melancholic features such as early morning waking and diurnal mood variation are clues. Serious depression in older people is highly treatable, so distinguishing it from dementia matters. Assess suicide risk, which is high in older men.",
 "p": [
-"Postpartum psychosis is an emergency. Keep mother and baby safe."
+"Elderly 'dementia' with early waking and withdrawal: think depression."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 111 Mood Disorders, pp 1466, 1470",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 181 Labor and Delivery and Their Complications, p 2350"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 111 Mood Disorders, p 1470"
 ]
 },
 {
@@ -588,33 +586,33 @@ null,
 {
 "id": "psy-75",
 "s": "psych",
-"t": "Somatic symptom disorder",
+"t": "Illness anxiety vs somatic symptom disorder",
 "y": "scq",
 "d": "advanced",
 "g": [
-"functional",
-"frequent-attenders"
+"somatic",
+"anxiety"
 ],
-"q": "A patient attends the ED weekly with multiple unexplained symptoms despite extensive negative investigations. Which approach is most helpful?",
+"q": "A 30-year-old repeatedly presents convinced she has a brain tumour despite normal examinations and imaging, with minimal actual symptoms. Which condition best fits?",
 "o": [
-"Repeat the same investigations each visit",
-"Acknowledge symptoms, avoid unnecessary tests while assessing for new red flags, coordinate a care plan with the GP (single point of care), and address psychological factors",
-"Refuse to see the patient",
-"Prescribe opioids"
+"Conversion (functional neurological) disorder",
+"Illness anxiety disorder (previously hypochondriasis): preoccupation with having a serious disease",
+"Factitious disorder",
+"Body dysmorphic disorder"
 ],
 "a": 1,
 "w": [
-"Repeat tests cause harm and cost.",
+"Conversion disorder involves neurological symptoms such as weakness or seizures, not a fear of disease.",
 null,
-"Refusing care is unethical.",
-"Opioids are harmful here."
+"There is no intentional production of symptoms.",
+"Body dysmorphic disorder involves preoccupation with a perceived flaw in appearance."
 ],
-"e": "Rosen's describes somatisation and the risk of iatrogenic harm. These patients still get organic illness.",
+"e": "Rosen's classifies somatoform disorders: somatisation (many symptoms across systems), conversion (neurological complaints), hypochondriasis (belief or fear of having a specific serious disease) and body dysmorphic disorder. In DSM-5, hypochondriasis maps to illness anxiety disorder when symptoms are minimal, and to somatic symptom disorder when distressing symptoms dominate. Approach with validation, regular follow-up with one GP and avoiding repeated investigation.",
 "p": [
-"Frequent flyers get sick too. Use a shared care plan."
+"Fear of disease with few symptoms = illness anxiety disorder."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 113 Somatoform Disorders, pp 1481–1486"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 113 Somatoform Disorders, pp 1481–1482"
 ]
 },
 {
@@ -684,33 +682,33 @@ null,
 {
 "id": "psy-78",
 "s": "psych",
-"t": "Malingering vs factitious disorder",
+"t": "Approaching suspected factitious disorder",
 "y": "scq",
 "d": "advanced",
 "g": [
-"factitious",
-"malingering"
+"factitious disorder",
+"communication"
 ],
-"q": "What distinguishes malingering from factitious disorder?",
+"q": "Investigations show that a patient's recurrent 'haematuria' is due to blood added to the urine sample. What is the most appropriate ED approach?",
 "o": [
-"They are the same condition",
-"Malingering involves feigning illness for external gain (e.g. compensation, drugs, avoiding legal action); factitious disorder involves feigning for the sick role without obvious external incentive",
-"Malingering is a psychiatric disorder",
-"Factitious disorder is always conscious and for money"
+"Angrily confront and discharge the patient, banning future visits",
+"A supportive, non-accusatory discussion that offers ongoing care and psychiatric review, while avoiding unnecessary invasive tests",
+"Continue extensive invasive investigation to be thorough",
+"Call police for fraud"
 ],
 "a": 1,
 "w": [
-"The motivation differs.",
+"Hostile confrontation usually leads to rage and self-discharge, with presentation elsewhere.",
 null,
-"Malingering is not a mental disorder.",
-"In factitious disorder the motive is the sick role, not money."
+"Further invasive tests cause iatrogenic harm and reinforce the behaviour.",
+"Factitious disorder is a psychiatric condition; external gain (fraud) defines malingering."
 ],
-"e": "Rosen's describes these entities. Both involve conscious production of symptoms, but the motivation differs.",
+"e": "Rosen's describes the typical response to confrontation in factitious disorder: rage against the physician and leaving. Direct non-accusatory confrontation, with assurance of an ongoing relationship with a doctor, has been advocated as the basis of management and can lead to acceptance of therapy. Others find confrontation ineffective. Either way, avoid iatrogenic harm, document carefully and involve psychiatry. Remember that genuine disease can coexist.",
 "p": [
-"Malingering is for gain. Factitious disorder is for the sick role."
+"Factitious disorder: don't accuse; offer care, limit harm, involve psychiatry."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 114 Factitious Disorders and Malingering, pp 1487–1491"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 114 Factitious Disorders and Malingering, pp 1488, 1490"
 ]
 },
 {
@@ -742,70 +740,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 114 Factitious Disorders and Malingering, pp 1487–1491"
-]
-},
-{
-"id": "msk-71",
-"s": "msk",
-"t": "Achilles tendon rupture",
-"y": "scq",
-"d": "advanced",
-"g": [
-"tendon",
-"ankle"
-],
-"q": "A 40-year-old felt a kick to the back of the heel playing squash and can still walk. Which test confirms Achilles rupture?",
-"o": [
-"Ability to plantarflex",
-"Simmonds–Thompson test: squeezing the calf with the patient prone fails to produce plantarflexion; also a palpable gap and increased resting dorsiflexion (Matles test)",
-"X-ray",
-"Ankle drawer"
-],
-"a": 1,
-"w": [
-"Long flexors can still plantarflex.",
-null,
-"Plain films don't show tendon rupture.",
-"The anterior drawer tests ankle ligaments, not the Achilles."
-],
-"e": "Rosen's describes Achilles rupture and the Thompson test. It is often missed. Fluoroquinolones and steroids increase the risk.",
-"p": [
-"Can walk, kicked in the heel: do the Thompson test."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1518–1519, 1522–1523, 1525"
-]
-},
-{
-"id": "msk-72",
-"s": "msk",
-"t": "Septic bursitis",
-"y": "scq",
-"d": "advanced",
-"g": [
-"bursitis",
-"infection"
-],
-"q": "A plumber has a swollen, warm, red prepatellar bursa with cellulitis and fever. What is the management?",
-"o": [
-"Steroid injection",
-"Aspirate for Gram stain, culture and crystals (avoid going through cellulitic skin where possible); anti-staphylococcal antibiotics; drainage if not improving",
-"Rest only",
-"NSAIDs alone"
-],
-"a": 1,
-"w": [
-"Contraindicated if infection is suspected.",
-null,
-"Rest alone doesn't treat septic bursitis.",
-"NSAIDs alone don't treat infection."
-],
-"e": "Rosen's describes septic bursitis of the olecranon and prepatellar bursae. S. aureus is the usual organism.",
-"p": [
-"Hot bursa: aspirate it, and no steroids."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 117 Tendinopathy and Bursitis, pp 1519, 1523–1526"
 ]
 },
 {

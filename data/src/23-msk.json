@@ -189,37 +189,6 @@ null,
 ]
 },
 {
-"id": "msk-13",
-"s": "msk",
-"t": "High-pressure injection injury",
-"y": "scq",
-"d": "advanced",
-"g": [
-"hand"
-],
-"q": "A painter has a tiny puncture on his index finger from a paint gun. The finger looks nearly normal. What is the management?",
-"o": [
-"Discharge with antibiotics",
-"Urgent hand surgeon referral for surgical debridement; avoid digital block (adds pressure)",
-"Elevate and review in 1 week",
-"Warm soaks"
-],
-"a": 1,
-"w": [
-"High amputation risk if not debrided.",
-null,
-"Delay increases amputation risk.",
-"Warm soaks don't address the injected material, which causes chemical necrosis."
-],
-"e": "Rosen's notes the entry wound is innocuous but injected material spreads along tissue planes. Paints and solvents cause intense inflammation and necrosis. Give analgesia, elevation, antibiotics, tetanus and urgent surgery.",
-"p": [
-"Small hole, big problem."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 50 Hand, pp 562–563"
-]
-},
-{
 "id": "msk-14",
 "s": "msk",
 "t": "Flexor tenosynovitis",
@@ -410,33 +379,33 @@ null,
 {
 "id": "msk-20",
 "s": "msk",
-"t": "Supracondylar fracture – neurovascular",
+"t": "Medial epicondyle fracture with elbow dislocation",
 "y": "scq",
 "d": "advanced",
 "g": [
-"paediatric",
-"elbow"
+"elbow",
+"children"
 ],
-"q": "A 6-year-old has a displaced extension-type supracondylar fracture and can't make an 'OK' sign with his thumb and index finger. Which nerve is injured?",
+"q": "A 12-year-old has a posterior elbow dislocation. After reduction, X-ray shows the medial epicondyle fragment lying within the joint. What is the key concern?",
 "o": [
-"Ulnar nerve",
-"Anterior interosseous nerve (branch of median)",
-"Radial sensory nerve",
-"Axillary nerve"
+"None; the fragment will reattach in a sling",
+"An incarcerated medial epicondyle fragment needs urgent orthopaedic reduction, and ulnar nerve function must be checked",
+"Radial nerve injury is the main risk",
+"It is a normal ossification centre and can be ignored"
 ],
 "a": 1,
 "w": [
-"Can't cross fingers.",
+"An intra-articular fragment blocks congruent reduction and causes long-term dysfunction if missed.",
 null,
-"Sensory over the first web space.",
-"The axillary nerve is at risk in shoulder injuries."
+"The ulnar nerve runs behind the medial epicondyle and is the nerve at risk.",
+"The medial epicondyle should never lie within the joint; this is the classic missed injury."
 ],
-"e": "The AIN is the most commonly injured nerve in extension-type supracondylar fractures. Check the brachial artery: a pulseless hand needs emergency reduction. Rosen's describes Volkmann's ischaemic contracture from compartment syndrome.",
+"e": "Rosen's notes that the ulnar nerve passes behind the medial condyle and is at risk with fractures in that region. Medial epicondyle fractures are often associated with posterior elbow dislocation. The fragment can become trapped in the joint during reduction. Examine and document ulnar nerve function before and after any manipulation. An intra-articular fragment needs operative management.",
 "p": [
-"Escalating analgesia need = compartment syndrome."
+"After elbow reduction in a child, find the medial epicondyle and check the ulnar nerve."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 52 Humerus and Elbow, pp 599–606"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 52 Humerus and Elbow, pp 596, 598, 610"
 ]
 },
 {
@@ -657,70 +626,6 @@ null,
 "r": [
 "Australian Commission on Safety and Quality in Health Care. Hip Fracture Care Clinical Care Standard (2023)",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 56 Femur and Hip, pp 674–676"
-]
-},
-{
-"id": "msk-28",
-"s": "msk",
-"t": "Hip dislocation",
-"y": "scq",
-"d": "advanced",
-"g": [
-"hip",
-"trauma"
-],
-"q": "After a car crash, a patient's leg is flexed, adducted and internally rotated. What is the key time-critical management?",
-"o": [
-"MRI first",
-"Reduce a posterior hip dislocation within 6 hours (to reduce avascular necrosis); check sciatic nerve",
-"Traction splint",
-"Elective surgery"
-],
-"a": 1,
-"w": [
-"Imaging other than X-ray delays reduction and increases AVN risk.",
-null,
-"Not for dislocation.",
-"Reduction is time-critical."
-],
-"e": "Rosen's: hip dislocation is a true orthopaedic emergency; reduce within 6 hours. Posterior dislocation is most common (dashboard injury); the sciatic nerve (peroneal division) can be injured. Look for an acetabular fracture and femoral head or shaft fractures.",
-"p": [
-"Dashboard knee injury → check the hip."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 56 Femur and Hip, pp 687–689"
-]
-},
-{
-"id": "msk-29",
-"s": "msk",
-"t": "SCFE",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"paediatric",
-"hip"
-],
-"q": "An overweight 12-year-old boy has knee pain and a limp for 3 weeks. Knee examination is normal. What should be imaged?",
-"o": [
-"Knee X-ray only",
-"Both hips (AP and frog-leg lateral) to look for slipped capital femoral epiphysis",
-"Knee X-ray only, as the pain is in the knee",
-"MRI knee"
-],
-"a": 1,
-"w": [
-"Hip pathology refers pain to the knee.",
-null,
-"Hip pathology often refers to the knee. Missing SCFE risks AVN.",
-"Knee pain with a normal knee examination in this age group needs hip X-rays first to exclude SCFE."
-],
-"e": "SCFE peaks around age 12–13 (Rosen's). Klein's line fails to intersect the epiphysis. Treat with non-weight-bearing and urgent surgical pinning. It's bilateral in a significant proportion.",
-"p": [
-"Knee pain in a child: examine the hip."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 56 Femur and Hip, pp 672, 695–697"
 ]
 },
 {

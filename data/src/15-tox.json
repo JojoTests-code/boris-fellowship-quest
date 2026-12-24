@@ -33,38 +33,6 @@ null,
 ]
 },
 {
-"id": "tox-12",
-"s": "tox",
-"t": "Paracetamol – massive ingestion",
-"y": "scq",
-"d": "advanced",
-"g": [
-"paracetamol"
-],
-"q": "A 70-kg woman took 45 g of immediate-release paracetamol 3 hours ago. Under the ANZ guideline, which additional steps apply beyond standard acetylcysteine?",
-"o": [
-"No additional measures; the standard two-bag NAC regimen is sufficient",
-"Activated charcoal (up to 4 h for ingestions of 30 g or more), and an increased second-bag acetylcysteine dose if the 4-h level is at or above double the nomogram line; discuss with a toxicologist",
-"Haemodialysis for all",
-"Fomepizole is routine"
-],
-"a": 1,
-"w": [
-"Massive ingestions saturate standard dosing.",
-null,
-"Dialysis is reserved for very high levels with metabolic acidosis and altered consciousness.",
-"Fomepizole isn't standard therapy in the ANZ guideline."
-],
-"e": "Large ingestions (30 g or more, or 500 mg/kg or more) carry greater risk. The ANZ guideline recommends: charcoal up to 4 hours after ingestion; doubling the second bag (200 mg/kg over 16 hours) when the level is at or above twice the nomogram line; and toxicology input. Very high levels with acidosis and coma can cause early mitochondrial toxicity, and extracorporeal removal may be considered.",
-"p": [
-"Early coma and lactic acidosis in paracetamol overdose suggest a massive ingestion."
-],
-"r": [
-"Chiew AL et al. Med J Aust 2020;212:175–183",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 148 Acetaminophen, p 1961"
-]
-},
-{
 "id": "tox-13",
 "s": "tox",
 "t": "Modified-release paracetamol",
@@ -796,38 +764,6 @@ null,
 ]
 },
 {
-"id": "tox-36",
-"s": "tox",
-"t": "Cocaine chest pain",
-"y": "scq",
-"d": "advanced",
-"g": [
-"sympathomimetic",
-"cardio"
-],
-"q": "A patient with chest pain after cocaine use has BP 190/110 and HR 125. What is the first-line agent?",
-"o": [
-"Metoprolol",
-"IV benzodiazepines (e.g. diazepam), plus aspirin and nitrates for chest pain",
-"Labetalol as first line",
-"Haloperidol"
-],
-"a": 1,
-"w": [
-"Beta-blockers can cause unopposed alpha stimulation (paradoxical hypertension, per Rosen's).",
-null,
-"Controversial; not first-line.",
-"Antipsychotics lower seizure threshold and impair heat loss."
-],
-"e": "Cocaine causes sympathomimetic excess and coronary vasospasm. Benzodiazepines reduce central sympathetic outflow. Add aspirin, nitrates, and phentolamine or a CCB if hypertension persists. Rosen's notes beta-blockers may cause paradoxical hypertension. Cocaine is also a sodium channel blocker: a wide QRS needs bicarbonate.",
-"p": [
-"ECG ST elevation after cocaine may be MI or early repolarisation: troponin and serial ECGs."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 154 Cocaine and Other Sympathomimetics, pp 2001–2003"
-]
-},
-{
 "id": "tox-37",
 "s": "tox",
 "t": "Sympathomimetic hyperthermia",
@@ -987,69 +923,6 @@ null,
 ]
 },
 {
-"id": "tox-42",
-"s": "tox",
-"t": "Cyanide poisoning",
-"y": "scq",
-"d": "advanced",
-"g": [
-"inhaled",
-"antidote"
-],
-"q": "A patient rescued from a house fire is comatose and hypotensive with lactate 14 mmol/L. What antidote should be considered?",
-"o": [
-"Methylene blue",
-"Hydroxocobalamin",
-"Naloxone",
-"Atropine"
-],
-"a": 1,
-"w": [
-"For methaemoglobinaemia.",
-null,
-"Naloxone reverses opioids. A lactate of 14 in a fire victim points to cyanide.",
-"Atropine treats cholinergic toxicity, not cyanide."
-],
-"e": "Smoke inhalation can cause cyanide poisoning from burning plastics. A lactate over 8–10 mmol/L in fire victims suggests cyanide. Hydroxocobalamin (5 g IV in adults) binds cyanide to form cyanocobalamin. Rosen's notes its adverse effects are mild. It causes red discoloration of skin and urine and interferes with colorimetric lab tests.",
-"p": [
-"Take bloods before giving hydroxocobalamin."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, p 2041"
-]
-},
-{
-"id": "tox-43",
-"s": "tox",
-"t": "Methaemoglobinaemia",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"antidote"
-],
-"q": "After topical benzocaine, a patient is cyanosed with SpO2 85% that doesn't improve with oxygen; arterial PaO2 is normal. What is the treatment?",
-"o": [
-"Hydroxocobalamin",
-"Methylene blue 1–2 mg/kg IV",
-"Hyperbaric oxygen",
-"Vitamin K"
-],
-"a": 1,
-"w": [
-"Hydroxocobalamin treats cyanide and doesn't reduce methaemoglobin.",
-null,
-"HBOT treats CO. Methylene blue reduces methaemoglobin.",
-"Vitamin K reverses warfarin, not methaemoglobinaemia."
-],
-"e": "Methaemoglobinaemia (oxidising agents: local anaesthetics, dapsone, nitrites) causes 'saturation gap' cyanosis with chocolate-brown blood. Treat symptomatic patients or those with MetHb over about 20–30% with methylene blue 1–2 mg/kg IV (Rosen's). Contraindicated in G6PD deficiency (haemolysis) and caution with serotonergic drugs.",
-"p": [
-"Pulse oximetry often reads about 85% in methaemoglobinaemia regardless of the actual level."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 147 General Approach to the Poisoned Patient, p 1957"
-]
-},
-{
 "id": "tox-44",
 "s": "tox",
 "t": "Caustic ingestion",
@@ -1142,38 +1015,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 157 Heavy Metals, pp 2024–2025; Ch 147, p 1957"
-]
-},
-{
-"id": "tox-47",
-"s": "tox",
-"t": "Sulfonylurea overdose",
-"y": "scq",
-"d": "advanced",
-"g": [
-"hypoglycaemia",
-"antidote"
-],
-"q": "A patient has recurrent hypoglycaemia after gliclazide overdose despite dextrose. What is the treatment?",
-"o": [
-"Glucagon infusion",
-"Octreotide (e.g. 50 µg SC every 6–12 hours) plus dextrose as needed",
-"Insulin",
-"Diazoxide is first-line"
-],
-"a": 1,
-"w": [
-"Glucagon's effect is transient and stimulates insulin release.",
-null,
-"Insulin worsens hypoglycaemia.",
-"Diazoxide is an older second-line agent. Octreotide is preferred."
-],
-"e": "Sulfonylureas stimulate insulin secretion. Dextrose triggers further insulin release, causing rebound hypoglycaemia. Octreotide inhibits pancreatic insulin secretion (Rosen's: 50 µg SC q12h). Admit for at least 24 h of monitoring after significant ingestion; children may become hypoglycaemic after one tablet.",
-"p": [
-"A single sulfonylurea tablet can be dangerous in a toddler."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 147 General Approach to the Poisoned Patient, p 1958"
 ]
 },
 {

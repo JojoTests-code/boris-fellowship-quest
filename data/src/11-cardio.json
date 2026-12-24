@@ -64,39 +64,6 @@ null,
 ]
 },
 {
-"id": "car-12",
-"s": "cardio",
-"t": "Sgarbossa criteria",
-"y": "scq",
-"d": "advanced",
-"g": [
-"ecg",
-"acs"
-],
-"q": "A patient with known LBBB has chest pain. Which ECG finding is the most specific for acute MI using Sgarbossa criteria?",
-"o": [
-"Discordant ST elevation of 3 mm in V2",
-"Concordant ST elevation of 1 mm or more in a lead with a positive QRS",
-"Discordant T-wave inversion in V5–V6",
-"QRS duration of 160 ms"
-],
-"a": 1,
-"w": [
-"Discordant ST elevation is expected in LBBB; only excessive discordance (the Smith-modified ratio, ST/S of −0.25 or more negative) suggests MI.",
-null,
-"Discordant T-wave inversion in lateral leads is the normal LBBB repolarisation pattern.",
-"QRS duration doesn't indicate infarction."
-],
-"e": "Sgarbossa criteria: concordant ST elevation of 1 mm or more (5 points), concordant ST depression of 1 mm or more in V1–V3 (3 points), and excessively discordant ST elevation of 5 mm or more (2 points). A score of 3 or more is highly specific but insensitive. Smith's modification replaces the 5-mm rule with a ratio and improves sensitivity. Rosen's covers the Sgarbossa approach. With a high clinical suspicion and haemodynamic compromise, discuss with cardiology for angiography.",
-"p": [
-"Compare with an old ECG: a new LBBB alone is no longer treated as a STEMI equivalent."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1009",
-"Smith SW et al. Diagnosis of STEMI in the presence of LBBB with the ST-elevation to S-wave ratio. Ann Emerg Med 2012"
-]
-},
-{
 "id": "car-13",
 "s": "cardio",
 "t": "Fibrinolysis contraindications",
@@ -161,39 +128,6 @@ null,
 "Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, pp 999, 1019",
 "Than M et al. A 2-hour diagnostic protocol to assess patients with chest pain (ADAPT). Lancet 2011",
 "Chew DP et al. NHFA/CSANZ ACS guidelines 2016"
-]
-},
-{
-"id": "car-15",
-"s": "cardio",
-"t": "Cocaine chest pain",
-"y": "scq",
-"d": "advanced",
-"g": [
-"acs",
-"toxicology"
-],
-"q": "A 30-year-old has chest pain after cocaine use. He is agitated, HR 130, BP 190/110, temperature 38.2 °C. The ECG shows sinus tachycardia without ST elevation. What is the first-line drug treatment?",
-"o": [
-"IV metoprolol",
-"IV benzodiazepine (e.g. diazepam 5–10 mg, titrated), with aspirin and nitrates",
-"IV haloperidol",
-"Thrombolysis"
-],
-"a": 1,
-"w": [
-"Beta-blockers are traditionally avoided acutely because of theoretical unopposed alpha stimulation; benzodiazepines treat the cause.",
-null,
-"Haloperidol lowers seizure threshold, impairs heat loss and can prolong QT.",
-"There is no STEMI; and cocaine-related ST changes often reflect vasospasm."
-],
-"e": "Cocaine causes sympathomimetic toxicity, coronary vasospasm, accelerated thrombosis and sometimes dissection. Benzodiazepines reduce central sympathetic outflow, heart rate, BP and temperature. Rosen's prefers them as first-line. Add aspirin and nitrates for chest pain; phentolamine or a calcium channel blocker for refractory hypertension. Actively cool if hyperthermic. Treat STEMI with PCI.",
-"p": [
-"Hyperthermia is the strongest predictor of death in sympathomimetic toxicity."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 154 Cocaine and Other Sympathomimetics, p 2002",
-"Ch 78 Acute Coronary Syndrome"
 ]
 },
 {
@@ -1402,39 +1336,7 @@ null,
 "Bradycardia in anterior MI is more ominous: infranodal block and a large infarct."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1042; Ch 78 Acute Coronary Syndrome"
-]
-},
-{
-"id": "car-49",
-"s": "cardio",
-"t": "Wellens vs de Winter – significance",
-"y": "scq",
-"d": "advanced",
-"g": [
-"ecg",
-"acs"
-],
-"q": "A pain-free patient has deep symmetrical T-wave inversion in V2–V3 after an episode of chest pain yesterday. Troponin is mildly raised. What is the main risk?",
-"o": [
-"Benign persistent juvenile T-wave pattern; discharge",
-"Critical proximal LAD stenosis with a high risk of anterior MI; avoid stress testing and arrange early angiography",
-"Left ventricular hypertrophy",
-"Pulmonary embolism is likely"
-],
-"a": 1,
-"w": [
-"Juvenile T-wave inversion is confined to V1–V3 in young people without symptoms. After chest pain, deep symmetrical V2–V3 inversion is Wellens until proven otherwise.",
-null,
-"LVH gives strain pattern with high voltages, not this.",
-"PE can cause anterior T inversion, but with this history the LAD is the concern."
-],
-"e": "Wellens syndrome (Rosen's describes deep symmetric or biphasic T waves in V2–V3) indicates a reperfused, critically stenosed proximal LAD. It's seen in the pain-free state. Stress testing can precipitate infarction. Treat as high-risk NSTEACS: antithrombotics and early angiography.",
-"p": [
-"Type A: biphasic T waves; type B: deep symmetrical inversion."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 78 Acute Coronary Syndrome, p 1006"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 79 Dysrhythmias, p 1042; Ch 78 Acute Coronary Syndrome, pp 1002, 1008"
 ]
 },
 {

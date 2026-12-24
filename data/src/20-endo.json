@@ -285,38 +285,6 @@ null,
 ]
 },
 {
-"id": "end-16",
-"s": "endo",
-"t": "Alcoholic ketoacidosis",
-"y": "scq",
-"d": "advanced",
-"g": [
-"ketoacidosis",
-"alcohol"
-],
-"q": "An alcoholic patient has vomiting, abdominal pain, pH 7.20, high blood ketones and glucose 5. What is the treatment?",
-"o": [
-"Insulin infusion",
-"IV thiamine then dextrose-containing fluids (e.g. 5% dextrose in saline), correct electrolytes; insulin isn't usually needed",
-"Bicarbonate",
-"Fluid restriction"
-],
-"a": 1,
-"w": [
-"Usually unnecessary in AKA and risks hypoglycaemia.",
-null,
-"Bicarbonate is rarely needed. Dextrose and fluids clear ketones.",
-"They are volume-depleted."
-],
-"e": "Rosen's says AKA patients may be euglycaemic or hypoglycaemic. Dextrose stimulates insulin release and suppresses ketogenesis. Thiamine comes first to prevent Wernicke's. Look for pancreatitis, withdrawal, GI bleeding and other causes. Replace potassium, magnesium and phosphate.",
-"p": [
-"Urine ketones may underestimate AKA: β-hydroxybutyrate dominates."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus, pp 1658–1659"
-]
-},
-{
 "id": "end-17",
 "s": "endo",
 "t": "Hypoglycaemia – glucagon",
@@ -505,7 +473,8 @@ null,
 "Normal glucose doesn't exclude DKA on SGLT2 inhibitors."
 ],
 "r": [
-"Australian Diabetes Society. Periprocedural diabetic ketoacidosis with SGLT2 inhibitor use (2020)"
+"Australian Diabetes Society. Periprocedural diabetic ketoacidosis with SGLT2 inhibitor use (2020)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus and Disorders of Glucose Homeostasis, p 1658"
 ]
 },
 {
@@ -537,37 +506,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, p 1680"
-]
-},
-{
-"id": "end-24",
-"s": "endo",
-"t": "Thyroid storm – treatment sequence",
-"y": "scq",
-"d": "advanced",
-"g": [
-"thyroid"
-],
-"q": "In thyroid storm, why should iodine be given at least 1 hour after the thionamide (PTU or carbimazole)?",
-"o": [
-"Iodine is slow-acting",
-"Iodine given first can provide substrate for new hormone synthesis and worsen thyrotoxicosis",
-"Iodine causes hypotension",
-"Iodine is given first because it acts faster"
-],
-"a": 1,
-"w": [
-"Iodine acts quickly. The issue is substrate for new hormone.",
-null,
-"Iodine doesn't cause hypotension.",
-"Iodine given first can provide substrate for new hormone synthesis (Jod-Basedow effect)."
-],
-"e": "Rosen's treatment sequence:\n1. Beta-blockade (propranolol; esmolol infusion if needed).\n2. Block synthesis (PTU 600–1000 mg load, or methimazole/carbimazole).\n3. Block release with iodine at least 1 hour later.\n4. Hydrocortisone (100 mg IV 8-hourly) to reduce T4-to-T3 conversion and treat relative adrenal insufficiency.\nAlso: supportive cooling, and treat the precipitant. PTU also blocks peripheral conversion.",
-"p": [
-"Use cholestyramine to reduce enterohepatic recycling in refractory cases."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, pp 1681–1683"
 ]
 },
 {
@@ -787,8 +725,7 @@ null,
 "Unexplained hypotension in a steroid user: give hydrocortisone."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, pp 1689–1692",
-"Endocrine Society of Australia / ANZCA. Perioperative steroid guidance"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, pp 1689–1692"
 ]
 },
 {
@@ -884,7 +821,8 @@ null,
 "Alpha before beta."
 ],
 "r": [
-"Lenders JWM et al. Endocrine Society Clinical Practice Guideline: Pheochromocytoma and paraganglioma. JCEM 2014"
+"Lenders JWM et al. Endocrine Society Clinical Practice Guideline: Pheochromocytoma and paraganglioma. JCEM 2014",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, p 1122"
 ]
 },
 {
@@ -948,7 +886,7 @@ null,
 "Use low-dose potassium replacement in TPP."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, pp 1639–1641; Ch 128 Thyroid and Adrenal Disorders"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, pp 1639–1641; Ch 128 Thyroid and Adrenal Disorders, p 1679"
 ]
 },
 {

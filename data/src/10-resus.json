@@ -495,38 +495,6 @@ null,
 ]
 },
 {
-"id": "res-21",
-"s": "resus",
-"t": "Paediatric hypoglycaemia in resuscitation",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"paediatric"
-],
-"q": "A 10-kg infant in shock has a bedside glucose of 1.8 mmol/L. What is the recommended initial treatment?",
-"o": [
-"50% dextrose 10 mL/kg",
-"10% dextrose 2–5 mL/kg IV/IO",
-"Oral sucrose",
-"Glucagon 1 mg IM as first-line"
-],
-"a": 1,
-"w": [
-"50% dextrose is hyperosmolar, damages small veins and is not used in infants.",
-null,
-"An infant in shock cannot safely take oral glucose.",
-"Glucagon is a fallback without access; it is unreliable when glycogen is depleted."
-],
-"e": "Australian paediatric guidance (RCH, ANZCOR) uses 10% dextrose 2 mL/kg (up to 5 mL/kg) IV/IO for hypoglycaemia, then rechecks glucose and starts a maintenance glucose infusion. Rosen's gives 0.5–1 g/kg (10% dextrose 5–10 mL/kg) for hypoglycaemia during resuscitation. Check glucose early in every sick child: infants have small glycogen stores.",
-"p": [
-"'Don't ever forget glucose' (DEFG) in every paediatric resuscitation."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 10 Pediatric Resuscitation, p 104",
-"Royal Children's Hospital Melbourne Clinical Practice Guideline – Hypoglycaemia"
-]
-},
-{
 "id": "res-22",
 "s": "resus",
 "t": "Newborn resuscitation – first priority",
@@ -557,39 +525,6 @@ null,
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 11 Neonatal Resuscitation, pp 116–117",
 "ANZCOR Guideline 13.4 – Airway Management and Mask Ventilation of the Newborn"
-]
-},
-{
-"id": "res-23",
-"s": "resus",
-"t": "Newborn chest compressions",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"neonatal",
-"paediatric"
-],
-"q": "Despite 30 seconds of effective ventilation, a newborn's heart rate is 45/min. What is the correct compression technique?",
-"o": [
-"Two-thumb encircling technique, 3 compressions to 1 breath, about 120 events/min, with oxygen increased to 100%",
-"15:2 compressions with two fingers",
-"30:2 with one hand",
-"Continuous compressions at 100–120/min with asynchronous breaths"
-],
-"a": 0,
-"w": [
-null,
-"15:2 is the ratio for older infants and children with two rescuers, not newborns at delivery.",
-"30:2 is the adult and single-rescuer ratio.",
-"Continuous asynchronous compressions are used after intubation in adults, not in newborn resuscitation."
-],
-"e": "For newborn heart rate under 60/min despite effective ventilation: start chest compressions using the two-thumb technique over the lower third of the sternum, ratio 3:1 (90 compressions and 30 breaths, so 120 events per minute), and increase oxygen to 100%. Reassess every 30–60 seconds. If heart rate stays under 60/min, give adrenaline (preferably IV via an umbilical venous catheter).",
-"p": [
-"Secure the airway (ETT or LMA) before compressions if you can: ventilation is still the priority."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 11 Neonatal Resuscitation, p 117",
-"ANZCOR Guideline 13.6 – Chest Compressions during Resuscitation of the Newborn"
 ]
 },
 {
@@ -720,7 +655,7 @@ null,
 "Permissive hypotension buys time: it doesn't replace surgery or angioembolisation."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, p 72; Ch 36 Multiple Trauma",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, p 72; Ch 36 Multiple Trauma, p 292",
 "Bickell WH et al. Immediate versus delayed fluid resuscitation for hypotensive patients with penetrating torso injuries. NEJM 1994"
 ]
 },
@@ -898,39 +833,6 @@ null,
 ]
 },
 {
-"id": "res-32",
-"s": "resus",
-"t": "Irradiated blood products",
-"y": "scq",
-"d": "advanced",
-"g": [
-"transfusion",
-"haematology"
-],
-"q": "Which patient most needs irradiated cellular blood components to prevent transfusion-associated graft-versus-host disease?",
-"o": [
-"A healthy 40-year-old with a ruptured spleen",
-"A patient with Hodgkin lymphoma who received purine-analogue chemotherapy (e.g. fludarabine)",
-"A patient with iron deficiency anaemia",
-"A patient with IgA deficiency"
-],
-"a": 1,
-"w": [
-"Immunocompetent trauma patients don't need irradiated products.",
-null,
-"Iron deficiency is not an indication.",
-"IgA-deficient patients with anti-IgA antibodies need IgA-deficient or washed products to prevent anaphylaxis, not irradiation."
-],
-"e": "Transfusion-associated GvHD occurs when donor lymphocytes engraft in an immunocompromised host. It is almost always fatal. Rosen's notes prevention is by gamma irradiation of cellular components. Indications include Hodgkin lymphoma, purine-analogue or other T-cell-depleting therapy, stem cell transplant, congenital T-cell immunodeficiency, intrauterine and neonatal exchange transfusion, and HLA-matched or directed donations from relatives.",
-"p": [
-"Leucodepletion does not reliably prevent TA-GvHD: irradiation does."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 7 Blood and Blood Components, p 79",
-"Australian and New Zealand Society of Blood Transfusion – Guidelines for prevention of TA-GvHD"
-]
-},
-{
 "id": "res-33",
 "s": "resus",
 "t": "Ventilator high-pressure alarm",
@@ -1055,7 +957,7 @@ null,
 "A normal SpO2 never excludes CO poisoning."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 14 Cyanosis, p 131; Ch 159 Inhaled Toxins",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 14 Cyanosis, p 131; Ch 159 Inhaled Toxins, p 2039",
 "Australian Poisons Information Centre 13 11 26"
 ]
 },
@@ -1291,39 +1193,6 @@ null,
 ]
 },
 {
-"id": "res-44",
-"s": "resus",
-"t": "Hyperkalaemic arrest drugs",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"cardiac-arrest",
-"electrolytes"
-],
-"q": "A dialysis patient arrests with a wide-complex sine-wave rhythm. Potassium is 8.6 mmol/L. Which immediate drug treatment is most appropriate alongside CPR?",
-"o": [
-"Calcium chloride 10% 10 mL IV (repeat as needed), then insulin–dextrose and consider bicarbonate",
-"Amiodarone 300 mg IV",
-"Resonium enema",
-"Furosemide 80 mg IV"
-],
-"a": 0,
-"w": [
-null,
-"Amiodarone does not treat hyperkalaemia and may worsen conduction.",
-"Cation-exchange resins take hours to work.",
-"Furosemide is ineffective in anuric dialysis patients."
-],
-"e": "Hyperkalaemic arrest: give calcium to stabilise the myocardium (calcium chloride 10% 10 mL or calcium gluconate 10% 30 mL IV), shift potassium with insulin 10 units plus glucose 25 g, and consider sodium bicarbonate, especially with acidosis. Rosen's lists calcium chloride, insulin–glucose, bicarbonate and haemodialysis for hyperkalaemia in arrest. Consider dialysis during prolonged CPR.",
-"p": [
-"Repeat calcium if ECG changes persist: its effect lasts only 30–60 minutes."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 9 Adult Resuscitation, p 94",
-"ANZCOR Guideline 11.10 – Resuscitation in Special Circumstances"
-]
-},
-{
 "id": "res-45",
 "s": "resus",
 "t": "Obstructive shock – tamponade",
@@ -1352,7 +1221,7 @@ null,
 "In traumatic tamponade with arrest, thoracotomy (not pericardiocentesis) is the definitive procedure."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, pp 67–69; Ch 82 Pericardial and Myocardial Disease"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, pp 67–69; Ch 82 Pericardial and Myocardial Disease, pp 1095–1096"
 ]
 },
 {
@@ -1384,7 +1253,7 @@ null,
 "Lactate clearance (a falling lactate) is a useful resuscitation marker."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, p 72; Ch 138 Sepsis Syndromes",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 6 Shock, p 72; Ch 138 Sepsis Syndromes, pp 1868, 1870",
 "ARISE Investigators. Goal-directed resuscitation for patients with early septic shock. NEJM 2014"
 ]
 },

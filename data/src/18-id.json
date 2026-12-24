@@ -97,103 +97,6 @@ null,
 ]
 },
 {
-"id": "inf-12",
-"s": "id",
-"t": "Toxic shock syndrome",
-"y": "scq",
-"d": "advanced",
-"g": [
-"sepsis",
-"skin"
-],
-"q": "A young woman has fever, diffuse erythroderma, hypotension, vomiting and diarrhoea. She has a tampon in situ. What is the management?",
-"o": [
-"Antihistamines",
-"Remove the source (tampon), resuscitate, and give an anti-staphylococcal antibiotic plus clindamycin; consider IVIG",
-"Steroids alone",
-"Observation"
-],
-"a": 1,
-"w": [
-"The picture is toxic shock syndrome, not anaphylaxis.",
-null,
-"Steroids don't treat a toxin-mediated bacterial infection. It needs source removal and antibiotics.",
-"TSS can progress to multi-organ failure within hours."
-],
-"e": "Rosen's describes staphylococcal and streptococcal toxic shock syndromes. Superantigen toxins cause capillary leak and multi-organ failure. Management:\n- Remove the source (tampon, packing, wound).\n- Resuscitate.\n- Give flucloxacillin (or vancomycin) plus clindamycin; clindamycin inhibits toxin production.\n- Consider IVIG in streptococcal TSS.\nDesquamation of the palms and soles follows 1–2 weeks later.",
-"p": [
-"Streptococcal TSS often comes with necrotising infection."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 137 Skin and Soft Tissue Infections, p 1861"
-]
-},
-{
-"id": "inf-13",
-"s": "id",
-"t": "Meningitis – dexamethasone",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"cns"
-],
-"q": "When should dexamethasone be given in suspected adult bacterial meningitis?",
-"o": [
-"After culture results",
-"Before or with the first antibiotic dose (0.15 mg/kg IV qid for 4 days)",
-"Only if the CT is abnormal",
-"Only after CSF Gram stain confirms pneumococcus"
-],
-"a": 1,
-"w": [
-"Benefit is lost if it's given late.",
-null,
-"Not dependent on CT.",
-"Benefit depends on giving it before or with the first antibiotic dose. Waiting for the Gram stain loses the effect."
-],
-"e": "Adjunctive dexamethasone reduces mortality and hearing loss in pneumococcal meningitis (de Gans 2002). Give it just before or with the first antibiotic. Australian Therapeutic Guidelines: dexamethasone, then ceftriaxone 2 g IV 12-hourly. Add benzylpenicillin or amoxicillin for Listeria in patients over 50 or immunocompromised. Rosen's notes some experts add rifampicin when dexamethasone is given.",
-"p": [
-"Never delay antibiotics for imaging or LP."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1456–1457",
-"Therapeutic Guidelines: Antibiotic – Meningitis",
-"de Gans J et al. NEJM 2002"
-]
-},
-{
-"id": "inf-14",
-"s": "id",
-"t": "CT before LP",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"cns"
-],
-"q": "In which patient with suspected meningitis is a CT before LP most appropriate?",
-"o": [
-"A 25-year-old, alert, no focal signs",
-"A 60-year-old with new focal weakness, GCS 11 and a recent seizure",
-"A 30-year-old with neck stiffness only",
-"A 20-year-old with photophobia"
-],
-"a": 1,
-"w": [
-"Alert patients without focal signs, papilloedema, seizure or immunocompromise don't need CT before LP.",
-null,
-"Neck stiffness alone isn't an indication for CT.",
-"Photophobia alone isn't an indication."
-],
-"e": "CT before LP is indicated for:\n- Focal neurological signs\n- Reduced GCS (under 10–13, depending on the guideline)\n- New seizure\n- Papilloedema\n- Immunocompromise\n- History of CNS lesion\nGive antibiotics before CT so treatment isn't delayed. Rosen's discusses the role of CT in CNS infection.",
-"p": [
-"Antibiotics first, then imaging, then LP."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1450–1451",
-"Hasbun R et al. NEJM 2001"
-]
-},
-{
 "id": "inf-15",
 "s": "id",
 "t": "HSV encephalitis",
@@ -226,34 +129,35 @@ null,
 },
 {
 "id": "inf-16",
-"s": "id",
-"t": "Spinal epidural abscess",
+"s": "neuro",
+"t": "Spinal epidural haematoma",
 "y": "scq",
 "d": "advanced",
 "g": [
-"cns",
-"spine"
+"spinal cord",
+"anticoagulation"
 ],
-"q": "An injecting drug user has severe back pain, fever and new leg weakness. What is the investigation of choice?",
+"q": "A 70-year-old on apixaban develops sudden severe interscapular pain, followed over hours by leg weakness and urinary retention. What is the most appropriate management?",
 "o": [
-"Plain X-ray",
-"Urgent MRI of the whole spine with gadolinium",
-"CT abdomen",
-"Lumbar puncture"
+"Analgesia and outpatient MRI",
+"Emergency MRI of the spine, reversal of anticoagulation and urgent neurosurgical decompression",
+"CT pulmonary angiography",
+"High-dose methylprednisolone"
 ],
 "a": 1,
 "w": [
-"X-rays miss early epidural abscess and osteomyelitis.",
+"Progressive cord compression needs emergency imaging; delay worsens neurological outcome.",
 null,
-"Doesn't image the spinal canal adequately.",
-"Risk of spreading infection; not diagnostic."
+"The neurological signs point to the spinal cord, not a PE.",
+"Steroids don't treat compression from haematoma, which needs decompression."
 ],
-"e": "Rosen's notes the classic triad of back pain, fever and neurological deficit is present in only a minority. Risk factors:\n- Injecting drug use\n- Diabetes\n- Immunosuppression\n- Spinal procedures\n- Bacteraemia\nWhole-spine MRI is needed because skip lesions occur. Manage with neurosurgery and antibiotics covering Staph aureus (vancomycin if MRSA is possible).",
+"e": "Rosen's lists spinal epidural haematoma among compressive cord lesions that must be sought in acute myelopathy. Anticoagulation is a major risk factor. Typical features are sudden severe back or neck pain followed by progressive weakness, sensory level and sphincter dysfunction. Outcome depends on the deficit before surgery and the time to decompression, so get emergency MRI, reverse anticoagulation and refer to neurosurgery.",
 "p": [
-"Back pain with fever: think epidural abscess."
+"Anticoagulated + sudden back pain + weak legs = epidural haematoma until proven otherwise."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1424, 1426; Ch 35 Back Pain, p 278"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1423, 1425",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 35 Back Pain, p 279"
 ]
 },
 {
@@ -286,38 +190,6 @@ null,
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 83 Infective Endocarditis and Valvular Heart Disease, p 1106",
 "Therapeutic Guidelines: Antibiotic – Infective endocarditis"
-]
-},
-{
-"id": "inf-18",
-"s": "id",
-"t": "Animal bites",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"bites"
-],
-"q": "A woman has a cat bite to the hand. What antibiotic prophylaxis is recommended?",
-"o": [
-"Flucloxacillin",
-"Amoxicillin–clavulanate",
-"Cefalexin",
-"No antibiotics"
-],
-"a": 1,
-"w": [
-"Doesn't cover Pasteurella.",
-null,
-"Weak Pasteurella cover.",
-"Cat bites to the hand have a high infection risk."
-],
-"e": "Cat bites penetrate deeply and often become infected (Pasteurella multocida). Rosen's describes the pathogens and risk factors (asplenia, cirrhosis, steroids). Amoxicillin–clavulanate covers Pasteurella, Staph, Strep and anaerobes. Penicillin allergy: doxycycline plus metronidazole, or trimethoprim–sulfamethoxazole plus metronidazole. Leave hand bites open and elevate.",
-"p": [
-"Pasteurella infection develops quickly, often within 24 hours."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 786–788",
-"Therapeutic Guidelines: Antibiotic – Bite wounds"
 ]
 },
 {
@@ -515,64 +387,33 @@ null,
 {
 "id": "inf-25",
 "s": "id",
-"t": "Pulmonary TB",
+"t": "Isoniazid adverse effects",
 "y": "scq",
 "d": "intermediate",
 "g": [
-"tb"
+"tuberculosis",
+"drugs"
 ],
-"q": "A recently arrived migrant has a 2-month cough, weight loss and night sweats, with an upper lobe cavity on chest X-ray. What is the immediate priority?",
+"q": "A patient with diabetes starts isoniazid-containing TB therapy. What should be co-prescribed to prevent a common isoniazid toxicity?",
 "o": [
-"Discharge with antibiotics",
-"Airborne isolation (negative pressure room, N95/P2 mask for staff, surgical mask for the patient), sputum for AFB/PCR, notify public health",
-"Start quinolones",
-"Sputum after discharge"
+"Folic acid",
+"Pyridoxine (vitamin B6), to prevent peripheral neuropathy",
+"Vitamin K",
+"Thiamine"
 ],
 "a": 1,
 "w": [
-"Risk of transmission.",
+"Folic acid doesn't prevent isoniazid neuropathy; it is relevant to methotrexate or trimethoprim.",
 null,
-"Quinolones mask TB diagnosis.",
-"Risk of transmission."
+"Vitamin K has no role in isoniazid toxicity.",
+"Thiamine prevents Wernicke's encephalopathy, not isoniazid neuropathy."
 ],
-"e": "Rosen's describes TB as transmitted by airborne droplet nuclei that remain suspended for long periods. Send three sputum samples (including an early morning sample) for microscopy, culture and NAAT (GeneXpert). Treatment requires specialist input and is notifiable.",
+"e": "Rosen's notes that isoniazid peripheral neuropathy is uncommon at standard doses and can be prevented with pyridoxine (about 25 mg/day). Supplementation is recommended for higher-risk patients: those with diabetes, HIV, alcohol use disorder or malnutrition, and pregnant or breastfeeding women. Isoniazid hepatitis is the other key toxicity. In acute isoniazid overdose, pyridoxine is also the antidote for refractory seizures.",
 "p": [
-"Avoid fluoroquinolones in possible TB pneumonia."
+"Isoniazid: give B6 to prevent neuropathy (and B6 for INH seizures)."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 135 Tuberculosis, pp 1809–1810"
-]
-},
-{
-"id": "inf-26",
-"s": "id",
-"t": "Disseminated gonococcal infection",
-"y": "scq",
-"d": "advanced",
-"g": [
-"sti",
-"joint"
-],
-"q": "A young woman has migratory polyarthralgia, tenosynovitis of the wrist and a few pustules on the hands. What is the likely diagnosis?",
-"o": [
-"Rheumatoid arthritis",
-"Disseminated gonococcal infection",
-"Gout",
-"Lyme disease"
-],
-"a": 1,
-"w": [
-"Doesn't explain the pustules.",
-null,
-"Gout doesn't cause migratory arthritis with pustules and tenosynovitis.",
-"Not endemic in Australia."
-],
-"e": "DGI (Rosen's) presents as the arthritis-dermatitis syndrome or a purulent arthritis. Joint fluid cultures are often negative; culture blood and genital, pharyngeal and rectal swabs with NAAT. Treat with IV ceftriaxone, plus azithromycin per guidelines. Notify, and trace contacts.",
-"p": [
-"Tenosynovitis + dermatitis + polyarthralgia = DGI."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 136 Bone and Joint Infections, p 1847"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 135 Tuberculosis, p 1824"
 ]
 },
 {
@@ -702,38 +543,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 75 Upper Respiratory Tract Infections, pp 972, 975"
-]
-},
-{
-"id": "inf-31",
-"s": "id",
-"t": "Influenza antivirals",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"viral"
-],
-"q": "Which patient with influenza most needs oseltamivir?",
-"o": [
-"Healthy 25-year-old with mild illness at day 4",
-"Pregnant woman with influenza, or anyone hospitalised or at high risk, regardless of time since onset",
-"All patients within 7 days",
-"Only patients with laboratory-confirmed influenza A"
-],
-"a": 1,
-"w": [
-"Little benefit in healthy people with mild illness after 48 hours.",
-null,
-"Not needed for all patients.",
-"Treatment shouldn't wait for confirmation in high-risk or hospitalised patients."
-],
-"e": "Oseltamivir 75 mg bd for 5 days (Rosen's dosing) is recommended for hospitalised patients, severe illness, and high-risk groups (pregnancy, age over 65, chronic disease, immunosuppression), even after 48 hours. Benefit in healthy outpatients is modest.",
-"p": [
-"Influenza in pregnancy can be severe: treat promptly."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 130 Viral Illnesses, p 1721",
-"Australian Government. Australian Guidelines for the Prevention and Control of Infection in Healthcare"
 ]
 },
 {
@@ -867,104 +676,6 @@ null,
 ]
 },
 {
-"id": "inf-36",
-"s": "id",
-"t": "C. difficile infection",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"gi"
-],
-"q": "An elderly patient on antibiotics develops profuse diarrhoea. C. difficile toxin is positive and WCC is 18. What is first-line therapy?",
-"o": [
-"Loperamide",
-"Oral vancomycin (125 mg qid for 10 days) or fidaxomicin",
-"IV vancomycin",
-"Stop the antibiotic only"
-],
-"a": 1,
-"w": [
-"Antimotility agents are avoided.",
-null,
-"IV vancomycin doesn't reach the colon.",
-"Severe disease (WCC over 15) needs treatment."
-],
-"e": "Severe C. difficile (WCC over 15 or creatinine over 133) needs oral vancomycin or fidaxomicin. Metronidazole is no longer first-line. Fulminant disease (shock, ileus, megacolon) needs high-dose oral or rectal vancomycin with IV metronidazole and surgical review. Rosen's lists C. difficile with antibiotic exposure.",
-"p": [
-"Stop unnecessary antibiotics, PPIs and opioids."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 31 Diarrhea, p 257",
-"Therapeutic Guidelines: Antibiotic – Clostridioides difficile infection"
-]
-},
-{
-"id": "inf-37",
-"s": "id",
-"t": "Measles exposure",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"viral",
-"public-health"
-],
-"q": "A child with fever, cough, coryza, conjunctivitis and a maculopapular rash starting on the face is in the waiting room. What should be done?",
-"o": [
-"Treat as routine",
-"Immediate isolation in a negative-pressure room, airborne precautions, notify public health, identify exposed contacts",
-"Discharge with advice to stay home",
-"Give antibiotics"
-],
-"a": 1,
-"w": [
-"Measles is highly infectious via the airborne route.",
-null,
-"Measles is highly contagious. Isolation, notification and contact tracing are mandatory.",
-"Measles is viral. Antibiotics don't help, and the airborne risk to others remains."
-],
-"e": "Measles is airborne and infectious from 4 days before to 4 days after the rash. Koplik spots are pathognomonic. Exposed susceptible people: MMR within 72 hours or normal human immunoglobulin within 6 days. Vitamin A for children. Complications: pneumonia, encephalitis, SSPE.",
-"p": [
-"Room stays contaminated for up to 2 hours after the patient leaves."
-],
-"r": [
-"Australian Immunisation Handbook: Measles",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 130 Viral Illnesses, p 1718"
-]
-},
-{
-"id": "inf-38",
-"s": "id",
-"t": "Varicella in pregnancy",
-"y": "scq",
-"d": "advanced",
-"g": [
-"viral",
-"pregnancy"
-],
-"q": "A pregnant woman at 16 weeks with no history of chickenpox was exposed to a child with varicella 3 days ago. VZV IgG is negative. What should be given?",
-"o": [
-"Live varicella vaccine",
-"Zoster immunoglobulin (ZIG) within 10 days of exposure, or oral aciclovir/valaciclovir from day 7 if ZIG is unavailable",
-"Check serology and act only if she develops a rash",
-"IV aciclovir"
-],
-"a": 1,
-"w": [
-"Live vaccine is contraindicated in pregnancy.",
-null,
-"Prophylaxis must be given before symptoms to be effective.",
-"IV aciclovir is treatment for established varicella complications."
-],
-"e": "Varicella in pregnancy risks maternal pneumonia and congenital varicella syndrome (if under 20 weeks). The Australian Immunisation Handbook recommends ZIG for susceptible pregnant women, ideally within 96 hours (up to 10 days). Treat active infection with aciclovir.",
-"p": [
-"Check VZV serology urgently after exposure."
-],
-"r": [
-"Australian Immunisation Handbook: Varicella",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 130 Viral Illnesses"
-]
-},
-{
 "id": "inf-39",
 "s": "id",
 "t": "Post-splenectomy sepsis",
@@ -1060,7 +771,7 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Sepsis and urinary tract infections",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 138 Sepsis Syndromes"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 138 Sepsis Syndromes, p 1872"
 ]
 },
 {
@@ -1092,7 +803,7 @@ null,
 "Fever in a returned traveller is malaria until proven otherwise."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections, p 1776",
 "Therapeutic Guidelines: Antibiotic – Malaria"
 ]
 },
@@ -1157,7 +868,8 @@ null,
 ],
 "r": [
 "Communicable Diseases Network Australia. Invasive Meningococcal Disease – Series of National Guidelines",
-"Therapeutic Guidelines: Antibiotic"
+"Therapeutic Guidelines: Antibiotic",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 129 Bacteria, pp 1711–1712"
 ]
 },
 {
@@ -1372,7 +1084,7 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Fever in returned travellers",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections, pp 1768–1769, 1776"
 ]
 },
 {
@@ -1472,7 +1184,7 @@ null,
 "Bilateral 'cellulitis' is usually something else."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 137 Skin and Soft Tissue Infections",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 137 Skin and Soft Tissue Infections, pp 1854–1855",
 "Therapeutic Guidelines: Antibiotic – Cellulitis"
 ]
 },

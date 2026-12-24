@@ -267,40 +267,6 @@ null,
 ]
 },
 {
-"id": "obs-52",
-"s": "og",
-"t": "Pelvic inflammatory disease – outpatient treatment",
-"y": "scq",
-"d": "advanced",
-"g": [
-"sti",
-"pid"
-],
-"q": "A 22-year-old has lower abdominal pain, cervical motion tenderness and adnexal tenderness. Pregnancy test negative, she is afebrile and tolerating oral intake. Ultrasound shows no tubo-ovarian abscess. What is the appropriate regimen?",
-"o": [
-"Azithromycin 1 g single dose only",
-"Ceftriaxone 500 mg IM/IV stat plus metronidazole 400 mg bd and doxycycline 100 mg bd for 14 days, with review in 48–72 hours",
-"Admit for laparoscopy",
-"No treatment until NAAT results"
-],
-"a": 1,
-"w": [
-"A single dose doesn't treat PID. It needs a 14-day regimen covering gonorrhoea, chlamydia and anaerobes.",
-null,
-"Not needed for mild–moderate PID.",
-"Treat empirically. A low threshold prevents infertility and ectopic pregnancy."
-],
-"e": "PID is a clinical diagnosis with a low threshold for treatment. Australian guidelines use ceftriaxone plus 14 days of doxycycline and metronidazole for mild to moderate disease. Admit if she is pregnant, has a tubo-ovarian abscess, is severely unwell, or fails oral therapy. Arrange partner treatment.",
-"p": [
-"PID: treat on suspicion; 14 days, not 1."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1320–1321, 1324–1325",
-"Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine (ASHM). Australian STI Management Guidelines for use in primary care (online, current version)",
-"Therapeutic Guidelines: Antibiotic. Pelvic inflammatory disease (eTG complete)"
-]
-},
-{
 "id": "inf-51",
 "s": "id",
 "t": "Syphilis",

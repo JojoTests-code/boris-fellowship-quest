@@ -461,40 +461,6 @@ null,
 ]
 },
 {
-"id": "der-15",
-"s": "derm",
-"t": "Fever and petechial rash in an adult",
-"y": "scq",
-"d": "advanced",
-"g": [
-"rash",
-"sepsis",
-"meningococcal"
-],
-"q": "A 19-year-old university student has fever, myalgia and a new non-blanching petechial rash on the legs that is spreading. BP 95/50. What is the immediate priority?",
-"o": [
-"Wait for blood cultures and FBC before antibiotics",
-"Immediate IV ceftriaxone (or benzylpenicillin) after blood cultures if they can be taken without delay; resuscitate; notify public health",
-"Discharge with oral amoxicillin",
-"Arrange outpatient dermatology review"
-],
-"a": 1,
-"w": [
-"Antibiotics must not be delayed for tests.",
-null,
-"Suspected meningococcal disease needs immediate IV antibiotics.",
-"A delay is dangerous. Meningococcal sepsis can kill within hours."
-],
-"e": "Fever with a petechial or purpuric rash is meningococcaemia until proven otherwise. Rosen's notes that some viral exanthems, such as echovirus 9, can mimic it, but you cannot safely tell them apart at the bedside. Give antibiotics within minutes. Purpura fulminans with shock needs aggressive resuscitation. Close contacts need clearance antibiotics, arranged through public health.",
-"p": [
-"Fever + petechiae = ceftriaxone first, questions later."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 120 Dermatologic Presentations, p 1570",
-"Therapeutic Guidelines: Antibiotic. Meningococcal sepsis (eTG complete)"
-]
-},
-{
 "id": "der-16",
 "s": "derm",
 "t": "Bilateral red legs – cellulitis mimic",
@@ -524,7 +490,8 @@ null,
 ],
 "r": [
 "Weng QY et al. Costs and consequences associated with misdiagnosed lower extremity cellulitis. JAMA Dermatol 2017;153:141–146",
-"Therapeutic Guidelines: Dermatology. Venous (stasis) dermatitis (eTG complete)"
+"Therapeutic Guidelines: Dermatology. Venous (stasis) dermatitis (eTG complete)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 137 Skin and Soft Tissue Infections, p 1854"
 ]
 },
 {

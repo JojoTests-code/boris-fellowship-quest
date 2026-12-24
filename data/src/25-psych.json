@@ -285,38 +285,6 @@ null,
 ]
 },
 {
-"id": "psy-14",
-"s": "psych",
-"t": "Suicide risk tools",
-"y": "scq",
-"d": "advanced",
-"g": [
-"suicide"
-],
-"q": "What is the current view of suicide risk prediction scales (e.g. SAD PERSONS)?",
-"o": [
-"They accurately predict suicide",
-"They have poor predictive value and shouldn't be used to decide treatment or discharge; use a needs-based psychosocial assessment",
-"Mandatory",
-"Only use for adolescents"
-],
-"a": 1,
-"w": [
-"Poor sensitivity and specificity.",
-null,
-"Not mandatory, and their use for disposition is discouraged.",
-"They have poor predictive value at all ages."
-],
-"e": "NICE (NG225, 2022) advises against using risk tools to predict suicide or to allocate treatment. Rosen's discusses SAD PERSONS and its limitations. Focus on the person's needs, safety planning and follow-up.",
-"p": [
-"Assess needs, not scores."
-],
-"r": [
-"NICE guideline NG225: Self-harm (2022)",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 115 Suicide, pp 1496–1498"
-]
-},
-{
 "id": "psy-15",
 "s": "psych",
 "t": "Means restriction and safety planning",
@@ -447,38 +415,6 @@ null,
 ]
 },
 {
-"id": "psy-19",
-"s": "psych",
-"t": "Verbal de-escalation",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"agitation"
-],
-"q": "What is the first-line approach for an agitated patient who isn't yet violent?",
-"o": [
-"Immediate physical restraint",
-"Verbal de-escalation in a safe environment: calm, respectful, offer choices, address needs (pain, hunger), with staff safety and exit routes",
-"IM sedation",
-"Call police and leave"
-],
-"a": 1,
-"w": [
-"Restraint is a last resort.",
-null,
-"Offer oral medication first if needed.",
-"Leaving abandons duty of care."
-],
-"e": "Rosen's describes the combative patient and verbal techniques. Offer oral medication voluntarily (e.g. olanzapine or a benzodiazepine) before IM. Have a security plan.",
-"p": [
-"Offer choice and food: it works more often than you'd think."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 188 The Combative Patient, pp 2415–2421",
-"Richmond JS et al. Verbal de-escalation (Project BETA). West J Emerg Med 2012"
-]
-},
-{
 "id": "psy-20",
 "s": "psych",
 "t": "Droperidol for agitation",
@@ -540,7 +476,8 @@ null,
 "Have airway equipment ready."
 ],
 "r": [
-"Isbister GK et al. Ketamine as rescue treatment for difficult-to-sedate severe acute behavioural disturbance in the ED. Ann Emerg Med 2016"
+"Isbister GK et al. Ketamine as rescue treatment for difficult-to-sedate severe acute behavioural disturbance in the ED. Ann Emerg Med 2016",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 4 Procedural Sedation and Analgesia, pp 57–58"
 ]
 },
 {
@@ -669,38 +606,6 @@ null,
 ]
 },
 {
-"id": "psy-26",
-"s": "psych",
-"t": "Wernicke encephalopathy",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"alcohol",
-"neuro"
-],
-"q": "A malnourished drinker is confused and ataxic with nystagmus. What is the treatment?",
-"o": [
-"Oral thiamine 100 mg daily",
-"High-dose IV thiamine (e.g. 300–500 mg IV three times daily)",
-"Glucose then thiamine next day",
-"Benzodiazepines only"
-],
-"a": 1,
-"w": [
-"Inadequate absorption and dose.",
-null,
-"Give thiamine; don't delay glucose if hypoglycaemic.",
-"Benzodiazepines don't treat Wernicke's. Thiamine does."
-],
-"e": "Rosen's describes Wernicke encephalopathy. The classic triad (confusion, ataxia, ophthalmoplegia) is often incomplete. Untreated, it leads to Korsakoff syndrome.",
-"p": [
-"Have a low threshold to treat."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 185 Alcohol-Related Disease, pp 2386–2389"
-]
-},
-{
 "id": "psy-27",
 "s": "psych",
 "t": "Delirium tremens",
@@ -729,39 +634,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 185 Alcohol-Related Disease, p 2382"
-]
-},
-{
-"id": "psy-28",
-"s": "psych",
-"t": "Opioid withdrawal",
-"y": "scq",
-"d": "advanced",
-"g": [
-"substances",
-"opioids"
-],
-"q": "A patient in moderate opioid withdrawal (COWS 14), last used heroin 18 hours ago, wants buprenorphine. What is the key point?",
-"o": [
-"Give buprenorphine immediately at any time",
-"Buprenorphine can be started once in moderate withdrawal (as here) to avoid precipitated withdrawal; link to opioid treatment program",
-"Naloxone",
-"Methadone 100 mg"
-],
-"a": 1,
-"w": [
-"Too early can precipitate withdrawal.",
-null,
-"Naloxone precipitates withdrawal.",
-"Dangerous starting dose."
-],
-"e": "Buprenorphine is a high-affinity partial agonist. ED-initiated buprenorphine improves engagement in treatment. Rosen's discusses opioid dependence. Longer intervals are needed after methadone.",
-"p": [
-"Wait for objective withdrawal signs."
-],
-"r": [
-"D'Onofrio G et al. ED-initiated buprenorphine for opioid dependence. JAMA 2015",
-"Department of Health. National Guidelines for Medication-Assisted Treatment of Opioid Dependence (2014)"
 ]
 },
 {
@@ -1234,76 +1106,8 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Psychotropic – Antidepressants adverse effects",
-"Liu BA et al. SSRIs and hyponatremia. CMAJ 1996"
-]
-},
-{
-"id": "psy-44",
-"s": "psych",
-"t": "Suicidal patient SAQ",
-"y": "saq",
-"d": "advanced",
-"g": [
-"suicide"
-],
-"q": "A 45-year-old man presents after taking 20 paracetamol tablets following a relationship breakdown. He's medically stable. Outline your psychosocial assessment and disposition.",
-"m": [
-[
-"Ensure safety: observation level, remove means, search if required, Mental Health Act if attempting to leave and at risk",
-2,
-[
-"safety",
-"observ",
-"means",
-"mental health act"
-]
-],
-[
-"Medical: paracetamol level at 4 h, NAC as indicated; check co-ingestants",
-1,
-[
-"paracetamol",
-"nac",
-"level"
-]
-],
-[
-"Assess intent, planning, lethality, precipitants, current suicidal ideation, psychiatric illness, substance use, protective factors, supports",
-2,
-[
-"intent",
-"plan",
-"protective",
-"substance",
-"support"
-]
-],
-[
-"Collateral history (family, GP, treating team); consider firearms access",
-1,
-[
-"collateral",
-"firearm"
-]
-],
-[
-"Disposition: psychiatry/mental health team review; safety plan; aftercare follow-up within 7 days; involve family",
-2,
-[
-"psychiatr",
-"safety plan",
-"follow",
-"family"
-]
-]
-],
-"e": "Needs-based assessment rather than risk scores (NICE NG225). Rosen's describes suicide risk assessment.",
-"p": [
-"Men over 40 with relationship breakdown are a high-risk group."
-],
-"r": [
-"NICE guideline NG225: Self-harm (2022)",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 115 Suicide, pp 1493–1499"
+"Liu BA et al. SSRIs and hyponatremia. CMAJ 1996",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, pp 1642–1643"
 ]
 },
 {
@@ -1378,71 +1182,77 @@ null,
 {
 "id": "psy-46",
 "s": "psych",
-"t": "Acute severe behavioural disturbance SAQ",
+"t": "GHB intoxication SAQ",
 "y": "saq",
 "d": "advanced",
 "g": [
-"agitation",
-"sedation"
+"GHB",
+"club drugs"
 ],
-"q": "A 28-year-old is brought by police, extremely agitated and threatening staff, after using methamphetamine. Outline your management.",
+"q": "A 24-year-old is brought from a music festival with GCS 6, HR 50 and shallow breathing after suspected GHB use. Outline your management and the anticipated course.",
 "m": [
 [
-"Staff safety: security, team approach, remove hazards; verbal de-escalation attempt",
+"Airway and breathing: position, oxygen, airway support; many need only supportive care, but intubate if airway can't be maintained or aspiration risk is high",
 2,
 [
-"safety",
-"security",
-"de-escalat",
-"verbal"
+"airway",
+"intubat",
+"oxygen",
+"aspirat"
 ]
 ],
 [
-"Sedation: IM droperidol 10 mg or midazolam; consider combination; ketamine if extreme",
+"Look for co-ingestants (alcohol, MDMA, methamphetamine, benzodiazepines); check glucose, temperature, ECG",
 2,
 [
-"droperidol",
-"midazolam",
-"ketamine"
-]
-],
-[
-"Minimise restraint; avoid prone; continuous monitoring (SpO2, ETCO2, ECG)",
-1,
-[
-"prone",
-"restraint",
-"monitor"
-]
-],
-[
-"Assess for medical causes and complications: temperature, glucose, CK, head injury, ECG",
-2,
-[
-"temperature",
+"co-ingest",
+"alcohol",
 "glucose",
-"ck",
-"head",
-"ecg"
+"ecg",
+"temperature"
 ]
 ],
 [
-"Legal framework: Mental Health Act / duty of care; document; mental health review when settled",
-1,
+"Anticipate abrupt emergence within a few hours, often with agitation or combativeness; have staff ready and use safe sedation",
+2,
 [
-"mental health act",
-"duty of care",
-"document"
+"abrupt",
+"emerge",
+"agitat",
+"combative",
+"wake"
+]
+],
+[
+"Bradycardia, vomiting, myoclonus or seizures can occur; monitor closely; there is no antidote (flumazenil and naloxone don't reverse GHB)",
+2,
+[
+"bradycard",
+"vomit",
+"seizure",
+"no antidote",
+"flumazenil",
+"naloxone"
+]
+],
+[
+"Disposition: discharge once fully awake if well; counsel on harm reduction; screen for dependence (GHB withdrawal can be severe)",
+2,
+[
+"discharge",
+"harm reduction",
+"withdrawal",
+"dependence"
 ]
 ]
 ],
-"e": "ACEM guidance on acute severe behavioural disturbance. Rosen's covers the combative patient and amphetamines.",
+"e": "Rosen's lists GHB among club drugs causing altered mental status at parties, along with its precursor GBL. GHB causes rapid-onset coma, respiratory depression, bradycardia and vomiting, with characteristically abrupt recovery within hours. Patients may emerge agitated or combative, and Rosen's discusses safe management of the combative patient. Care is supportive. Regular users can develop a severe withdrawal syndrome resembling alcohol withdrawal.",
 "p": [
-"The sedated patient is a resuscitation patient."
+"GHB: deep coma, then wakes suddenly; support the airway and be ready for agitation."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 188 The Combative Patient, pp 2415–2421; Ch 186 Substance Abuse, pp 2395–2398",
-"Calver L et al. DORM II. Ann Emerg Med 2015"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 186 Substance Abuse, pp 2395, 2397",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 188 The Combative Patient, pp 2415–2417"
 ]
 },
 {
@@ -1538,7 +1348,8 @@ null,
 "Every overdose is an opportunity for treatment."
 ],
 "r": [
-"Australian Government Department of Health. Take Home Naloxone program (2022)"
+"Australian Government Department of Health. Take Home Naloxone program (2022)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 162 Opioids, p 2056"
 ]
 },
 {

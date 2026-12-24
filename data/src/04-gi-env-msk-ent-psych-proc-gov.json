@@ -32,7 +32,8 @@ null,
 ],
 "r": [
 "Laine L et al. ACG Clinical Guideline: Upper GI and ulcer bleeding. Am J Gastroenterol 2021",
-"Stanley AJ et al. Comparison of risk scoring systems for upper GI bleeding. BMJ 2017"
+"Stanley AJ et al. Comparison of risk scoring systems for upper GI bleeding. BMJ 2017",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, p 253"
 ]
 },
 {
@@ -68,85 +69,8 @@ null,
 ],
 "r": [
 "de Franchis R et al. Baveno VII – Renewing consensus in portal hypertension. J Hepatol 2022",
-"HALT-IT Trial Collaborators. Lancet 2020"
-]
-},
-{
-"id": "gas-03",
-"s": "gi",
-"t": "Acute pancreatitis",
-"y": "saq",
-"d": "intermediate",
-"g": [
-"management",
-"scenario"
-],
-"q": "A 50-year-old has epigastric pain radiating to the back and lipase 4 times the upper limit of normal. Outline how the diagnosis is made and your ED management (8 marks).",
-"m": [
-[
-"Diagnosis requires 2 of 3: typical pain, lipase (or amylase) > 3 × ULN, characteristic imaging",
-2,
-[
-"2 of 3",
-"two of three",
-"3 x",
-"three times",
-"lipase"
-]
-],
-[
-"Severity assessment: revised Atlanta (organ failure < or > 48 hours, local complications); markers such as SIRS, BUN, haematocrit",
-1,
-[
-"atlanta",
-"organ failure",
-"sirs",
-"severity"
-]
-],
-[
-"Moderate goal-directed fluid resuscitation (e.g. Ringer's lactate or Hartmann's), avoiding aggressive fluids (WATERFALL trial)",
-2,
-[
-"hartmann",
-"ringer",
-"fluid",
-"waterfall",
-"moderate"
-]
-],
-[
-"Adequate analgesia (opioids acceptable); early oral feeding as tolerated; no prophylactic antibiotics",
-2,
-[
-"analges",
-"opioid",
-"early feeding",
-"oral",
-"antibiotic"
-]
-],
-[
-"Find the cause: ultrasound for gallstones (ERCP within 24–72 hours if cholangitis), alcohol, triglycerides, calcium, drugs",
-1,
-[
-"ultrasound",
-"gallstone",
-"ercp",
-"triglyceride",
-"alcohol",
-"calcium"
-]
-]
-],
-"e": "CT is not needed for diagnosis if the clinical and lipase picture is typical; CT within 72 hours underestimates necrosis. WATERFALL (NEJM 2022): aggressive fluid resuscitation increased fluid overload without benefit. Early oral refeeding reduces length of stay. Antibiotics only for proven or suspected infection (cholangitis, infected necrosis). Cholecystectomy during the same admission for mild gallstone pancreatitis.",
-"p": [
-"Lipase is more specific and stays raised longer than amylase.",
-"Hypertriglyceridaemia > 11.3 mmol/L can cause pancreatitis."
-],
-"r": [
-"de-Madaria E et al. Aggressive or moderate fluid resuscitation in acute pancreatitis (WATERFALL). NEJM 2022",
-"Banks PA et al. Revised Atlanta classification. Gut 2013"
+"HALT-IT Trial Collaborators. Lancet 2020",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, p 252"
 ]
 },
 {
@@ -182,7 +106,7 @@ null,
 ],
 "r": [
 "Bala M et al. WSES guidelines on acute mesenteric ischemia. World J Emerg Surg 2022",
-"Rosen's Emergency Medicine (10th ed.) – Acute mesenteric ischemia"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 92 Disorders of the Small Intestine, pp 1221–1223"
 ]
 },
 {
@@ -216,7 +140,8 @@ null,
 ],
 "r": [
 "EASL Clinical Practice Guidelines for decompensated cirrhosis. J Hepatol 2018",
-"Therapeutic Guidelines: Antibiotic – Spontaneous bacterial peritonitis"
+"Therapeutic Guidelines: Antibiotic – Spontaneous bacterial peritonitis",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 90 Disorders of the Liver and Biliary Tract, p 1195"
 ]
 },
 {
@@ -251,8 +176,8 @@ null,
 "Hamman's crunch: mediastinal crackles synchronous with heartbeat."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Esophagus chapter",
-"Chirica M et al. Management of oesophageal perforations. Lancet Gastroenterol Hepatol 2019"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 89 Esophagus, Stomach, and Duodenum, p 1172",
+"Chirica M et al. Esophageal emergencies: WSES guidelines. World J Emerg Surg 2019"
 ]
 },
 {
@@ -359,7 +284,8 @@ null,
 ],
 "r": [
 "ANZCOR Guideline 9.4.5 – Envenomation: jellyfish stings",
-"Murray L et al. Toxicology Handbook (4th ed.) – Jellyfish"
+"Murray L et al. Toxicology Handbook (4th ed.) – Jellyfish",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 806–807"
 ]
 },
 {
@@ -436,7 +362,7 @@ null,
 ],
 "r": [
 "Roberts WO et al. ACSM Expert Consensus Statement on exertional heat illness. Curr Sports Med Rep 2021",
-"Rosen's Emergency Medicine (10th ed.) – Heat illness"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1904–1905"
 ]
 },
 {
@@ -472,7 +398,8 @@ null,
 ],
 "r": [
 "Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances. Resuscitation 2021",
-"Pasquier M et al. HOPE survival probability score. Resuscitation 2018"
+"Pasquier M et al. HOPE survival probability score. Resuscitation 2018",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, pp 1892, 1894"
 ]
 },
 {
@@ -507,7 +434,8 @@ null,
 ],
 "r": [
 "Mitchell SJ et al. Pre-hospital management of decompression illness: expert review. Diving Hyperb Med 2018",
-"Vann RD et al. Decompression illness. Lancet 2011"
+"Vann RD et al. Decompression illness. Lancet 2011",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 143 Scuba Diving and Dysbarism, pp 1923, 1925"
 ]
 },
 {
@@ -542,77 +470,8 @@ null,
 ],
 "r": [
 "Isbister GK et al. Antivenom for latrodectism (RAVE-II). Ann Emerg Med 2014",
-"Murray L et al. Toxicology Handbook (4th ed.) – Red-back spider"
-]
-},
-{
-"id": "msk-01",
-"s": "msk",
-"t": "Cauda equina syndrome",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"imaging",
-"prioritisation"
-],
-"q": "A 42-year-old with acute low back pain and bilateral sciatica reports new difficulty passing urine and reduced perineal sensation. What is the most appropriate next step?",
-"o": [
-"Analgesia and GP review",
-"Emergency MRI of the lumbosacral spine with urgent spinal surgical referral",
-"Plain lumbar X-ray",
-"Outpatient MRI within 6 weeks",
-"CT abdomen"
-],
-"a": 1,
-"w": [
-"New red flags need same-day evaluation.",
-null,
-"X-ray does not show neural compression.",
-"Delay risks permanent sphincter dysfunction.",
-"Abdominal CT doesn't image the cauda equina. MRI is the investigation."
-],
-"e": "Cauda equina syndrome is a surgical emergency. Red flags: bilateral sciatica, saddle anaesthesia, sphincter disturbance, sexual dysfunction. Outcome is better with decompression before CES-R (retention) develops. A post-void bladder scan (residual > 200 mL suggests retention) helps but cannot exclude CES. Get an emergency MRI.",
-"p": [
-"CES-I (incomplete: altered sensation, preserved control) has much better outcomes than CES-R if decompressed early."
-],
-"r": [
-"Rosen's Emergency Medicine (10th ed.) – Back pain chapter",
-"Society of British Neurological Surgeons / BASS – Standards of care for suspected cauda equina syndrome 2018"
-]
-},
-{
-"id": "msk-02",
-"s": "msk",
-"t": "Acute compartment syndrome",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"scenario",
-"ddx"
-],
-"q": "Six hours after closed tibial shaft fracture fixation, a patient has escalating pain unrelieved by opioids and pain on passive toe flexion. Pedal pulses are present. Diastolic BP 70 mmHg; anterior compartment pressure 48 mmHg. What is the interpretation?",
-"o": [
-"Compartment syndrome is excluded because pulses are present",
-"Compartment syndrome: delta pressure (diastolic − compartment) = 22 mmHg (< 30), indicating the need for urgent fasciotomy",
-"Normal postoperative pain",
-"DVT",
-"Fat embolism"
-],
-"a": 1,
-"w": [
-"Pulses are often preserved until late; their presence does not exclude compartment syndrome.",
-null,
-"Escalating pain out of proportion and pain on passive stretch are the earliest signs.",
-"Not consistent with the clinical picture.",
-"Fat embolism presents with respiratory, neurological and petechial features."
-],
-"e": "A delta pressure (diastolic BP minus compartment pressure) < 30 mmHg is widely used to support the diagnosis. The diagnosis is primarily clinical: pain out of proportion, pain on passive stretch, tense compartment, then paraesthesia; pulselessness and paralysis are late. Management: remove circumferential dressings or casts, keep the limb at heart level (not elevated), maintain BP, and urgent fasciotomy. Tibial fractures are the commonest cause; other causes include crush, burns, reperfusion, IV extravasation and prolonged immobility.",
-"p": [
-"Elevating the limb above heart level reduces perfusion pressure; keep it at heart level."
-],
-"r": [
-"McQueen MM, Duckworth AD. The diagnosis of acute compartment syndrome. Bone Joint J 2014",
-"Rosen's Emergency Medicine (10th ed.) – Compartment syndrome"
+"Murray L et al. Toxicology Handbook (4th ed.) – Red-back spider",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 803–804"
 ]
 },
 {
@@ -648,7 +507,8 @@ null,
 ],
 "r": [
 "Stiell IG et al. Ottawa ankle rules. JAMA 1993",
-"Bachmann LM et al. Accuracy of Ottawa ankle rules: systematic review. BMJ 2003"
+"Bachmann LM et al. Accuracy of Ottawa ankle rules: systematic review. BMJ 2003",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 58 Ankle and Foot, p 725"
 ]
 },
 {
@@ -724,7 +584,8 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Septic arthritis",
-"Margaretten ME et al. Does this adult patient have septic arthritis? JAMA 2007"
+"Margaretten ME et al. Does this adult patient have septic arthritis? JAMA 2007",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 116 Arthritis, pp 1504, 1507"
 ]
 },
 {
@@ -758,7 +619,7 @@ null,
 "Proximal pole fractures: highest risk of AVN."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Wrist and forearm injuries",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 51 Wrist and Forearm, p 576",
 "NICE NG38 Fractures (non-complex): assessment and management"
 ]
 },
@@ -793,7 +654,7 @@ null,
 "Look for associated injuries: knee (patellar fracture, PCL), acetabulum, femoral shaft."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Hip and femur injuries",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 56 Femur and Hip, pp 687, 690",
 "ATLS Student Course Manual, 10th ed."
 ]
 },
@@ -829,7 +690,7 @@ null,
 ],
 "r": [
 "Mac Grory B et al. Management of central retinal artery occlusion: AHA scientific statement. Stroke 2021",
-"Rosen's Emergency Medicine (10th ed.) – Ophthalmology"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, p 923"
 ]
 },
 {
@@ -864,7 +725,8 @@ null,
 ],
 "r": [
 "Royal Victorian Eye and Ear Hospital – Ophthalmology clinical guidelines: Acute angle closure",
-"Therapeutic Guidelines: Ophthalmology – Angle-closure glaucoma"
+"Therapeutic Guidelines: Ophthalmology – Angle-closure glaucoma",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, p 922"
 ]
 },
 {
@@ -899,7 +761,7 @@ null,
 "Limbal blanching signals stem cell damage and a poor prognosis."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Ophthalmology",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, pp 910–911",
 "Royal Victorian Eye and Ear Hospital clinical guidelines – Chemical injury"
 ]
 },
@@ -935,44 +797,8 @@ null,
 "In unconscious patients, look for a tense proptotic eye and RAPD."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Ophthalmology",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, pp 910–911",
 "McInnes G, Howes DW. Lateral canthotomy and cantholysis: a simple, vision-saving procedure. CJEM 2002"
-]
-},
-{
-"id": "ent-01",
-"s": "entoph",
-"t": "Refractory epistaxis",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"management",
-"procedure"
-],
-"q": "A 74-year-old on apixaban has brisk epistaxis that continues despite 20 minutes of correct compression, topical vasoconstrictor and an anterior nasal tampon. Blood is flowing down the posterior pharynx. What is the most appropriate next step?",
-"o": [
-"Remove the pack and discharge on reduced apixaban",
-"Posterior packing or a dual-balloon device (or Foley catheter), admission, ENT referral for possible endoscopic sphenopalatine artery ligation or embolisation, and anticoagulation review",
-"Silver nitrate cautery of the posterior septum blindly",
-"Oral TXA only",
-"Ice pack to the forehead"
-],
-"a": 1,
-"w": [
-"Uncontrolled bleeding is unsafe for discharge.",
-null,
-"Cautery is for visible anterior bleeding points and is not bilateral.",
-"TXA is an adjunct (topical TXA has evidence), not definitive here.",
-"No evidence of benefit. Persistent bleeding despite pressure needs packing or a balloon."
-],
-"e": "About 90% of epistaxis is anterior (Little's area). Posterior bleeding is more common in older, hypertensive or anticoagulated patients. Escalation: first aid compression, then topical vasoconstrictor and anaesthetic, then cautery, then anterior pack, then posterior or dual-balloon pack, then ENT for sphenopalatine artery ligation or IR embolisation. Posterior packs carry risks of airway obstruction, hypoxia and the nasopulmonary reflex, so admit with monitoring. Anticoagulation reversal depends on severity.",
-"p": [
-"Topical TXA (e.g. 500 mg on a pledget) can help stop anterior bleeding (Zahed et al.).",
-"NoPAC trial (Reuben et al., 2021) found topical TXA was not superior to placebo for avoiding anterior packing; evidence is mixed."
-],
-"r": [
-"Rosen's Emergency Medicine (10th ed.) – Otolaryngology",
-"Tunkel DE et al. AAO-HNS Clinical practice guideline: Nosebleed (Epistaxis). 2020"
 ]
 },
 {
@@ -1046,8 +872,7 @@ null,
 "Sentinel bleeds often precede major haemorrhage: admit."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Otolaryngology",
-"ENT UK / local health service guidelines on post-tonsillectomy haemorrhage"
+"Mitchell RB et al. Clinical Practice Guideline: Tonsillectomy in Children (Update). Otolaryngol Head Neck Surg 2019;160(1 Suppl):S1–S42"
 ]
 },
 {
@@ -1082,7 +907,7 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Severe odontogenic infections",
-"Rosen's Emergency Medicine (10th ed.) – Oral medicine"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 70 Oral Medicine, pp 899–900"
 ]
 },
 {
@@ -1118,7 +943,8 @@ null,
 "r": [
 "Isbister GK et al. Randomized controlled trial of IM droperidol versus midazolam (DORM). Ann Emerg Med 2010",
 "Calver L et al. Droperidol v. haloperidol for sedation (DORM II). Br J Psychiatry 2015",
-"State health guidelines on acute severe behavioural disturbance in the ED (e.g. NSW Health, Queensland Health)"
+"State health guidelines on acute severe behavioural disturbance in the ED (e.g. NSW Health, Queensland Health)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 188 The Combative Patient, pp 2417–2418"
 ]
 },
 {
@@ -1230,7 +1056,8 @@ null,
 ],
 "r": [
 "NICE NG225: Self-harm: assessment, management and preventing recurrence (2022)",
-"RANZCP Clinical Practice Guidelines for the management of deliberate self-harm (2016)"
+"RANZCP Clinical Practice Guidelines for the management of deliberate self-harm (2016)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 115 Suicide, pp 1494–1495"
 ]
 },
 {
@@ -1264,7 +1091,8 @@ null,
 ],
 "r": [
 "Inouye SK et al. Clarifying confusion: the CAM. Ann Intern Med 1990",
-"Bellelli G et al. Validation of the 4AT. Age Ageing 2014"
+"Bellelli G et al. Validation of the 4AT. Age Ageing 2014",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 104 Delirium and Dementia, p 1402"
 ]
 },
 {
@@ -1343,42 +1171,8 @@ null,
 "r": [
 "Frerk C et al. Difficult Airway Society 2015 guidelines. Br J Anaesth 2015",
 "Chrimes N. The Vortex: a universal high-acuity implementation tool for emergency airway management. Br J Anaesth 2016",
-"ANZCA PG56 Guideline on equipment to manage difficult airways"
-]
-},
-{
-"id": "pro-02",
-"s": "proc",
-"t": "Laryngospasm during procedural sedation",
-"y": "scq",
-"d": "advanced",
-"g": [
-"procedure",
-"management"
-],
-"q": "During ketamine sedation for a forearm reduction, a 10-year-old develops stridor, then silent chest movement with falling SpO2. What is the correct initial management?",
-"o": [
-"Give more ketamine",
-"Jaw thrust with Larson's manoeuvre (pressure in the laryngospasm notch) and CPAP with 100% oxygen via bag-valve-mask; if refractory, deepen sedation (e.g. propofol) and give suxamethonium if needed",
-"Immediate cricothyroidotomy",
-"Nebulised salbutamol",
-"Naloxone"
-],
-"a": 1,
-"w": [
-"Further ketamine doesn't treat laryngospasm and may worsen secretions.",
-null,
-"Surgical airway is a last resort; laryngospasm usually responds to the first-line steps.",
-"Bronchospasm treatment does not address glottic closure.",
-"Ketamine is not an opioid."
-],
-"e": "Ketamine-associated laryngospasm occurs in about 0.3% of sedations. Risk factors: URTI, oropharyngeal procedures, high doses, and age < 3 months. Escalation: suction, airway manoeuvres, CPAP; then propofol to deepen; then suxamethonium (low dose 0.1–0.5 mg/kg, or full intubating dose 1–2 mg/kg) with BVM ventilation or intubation. Atropine for bradycardia in children. Prepare a full sedation set-up and a dedicated sedationist.",
-"p": [
-"Laryngospasm notch: behind the earlobe, between the mastoid and the condyle of the mandible."
-],
-"r": [
-"Green SM et al. Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update. Ann Emerg Med 2011",
-"ANZCA PG09(G) Guideline on procedural sedation (endorsed by ACEM)"
+"ANZCA PG56 Guideline on equipment to manage difficult airways",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 1 Airway, pp 10, 22"
 ]
 },
 {
@@ -1412,7 +1206,8 @@ null,
 "Needle decompression failure rates are high; be ready to do a finger thoracostomy."
 ],
 "r": [
-"ATLS Student Course Manual, 10th ed. (American College of Surgeons, 2018)"
+"ATLS Student Course Manual, 10th ed. (American College of Surgeons, 2018)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 439–440"
 ]
 },
 {
@@ -1447,7 +1242,8 @@ null,
 ],
 "r": [
 "ANZCA – Management of Severe Local Anaesthetic Toxicity (guideline/card)",
-"Association of Anaesthetists – Management of severe local anaesthetic toxicity (2010)"
+"Association of Anaesthetists – Management of severe local anaesthetic toxicity (2010)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 3 Pain Management, p 46"
 ]
 },
 {
@@ -1482,7 +1278,8 @@ null,
 ],
 "r": [
 "Chrimes N. The Vortex approach (vortexapproach.org). Br J Anaesth 2016",
-"ANZCA PG56 Guideline on equipment to manage difficult airways"
+"ANZCA PG56 Guideline on equipment to manage difficult airways",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 1 Airway, pp 8, 10"
 ]
 },
 {
@@ -1688,7 +1485,7 @@ null,
 "Low pretest probability plus a moderately specific test means many false positives (e.g. D-dimer in low-risk populations)."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Evidence-based medicine principles"
+"Straus SE, Glasziou P, Richardson WS, Haynes RB. Evidence-Based Medicine: How to Practice and Teach EBM, 5th ed. Elsevier 2018 – appraising diagnostic tests"
 ]
 },
 {
@@ -1721,7 +1518,7 @@ null,
 "Always ask: what is the baseline risk?"
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Evidence-based medicine principles"
+"Straus SE, Glasziou P, Richardson WS, Haynes RB. Evidence-Based Medicine: How to Practice and Teach EBM, 5th ed. Elsevier 2018 – appraising therapy (NNT)"
 ]
 }
 ]

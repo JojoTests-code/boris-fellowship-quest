@@ -31,7 +31,8 @@ null,
 ],
 "r": [
 "O'Brien S, Borland ML, et al. Australasian bronchiolitis guideline (PREDICT). J Paediatr Child Health 2019",
-"Franklin D et al. PARIS trial. NEJM 2018"
+"Franklin D et al. PARIS trial. NEJM 2018",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 169 Pediatric Respiratory Emergencies: Lower Airway Obstruction, pp 2126–2127"
 ]
 },
 {
@@ -67,7 +68,8 @@ null,
 ],
 "r": [
 "ISPAD Clinical Practice Consensus Guidelines 2022: DKA and HHS",
-"Kuppermann N et al. PECARN FLUID trial. NEJM 2018"
+"Kuppermann N et al. PECARN FLUID trial. NEJM 2018",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus and Disorders of Glucose Homeostasis, pp 1660–1661"
 ]
 },
 {
@@ -150,7 +152,8 @@ null,
 "r": [
 "Pantell RH et al. AAP Clinical Practice Guideline: febrile infants 8–60 days. Pediatrics 2021",
 "Therapeutic Guidelines: Antibiotic – Sepsis in neonates",
-"RCH Melbourne – Clinical Practice Guidelines: Febrile infant / Sepsis"
+"RCH Melbourne – Clinical Practice Guidelines: Febrile infant / Sepsis",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 167 Pediatric Fever, pp 2096, 2100"
 ]
 },
 {
@@ -185,7 +188,7 @@ null,
 "Recurrence after enema reduction occurs in about 10%."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Pediatric gastrointestinal disorders",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 172 Gastrointestinal Disorders, pp 2176–2177",
 "RCH Melbourne – Clinical Practice Guideline: Intussusception"
 ]
 },
@@ -222,7 +225,8 @@ null,
 ],
 "r": [
 "RCH Melbourne – Clinical Practice Guideline: Croup",
-"Therapeutic Guidelines: Respiratory – Croup"
+"Therapeutic Guidelines: Respiratory – Croup",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 168 Pediatric Respiratory Emergencies: Upper Airway Obstruction and Infections, p 2113"
 ]
 },
 {
@@ -258,7 +262,8 @@ null,
 ],
 "r": [
 "Babl FE et al. Australian and New Zealand guideline for mild to moderate head injuries in children (PREDICT). Emerg Med Australas 2021",
-"Kuppermann N et al. PECARN head injury rules. Lancet 2009"
+"Kuppermann N et al. PECARN head injury rules. Lancet 2009",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 38 Pediatric Trauma, p 315"
 ]
 },
 {
@@ -294,7 +299,8 @@ null,
 ],
 "r": [
 "Pierce MC et al. Validation of a clinical decision rule to predict abuse (TEN-4-FACESp). JAMA Netw Open 2021",
-"RCH Melbourne – Clinical Practice Guideline: Child abuse"
+"RCH Melbourne – Clinical Practice Guideline: Child abuse",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 845, 851"
 ]
 },
 {
@@ -330,44 +336,8 @@ null,
 "Discriminatory zone (hCG about 1500–3500 IU/L) for transvaginal ultrasound."
 ],
 "r": [
-"RANZCOG – Early pregnancy resources; NICE NG126 Ectopic pregnancy and miscarriage (2019, updated 2023)",
-"Rosen's Emergency Medicine (10th ed.) – Complications of early pregnancy"
-]
-},
-{
-"id": "obs-02",
-"s": "og",
-"t": "Eclampsia",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"drug-dosing",
-"rapid"
-],
-"q": "A woman at 35 weeks' gestation has a generalised seizure. BP 170/112. What is the first-line anticonvulsant regimen?",
-"o": [
-"Diazepam 10 mg IV, then phenytoin",
-"Magnesium sulfate 4 g IV over 15–20 minutes, then infusion 1 g/hour (with a further 2 g for a recurrent seizure)",
-"Levetiracetam 60 mg/kg",
-"Phenytoin 20 mg/kg",
-"Midazolam infusion"
-],
-"a": 1,
-"w": [
-"The Collaborative Eclampsia Trial showed magnesium is superior to diazepam and phenytoin.",
-null,
-"Levetiracetam is not first-line for eclampsia.",
-"Phenytoin is inferior to magnesium.",
-"Benzodiazepines may be used for a seizure that is not stopping, but magnesium is first-line."
-],
-"e": "Magnesium sulfate is first-line for eclampsia and seizure prophylaxis in severe pre-eclampsia. Monitor reflexes, RR and urine output; toxicity (loss of reflexes, then respiratory depression, then arrest) is treated with calcium gluconate 10% 10 mL IV. Control BP to < 160/110 (e.g. labetalol IV, hydralazine IV, oral nifedipine). Definitive treatment is delivery once the woman is stabilised. Eclampsia can occur up to several weeks postpartum.",
-"p": [
-"Patellar reflexes disappear at about 3.5–5 mmol/L of magnesium, before respiratory depression.",
-"Postpartum eclampsia is real: ask about recent delivery."
-],
-"r": [
-"SOMANZ Guideline for the management of hypertensive disorders of pregnancy 2014 (and updates)",
-"Collaborative Eclampsia Trial. Lancet 1995"
+"NICE NG126. Ectopic pregnancy and miscarriage: diagnosis and initial management (2019, updated 2023)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 178 Acute Complications of Pregnancy, pp 2285, 2287"
 ]
 },
 {
@@ -448,7 +418,8 @@ null,
 ],
 "r": [
 "RANZCOG Statement – Management of postpartum haemorrhage (C-Obs 43)",
-"WOMAN Trial Collaborators. Lancet 2017"
+"WOMAN Trial Collaborators. Lancet 2017",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 181 Labor and Delivery and Their Complications, pp 2347–2348"
 ]
 },
 {
@@ -483,43 +454,8 @@ null,
 ],
 "r": [
 "National Blood Authority – Prophylactic use of Rh D immunoglobulin in pregnancy care (2021)",
-"RANZCOG – Guidelines for the use of Rh(D) immunoglobulin (C-Obs 6)"
-]
-},
-{
-"id": "obs-05",
-"s": "og",
-"t": "Ovarian torsion",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"imaging",
-"ddx"
-],
-"q": "A 24-year-old has sudden severe right iliac fossa pain with vomiting. Ultrasound shows a 6 cm right ovarian cyst with arterial Doppler flow present. What is true?",
-"o": [
-"Normal Doppler flow excludes torsion",
-"Torsion remains possible; if clinical suspicion is high, urgent gynaecological review for diagnostic laparoscopy is indicated",
-"CT is the gold standard for torsion",
-"Torsion only occurs in postmenopausal women",
-"Torsion only occurs with cysts > 10 cm"
-],
-"a": 1,
-"w": [
-"Doppler flow is present in a significant proportion of surgically confirmed torsions (dual blood supply, intermittent torsion).",
-null,
-"Diagnosis is clinical plus ultrasound; definitive diagnosis is laparoscopic.",
-"It is most common in reproductive-aged women and children.",
-"Masses of 5–10 cm carry the highest risk; very large masses can be fixed in place."
-],
-"e": "Ovarian torsion is a surgical emergency for ovarian salvage. Ultrasound findings: an enlarged oedematous ovary, peripherally displaced follicles, a whirlpool sign, and free fluid. Doppler flow does not exclude torsion. Detorsion (laparoscopic) is preferred even when the ovary looks dark, because function often recovers.",
-"p": [
-"Sudden-onset unilateral pain with vomiting plus an adnexal mass: think torsion.",
-"In pregnancy, torsion risk is higher in the first trimester (corpus luteum cyst)."
-],
-"r": [
-"Rosen's Emergency Medicine (10th ed.) – Gynecological disorders",
-"RANZCOG resources – Acute gynaecology"
+"RANZCOG – Guidelines for the use of Rh(D) immunoglobulin (C-Obs 6)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 178 Acute Complications of Pregnancy, p 2293"
 ]
 },
 {
@@ -554,43 +490,8 @@ null,
 ],
 "r": [
 "van der Pol LM et al. Pregnancy-adapted YEARS algorithm (Artemis). NEJM 2019",
-"Konstantinides SV et al. ESC Guidelines for acute PE 2019"
-]
-},
-{
-"id": "inf-01",
-"s": "id",
-"t": "Septic shock – vasopressor",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"management",
-"rapid"
-],
-"q": "In adult septic shock with persistent hypotension after initial fluid resuscitation, what is the first-line vasopressor and target?",
-"o": [
-"Dopamine, target MAP 75",
-"Noradrenaline, target MAP ≥ 65 mmHg",
-"Adrenaline, target SBP 120",
-"Vasopressin as sole first-line agent, MAP 80",
-"Phenylephrine, MAP 60"
-],
-"a": 1,
-"w": [
-"Dopamine causes more arrhythmias than noradrenaline (SOAP II).",
-null,
-"Adrenaline is a second-line addition.",
-"Vasopressin is added to noradrenaline (VASST) rather than used first-line.",
-"MAP 60 is below the recommended target; phenylephrine is not first-line."
-],
-"e": "Surviving Sepsis 2021: noradrenaline first-line; add vasopressin (0.03 U/min) if MAP is inadequate on moderate-dose noradrenaline (about 0.25–0.5 mcg/kg/min), then adrenaline. Target MAP 65 (the 65 trial supports permissive targets in older patients). Peripheral noradrenaline is acceptable to avoid delay. Consider hydrocortisone 200 mg/day for ongoing vasopressor requirement (ADRENAL, APROCCHSS). Give antibiotics within 1 hour for shock, use balanced crystalloids, and reassess fluid responsiveness dynamically.",
-"p": [
-"Start peripheral noradrenaline early rather than drowning the patient in crystalloid.",
-"Lactate ≥ 2 with vasopressor requirement defines septic shock (Sepsis-3)."
-],
-"r": [
-"Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021",
-"Venkatesh B et al. ADRENAL trial. NEJM 2018"
+"Konstantinides SV et al. ESC Guidelines for acute PE 2019",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2276–2277"
 ]
 },
 {
@@ -626,7 +527,8 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Meningitis (eTG complete)",
-"de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. NEJM 2002"
+"de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. NEJM 2002",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1456–1457"
 ]
 },
 {
@@ -701,43 +603,8 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Necrotising skin and soft tissue infections",
-"Stevens DL et al. IDSA practice guideline for skin and soft tissue infections. Clin Infect Dis 2014"
-]
-},
-{
-"id": "inf-04",
-"s": "id",
-"t": "Febrile neutropenia",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"drug-dosing",
-"rapid"
-],
-"q": "A patient 10 days after chemotherapy has temperature 38.6 °C, neutrophils 0.2 × 10⁹/L, BP 110/70. What is the most appropriate initial antibiotic and timing?",
-"o": [
-"Oral amoxicillin–clavulanate after results",
-"Piperacillin–tazobactam 4.5 g IV within 60 minutes of presentation (door to needle), after blood cultures",
-"Vancomycin alone",
-"Ceftriaxone 1 g IV daily",
-"Wait for a culture result before starting antibiotics"
-],
-"a": 1,
-"w": [
-"Oral therapy is only for carefully selected low-risk patients (MASCC ≥ 21) after assessment.",
-null,
-"Vancomycin is only added for specific indications (line infection, MRSA, haemodynamic instability).",
-"Ceftriaxone lacks anti-pseudomonal cover.",
-"Delay increases mortality."
-],
-"e": "eTG and ANZ consensus: empirical anti-pseudomonal beta-lactam (piperacillin–tazobactam 4.5 g IV 6-hourly, or cefepime) within 60 minutes. Add gentamicin or vancomycin if septic shock or specific risks. Meropenem if there is known ESBL colonisation. MASCC score for risk stratification. Avoid PR exam and rectal temperatures.",
-"p": [
-"Febrile neutropenia: temp ≥ 38 °C and neutrophils < 1.0 × 10⁹/L (or < 0.5 expected).",
-"Door-to-antibiotic time is the key performance indicator."
-],
-"r": [
-"Therapeutic Guidelines: Antibiotic – Febrile neutropenia",
-"Lingaratnam S et al. Consensus guidelines for antimicrobial management of neutropenic fever. Intern Med J 2011 (and eviQ resources)"
+"Stevens DL et al. IDSA practice guideline for skin and soft tissue infections. Clin Infect Dis 2014",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 137 Skin and Soft Tissue Infections, p 1860"
 ]
 },
 {
@@ -773,43 +640,8 @@ null,
 ],
 "r": [
 "Therapeutic Guidelines: Antibiotic – Malaria",
-"Dondorp AM et al. AQUAMAT. Lancet 2010"
-]
-},
-{
-"id": "inf-06",
-"s": "id",
-"t": "Melioidosis",
-"y": "scq",
-"d": "advanced",
-"g": [
-"scenario",
-"ddx"
-],
-"q": "In the wet season in Darwin, a 55-year-old man with diabetes and heavy alcohol use presents with pneumonia and septic shock. Which empirical antibiotic regimen best covers the most important regional pathogen?",
-"o": [
-"Ceftriaxone plus azithromycin",
-"Meropenem (plus additional cover per local guideline, e.g. for MRSA or atypicals)",
-"Amoxicillin",
-"Doxycycline alone",
-"Gentamicin alone"
-],
-"a": 1,
-"w": [
-"Burkholderia pseudomallei is intrinsically resistant to ceftriaxone, so ceftriaxone is not reliable.",
-null,
-"Amoxicillin lacks activity.",
-"Doxycycline is used in eradication with TMP-SMX, not in acute severe sepsis.",
-"B. pseudomallei is resistant to aminoglycosides."
-],
-"e": "Melioidosis (Burkholderia pseudomallei) is endemic in tropical northern Australia; risk factors are diabetes, hazardous alcohol use, CKD and immunosuppression, with exposure to soil and water in the wet season. It presents as pneumonia, sepsis, abscesses (prostate, spleen, liver), or neurological disease. Empirical therapy in the Top End for severe community-acquired pneumonia or sepsis in the wet season includes meropenem (or ceftazidime). The intensive phase is at least 2 weeks IV, then eradication with TMP-SMX for 3–6 months.",
-"p": [
-"Gentamicin resistance and colistin resistance are microbiology clues.",
-"Prostatic abscess is common in men: image if bacteraemic."
-],
-"r": [
-"Therapeutic Guidelines: Antibiotic – Melioidosis",
-"Currie BJ et al. Darwin Prospective Melioidosis Study. Lancet Glob Health 2021"
+"Dondorp AM et al. AQUAMAT. Lancet 2010",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 133 Parasitic Infections, pp 1773, 1776"
 ]
 },
 {
@@ -844,87 +676,8 @@ null,
 ],
 "r": [
 "ASHM – National guidelines for post-exposure prophylaxis after non-occupational and occupational exposure to HIV (2nd ed.)",
-"Australian Immunisation Handbook – Hepatitis B"
-]
-},
-{
-"id": "inf-08",
-"s": "id",
-"t": "Fever in the returned traveller",
-"y": "saq",
-"d": "intermediate",
-"g": [
-"ddx",
-"scenario"
-],
-"q": "A 30-year-old has a fever 12 days after returning from Bali. List four important differential diagnoses and your initial investigations (8 marks).",
-"m": [
-[
-"Malaria (must be excluded in anyone who travelled to an endemic area; Bali is low-risk but Indonesia overall is endemic)",
-1,
-[
-"malaria"
-]
-],
-[
-"Dengue (common in Bali; leukopenia, thrombocytopenia, rash; warning signs)",
-1,
-[
-"dengue"
-]
-],
-[
-"Enteric fever (typhoid or paratyphoid)",
-1,
-[
-"typhoid",
-"enteric",
-"paratyphoid"
-]
-],
-[
-"Others: rickettsial infection, leptospirosis, influenza or COVID-19, measles, HIV seroconversion, chikungunya, Zika",
-1,
-[
-"rickett",
-"lepto",
-"influenza",
-"covid",
-"measles",
-"hiv",
-"chikungunya",
-"zika"
-]
-],
-[
-"Thick and thin blood films ± rapid antigen test (repeat if negative, at least 3 sets over 24–48 hours)",
-2,
-[
-"film",
-"smear",
-"thick",
-"rapid antigen"
-]
-],
-[
-"FBC, LFTs, U&E, blood cultures, dengue NS1 antigen and serology, urinalysis, CXR as indicated",
-2,
-[
-"fbc",
-"blood culture",
-"ns1",
-"serology",
-"lft"
-]
-]
-],
-"e": "Take a structured travel history: destination, dates, activities (freshwater, animals, sexual contacts, rural stays), vaccination and malaria prophylaxis. Incubation periods help: dengue is under 14 days, while malaria can present months later. Also consider non-travel causes. Notify public health for notifiable diseases. In dengue, avoid NSAIDs and monitor for warning signs.",
-"p": [
-"Fever plus thrombocytopenia in a returned traveller: dengue or malaria first."
-],
-"r": [
-"Therapeutic Guidelines: Antibiotic – Fever in the returned traveller",
-"CDC Yellow Book – Post-travel evaluation"
+"Australian Immunisation Handbook – Hepatitis B",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 132 HIV Infection and AIDS, pp 1765–1766"
 ]
 },
 {
@@ -958,43 +711,8 @@ null,
 "Rebound hyperkalaemia after 4–6 hours is common: plan removal."
 ],
 "r": [
-"UK Kidney Association – Clinical practice guidelines: Treatment of acute hyperkalaemia in adults (2023)"
-]
-},
-{
-"id": "ren-02",
-"s": "renal",
-"t": "Symptomatic hyponatraemia",
-"y": "scq",
-"d": "advanced",
-"g": [
-"drug-dosing",
-"scenario"
-],
-"q": "A 70 kg woman, after a marathon, is seizing with Na+ 118 mmol/L. What is the most appropriate treatment?",
-"o": [
-"0.9% saline at 100 mL/hour",
-"3% hypertonic saline 150 mL (about 2 mL/kg) IV over 10–20 minutes, repeated up to twice until symptoms improve (aim for a 4–6 mmol/L rise), limiting correction to < 10 mmol/L in the first 24 hours",
-"Fluid restriction",
-"Tolvaptan",
-"Desmopressin"
-],
-"a": 1,
-"w": [
-"Isotonic saline will not rapidly increase Na+ and may worsen hyponatraemia in SIADH-like states.",
-null,
-"Fluid restriction is too slow for life-threatening symptoms.",
-"Vaptans are not used for emergency treatment and risk overcorrection.",
-"Desmopressin is used in 'clamp' strategies to prevent overcorrection, not as initial therapy here."
-],
-"e": "Severe symptomatic hyponatraemia (seizures, coma, cardiorespiratory distress) means cerebral oedema, and hypertonic saline boluses are lifesaving. Raising Na+ by 4–6 mmol/L typically resolves symptoms. Limit correction to 8–10 mmol/L in 24 hours (8 mmol/L in high-risk ODS patients: alcohol, malnutrition, hypokalaemia, liver disease). Exercise-associated hyponatraemia often involves a non-osmotic ADH effect with overdrinking. The SALSA trial supports rapid intermittent bolus over slow continuous infusion.",
-"p": [
-"Monitor sodium every 2–4 hours; overcorrection risks osmotic demyelination.",
-"Watch for aquaresis after the cause resolves, which causes a rapid rise."
-],
-"r": [
-"Spasovski G et al. European clinical practice guideline on hyponatraemia. Eur J Endocrinol 2014",
-"Baek SH et al. SALSA trial. JAMA Intern Med 2021"
+"UK Kidney Association – Clinical practice guidelines: Treatment of acute hyperkalaemia in adults (2023)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, p 1638"
 ]
 },
 {
@@ -1061,7 +779,7 @@ null,
 ],
 "r": [
 "Bosch X et al. Rhabdomyolysis and acute kidney injury. NEJM 2009",
-"Rosen's Emergency Medicine (10th ed.) – Rhabdomyolysis"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 127 Rhabdomyolysis, pp 1670, 1673"
 ]
 },
 {
@@ -1096,7 +814,8 @@ null,
 ],
 "r": [
 "eviQ – Hypercalcaemia of malignancy (Cancer Institute NSW)",
-"Therapeutic Guidelines: Endocrinology – Hypercalcaemia"
+"Therapeutic Guidelines: Endocrinology – Hypercalcaemia",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1624–1625"
 ]
 },
 {
@@ -1130,7 +849,7 @@ null,
 "Correct the anion gap for albumin: add 2.5 for every 10 g/L below 40."
 ],
 "r": [
-"Rosen's Emergency Medicine (10th ed.) – Acid–base disorders",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 124 Acid-Base Disorders, p 1635",
 "Kraut JA, Madias NE. Serum anion gap. Clin J Am Soc Nephrol 2007"
 ]
 },
@@ -1165,7 +884,8 @@ null,
 ],
 "r": [
 "STARRT-AKI Investigators. NEJM 2020",
-"KDIGO Clinical Practice Guideline for Acute Kidney Injury"
+"KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 97 Renal Failure, p 1307"
 ]
 },
 {
@@ -1200,7 +920,8 @@ null,
 "Look for the precipitant: infection, missed insulin, MI, SGLT2 inhibitor."
 ],
 "r": [
-"ADS / Australian Diabetes Society – DKA resources; Joint British Diabetes Societies – Management of DKA in adults (2023)"
+"Joint British Diabetes Societies Inpatient Care Group. The management of diabetic ketoacidosis in adults (2023)",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus and Disorders of Glucose Homeostasis, p 1660"
 ]
 },
 {
@@ -1236,7 +957,8 @@ null,
 ],
 "r": [
 "Australian Diabetes Society – Alert: Periprocedural diabetic ketoacidosis with SGLT2 inhibitor use (updated)",
-"Joint British Diabetes Societies – Management of DKA in adults"
+"Joint British Diabetes Societies – Management of DKA in adults",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus and Disorders of Glucose Homeostasis, p 1658"
 ]
 },
 {
@@ -1308,8 +1030,8 @@ null,
 "Think adrenal crisis in hypotension refractory to pressors in patients on long-term steroids."
 ],
 "r": [
-"Endocrine Society of Australia / ANZSPED – Adrenal insufficiency resources",
-"Husebye ES et al. Adrenal insufficiency. Lancet 2021"
+"Husebye ES et al. Adrenal insufficiency. Lancet 2021",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, p 1692"
 ]
 },
 {
@@ -1344,7 +1066,8 @@ null,
 ],
 "r": [
 "Ross DS et al. ATA Guidelines for the diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis 2016",
-"Therapeutic Guidelines: Endocrinology – Thyroid storm"
+"Therapeutic Guidelines: Endocrinology – Thyroid storm",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, pp 1680, 1683"
 ]
 },
 {
@@ -1378,7 +1101,7 @@ null,
 ],
 "r": [
 "Jonklaas J et al. ATA Guidelines for the treatment of hypothyroidism 2014",
-"Rosen's Emergency Medicine (10th ed.) – Thyroid and adrenal disorders"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 128 Thyroid and Adrenal Disorders, pp 1687–1689"
 ]
 },
 {
@@ -1412,7 +1135,8 @@ null,
 "Feed the patient if conscious; avoid overly concentrated dextrose boluses where possible (use 10% infusion)."
 ],
 "r": [
-"Murray L et al. Toxicology Handbook (4th ed.) – Sulfonylureas"
+"Murray L et al. Toxicology Handbook (4th ed.) – Sulfonylureas",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus and Disorders of Glucose Homeostasis, p 1656"
 ]
 }
 ]

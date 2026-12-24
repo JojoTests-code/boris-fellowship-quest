@@ -251,7 +251,7 @@ null,
 "UTI is the most common serious bacterial infection in febrile infants."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 167 Pediatric Fever, p 2096; Ch 174 Genitourinary and Renal Tract Disorders",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 167 Pediatric Fever, p 2096; Ch 174 Genitourinary and Renal Tract Disorders, pp 2211–2212",
 "Kaufman J et al. Quick-Wee: faster clean catch urine collection. BMJ 2017"
 ]
 },
@@ -670,39 +670,6 @@ null,
 ]
 },
 {
-"id": "pae-29",
-"s": "paeds",
-"t": "Septic arthritis vs transient synovitis",
-"y": "scq",
-"d": "advanced",
-"g": [
-"msk",
-"infection"
-],
-"q": "Which combination most strongly suggests septic arthritis of the hip rather than transient synovitis in a limping child?",
-"o": [
-"Recent URTI and afebrile",
-"Fever over 38.5 °C, non-weight-bearing, raised WCC and ESR/CRP",
-"Age 5 and mild limp",
-"Pain worse at night only"
-],
-"a": 1,
-"w": [
-"Suggests transient synovitis.",
-null,
-"Typical of transient synovitis.",
-"Night pain suggests tumour or osteoid osteoma, not septic arthritis."
-],
-"e": "Kocher criteria: fever, non-weight-bearing, ESR over 40, WCC over 12. CRP over 20 mg/L adds value. Rosen's describes distinguishing these. Ultrasound shows an effusion; aspiration confirms. Septic arthritis needs washout and IV antibiotics.",
-"p": [
-"Kingella kingae is a common cause in under-4s."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 176 Musculoskeletal Disorders, p 2263",
-"Kocher MS et al. J Bone Joint Surg Am 1999"
-]
-},
-{
 "id": "pae-30",
 "s": "paeds",
 "t": "Supracondylar fracture",
@@ -923,39 +890,6 @@ null,
 ]
 },
 {
-"id": "pae-37",
-"s": "paeds",
-"t": "Neonatal resuscitation",
-"y": "scq",
-"d": "advanced",
-"g": [
-"neonate",
-"resus"
-],
-"q": "A term newborn is apnoeic with HR 50 despite 30 seconds of effective ventilation. What next?",
-"o": [
-"Continue ventilation alone",
-"Start chest compressions at a 3:1 ratio with ventilation, increase oxygen to 100%",
-"Adrenaline immediately",
-"Continue ventilation alone and reassess in 2 minutes"
-],
-"a": 1,
-"w": [
-"HR under 60 despite effective ventilation needs compressions.",
-null,
-"Adrenaline follows if HR stays under 60 after compressions.",
-"An HR below 60 despite effective ventilation needs compressions. Waiting worsens hypoxic injury."
-],
-"e": "ANZCOR neonatal: dry, stimulate, airway; if apnoeic or HR under 100, ventilate. If HR under 60 despite 30 seconds of effective ventilation, start compressions (3:1, 120 events/min). Adrenaline 10–30 µg/kg IV if HR remains under 60. Effective ventilation is the most important step.",
-"p": [
-"Check ventilation (MR SOPA) before compressions."
-],
-"r": [
-"ANZCOR Guideline 13.4 – Airway Management and Mask Ventilation of the Newborn; 13.6 – Chest Compressions during Resuscitation of the Newborn",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 181 Labor and Delivery, pp 2335, 2337"
-]
-},
-{
 "id": "pae-38",
 "s": "paeds",
 "t": "Bronchiolitis – what not to do",
@@ -985,37 +919,6 @@ null,
 "r": [
 "O'Brien S et al. Australasian bronchiolitis guideline. J Paediatr Child Health 2019",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 169 Lower Airway Obstruction, p 2118"
-]
-},
-{
-"id": "pae-39",
-"s": "paeds",
-"t": "Henoch-Schönlein purpura",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"vasculitis"
-],
-"q": "A 6-year-old has palpable purpura on the buttocks and legs, abdominal pain and knee pain. Platelets are normal. What complication should be monitored for?",
-"o": [
-"Thrombocytopenia",
-"Renal involvement (haematuria, proteinuria, hypertension) and intussusception",
-"Liver failure",
-"Pancreatitis"
-],
-"a": 1,
-"w": [
-"Platelets are normal in HSP.",
-null,
-"IgA vasculitis affects the skin, joints, gut and kidneys, not the liver.",
-"Abdominal pain in HSP is usually from vasculitis or intussusception, not pancreatitis."
-],
-"e": "IgA vasculitis (HSP): purpura, arthritis, abdominal pain, renal involvement. Rosen's lists HSP as a cause of abdominal pain and GI problems. Complications: intussusception (often ileo-ileal), nephritis. Follow up urinalysis and BP for 6–12 months.",
-"p": [
-"Normal platelets with purpura in a child: think HSP."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 172 Gastrointestinal Disorders, pp 2168, 2172"
 ]
 },
 {
@@ -1175,39 +1078,8 @@ null,
 ],
 "r": [
 "Weiss SL et al. Surviving Sepsis Campaign international guidelines for children. Pediatr Crit Care Med 2020",
-"ANZCOR Guideline 12.4"
-]
-},
-{
-"id": "pae-45",
-"s": "paeds",
-"t": "Paediatric ETT sizing",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"airway",
-"resus"
-],
-"q": "What cuffed endotracheal tube size is appropriate for a 6-year-old?",
-"o": [
-"3.0",
-"5.0 (age/4 + 3.5)",
-"7.0",
-"4.0 uncuffed only"
-],
-"a": 1,
-"w": [
-"3.0 suits a term neonate.",
-null,
-"7.0 is an adult female size, too large for a 6-year-old.",
-"Cuffed tubes are now preferred."
-],
-"e": "Cuffed ETT internal diameter: (age/4) + 3.5. Uncuffed: (age/4) + 4. Depth (oral): age/2 + 12 cm. Cuffed tubes reduce the need for tube changes and are now standard (ANZCOR, APLS).",
-"p": [
-"Have a size above and below ready."
-],
-"r": [
-"ANZCOR Guideline 12.6 – Techniques in Paediatric Advanced Life Support"
+"ANZCOR Guideline 12.4",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 10 Pediatric Resuscitation, p 106"
 ]
 },
 {
@@ -1271,7 +1143,8 @@ null,
 ],
 "r": [
 "Kuppermann N et al. Clinical trial of fluid infusion rates for pediatric DKA. NEJM 2018",
-"ISPAD Clinical Practice Consensus Guidelines 2022: DKA"
+"ISPAD Clinical Practice Consensus Guidelines 2022: DKA",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 126 Diabetes Mellitus and Disorders of Glucose Homeostasis, p 1660"
 ]
 },
 {

@@ -546,40 +546,6 @@ null,
 ]
 },
 {
-"id": "hae-18",
-"s": "haemonc",
-"t": "Febrile neutropenia",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"oncology",
-"sepsis"
-],
-"q": "A patient 10 days after chemotherapy has temperature 38.4 °C. Neutrophils are 0.3. They look well. What is the management?",
-"o": [
-"Wait for cultures before antibiotics",
-"Empirical broad-spectrum antibiotics (e.g. piperacillin–tazobactam) within 60 minutes of arrival, after cultures; risk-stratify (MASCC)",
-"Oral antibiotics and discharge immediately",
-"Paracetamol and review tomorrow"
-],
-"a": 1,
-"w": [
-"Delay increases mortality.",
-null,
-"Possible later only for low-risk patients after assessment, per protocol.",
-"Febrile neutropenia needs antibiotics within 60 minutes, even in well-looking patients."
-],
-"e": "Febrile neutropenia is an oncological emergency. Rosen's describes infection in neutropenic patients. Australian eviQ and Therapeutic Guidelines support antibiotics within 1 hour. Add vancomycin for line infection, MRSA or haemodynamic instability.",
-"p": [
-"Chemo + fever = antibiotics within the hour."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1618–1619",
-"eviQ. Immediate management of neutropenic fever (Cancer Institute NSW)",
-"Therapeutic Guidelines: Antibiotic – Febrile neutropenia"
-]
-},
-{
 "id": "hae-19",
 "s": "haemonc",
 "t": "Tumour lysis syndrome",
@@ -609,38 +575,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1621–1622"
-]
-},
-{
-"id": "hae-20",
-"s": "haemonc",
-"t": "Hypercalcaemia of malignancy",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"oncology",
-"electrolytes"
-],
-"q": "A patient with metastatic breast cancer is confused with corrected calcium 3.6 mmol/L. What is first-line treatment?",
-"o": [
-"Furosemide first",
-"IV normal saline rehydration, then a bisphosphonate (e.g. zoledronic acid); denosumab or calcitonin in selected cases",
-"Calcium gluconate",
-"Thiazide"
-],
-"a": 1,
-"w": [
-"Only after rehydration, if fluid overloaded.",
-null,
-"Calcium worsens hypercalcaemia.",
-"Thiazides reduce calcium excretion and raise calcium."
-],
-"e": "Rosen's describes hypercalcaemia of malignancy (often PTHrP mediated). Bisphosphonates take 2–4 days to act; calcitonin works within hours. Check renal function for bisphosphonate dosing.",
-"p": [
-"Rehydrate first."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1623–1625"
 ]
 },
 {
@@ -767,7 +701,8 @@ null,
 ],
 "r": [
 "Key NS et al. ASCO guideline: VTE prophylaxis and treatment in cancer. J Clin Oncol 2023",
-"Agnelli G et al. Apixaban for cancer-associated VTE (CARAVAGGIO). NEJM 2020"
+"Agnelli G et al. Apixaban for cancer-associated VTE (CARAVAGGIO). NEJM 2020",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 88 Pulmonary Embolism and Deep Vein Thrombosis, p 1161"
 ]
 },
 {

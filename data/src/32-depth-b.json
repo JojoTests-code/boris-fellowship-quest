@@ -769,36 +769,35 @@ null,
 },
 {
 "id": "pro-53",
-"s": "proc",
-"t": "Intubating severe metabolic acidosis",
+"s": "tox",
+"t": "Chronic salicylate toxicity",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"airway",
-"physiology",
-"rsi"
+"salicylate",
+"older adult"
 ],
-"q": "A patient with severe salicylate toxicity (pH 7.18, PaCO2 18 mmHg, RR 40) deteriorates and needs intubation. What is the most important physiological consideration?",
+"q": "An 80-year-old on regular high-dose aspirin for arthritis has confusion, tachypnoea, fever and a mixed respiratory alkalosis and metabolic acidosis. Her salicylate level is only modestly raised. What is correct?",
 "o": [
-"Standard ventilator settings (RR 14, VT 6 mL/kg)",
-"Avoid apnoea and match the pre-intubation minute ventilation (high RR, consider awake or minimal-apnoea approach); monitor VBG; consider bicarbonate before/at intubation; plan for haemodialysis",
-"No special considerations",
-"Use suxamethonium to shorten apnoea and then hypoventilate"
+"A modest level excludes significant salicylate toxicity",
+"Chronic salicylate toxicity can be severe at lower levels and is often misdiagnosed as sepsis or delirium; treat clinically, including haemodialysis if indicated",
+"Give activated charcoal and discharge",
+"Treat as alcohol withdrawal"
 ],
 "a": 1,
 "w": [
-"Normal minute ventilation causes a rapid fall in pH, with cardiovascular collapse and, in salicylate toxicity, more drug entering the CNS.",
+"In chronic toxicity, levels correlate poorly with severity; patients can be very sick at moderate levels.",
 null,
-"Peri-intubation arrest is common.",
-"Hypoventilation is the core problem."
+"Charcoal has little role in chronic toxicity, and discharge would be dangerous.",
+"The acid–base pattern and history point to salicylate toxicity, not withdrawal."
 ],
-"e": "In the physiologically difficult airway, severe metabolic acidosis depends on respiratory compensation. Even brief apnoea can cause catastrophic acidaemia. Rosen's discusses haemodynamic and metabolic optimisation before RSI. In salicylate toxicity, avoid intubation where possible, and dialyse early.",
+"e": "Rosen's notes that ageing predisposes to toxicity from chronic therapeutic ingestion, and that morbidity and mortality rise with delayed diagnosis in older patients. Chronic toxicity presents with confusion, fever, tachypnoea and non-cardiogenic pulmonary oedema, mimicking sepsis, delirium or other illness. Serum concentrations are lower than in acute overdose for the same severity. Treat with urinary alkalinisation and potassium. Have a low threshold for haemodialysis (altered mental state, pulmonary oedema, renal failure).",
 "p": [
-"Breathing for the acidosis: don't take it away."
+"Older adult on aspirin with confusion + mixed acid–base disorder: check salicylate."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 1 Airway, pp 12, 15",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 149 Aspirin and Nonsteroidal Agents, p 1966"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 149 Aspirin and Nonsteroidal Agents, pp 1965–1966",
+"Juurlink DN et al. EXTRIP recommendations for salicylate poisoning. Ann Emerg Med 2015"
 ]
 },
 {
@@ -867,40 +866,6 @@ null,
 "Prekker ME et al. Video versus direct laryngoscopy for tracheal intubation of critically ill adults. N Engl J Med 2023;389:418–429",
 "Driver BE et al. Effect of use of a bougie vs endotracheal tube with stylet on successful intubation on the first attempt among critically ill patients (BOUGIE). JAMA 2021;326:2488–2497",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 1 Airway, p 18"
-]
-},
-{
-"id": "pro-56",
-"s": "proc",
-"t": "Resuscitative hysterotomy",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"procedure",
-"pregnancy",
-"cardiac-arrest"
-],
-"q": "A woman at about 32 weeks' gestation (fundus well above the umbilicus) arrests in the ED. CPR with manual left uterine displacement is under way. When should resuscitative hysterotomy begin?",
-"o": [
-"Only after 30 minutes of failed CPR",
-"Start preparing immediately and perform it by about 4 minutes after arrest if no ROSC, aiming for delivery by 5 minutes, primarily to improve maternal resuscitation",
-"Only if fetal heart is present on ultrasound",
-"Only once the patient reaches the operating theatre"
-],
-"a": 1,
-"w": [
-"Hysterotomy aims for delivery within about 5 minutes of arrest. 30 minutes is far too late.",
-null,
-"Do not delay for fetal assessment. The main purpose is maternal benefit.",
-"Transfer wastes critical minutes. Do it where the arrest is happening."
-],
-"e": "Relieving aortocaval compression improves the effectiveness of maternal CPR. The '4-minute rule' applies when the uterus is at or above the umbilicus (about 20 weeks or more). Use a scalpel, a vertical midline incision, and don't move the patient.",
-"p": [
-"Uterus at the umbilicus + arrest = knife by 4 minutes."
-],
-"r": [
-"Jeejeebhoy FM et al. Cardiac arrest in pregnancy: a scientific statement from the American Heart Association. Circulation 2015;132:1747–1773",
-"ANZCOR Guideline 11.10 (Resuscitation in special circumstances) — pregnancy"
 ]
 },
 {
@@ -1213,40 +1178,6 @@ null,
 "r": [
 "Jaber S et al. Sodium bicarbonate therapy for patients with severe metabolic acidaemia in the intensive care unit (BICAR-ICU). Lancet 2018;392:31–40",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 124 Acid-Base Disorders, pp 1632–1635"
-]
-},
-{
-"id": "ren-54",
-"s": "renal",
-"t": "Cardiac arrest in a dialysis patient",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"dialysis",
-"hyperkalaemia",
-"cardiac-arrest"
-],
-"q": "A haemodialysis patient who missed two sessions arrests in the waiting room with a wide-complex bradycardia progressing to PEA. What is the most important specific intervention alongside ACLS?",
-"o": [
-"Amiodarone 300 mg",
-"Empirical IV calcium (e.g. 10 mL 10% calcium chloride) plus insulin–dextrose and bicarbonate, with early dialysis/ECPR consideration; avoid using the fistula arm for BP but it may be used for access in arrest",
-"Atropine only",
-"Thrombolysis"
-],
-"a": 1,
-"w": [
-"Not first-line in suspected hyperkalaemic arrest.",
-null,
-"Atropine doesn't stabilise the myocardium in hyperkalaemic arrest. Calcium does.",
-"Not indicated without suspicion of PE."
-],
-"e": "Hyperkalaemia is the leading reversible cause of arrest in dialysis patients. Give calcium empirically. Rosen's notes the cardiac arrest risk in renal failure. Intradialytic arrests can be treated with dialysis, and some centres continue dialysis during CPR. The fistula is a lifeline, so protect it, but in arrest any access is acceptable.",
-"p": [
-"Dialysis patient + arrest = calcium now."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 97 Renal Failure, pp 1299–1303",
-"ANZCOR Guideline 11.10 – Resuscitation in special circumstances (electrolyte disorders)"
 ]
 },
 {

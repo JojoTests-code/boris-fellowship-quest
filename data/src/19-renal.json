@@ -189,38 +189,6 @@ null,
 ]
 },
 {
-"id": "ren-13",
-"s": "renal",
-"t": "Severe symptomatic hyponatraemia",
-"y": "scq",
-"d": "advanced",
-"g": [
-"sodium"
-],
-"q": "A marathon runner has Na 118 and a seizure. What is the treatment?",
-"o": [
-"Fluid restriction",
-"3% hypertonic saline 100–150 mL IV bolus over 10–20 min, repeated up to 2–3 times until symptoms improve (target rise about 4–6 mmol/L)",
-"Normal saline 2 L",
-"Furosemide"
-],
-"a": 1,
-"w": [
-"Too slow for a seizure.",
-null,
-"Can worsen exercise-associated hyponatraemia (SIADH-like).",
-"Furosemide doesn't raise sodium rapidly enough. Symptomatic acute hyponatraemia needs hypertonic saline."
-],
-"e": "Severe symptoms (seizure, coma) need hypertonic saline. A rise of 4–6 mmol/L usually stops the symptoms. Exercise-associated hyponatraemia is acute, so the risk of osmotic demyelination is lower, but still limit the total correction.",
-"p": [
-"A rise of 5 mmol/L is often enough to stop seizures."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, pp 1642–1644",
-"Hew-Butler T et al. Exercise-Associated Hyponatremia Consensus. Clin J Sport Med 2015"
-]
-},
-{
 "id": "ren-14",
 "s": "renal",
 "t": "Hyperglycaemia and sodium",
@@ -312,38 +280,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, pp 1641, 1644"
-]
-},
-{
-"id": "ren-17",
-"s": "renal",
-"t": "Hypercalcaemia management",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"calcium",
-"oncology"
-],
-"q": "A patient with metastatic breast cancer has corrected calcium of 3.6 mmol/L and confusion. What is the treatment?",
-"o": [
-"Furosemide first",
-"IV normal saline rehydration, then IV bisphosphonate (zoledronic acid); calcitonin for rapid short-term effect; treat the cause",
-"Calcium gluconate",
-"Oral fluids only"
-],
-"a": 1,
-"w": [
-"Use loop diuretics only after rehydration, if at all.",
-null,
-"Giving calcium worsens hypercalcaemia.",
-"Severe symptomatic hypercalcaemia needs IV fluids and bisphosphonates."
-],
-"e": "Hypercalcaemia causes polyuria, which leads to dehydration and worsens the hypercalcaemia. Rosen's lists bisphosphonates, calcitonin and steroids (for granulomatous disease and lymphoma). Bisphosphonates take 2–4 days to work. Denosumab is an option in renal impairment. Use dialysis for severe cases with renal failure.",
-"p": [
-"'Bones, stones, groans, moans' and a short QT."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 125 Electrolyte Disorders, pp 1645–1646"
 ]
 },
 {
@@ -913,7 +849,7 @@ null,
 "First renal colic over 50: scan the aorta."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1129–1137; Ch 99 Selected Urologic Problems"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1129–1137; Ch 99 Selected Urologic Problems, pp 1336–1337"
 ]
 },
 {
@@ -1041,70 +977,6 @@ null,
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 99 Selected Urologic Problems, pp 1342–1343",
 "Therapeutic Guidelines: Antibiotic – Epididymo-orchitis"
-]
-},
-{
-"id": "ren-40",
-"s": "renal",
-"t": "Pulmonary-renal syndrome",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"aki",
-"vasculitis"
-],
-"q": "A 30-year-old has haemoptysis, haematuria with red cell casts and rapidly rising creatinine. What is the likely category of disease?",
-"o": [
-"Pneumonia with sepsis",
-"Pulmonary-renal syndrome (anti-GBM disease or ANCA vasculitis); urgent nephrology, ANCA/anti-GBM, likely steroids/plasma exchange",
-"PE",
-"Lung cancer"
-],
-"a": 1,
-"w": [
-"Doesn't explain the red cell casts.",
-null,
-"PE doesn't cause haematuria with red cell casts or rapidly progressive GN.",
-"An acute presentation with red cell casts is pulmonary-renal syndrome, not malignancy."
-],
-"e": "Rosen's lists Goodpasture's syndrome and Wegener's granulomatosis among intrinsic renal causes of AKI. Rapidly progressive glomerulonephritis with pulmonary haemorrhage needs urgent immunosuppression; delays lead to permanent renal loss.",
-"p": [
-"Red cell casts = glomerular disease."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 97 Renal Failure, p 1293"
-]
-},
-{
-"id": "ren-41",
-"s": "renal",
-"t": "Tumour lysis syndrome",
-"y": "scq",
-"d": "advanced",
-"g": [
-"oncology",
-"electrolytes"
-],
-"q": "A patient started chemotherapy for Burkitt lymphoma 2 days ago and now has AKI. Which electrolyte pattern is expected?",
-"o": [
-"Low potassium, low phosphate",
-"High potassium, high phosphate, high uric acid, low calcium",
-"High calcium",
-"Normal electrolytes"
-],
-"a": 1,
-"w": [
-"Tumour lysis releases potassium and phosphate, so both rise.",
-null,
-"Calcium falls as phosphate binds it.",
-"Tumour lysis causes characteristic derangements."
-],
-"e": "Rosen's describes acute tumour lysis syndrome: cell death releases potassium, phosphate and nucleic acids (converted to uric acid). Prevention: hydration, allopurinol or rasburicase. Treatment: aggressive fluids, treat hyperkalaemia, rasburicase, dialysis if needed. Urinary alkalinisation is no longer recommended (it promotes calcium phosphate precipitation).",
-"p": [
-"High-risk: bulky haematological cancers with high cell turnover."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 123 Selected Oncologic Emergencies, pp 1621–1622"
 ]
 },
 {

@@ -260,33 +260,33 @@ null,
 {
 "id": "tox-74",
 "s": "tox",
-"t": "Caustic ingestion – airway",
+"t": "Acid vs alkali ingestion",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"caustic",
-"airway"
+"caustics",
+"pathophysiology"
 ],
-"q": "An adult ingested concentrated alkali drain cleaner and has stridor, drooling and voice change. What is the priority?",
+"q": "Why do strong alkali ingestions typically cause deeper oesophageal injury than acid ingestions?",
 "o": [
-"Neutralise with acid",
-"Early airway control (awake fibreoptic if possible, surgical airway ready); avoid blind intubation; no emesis or charcoal",
-"Dilute with large volumes of water",
-"Charcoal"
+"Alkalis are always ingested in smaller volumes",
+"Alkalis cause liquefactive necrosis with saponification, which lets them penetrate deeply; acids cause coagulation necrosis with a limiting eschar",
+"Acids are neutralised by saliva",
+"Alkalis are absorbed systemically before reaching the stomach"
 ],
 "a": 1,
 "w": [
-"Neutralisation causes an exothermic reaction and worsens injury.",
+"Volume isn't the explanation; even small amounts of strong alkali cause deep injury.",
 null,
-"Small sips only, if anything.",
-"Charcoal doesn't bind alkali and obscures endoscopy."
+"Saliva doesn't meaningfully neutralise strong acids.",
+"Local tissue injury, not systemic absorption, drives the damage."
 ],
-"e": "Rosen's describes caustic airway injury.",
+"e": "Rosen's explains that acids desiccate epithelium and cause coagulation necrosis, forming an eschar that limits penetration. Acids taste bitter, so less is ingested, and they tend to injure the stomach more than the oesophagus. Alkalis cause liquefaction necrosis, fat saponification and protein disruption, allowing deep penetration with risk of perforation and later strictures. Both can be catastrophic in large volumes.",
 "p": [
-"Caustic + stridor = secure the airway early."
+"Alkali liquefies and goes deep; acid coagulates and forms an eschar."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 153 Caustics, pp 1996–1998"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 153 Caustics, pp 1994–1995"
 ]
 },
 {
@@ -643,33 +643,33 @@ null,
 {
 "id": "tox-86",
 "s": "tox",
-"t": "Sudden sniffing death",
+"t": "Methylene chloride and carbon monoxide",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"hydrocarbon",
-"arrhythmia"
+"hydrocarbons",
+"carbon monoxide"
 ],
-"q": "A teenager inhaling butane collapses in VF. What is the mechanism and treatment consideration?",
+"q": "A man has used a methylene chloride paint stripper in a closed garage. Hours later he has headache and confusion, and his carboxyhaemoglobin is 18%. Where has the carbon monoxide come from?",
 "o": [
-"Hypoxia alone from displaced oxygen",
-"Myocardial sensitisation to catecholamines causing arrhythmias ('sudden sniffing death'); standard ALS, with consideration of beta-blockade for recurrent arrhythmias and minimising catecholamines",
-"Hypoglycaemia from inhalant metabolism",
-"Anaphylaxis to propellant"
+"Smoke from a fire in the garage",
+"Hepatic metabolism of methylene chloride to carbon monoxide, which can cause delayed and prolonged CO toxicity",
+"Laboratory artefact from the solvent",
+"Methaemoglobinaemia"
 ],
 "a": 1,
 "w": [
-"Asphyxia contributes, but the classic mechanism is catecholamine-sensitised myocardium.",
+"There was no combustion source; the solvent itself is the cause.",
 null,
-"Hypoglycaemia isn't a mechanism of sudden sniffing death.",
-"Anaphylaxis to propellant isn't a mechanism."
+"COHb from methylene chloride is real and clinically significant.",
+"Methaemoglobin is a different haemoglobin species and isn't measured as COHb."
 ],
-"e": "Rosen's describes sudden sniffing death.",
+"e": "Rosen's notes that methylene chloride, a halogenated hydrocarbon in paint strippers, is metabolised to carbon monoxide. COHb can keep rising after exposure ends, and the effective half-life is longer than with inhaled CO because the solvent is stored in tissues. Treat with high-flow oxygen and consider hyperbaric oxygen using the same criteria as for CO poisoning. Monitor for cardiac toxicity.",
 "p": [
-"Inhalant VF: catecholamines make it worse."
+"Paint stripper + high COHb = methylene chloride metabolised to CO."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 158 Hydrocarbons, pp 2033–2034"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 158 Hydrocarbons, p 2033"
 ]
 },
 {
@@ -804,34 +804,33 @@ null,
 {
 "id": "tox-91",
 "s": "tox",
-"t": "Organophosphate poisoning",
+"t": "Intermediate syndrome after organophosphates",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "organophosphate",
-"atropine"
+"weakness"
 ],
-"q": "A farmer ingested an organophosphate and has bronchorrhoea, bradycardia and miosis. What is the endpoint of atropine therapy?",
+"q": "Two days after recovering from the cholinergic crisis of organophosphate poisoning, a patient develops weakness of neck flexion and proximal limbs, cranial nerve palsies and a falling vital capacity. What is this?",
 "o": [
-"Pupil dilation",
-"Drying of bronchial secretions (clear chest on auscultation), HR >80, SBP >80; double the dose every 5 minutes until achieved; pralidoxime is debated",
-"Tachycardia >140",
-"Normal consciousness"
+"Recurrence of the acute cholinergic crisis, needing more atropine alone",
+"Intermediate syndrome: monitor respiratory function closely, as ventilation may be needed",
+"Organophosphate-induced delayed polyneuropathy",
+"Guillain–Barré syndrome"
 ],
 "a": 1,
 "w": [
-"Pupil size is an unreliable endpoint.",
+"Intermediate syndrome occurs without florid muscarinic signs and doesn't respond to atropine.",
 null,
-"Tachycardia isn't the target.",
-"Consciousness is affected by other factors (hypoxia, seizures). Atropine targets muscarinic effects."
+"Delayed polyneuropathy occurs weeks later with distal sensorimotor features.",
+"The timing after a known organophosphate exposure makes intermediate syndrome much more likely."
 ],
-"e": "Rosen's describes organophosphate toxicity. The Eddleston protocol uses dose doubling. Watch for intermediate syndrome.",
+"e": "Rosen's describes the intermediate syndrome 24–96 hours after organophosphate exposure: proximal muscle weakness, neck flexor and cranial nerve weakness, and respiratory muscle weakness. Respiratory failure can be sudden. Monitor vital capacity or negative inspiratory force and ventilate early. Atropine doesn't treat it. It is distinct from the acute cholinergic crisis and from delayed polyneuropathy (weeks later).",
 "p": [
-"Atropine until the chest is dry."
+"Day 1–4 after OP poisoning with neck and proximal weakness = intermediate syndrome. Watch the breathing."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 163 Pesticides, pp 2057–2060, 2064–2065",
-"Eddleston M et al. Management of acute organophosphorus pesticide poisoning. Lancet 2008;371:597–607"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 163 Pesticides, p 2060"
 ]
 },
 {

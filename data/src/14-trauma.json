@@ -317,7 +317,7 @@ null,
 "Left-sided injuries are more often diagnosed and more dangerous later."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma; Ch 46 Abdominal Trauma"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 45 Thoracic Trauma, pp 443–444; Ch 46 Abdominal Trauma, pp 472–473"
 ]
 },
 {
@@ -380,7 +380,7 @@ null,
 "Unstable plus negative FAST: look elsewhere (chest, pelvis, long bones, external) and repeat."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 463, 467; Ch 196 Emergency Ultrasound"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, pp 463, 467; Ch 196 Emergency Ultrasound, pp 2494–2495"
 ]
 },
 {
@@ -536,38 +536,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, p 372"
-]
-},
-{
-"id": "tra-26",
-"s": "trauma",
-"t": "Retrobulbar haemorrhage",
-"y": "scq",
-"d": "advanced",
-"g": [
-"facial",
-"ophthalmology"
-],
-"q": "After facial trauma, a patient has a tense, proptotic eye, reduced visual acuity, an RAPD and intraocular pressure of 50 mmHg. What is the treatment?",
-"o": [
-"Topical timolol only and wait for ophthalmology",
-"Immediate lateral canthotomy and cantholysis",
-"CT first, then decide",
-"IV mannitol only"
-],
-"a": 1,
-"w": [
-"Medical therapy alone is inadequate for orbital compartment syndrome.",
-null,
-"Imaging delays sight-saving treatment; this is a clinical diagnosis.",
-"Mannitol may lower IOP slightly but doesn't decompress the orbit. Canthotomy should not be delayed."
-],
-"e": "Orbital compartment syndrome from retrobulbar haemorrhage threatens the optic nerve within about 90–120 minutes. Rosen's notes a large retrobulbar haematoma may cause exophthalmos. Lateral canthotomy and inferior cantholysis decompress the orbit. Indications: decreased vision, proptosis, RAPD, raised IOP, ophthalmoplegia.",
-"p": [
-"Unconscious patient with a tense, proptotic eye: don't wait for vision testing."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, p 372; Ch 71 Ophthalmology"
 ]
 },
 {
@@ -1073,7 +1041,7 @@ null,
 "Handlebar mark on the abdomen: think pancreas and duodenum."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, p 462; Ch 38 Pediatric Trauma"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 46 Abdominal Trauma, p 462; Ch 38 Pediatric Trauma, pp 320–321"
 ]
 },
 {
@@ -1156,7 +1124,7 @@ null,
 "Hypotension in trauma is haemorrhage until proven otherwise."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, p 291; Ch 6 Shock",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 36 Multiple Trauma, p 291; Ch 6 Shock, pp 68, 70",
 "CRASH-2 collaborators. Lancet 2010",
 "National Blood Authority. PBM Guidelines Module 1"
 ]

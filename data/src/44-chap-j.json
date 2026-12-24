@@ -102,34 +102,33 @@ null,
 {
 "id": "pae-69",
 "s": "paeds",
-"t": "Severe paediatric asthma",
+"t": "Ventilating the intubated asthmatic child",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "asthma",
-"paediatric"
+"ventilation"
 ],
-"q": "A 6-year-old with severe asthma has not responded to continuous salbutamol, ipratropium and steroids. What is the next step?",
+"q": "A 6-year-old with life-threatening asthma has just been intubated. What ventilation strategy is most appropriate?",
 "o": [
-"IV ceftriaxone for presumed infection",
-"IV magnesium sulfate (50 mg/kg over 20 minutes); consider IV salbutamol or aminophylline, HFNC/NIV, and senior/PICU input; intubation is high-risk",
-"Chest physiotherapy",
-"Continue current treatment and reassess in 2 hours"
+"High respiratory rate to normalise PaCO2 quickly",
+"Low rate, small tidal volumes and a long expiratory time, accepting permissive hypercapnia",
+"High PEEP and long inspiratory time to recruit lung",
+"Hand-bag rapidly to keep SpO2 100%"
 ],
 "a": 1,
 "w": [
-"Antibiotics don't treat bronchospasm.",
+"High rates shorten expiration, worsen air trapping and risk barotrauma and hypotension.",
 null,
-"No benefit in acute asthma.",
-"Delay risks deterioration, which is why escalation is needed."
+"Long inspiratory time shortens expiration and worsens dynamic hyperinflation.",
+"Rapid bagging is a common cause of post-intubation hypotension and pneumothorax in asthma."
 ],
-"e": "Rosen's describes the treatment of severe paediatric asthma. Magnesium reduces admissions.",
+"e": "Rosen's warns that air trapping with pneumothorax is a major concern when ventilating an asthmatic child. Use permissive hypercapnia with a low rate, modest tidal volumes and a prolonged expiratory phase to allow exhalation. Continue bronchodilators, and give adequate sedation and analgesia; ketamine is useful. If the child becomes hypotensive or desaturates, disconnect and allow full exhalation, and exclude pneumothorax.",
 "p": [
-"Refractory kid with asthma: IV magnesium."
+"Intubated asthma: slow rate, long exhale, accept the CO2."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 169 Pediatric Respiratory Emergencies: Lower Airway Obstruction, pp 2117–2123",
-"Griffiths B, Kew KM. Intravenous magnesium sulfate for treating children with acute asthma in the emergency department. Cochrane 2016;(4):CD011050"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 169 Pediatric Respiratory Emergencies: Lower Airway Obstruction, p 2124"
 ]
 },
 {
@@ -200,33 +199,33 @@ null,
 {
 "id": "pae-72",
 "s": "paeds",
-"t": "Pertussis in infants",
+"t": "Mycoplasma pneumonia in school-age children",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"pertussis",
-"infant"
+"pneumonia",
+"mycoplasma"
 ],
-"q": "A 6-week-old has paroxysmal cough, apnoea, cyanosis and marked lymphocytosis. What is correct?",
+"q": "A 9-year-old has a week of low-grade fever, headache, sore throat and a hacking cough, with patchy bilateral changes on chest X-ray. He is well-perfused with SpO2 96%. What is the most appropriate antibiotic if one is given?",
 "o": [
-"Viral; discharge",
-"Pertussis: high risk of apnoea, pulmonary hypertension and death in young infants; admit, macrolide (azithromycin), notify, contact prophylaxis; maternal vaccination in pregnancy prevents it",
-"Asthma",
-"Croup"
+"IV ceftriaxone",
+"An oral macrolide (e.g. azithromycin or clarithromycin), to cover Mycoplasma pneumoniae",
+"Oral flucloxacillin",
+"Oral amoxicillin alone, as it covers Mycoplasma"
 ],
 "a": 1,
 "w": [
-"Discharging a young infant with pertussis is dangerous because of apnoea risk.",
+"IV therapy isn't needed in a well child, and ceftriaxone doesn't cover Mycoplasma.",
 null,
-"Asthma at 6 weeks is not a diagnosis, and asthma does not cause lymphocytosis.",
-"Croup causes a barking cough and stridor, not paroxysms with apnoea."
+"Flucloxacillin targets staphylococci and has no activity against Mycoplasma.",
+"Mycoplasma lacks a cell wall, so beta-lactams like amoxicillin don't work against it."
 ],
-"e": "Rosen's describes pertussis. Very high WCC predicts severe disease.",
+"e": "Rosen's notes that Mycoplasma pneumoniae is one of the most common causes of pneumonia in children older than 5, with a hacking cough, headache and gradual onset. Macrolides are used when atypical infection is suspected. In younger children, S. pneumoniae is the main bacterial target and amoxicillin is first line. Many mycoplasmal infections are self-limiting.",
 "p": [
-"Young infant + apnoea + cough = pertussis. Admit."
+"School-age child, hacking cough, gradual onset: think Mycoplasma, give a macrolide."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 170 Pediatric Respiratory Emergencies: Disease of the Lungs, pp 2129–2130, 2132–2134, 2136, 2138"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 170 Pediatric Respiratory Emergencies: Disease of the Lungs, pp 2129–2130, 2132"
 ]
 },
 {
@@ -264,33 +263,33 @@ null,
 {
 "id": "pae-74",
 "s": "paeds",
-"t": "Gastroenteritis – ondansetron",
+"t": "Antimotility agents in children",
 "y": "scq",
 "d": "advanced",
 "g": [
 "gastroenteritis",
-"paediatric"
+"drugs"
 ],
-"q": "A 2-year-old with gastroenteritis is vomiting and moderately dehydrated. What improves oral rehydration success?",
+"q": "Parents ask whether loperamide will help their 3-year-old with acute gastroenteritis. What is the correct advice?",
 "o": [
-"Antimotility agents",
-"Single dose of oral ondansetron (0.15 mg/kg) then oral rehydration solution in small frequent volumes; NG rehydration if oral fails",
-"IV fluids for all",
-"Metoclopramide"
+"Give loperamide to shorten the illness",
+"Avoid antimotility agents in young children: they risk ileus, toxicity and worse outcomes in invasive infection; focus on oral rehydration",
+"Loperamide is safe if the stool is bloody",
+"Give loperamide plus an antibiotic"
 ],
 "a": 1,
 "w": [
-"Antimotility agents are contraindicated in children.",
+"The risks of loperamide in young children outweigh any small reduction in stool frequency.",
 null,
-"IV fluids aren't first-line for moderate dehydration.",
-"Not recommended in children."
+"Bloody diarrhoea is a specific contraindication, especially with STEC (HUS risk).",
+"Routine antibiotics aren't indicated in childhood gastroenteritis and some increase harm."
 ],
-"e": "Rosen's describes paediatric gastroenteritis management. Ondansetron reduces IV fluid use and admissions.",
+"e": "Rosen's advises against antimotility agents such as loperamide in children with infectious diarrhoea. They can cause ileus, drowsiness and respiratory depression in young children, and may worsen invasive infections and increase HUS risk with STEC. Management centres on oral rehydration solution, early refeeding and ondansetron for vomiting when appropriate.",
 "p": [
-"Ondansetron, then ORS, then NG."
+"Children with gastro: ORS, yes; loperamide, no."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 173 Infectious Diarrheal Disease and Dehydration, pp 2188, 2196, 2198–2200, 2204"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 173 Infectious Diarrheal Disease and Dehydration, pp 2192, 2197"
 ]
 },
 {
@@ -359,70 +358,6 @@ null,
 ]
 },
 {
-"id": "pae-77",
-"s": "paeds",
-"t": "Testicular torsion",
-"y": "scq",
-"d": "advanced",
-"g": [
-"torsion",
-"urology"
-],
-"q": "A 13-year-old has sudden severe scrotal pain and vomiting. The testis is high-riding and the cremasteric reflex is absent. What is the management?",
-"o": [
-"Ultrasound and wait",
-"Immediate urology for surgical exploration (do not delay for ultrasound if high clinical suspicion; manual detorsion as a temporising measure if surgery delayed)",
-"Antibiotics for epididymo-orchitis",
-"Analgesia and discharge"
-],
-"a": 1,
-"w": [
-"Delay reduces salvage.",
-null,
-"Treating torsion as infection risks losing the testis.",
-"Torsion needs urgent surgery. Delay loses the testis."
-],
-"e": "Rosen's describes torsion. Salvage falls rapidly after 6 hours.",
-"p": [
-"Torsion: theatre, not the scanner."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2208–2209, 2221, 2223"
-]
-},
-{
-"id": "pae-78",
-"s": "paeds",
-"t": "Paediatric UTI",
-"y": "scq",
-"d": "advanced",
-"g": [
-"uti",
-"paediatric"
-],
-"q": "How should urine be collected in a non-toilet-trained febrile child?",
-"o": [
-"Bag specimen",
-"Clean catch, catheter or suprapubic aspirate (bag specimens are contaminated and only useful if negative)",
-"Urine pad in the nappy",
-"Treat without urine if fever has no source"
-],
-"a": 1,
-"w": [
-"Bag specimens have high contamination rates.",
-null,
-"Contamination rates are similar to bags.",
-"A specimen is needed before antibiotics to confirm UTI."
-],
-"e": "Rosen's describes paediatric UTI. Infants with febrile UTI need treatment and follow-up imaging per local guidelines.",
-"p": [
-"No bag urines."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2205–2208, 2210–2212"
-]
-},
-{
 "id": "pae-79",
 "s": "paeds",
 "t": "Nephrotic syndrome",
@@ -457,33 +392,33 @@ null,
 {
 "id": "pae-80",
 "s": "paeds",
-"t": "Shunt malfunction",
+"t": "Acute cerebellar ataxia in children",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"shunt",
-"neurosurgery"
+"ataxia",
+"neurology"
 ],
-"q": "A child with a VP shunt has headache, vomiting and lethargy. What is the evaluation?",
+"q": "A previously well 3-year-old has had an unsteady, wide-based gait for 1 day, 2 weeks after chickenpox. He is alert with normal fundi and no focal weakness. What is the most likely diagnosis, and what must still be excluded?",
 "o": [
-"Gastroenteritis",
-"Shunt series X-ray (disconnection), CT or rapid MRI (ventricular size compared to baseline), and neurosurgery; shunt tap if infection suspected",
-"LP",
-"Observe and trial oral fluids"
+"Guillain–Barré syndrome; no other diagnosis needs exclusion",
+"Acute post-infectious cerebellar ataxia; exclude toxic ingestion and posterior fossa lesions (with neuroimaging if there are atypical or progressive features)",
+"Migraine; give a triptan",
+"Conversion disorder"
 ],
 "a": 1,
 "w": [
-"Labelling shunt failure as gastroenteritis is dangerous.",
+"GBS causes weakness and areflexia; ataxia alone after varicella is typical of cerebellitis.",
 null,
-"Contraindicated without neurosurgical input.",
-"Shunt obstruction can cause rapid deterioration."
+"Migraine variants are possible but don't explain an acute ataxia after chickenpox, and triptans aren't first line in toddlers.",
+"Conversion disorder is rare in toddlers and a diagnosis of exclusion."
 ],
-"e": "Rosen's describes VP shunt complications. Comparison with previous imaging is essential.",
+"e": "Rosen's notes that acute cerebellar ataxia accounts for about 40% of childhood ataxia, peaking at 2–4 years and often following a viral illness such as varicella. Recovery is usually complete over weeks. Always consider ingestion (alcohol, anticonvulsants, benzodiazepines, antihistamines) and posterior fossa tumour, haemorrhage or abscess. Neuroimaging is indicated with altered consciousness, focal signs, raised ICP or a progressive course.",
 "p": [
-"Shunt + vomiting = obstruction until proven otherwise."
+"Toddler ataxia after varicella: probably cerebellitis, but think drugs and posterior fossa."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 175 Neurologic Disorders, pp 2224, 2229, 2234, 2243"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 175 Neurologic Disorders, p 2244"
 ]
 },
 {

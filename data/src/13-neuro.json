@@ -256,7 +256,7 @@ null,
 "A first seizure in a drinker still needs a CT if there's any head injury or focal feature."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, p 1381; Ch 185 Alcohol-Related Disease"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, p 1381; Ch 185 Alcohol-Related Disease, pp 2383–2384"
 ]
 },
 {
@@ -319,7 +319,7 @@ null,
 "Stroke mimics: seizure, hypoglycaemia, migraine, sepsis, functional, tumour."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, p 1375; Ch 101 Stroke"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, p 1375; Ch 101 Stroke, p 1366"
 ]
 },
 {
@@ -515,7 +515,7 @@ null,
 "Treat anyone at risk with altered mental state: the triad is incomplete in most cases."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 104 Delirium and Dementia, p 1403; Ch 185 Alcohol-Related Disease",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 104 Delirium and Dementia, p 1403; Ch 185 Alcohol-Related Disease, pp 2381, 2386",
 "Therapeutic Guidelines: Neurology / Psychotropic – Wernicke encephalopathy"
 ]
 },
@@ -584,70 +584,6 @@ null,
 ]
 },
 {
-"id": "neu-27",
-"s": "neuro",
-"t": "Spinal epidural abscess",
-"y": "scq",
-"d": "advanced",
-"g": [
-"spinal-cord",
-"infection"
-],
-"q": "A 45-year-old who injects drugs has fever, severe thoracic back pain and new leg weakness. What is the investigation of choice?",
-"o": [
-"Plain spinal X-ray",
-"Urgent MRI of the whole spine with gadolinium",
-"CT abdomen",
-"LP"
-],
-"a": 1,
-"w": [
-"X-rays are insensitive.",
-null,
-"CT abdomen doesn't image the epidural space well.",
-"LP may spread infection and doesn't diagnose the abscess."
-],
-"e": "Spinal epidural abscess classically presents with back pain, fever and neurological deficit, but the triad is present in a minority at first presentation. Risk factors: injecting drug use, diabetes, immunosuppression, recent spinal procedures, bacteraemia. Most are S. aureus. Urgent MRI of the whole spine (skip lesions occur), blood cultures, IV anti-staphylococcal antibiotics, and neurosurgical decompression for deficit. Rosen's lists it among non-traumatic cord compression causes.",
-"p": [
-"Back pain with fever or injecting drug use is a red flag: MRI."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, p 1423"
-]
-},
-{
-"id": "neu-28",
-"s": "neuro",
-"t": "Metastatic spinal cord compression",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"spinal-cord",
-"oncology"
-],
-"q": "A man with known prostate cancer has 2 weeks of thoracic back pain and new difficulty walking with a sensory level at T10. What should happen immediately?",
-"o": [
-"Outpatient MRI next week",
-"High-dose dexamethasone (e.g. 8–16 mg IV), urgent MRI of the whole spine, and urgent oncology/radiation oncology and spinal surgery referral",
-"Analgesia and physiotherapy",
-"Analgesia, bed rest and outpatient MRI"
-],
-"a": 1,
-"w": [
-"Delay worsens outcome: neurological status at treatment predicts final function.",
-null,
-"Weakness with a sensory level is an emergency.",
-"Neurological signs in a patient with cancer mean MSCC. Delay to MRI and treatment worsens ambulatory outcome."
-],
-"e": "Malignant spinal cord compression is an oncological emergency; ambulatory status at diagnosis is the strongest predictor of outcome. Give steroids, arrange urgent whole-spine MRI, and decide on surgery or radiotherapy. Back pain in a cancer patient warrants a low threshold for MRI.",
-"p": [
-"Thoracic back pain in cancer patients: think metastasis first."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1422–1424; Ch 123 Selected Oncologic Emergencies"
-]
-},
-{
 "id": "neu-29",
 "s": "neuro",
 "t": "Central cord syndrome",
@@ -676,7 +612,7 @@ null,
 "Fall onto the face in an elderly person: suspect central cord even with a normal CT; get an MRI."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, p 1420; Ch 43 Spinal Injuries"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, p 1420; Ch 43 Spinal Injuries, pp 393, 400"
 ]
 },
 {
@@ -868,7 +804,7 @@ null,
 "The motor score is the most prognostic component."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 16 Depressed Consciousness and Coma, p 145; Ch 41 Head Injury"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 16 Depressed Consciousness and Coma, p 145; Ch 41 Head Injury, p 346"
 ]
 },
 {
@@ -899,7 +835,7 @@ null,
 "Aim for breathing, not awake: an angry, vomiting patient is a risk too."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 16 Depressed Consciousness and Coma, p 148; Ch 162 Opioids"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 16 Depressed Consciousness and Coma, p 148; Ch 162 Opioids, p 2055"
 ]
 },
 {
@@ -964,7 +900,7 @@ null,
 "Clusters plus cranial nerve palsies: think botulism and call public health."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 108 Neuromuscular Disorders, p 1441; Ch 129 Bacteria"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 108 Neuromuscular Disorders, p 1441; Ch 129 Bacteria, pp 1704–1706"
 ]
 },
 {
@@ -1257,7 +1193,7 @@ null,
 "Young stroke: always consider dissection."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 103 Headache Disorders, p 1389; Ch 101 Stroke",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 103 Headache Disorders, p 1389; Ch 101 Stroke, pp 1366, 1373",
 "CADISS trial investigators. Lancet Neurol 2015"
 ]
 },
@@ -1293,39 +1229,6 @@ null,
 ]
 },
 {
-"id": "neu-45",
-"s": "neuro",
-"t": "Giant cell arteritis treatment",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"headache",
-"vasculitis"
-],
-"q": "A 74-year-old has new temporal headache, jaw claudication and ESR 90. She reports an episode of transient monocular blindness yesterday. What should be done?",
-"o": [
-"Arrange temporal artery biopsy first, then start steroids",
-"Start high-dose steroids immediately (IV methylprednisolone 500–1000 mg daily for 3 days, given the visual symptoms), then arrange biopsy or ultrasound and rheumatology/ophthalmology review",
-"Give aspirin and review in 2 weeks",
-"NSAIDs"
-],
-"a": 1,
-"w": [
-"Biopsy remains positive for 1–2 weeks after steroids; don't delay treatment.",
-null,
-"Delay risks permanent blindness.",
-"NSAIDs don't treat GCA."
-],
-"e": "GCA risks irreversible visual loss from anterior ischaemic optic neuropathy. With visual symptoms, give IV pulse methylprednisolone; without, oral prednisolone 40–60 mg daily. Arrange temporal artery biopsy or ultrasound. Low-dose aspirin may be considered. Polymyalgia rheumatica commonly coexists.",
-"p": [
-"Transient visual loss in GCA predicts permanent loss: treat as an emergency."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 103 Headache Disorders, p 1387; Ch 118 Systemic Lupus Erythematosus and the Vasculitides",
-"Mackie SL et al. BSR guideline on diagnosis and treatment of GCA. Rheumatology 2020"
-]
-},
-{
 "id": "neu-46",
 "s": "neuro",
 "t": "Functional neurological disorder",
@@ -1354,7 +1257,7 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 113 Somatoform Disorders, p 1481",
-"Stone J et al. Functional neurological disorder. Lancet Neurol 2022"
+"Hallett M et al. Functional neurological disorder: new subtypes and shared mechanisms. Lancet Neurol 2022"
 ]
 },
 {

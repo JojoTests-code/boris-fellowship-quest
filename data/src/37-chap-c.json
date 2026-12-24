@@ -628,35 +628,33 @@ null,
 {
 "id": "msk-63",
 "s": "msk",
-"t": "Imaging in non-specific low back pain",
+"t": "Red flags for malignancy in back pain",
 "y": "scq",
 "d": "advanced",
 "g": [
-"back-pain",
-"imaging",
-"quality"
+"back pain",
+"malignancy"
 ],
-"q": "A 35-year-old has acute low back pain after lifting, without red flags. What does the Australian Low Back Pain Clinical Care Standard recommend?",
+"q": "Which feature in a patient with back pain most increases the probability of spinal malignancy?",
 "o": [
-"Lumbar X-ray to exclude fracture",
-"No routine imaging; reassurance, encourage activity, simple analgesia and physical therapies; avoid opioids where possible",
-"MRI within 24 hours",
-"Bed rest for a week"
+"Pain after lifting",
+"A past history of cancer",
+"Pain radiating to the buttock",
+"Age 35"
 ],
 "a": 1,
 "w": [
-"Low yield, with radiation and costs.",
+"A clear mechanical precipitant suggests a benign cause.",
 null,
-"Unnecessary without red flags.",
-"Bed rest delays recovery."
+"Buttock radiation is common with mechanical and radicular pain.",
+"Age 35 isn't a red flag; age over 50 slightly raises risk."
 ],
-"e": "Rosen's back pain chapter advises imaging selectively, guided by red flags: cancer, infection, fracture, cauda equina, AAA. The ACSQHC standard (2022) addresses overuse of imaging and opioids.",
+"e": "Rosen's notes that malignancy is uncommon (about 0.7%) in back pain overall, but that 80% of patients with cancer who report back pain have spinal metastases. A history of cancer is the strongest single predictor. Other red flags are night or rest pain, unexplained weight loss, age over 50 and failure to improve. Breast, lung, prostate, kidney and thyroid cancers and myeloma are typical sources. Image early in these patients (MRI if there are neurological features).",
 "p": [
-"No red flags = no imaging."
+"Back pain + past cancer = image; that's the biggest red flag."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 35 Back Pain, pp 278–283",
-"Australian Commission on Safety and Quality in Health Care. Low Back Pain Clinical Care Standard (2022)"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 35 Back Pain, pp 278–279"
 ]
 },
 {

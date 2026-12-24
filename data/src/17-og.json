@@ -976,38 +976,7 @@ null,
 "Pregnant asthmatic with a 'normal' CO2: think impending failure."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 296–297; Ch 177 General Approach to the Pregnant Patient"
-]
-},
-{
-"id": "obs-38",
-"s": "og",
-"t": "Imaging in pregnancy",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"imaging"
-],
-"q": "A pregnant woman at 20 weeks may have appendicitis and ultrasound is non-diagnostic. What is the preferred next imaging?",
-"o": [
-"CT abdomen",
-"MRI without gadolinium",
-"Plain X-ray",
-"No imaging; observe"
-],
-"a": 1,
-"w": [
-"Acceptable if MRI isn't available, but MRI avoids radiation.",
-null,
-"Plain films can't diagnose appendicitis and give radiation for no benefit.",
-"Delay increases perforation risk."
-],
-"e": "Rosen's notes appendicitis is the most common surgical emergency in pregnancy, and MRI hasn't shown documented harm. Fetal doses under 50 mGy aren't associated with increased anomalies. Don't withhold necessary imaging. Avoid gadolinium where possible.",
-"p": [
-"Perforated appendicitis greatly increases fetal loss."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2274–2277"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 296–297"
 ]
 },
 {
@@ -1104,94 +1073,6 @@ null,
 "r": [
 "ANZCOR Guideline 11.10 – Resuscitation in Special Circumstances",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 37 Trauma in Pregnancy, pp 299, 304"
-]
-},
-{
-"id": "obs-42",
-"s": "og",
-"t": "Postpartum haemorrhage SAQ",
-"y": "saq",
-"d": "fellowship",
-"g": [
-"pph"
-],
-"q": "A woman delivered in your ED 15 minutes ago. She now has heavy vaginal bleeding, HR 125 and BP 85/50. Outline your management.",
-"m": [
-[
-"Call for help: obstetrics, anaesthetics; activate massive transfusion protocol",
-1,
-[
-"help",
-"obstetric",
-"mtp",
-"massive"
-]
-],
-[
-"Resuscitation: 2 large-bore IVs, bloods (FBC, coags, fibrinogen, crossmatch), warmed blood products",
-1,
-[
-"iv",
-"fibrinogen",
-"crossmatch",
-"blood"
-]
-],
-[
-"Tone: uterine massage/bimanual compression; oxytocin 5–10 IU IV then infusion; ergometrine (if no HTN), carboprost (if no asthma), misoprostol",
-2,
-[
-"massage",
-"bimanual",
-"oxytocin",
-"ergometrine",
-"carboprost"
-]
-],
-[
-"TXA 1 g IV within 3 h",
-1,
-[
-"txa",
-"tranexamic"
-]
-],
-[
-"Trauma/tissue: inspect placenta for completeness, examine for tears; empty bladder",
-1,
-[
-"placenta",
-"tear",
-"bladder"
-]
-],
-[
-"Thrombin: correct coagulopathy; keep fibrinogen >2 g/L",
-1,
-[
-"fibrinogen",
-"coag"
-]
-],
-[
-"Refractory: balloon tamponade, theatre, interventional radiology",
-1,
-[
-"balloon",
-"bakri",
-"theatre",
-"radiolog"
-]
-]
-],
-"e": "The 4 Ts approach with parallel resuscitation. Rosen's notes shock may not appear until more than 1500 mL is lost. Fibrinogen falls early in obstetric haemorrhage.",
-"p": [
-"Keep her warm: hypothermia worsens coagulopathy."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 181 Labor and Delivery and Their Complications, pp 2347–2349",
-"RANZCOG C-Obs 43",
-"WOMAN Trial Collaborators. Lancet 2017"
 ]
 },
 {
@@ -1416,38 +1297,6 @@ null,
 ]
 },
 {
-"id": "obs-46",
-"s": "og",
-"t": "Ectopic in unstable patient",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"ectopic",
-"shock"
-],
-"q": "A woman with a positive pregnancy test is pale, BP 80/50, with free fluid in Morison's pouch on bedside ultrasound. What is the next step?",
-"o": [
-"Formal transvaginal ultrasound in radiology",
-"Resuscitate with blood products and arrange immediate surgery (gynaecology/theatre)",
-"Methotrexate",
-"Serial hCG"
-],
-"a": 1,
-"w": [
-"Unsafe to send an unstable patient to radiology.",
-null,
-"Contraindicated in rupture.",
-"An unstable patient with a positive hCG and free fluid needs surgery now, not serial tests."
-],
-"e": "A positive pregnancy test with free fluid (especially in Morison's pouch) and shock is a ruptured ectopic until proven otherwise. Rosen's describes ectopic as a leading cause of maternal death. Activate the massive transfusion protocol if needed. Theatre is definitive.",
-"p": [
-"Free fluid in Morison's pouch suggests large-volume haemoperitoneum."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 178 Acute Complications of Pregnancy, pp 2284–2288"
-]
-},
-{
 "id": "obs-47",
 "s": "og",
 "t": "Rh status in bleeding",
@@ -1510,7 +1359,7 @@ null,
 ],
 "r": [
 "Bauersachs J et al. ESC position statement on peripartum cardiomyopathy. Eur J Heart Fail 2019",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 179 Chronic Medical Illness during Pregnancy"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 82 Pericardial and Myocardial Disease, p 1103; Ch 181 Labor and Delivery and Their Complications, p 2350"
 ]
 },
 {

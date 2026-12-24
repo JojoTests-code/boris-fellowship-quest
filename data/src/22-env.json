@@ -96,38 +96,6 @@ null,
 ]
 },
 {
-"id": "env-11",
-"s": "env",
-"t": "Hypothermia prognosis",
-"y": "scq",
-"d": "advanced",
-"g": [
-"hypothermia"
-],
-"q": "Which finding in a hypothermic arrest patient suggests futility (asphyxia or cell lysis before cooling)?",
-"o": [
-"Core temperature 22 °C",
-"Serum potassium above 12 mmol/L",
-"Fixed dilated pupils",
-"Absence of shivering"
-],
-"a": 1,
-"w": [
-"Low temperature alone isn't a reason to stop.",
-null,
-"Unreliable in hypothermia.",
-"Normal below about 30 °C."
-],
-"e": "Rosen's lists grave indicators: cell lysis (K above 10–12), intravascular thrombosis (fibrinogen under 50 mg/dL) and ammonia above 250. ERC uses K above 12 mmol/L as a reason to withhold ECLS. Asphyxia (e.g. avalanche burial with an obstructed airway) carries a worse prognosis.",
-"p": [
-"Fixed pupils aren't reliable in hypothermia."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 140 Accidental Hypothermia, p 1895",
-"Lott C et al. ERC Guidelines 2021: Cardiac arrest in special circumstances"
-]
-},
-{
 "id": "env-12",
 "s": "env",
 "t": "Handling the hypothermic patient",
@@ -250,38 +218,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 141 Heat Illness, pp 1898–1899"
-]
-},
-{
-"id": "env-16",
-"s": "env",
-"t": "Exercise-associated hyponatraemia",
-"y": "scq",
-"d": "advanced",
-"g": [
-"heat",
-"sodium"
-],
-"q": "After a marathon, a runner who drank plenty of water is confused and vomiting. Na 124. What is the treatment?",
-"o": [
-"1 L normal saline",
-"Hypertonic saline (3% NaCl 100 mL bolus, repeated up to twice if needed); restrict fluids",
-"More water",
-"Furosemide"
-],
-"a": 1,
-"w": [
-"Isotonic fluid may worsen hyponatraemia.",
-null,
-"Water worsens hyponatraemia and cerebral oedema.",
-"Furosemide isn't first-line for symptomatic acute hyponatraemia."
-],
-"e": "Exercise-associated hyponatraemia comes from overdrinking and non-osmotic ADH release. Symptomatic patients (confusion, seizures, vomiting) need hypertonic saline. Mild asymptomatic cases: fluid restriction.",
-"p": [
-"Check sodium in any confused endurance athlete."
-],
-"r": [
-"Hew-Butler T et al. Statement of the 3rd International Exercise-Associated Hyponatremia Consensus Conference. Clin J Sport Med 2015"
 ]
 },
 {
@@ -759,71 +695,6 @@ null,
 ]
 },
 {
-"id": "env-32",
-"s": "env",
-"t": "Hyperbaric oxygen for CO",
-"y": "scq",
-"d": "advanced",
-"g": [
-"co"
-],
-"q": "Which is a commonly accepted indication to discuss hyperbaric oxygen in CO poisoning?",
-"o": [
-"Headache only",
-"Loss of consciousness, neurological deficit, pregnancy with significant exposure, or very high COHb",
-"COHb 8% in a smoker",
-"Nausea"
-],
-"a": 1,
-"w": [
-"Treat with normobaric oxygen.",
-null,
-"Baseline for smokers.",
-"Nausea alone isn't an indication."
-],
-"e": "HBO further shortens the COHb half-life (Rosen's). It may reduce delayed neurological sequelae, though evidence is mixed. Practice varies: discuss with the regional hyperbaric unit. Consider cyanide co-poisoning in fires.",
-"p": [
-"Delayed neurocognitive sequelae can appear weeks later."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2042–2043",
-"Weaver LK et al. Hyperbaric oxygen for acute carbon monoxide poisoning. NEJM 2002"
-]
-},
-{
-"id": "env-33",
-"s": "env",
-"t": "Cyanide in smoke inhalation",
-"y": "scq",
-"d": "advanced",
-"g": [
-"burns",
-"toxic-gas"
-],
-"q": "A house-fire victim is unconscious and hypotensive with lactate 12 mmol/L. What antidote should be given?",
-"o": [
-"Methylene blue",
-"Hydroxocobalamin 5 g IV",
-"Sodium bicarbonate",
-"Atropine"
-],
-"a": 1,
-"w": [
-"For methaemoglobinaemia.",
-null,
-"Bicarbonate treats acidosis but not cyanide's mechanism.",
-"Atropine isn't a cyanide antidote."
-],
-"e": "Combustion of plastics releases hydrogen cyanide. A high lactate (over 8–10) suggests cyanide toxicity. Hydroxocobalamin binds cyanide to form cyanocobalamin. It turns skin and urine red and interferes with colorimetric lab tests and co-oximetry; draw bloods first if possible.",
-"p": [
-"Fire victim + shock + high lactate = cyanide."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, pp 2038–2041",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 159 Inhaled Toxins, p 2037"
-]
-},
-{
 "id": "env-34",
 "s": "env",
 "t": "Hydrofluoric acid burn",
@@ -884,7 +755,8 @@ null,
 "Tropical waters: vinegar. Bluebottle elsewhere: hot water."
 ],
 "r": [
-"ANZCOR Guideline 9.4.6: Envenomation – jellyfish stings in non-tropical waters"
+"ANZCOR Guideline 9.4.6: Envenomation – jellyfish stings in non-tropical waters",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 62 Venomous Animal Injuries, pp 806–807"
 ]
 },
 {
@@ -1209,39 +1081,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 788–789"
-]
-},
-{
-"id": "env-46",
-"s": "env",
-"t": "Cat bite",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"bites",
-"infection"
-],
-"q": "A woman has a puncture wound from a cat bite on her hand. What is appropriate?",
-"o": [
-"Primary closure and no antibiotics",
-"Irrigation, leave open, prophylactic amoxicillin–clavulanate, tetanus, and review in 24–48 h",
-"Topical antibiotics",
-"Doxycycline alone for all"
-],
-"a": 1,
-"w": [
-"High infection risk.",
-null,
-"Topical antibiotics don't prevent deep infection from a cat bite.",
-"Alternative for penicillin allergy only."
-],
-"e": "Cat bites have high infection rates (Pasteurella multocida). Hand bites are high risk (tenosynovitis, septic arthritis). Rosen's discusses the microbiology and prophylaxis.",
-"p": [
-"Cat bite hand = antibiotics."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 61 Mammalian Bites, pp 786–790",
-"Therapeutic Guidelines: Antibiotic – Bite wounds"
 ]
 },
 {

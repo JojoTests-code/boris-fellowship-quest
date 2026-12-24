@@ -226,67 +226,35 @@ null,
 ]
 },
 {
-"id": "neu-91",
-"s": "neuro",
-"t": "Non-convulsive status",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"status-epilepticus",
-"eeg"
-],
-"q": "After a generalised seizure treated with benzodiazepines, a patient remains unresponsive at 45 minutes with subtle eye twitching. What must be considered?",
-"o": [
-"Post-ictal state; wait",
-"Non-convulsive status epilepticus: urgent EEG, further antiepileptic therapy, and look for causes (hypoglycaemia, toxins, CNS infection, structural lesion)",
-"Psychogenic unresponsiveness",
-"Sedation from benzodiazepines only"
-],
-"a": 1,
-"w": [
-"Prolonged unresponsiveness with subtle signs needs EEG.",
-null,
-"Subtle motor signs after a witnessed generalised seizure point to ongoing electrical activity, not a functional cause.",
-"Possible, but don't assume."
-],
-"e": "Rosen's describes non-convulsive status.",
-"p": [
-"Not waking after a fit = think NCSE and get an EEG."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 102 Seizure Disorders, pp 1375–1377, 1379–1381"
-]
-},
-{
 "id": "neu-92",
 "s": "neuro",
-"t": "Central cord syndrome",
+"t": "Anterior cord syndrome",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"spinal-cord",
-"trauma"
+"spinal cord",
+"vascular"
 ],
-"q": "An older man with cervical spondylosis has a hyperextension injury and now has arm weakness greater than leg weakness, with variable sensory loss. What is the syndrome?",
+"q": "After repair of a thoracoabdominal aortic aneurysm, a patient has paraplegia and loss of pain and temperature sensation below T10, but preserved vibration and proprioception. What is the likely diagnosis?",
 "o": [
-"Anterior cord syndrome",
-"Central cord syndrome: upper limbs more affected than lower (central fibres); often without fracture; MRI and spinal surgery referral; MAP targets",
+"Central cord syndrome",
+"Anterior cord syndrome (anterior spinal artery territory infarction)",
 "Brown-Séquard syndrome",
-"Conus medullaris"
+"Cauda equina syndrome"
 ],
 "a": 1,
 "w": [
-"Causes motor loss with pain and temperature loss but spared proprioception.",
+"Central cord syndrome affects the arms more than the legs, usually after cervical hyperextension.",
 null,
-"Ipsilateral motor and proprioception loss with contralateral pain and temperature loss.",
-"Saddle and bladder signs."
+"Brown-Séquard gives ipsilateral motor and dorsal column loss with contralateral pain/temperature loss.",
+"Cauda equina causes lower motor neuron signs and saddle anaesthesia, not a thoracic sensory level with dissociated loss."
 ],
-"e": "Rosen's describes the incomplete cord syndromes.",
+"e": "Rosen's describes the single anterior spinal artery supplying the anterior two-thirds of the cord (corticospinal and spinothalamic tracts). The posterior columns have a separate supply. Anterior cord syndrome causes motor paralysis and loss of pain and temperature below the lesion, with preserved proprioception and vibration. Aortic surgery, dissection and hypotension are classic causes of anterior spinal artery infarction. The prognosis for motor recovery is poor.",
 "p": [
-"Arms worse than legs after hyperextension = central cord."
+"Paralysis + no pain/temp + preserved proprioception = anterior cord."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1420–1421"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 106 Spinal Cord Disorders, pp 1419–1421"
 ]
 },
 {
@@ -352,39 +320,6 @@ null,
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1456–1457",
 "de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. N Engl J Med 2002;347:1549–1556"
-]
-},
-{
-"id": "inf-86",
-"s": "id",
-"t": "CT before LP",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"meningitis",
-"lp"
-],
-"q": "Which patient should have CT before lumbar puncture for suspected meningitis?",
-"o": [
-"All patients",
-"Those with focal neurology, papilloedema, reduced GCS, new seizure, immunocompromise or history of CNS lesion; give antibiotics (and steroids) before CT so treatment is not delayed",
-"No one; CT never changes management",
-"Only children"
-],
-"a": 1,
-"w": [
-"Delays treatment unnecessarily.",
-null,
-"CT is indicated when signs suggest raised ICP or a mass, because of herniation risk.",
-"The criteria apply to adults."
-],
-"e": "Rosen's describes CT before LP (Hasbun, NEJM 2001).",
-"p": [
-"Antibiotics first. CT only if there are red flags."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 109 Central Nervous System Infections, pp 1451–1453, 1459",
-"Hasbun R et al. Computed tomography of the head before lumbar puncture in adults with suspected meningitis. N Engl J Med 2001;345:1727–1733"
 ]
 },
 {
@@ -583,39 +518,6 @@ null,
 ]
 },
 {
-"id": "msk-83",
-"s": "msk",
-"t": "Paediatric septic arthritis vs transient synovitis",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"septic-arthritis",
-"paediatric"
-],
-"q": "A 5-year-old has a limp, fever 38.8 °C, refuses to weight-bear, ESR 50, WCC 14. What is the probability of septic arthritis by Kocher criteria, and next step?",
-"o": [
-"Low; NSAIDs",
-"High (3 of 4 criteria, ~93% probability): ultrasound for effusion, urgent orthopaedic joint aspiration, blood cultures, IV antibiotics (flucloxacillin or cefazolin; consider Kingella)",
-"Moderate; review in a week",
-"X-ray only"
-],
-"a": 1,
-"w": [
-"With 3 of 4 Kocher criteria the probability is high. NSAIDs would mask fever and delay aspiration.",
-null,
-"A high-probability septic hip needs same-day aspiration.",
-"X-ray is often normal early and doesn't exclude septic arthritis."
-],
-"e": "Rosen's describes the Kocher criteria (fever, non-weight-bearing, ESR above 40, WCC above 12). CRP above 20 adds predictive value.",
-"p": [
-"Febrile limping kid who won't weight-bear = aspirate the joint."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 136 Bone and Joint Infections, pp 1831, 1833–1837",
-"Kocher MS et al. Differentiating between septic arthritis and transient synovitis of the hip in children. J Bone Joint Surg Am 1999;81:1662–1670"
-]
-},
-{
 "id": "msk-84",
 "s": "msk",
 "t": "Prosthetic joint infection",
@@ -778,38 +680,6 @@ null,
 ]
 },
 {
-"id": "pae-87",
-"s": "paeds",
-"t": "Severe croup",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"croup",
-"airway"
-],
-"q": "A 2-year-old with croup has stridor at rest, marked recession and agitation. What is the management?",
-"o": [
-"Oral dexamethasone and discharge",
-"Nebulised adrenaline (e.g. 0.5 mL/kg of 1:1000, max 5 mL), dexamethasone (0.15–0.6 mg/kg), minimal handling, observe at least 3–4 hours after adrenaline; senior anaesthetic help if not improving",
-"IV antibiotics for presumed epiglottitis",
-"Lateral neck X-ray"
-],
-"a": 1,
-"w": [
-"Severe croup needs adrenaline.",
-null,
-"The barking cough and stridor fit croup. Epiglottitis would mean drooling and a toxic, upright child, managed in theatre.",
-"Not needed, and it distresses the child."
-],
-"e": "Rosen's describes croup severity and treatment.",
-"p": [
-"Stridor at rest = adrenaline nebuliser."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 168 Pediatric Respiratory Emergencies: Upper Airway Obstruction and Infections, pp 2106–2108, 2110–2112"
-]
-},
-{
 "id": "pae-88",
 "s": "paeds",
 "t": "Bacterial tracheitis",
@@ -904,39 +774,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 174 Genitourinary and Renal Tract Disorders, pp 2213, 2217–2218"
-]
-},
-{
-"id": "obs-81",
-"s": "og",
-"t": "Resuscitative hysterotomy",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"pregnancy",
-"cardiac-arrest"
-],
-"q": "A woman at 32 weeks' gestation has a cardiac arrest in the ED. What is the key intervention if ROSC is not achieved quickly?",
-"o": [
-"Continue standard CPR for 30 minutes",
-"Manual left uterine displacement during CPR and resuscitative hysterotomy (perimortem caesarean) started by 4 minutes and delivery by 5 minutes, to improve maternal (and fetal) outcome",
-"Wait for obstetrics",
-"Defibrillation is contraindicated"
-],
-"a": 1,
-"w": [
-"Delaying hysterotomy reduces the chance of maternal survival.",
-null,
-"The ED team must start the hysterotomy if obstetrics isn't present by 4 minutes.",
-"Defibrillation is safe in pregnancy."
-],
-"e": "Rosen's describes perimortem caesarean. A uterus at or above the umbilicus (20 weeks or more) causes aortocaval compression.",
-"p": [
-"Pregnant arrest: displace the uterus, and hysterotomy by 4 minutes."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 177 General Approach to the Pregnant Patient, pp 2278, 2280–2281",
-"ANZCOR Guideline 11.10 – Resuscitation in special circumstances (pregnancy)"
 ]
 },
 {
@@ -1036,38 +873,6 @@ null,
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 180 Drug Therapy in Pregnancy, p 2329",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 179 Chronic Medical Illness during Pregnancy, pp 2307–2308"
-]
-},
-{
-"id": "tox-108",
-"s": "tox",
-"t": "Wernicke encephalopathy",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"alcohol",
-"thiamine"
-],
-"q": "A malnourished alcohol-dependent patient is confused and ataxic. What thiamine regimen is appropriate?",
-"o": [
-"Oral thiamine 100 mg daily",
-"High-dose IV thiamine (e.g. 300–500 mg IV three times daily for 3–5 days) before or with glucose; the full triad is often absent",
-"No thiamine until MRI",
-"IM thiamine 50 mg once"
-],
-"a": 1,
-"w": [
-"Oral absorption is poor and the dose is inadequate.",
-null,
-"Thiamine must be given immediately. MRI doesn't change initial treatment.",
-"A single low IM dose is inadequate for Wernicke encephalopathy."
-],
-"e": "Rosen's describes Wernicke encephalopathy. Australian guidelines recommend high-dose parenteral thiamine.",
-"p": [
-"Confused drinker: high-dose IV thiamine."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 185 Alcohol-Related Disease, pp 2381–2382, 2386–2387, 2389"
 ]
 },
 {

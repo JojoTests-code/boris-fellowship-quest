@@ -233,35 +233,33 @@ null,
 {
 "id": "eye-38",
 "s": "entoph",
-"t": "EBV mononucleosis – splenic rupture risk",
+"t": "Heterophile testing in sore throat",
 "y": "scq",
 "d": "intermediate",
 "g": [
-"sore-throat",
-"ebv",
-"sport"
+"sore throat",
+"EBV"
 ],
-"q": "A 19-year-old rugby player has confirmed infectious mononucleosis. What advice regarding sport is appropriate?",
+"q": "An 18-year-old has had 3 days of sore throat, fever and tender cervical lymph nodes. When is heterophile (Monospot) testing for EBV most useful?",
 "o": [
-"Return immediately",
-"Avoid contact sports and heavy exertion for at least 3–4 weeks from symptom onset (risk of splenic rupture, highest in the first 3 weeks), with individualised return",
-"Avoid sport for 1 year",
-"No restriction if no splenomegaly palpable"
+"Routinely on day 1 in every sore throat",
+"When the course is prolonged or there is treatment failure, recognising that early tests can be falsely negative",
+"Only in children under 2 years",
+"It is never useful"
 ],
 "a": 1,
 "w": [
-"Splenic rupture risk is greatest in the first 3–4 weeks.",
+"Routine early testing has a high false-negative rate and rarely changes management.",
 null,
-"A year is far longer than the risk period.",
-"Clinical examination misses splenomegaly."
+"Heterophile tests perform poorly in young children, so they're least useful under 2.",
+"It can help in prolonged illness, splenomegaly or to guide sports advice."
 ],
-"e": "Splenic rupture in mononucleosis is rare but mostly occurs within 3–4 weeks and can happen spontaneously. Rosen's discusses mononucleosis and splenic involvement. Also avoid amoxicillin, which causes a rash.",
+"e": "Rosen's notes that pharyngitis in teenagers or young adults with significant cervical lymphadenopathy and fatigue suggests EBV mononucleosis. Heterophile antibody testing may be considered with a prolonged course or treatment failure. Early tests can be negative, and sensitivity is poor in young children. EBV serology (VCA IgM) can be used if heterophile testing is negative. Antibiotics like amoxicillin often cause a rash in EBV.",
 "p": [
-"Mono: no contact sport for about 4 weeks."
+"Monospot is often negative early; test when the illness drags on."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, p 200",
-"Putukian M et al. Mononucleosis and athletic participation: an evidence-based subject review. Clin J Sport Med 2008;18:309–315"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 23 Sore Throat, p 200"
 ]
 },
 {

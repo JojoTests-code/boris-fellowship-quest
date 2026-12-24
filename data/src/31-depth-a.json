@@ -35,40 +35,6 @@ null,
 ]
 },
 {
-"id": "gas-53",
-"s": "gi",
-"t": "Coagulopathy of cirrhosis",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"cirrhosis",
-"coagulation",
-"procedures"
-],
-"q": "A cirrhotic patient with tense ascites and fever needs a diagnostic paracentesis. INR 2.1, platelets 55 ×10⁹/L. Which is correct?",
-"o": [
-"Give FFP to bring the INR below 1.5 first",
-"Proceed with paracentesis (ultrasound-guided, avoiding visible vessels) without routine FFP or platelets; INR does not predict procedural bleeding in cirrhosis",
-"Defer paracentesis and treat empirically for SBP",
-"Give vitamin K 10 mg IV and wait 6 hours"
-],
-"a": 1,
-"w": [
-"FFP adds volume (worsening portal pressure) without reducing bleeding risk.",
-null,
-"Diagnostic tap is essential, and SBP is common and lethal.",
-"May be given if malnourished, but it should not delay the tap."
-],
-"e": "Cirrhosis causes a 'rebalanced' haemostasis: pro- and anticoagulant factors are both reduced. The INR measures only part of this and does not predict procedural bleeding. Guidelines advise against routine FFP or platelets before paracentesis. Serious bleeding is rare (<1%). Rosen's notes that the INR is raised because of impaired synthesis.",
-"p": [
-"INR in cirrhosis measures synthetic function, not bleeding risk."
-],
-"r": [
-"Tripodi A, Mannucci PM. The coagulopathy of chronic liver disease. N Engl J Med 2011;365:147–156",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 90 Disorders of the Liver and Biliary Tract, pp 1192–1194"
-]
-},
-{
 "id": "gas-54",
 "s": "gi",
 "t": "Hepatorenal syndrome",
@@ -585,39 +551,6 @@ null,
 ]
 },
 {
-"id": "msk-52",
-"s": "msk",
-"t": "Knee dislocation – spontaneously reduced",
-"y": "scq",
-"d": "fellowship",
-"g": [
-"knee",
-"vascular-injury"
-],
-"q": "A motorcyclist's knee 'popped out and back in'. It is now grossly unstable in multiple planes, with palpable foot pulses. What is the next step for vascular assessment?",
-"o": [
-"Palpable pulses exclude popliteal injury; discharge in a brace",
-"Measure the ankle–brachial index: if <0.9, CT angiography; if ≥0.9, serial vascular examinations; involve vascular and orthopaedics",
-"Formal angiography in all cases regardless",
-"Venous Doppler only"
-],
-"a": 1,
-"w": [
-"Pulses may be present with intimal injury that later thromboses.",
-null,
-"Selective imaging guided by ABI is accepted practice.",
-"The concern is the popliteal artery."
-],
-"e": "Multi-ligament instability means a knee dislocation that has spontaneously reduced, and these are easily missed. Popliteal artery injury occurs in a significant minority. The ABI (Mills et al.) has high sensitivity for arterial injury needing repair. Check peroneal nerve function too. Rosen's describes ABI-guided assessment.",
-"p": [
-"Unstable knee = dislocation. Do the ABI."
-],
-"r": [
-"Mills WJ et al. The value of the ankle–brachial index for diagnosing arterial injury after knee dislocation: a prospective study. J Trauma 2004;56:1261–1265",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 57 Knee and Lower Leg, pp 703–705"
-]
-},
-{
 "id": "msk-53",
 "s": "msk",
 "t": "Necrotising soft tissue infection – LRINEC limits",
@@ -648,7 +581,8 @@ null,
 ],
 "r": [
 "Fernando SM et al. Necrotizing soft tissue infection: diagnostic accuracy of physical examination, imaging, and LRINEC score: a systematic review and meta-analysis. Ann Surg 2019;269:58–65",
-"Therapeutic Guidelines: Antibiotic (eTG complete). Necrotising soft tissue infections"
+"Therapeutic Guidelines: Antibiotic (eTG complete). Necrotising soft tissue infections",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 137 Skin and Soft Tissue Infections, p 1860"
 ]
 },
 {
@@ -1018,76 +952,6 @@ null,
 ]
 },
 {
-"id": "msk-62",
-"s": "msk",
-"t": "Necrotising fasciitis SAQ",
-"y": "saq",
-"d": "fellowship",
-"g": [
-"nsti",
-"saq"
-],
-"q": "A 50-year-old with diabetes has a rapidly spreading painful erythema of the leg, HR 125, BP 85/50. (a) Which clinical features suggest necrotising soft tissue infection? (b) Outline management.",
-"m": [
-[
-"Pain out of proportion, rapid spread beyond erythema, tense oedema, bullae (haemorrhagic), skin necrosis, crepitus, anaesthesia of skin, systemic toxicity",
-3,
-[
-"out of proportion",
-"bullae",
-"crepitus",
-"necrosis",
-"rapid"
-]
-],
-[
-"Septic shock resuscitation: fluids, noradrenaline, lactate, cultures",
-2,
-[
-"fluid",
-"noradrenaline",
-"culture",
-"lactate"
-]
-],
-[
-"Broad-spectrum antibiotics: meropenem or piperacillin–tazobactam + clindamycin (toxin suppression) ± vancomycin",
-2,
-[
-"meropenem",
-"piperacillin",
-"clindamycin",
-"vancomycin"
-]
-],
-[
-"Emergency surgical debridement — do not delay for imaging",
-2,
-[
-"debridement",
-"surgical",
-"do not delay"
-]
-],
-[
-"Consider IVIG for streptococcal toxic shock; ICU",
-1,
-[
-"ivig",
-"icu"
-]
-]
-],
-"e": "Rosen's discusses necrotising infections across several chapters. Survival depends on the time to surgical source control.",
-"p": [
-"Nec fasc is a surgical disease that needs antibiotics, not the other way round."
-],
-"r": [
-"Fernando SM et al. Ann Surg 2019;269:58–65",
-"Therapeutic Guidelines: Antibiotic (eTG complete). Necrotising soft tissue infections"
-]
-},
-{
 "id": "psy-51",
 "s": "psych",
 "t": "Mental Health Act vs medical treatment",
@@ -1222,7 +1086,8 @@ null,
 ],
 "r": [
 "Isbister GK et al. Randomized controlled trial of intramuscular droperidol versus midazolam for violence and acute behavioral disturbance: the DORM study. Ann Emerg Med 2010;56:392–401",
-"Calver L et al. The safety and effectiveness of droperidol for sedation of acute behavioral disturbance in the emergency department. Ann Emerg Med 2015;66:230–238"
+"Calver L et al. The safety and effectiveness of droperidol for sedation of acute behavioral disturbance in the emergency department. Ann Emerg Med 2015;66:230–238",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 188 The Combative Patient, p 2417"
 ]
 },
 {

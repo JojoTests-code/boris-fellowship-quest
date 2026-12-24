@@ -2,34 +2,33 @@
 {
 "id": "tra-63",
 "s": "trauma",
-"t": "Penetrating neck – no-zone approach",
+"t": "Airway with an expanding neck haematoma",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "neck",
-"penetrating",
-"imaging"
+"airway"
 ],
-"q": "A stable patient has a stab wound breaching platysma in the anterior triangle. No hard signs. What is the current preferred approach?",
+"q": "A patient with a penetrating neck wound has an enlarging haematoma, voice change and early stridor. What is the most appropriate airway strategy?",
 "o": [
-"Mandatory neck exploration for any platysmal breach",
-"'No-zone' approach: hard signs (expanding/pulsatile haematoma, active bleeding, airway compromise, bruit/thrill, shock, air bubbling) → operating theatre; stable patients without hard signs → CT angiography of the neck to direct management",
-"Discharge if no bleeding",
-"Probe the wound in ED to assess depth"
+"Observe until stridor becomes severe",
+"Secure the airway early in a controlled setting by the most experienced operator, with a surgical airway set up",
+"Insert a nasopharyngeal airway and wait",
+"Probe the wound in ED to see whether it is deep"
 ],
 "a": 1,
 "w": [
-"Leads to many negative explorations.",
+"Distortion progresses quickly; waiting turns a difficult airway into an impossible one.",
 null,
-"Unsafe once the platysma is breached.",
-"Probing can dislodge clot."
+"An NPA doesn't bypass laryngeal distortion and may provoke bleeding.",
+"Probing can dislodge clot and cause uncontrolled haemorrhage; don't probe neck wounds in ED."
 ],
-"e": "Rosen's describes the traditional zone-based management and the move to selective, CTA-guided management in stable patients. Hard signs mandate surgery.",
+"e": "An expanding haematoma is a hard sign of vascular injury. Rosen's notes that it may distort and compromise the airway, and warns that releasing a tamponaded cervical haematoma during intubation can be devastating. Early airway control by an experienced operator is preferred, with double set-up for surgical airway and the surgeon present. Don't probe or explore wounds in ED.",
 "p": [
-"Neck stab: hard signs go to theatre, stable patients get CTA. Never probe."
+"Expanding neck haematoma: intubate early, with the neck prepped for surgery."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 422–423, 425, 428, 430"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 423–424"
 ]
 },
 {
@@ -96,38 +95,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 44 Neck, pp 421–422, 424, 426"
-]
-},
-{
-"id": "tra-66",
-"s": "trauma",
-"t": "Urethral injury – catheter",
-"y": "scq",
-"d": "advanced",
-"g": [
-"gu",
-"pelvic-fracture"
-],
-"q": "A male with a pelvic fracture has blood at the urethral meatus and a high-riding prostate. What should be done before urinary catheterisation?",
-"o": [
-"Insert a catheter gently",
-"Retrograde urethrogram to exclude urethral injury; if present, urology (suprapubic catheter)",
-"CT abdomen only",
-"Catheterise with a smaller-gauge catheter"
-],
-"a": 1,
-"w": [
-"Risks converting a partial tear into a complete transection.",
-null,
-"Does not assess the urethra.",
-"Still risks completing a partial tear. Image first."
-],
-"e": "Rosen's describes the signs of posterior urethral injury and retrograde urethrography. One gentle attempt by an experienced clinician is sometimes acceptable, but follow local practice.",
-"p": [
-"Blood at the meatus: urethrogram before catheter."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 47 Genitourinary System, pp 479–481"
 ]
 },
 {
@@ -329,33 +296,33 @@ null,
 {
 "id": "tra-73",
 "s": "trauma",
-"t": "Hard signs of vascular injury",
+"t": "Reperfusion compartment syndrome",
 "y": "scq",
 "d": "intermediate",
 "g": [
 "vascular",
-"extremity"
+"compartment"
 ],
-"q": "Which is a 'hard sign' of extremity arterial injury requiring immediate surgical exploration?",
+"q": "Six hours after repair of a popliteal artery injury, a patient has increasing calf pain and tense swelling. What is the most likely complication?",
 "o": [
-"Small stable haematoma",
-"Pulsatile bleeding, expanding haematoma, palpable thrill or audible bruit, absent distal pulses, or signs of distal ischaemia",
-"Adjacent nerve injury",
-"Proximity of wound to vessel"
+"Deep vein thrombosis only",
+"Reperfusion compartment syndrome, which needs urgent fasciotomy",
+"Graft infection",
+"Expected post-operative pain; give more opioid"
 ],
 "a": 1,
 "w": [
-"A small stable haematoma is a soft sign.",
+"DVT causes swelling but not the tense, painful compartment that follows reperfusion.",
 null,
-"Nerve injury is a soft sign.",
-"Proximity alone is a soft sign."
+"Graft infection occurs days later with fever and wound signs.",
+"Escalating analgesia needs after revascularisation is a warning sign, not expected pain."
 ],
-"e": "Rosen's distinguishes hard signs (exploration or CTA in theatre) from soft signs (further imaging).",
+"e": "Rosen's describes reperfusion injury after restoration of arterial flow to an ischaemic limb: oxygen free radicals and capillary leak cause oedema within closed fascial compartments. Monitor compartment pressures after repair and reperfusion, and the need for fasciotomy is high. Watch also for hyperkalaemia, acidosis and myoglobinuria. Many surgeons do prophylactic fasciotomy after prolonged ischaemia.",
 "p": [
-"Hard signs mean surgery."
+"After revascularisation, think compartment syndrome."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 508–509"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 48 Peripheral Vascular Injury, pp 502, 507"
 ]
 },
 {
@@ -524,66 +491,65 @@ null,
 {
 "id": "tra-74",
 "s": "trauma",
-"t": "Pelvic binder placement",
+"t": "Pelvic fracture patterns and bleeding",
 "y": "scq",
 "d": "advanced",
 "g": [
 "pelvis",
-"haemorrhage"
+"classification"
 ],
-"q": "Where should a pelvic binder be placed in suspected unstable pelvic fracture?",
+"q": "Which pelvic ring injury pattern (Young–Burgess) is most associated with major haemorrhage?",
 "o": [
-"Around the iliac crests",
-"Centred over the greater trochanters (not the iliac crests), with legs internally rotated and knees/ankles bound",
-"Around the lower abdomen",
-"Around the thighs"
+"Lateral compression type I (pubic rami fractures with sacral buckle)",
+"Anteroposterior compression type III and vertical shear injuries",
+"Isolated iliac wing (Duverney) fracture",
+"Isolated pubic ramus fracture in an older adult"
 ],
 "a": 1,
 "w": [
-"Ineffective, and can widen the fracture.",
+"LC-I fractures are usually stable with less pelvic volume change and lower bleeding risk.",
 null,
-"A binder at the abdomen doesn't close the pelvic ring.",
-"A binder at the thighs doesn't close the pelvic ring."
+"An isolated iliac wing fracture doesn't disrupt the ring and rarely causes major bleeding.",
+"An isolated ramus fracture is a stable low-energy injury, though elderly anticoagulated patients still need care."
 ],
-"e": "Rosen's describes pelvic binding. A binder reduces pelvic volume and stabilises clot. Placement at the trochanters is key.",
+"e": "Rosen's presents the Young–Burgess classification by force direction. APC injuries open the pelvis ('open book'); APC III disrupts all ligaments and is completely unstable. Vertical shear injuries are rotationally and vertically unstable. These patterns tear the posterior venous plexus and pelvic arteries and increase pelvic volume, so they are linked to the greatest blood loss and transfusion need. A binder reduces volume in APC injuries.",
 "p": [
-"Bind at the trochanters, not the crests."
+"Open book (APC III) and vertical shear bleed the most."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 668–669"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 658–659"
 ]
 },
 {
 "id": "tra-75",
 "s": "trauma",
-"t": "Haemorrhage control in pelvic fracture",
+"t": "Open pelvic fracture",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "pelvis",
-"ir",
-"resuscitation"
+"open fracture"
 ],
-"q": "A patient with an unstable pelvic fracture remains hypotensive despite a binder and blood products. FAST is negative. What are the options for haemorrhage control?",
+"q": "A motorcyclist with a pelvic ring fracture has blood on rectal examination and a perineal laceration. What does this suggest, and what is needed?",
 "o": [
-"Laparotomy",
-"Angioembolisation (arterial bleeding) and/or preperitoneal pelvic packing with external fixation (venous/bony bleeding), chosen by institutional resources; REBOA as a bridge in some centres",
-"Wait for CT",
-"More crystalloid"
+"A minor perineal laceration that can be sutured in ED",
+"An open pelvic fracture: high mortality, needs IV antibiotics, haemorrhage control and early surgery (often with faecal diversion)",
+"Haemorrhoidal bleeding unrelated to the fracture",
+"No change to management; treat as a closed fracture"
 ],
 "a": 1,
 "w": [
-"FAST negative suggests no intra-abdominal haemorrhage, and laparotomy may decompress the pelvic haematoma.",
+"A wound communicating with the fracture is not a simple laceration; suturing in ED misses it.",
 null,
-"Unstable patients should not go to CT.",
-"Crystalloid dilutes clotting factors and worsens coagulopathy."
+"Rectal blood with a pelvic fracture should be presumed to be rectal injury or an open fracture.",
+"Open pelvic fractures carry far higher infection and mortality rates than closed ones."
 ],
-"e": "Rosen's discusses angiography and embolisation. Most pelvic bleeding is venous, and packing is effective. Systems should have a protocol.",
+"e": "Rosen's defines an open pelvic fracture as direct communication between the fracture and the skin, rectum or vagina. Perform rectal and vaginal examination in all significant pelvic fractures. Blood at the introitus or rectum may mean an open fracture or a urethral or rectal injury. Management includes resuscitation and haemorrhage control, broad-spectrum IV antibiotics, tetanus cover, and early surgery, often with diverting colostomy to reduce sepsis.",
 "p": [
-"Pelvis bleeding and FAST negative: IR or packing, not laparotomy."
+"Blood PR or PV with a pelvic fracture = open fracture until proven otherwise."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 656, 665, 667–670"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 55 Pelvic Trauma, pp 662, 665"
 ]
 }
 ]

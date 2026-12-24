@@ -2,100 +2,65 @@
 {
 "id": "env-57",
 "s": "env",
-"t": "Escharotomy",
+"t": "Estimating burn size",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "burns",
-"procedure"
+"TBSA"
 ],
-"q": "A patient with full-thickness circumferential chest burns has rising peak airway pressures and falling tidal volumes on the ventilator. What is the treatment?",
+"q": "How should the extent of a scattered burn be estimated in the ED?",
 "o": [
-"Increase sedation",
-"Chest escharotomy (bilateral anterior axillary lines joined across the costal margin) to restore chest wall compliance",
-"Bronchoscopy",
-"Increase PEEP"
+"Include areas of simple erythema in the TBSA",
+"Use the patient's palm including the fingers as about 1% TBSA, excluding erythema; use the rule of nines or a Lund–Browder chart for larger burns",
+"Use the doctor's palm as 5% TBSA",
+"Use the rule of nines unadjusted for infants"
 ],
 "a": 1,
 "w": [
-"Does not address the restriction.",
+"Superficial (erythema-only) burns are excluded; including them overestimates fluid needs.",
 null,
-"May be needed for inhalation injury, but not for restriction.",
-"PEEP doesn't fix the restrictive eschar. Escharotomy does."
+"The patient's own palm and fingers equal about 1%, not 5%.",
+"Infants have relatively larger heads and smaller legs; use a Lund–Browder chart."
 ],
-"e": "Rosen's describes escharotomy for circumferential burns that restrict ventilation or compromise limb perfusion. Discuss with a burns unit, though it may be needed before transfer.",
+"e": "Rosen's states that the patient's palm and fingers are about 1% TBSA for smaller or scattered burns. The rule of nines is used for larger adult burns, and the Lund–Browder chart accounts for children's body proportions. Count only partial- and full-thickness burns. Overestimation (common in referrals) leads to excessive fluid and complications.",
 "p": [
-"Tight chest eschar: cut it."
+"Patient's palm + fingers ≈ 1%. Don't count erythema."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, pp 811, 815–817"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 63 Thermal Burns, p 810"
 ]
 },
 {
 "id": "tox-61",
 "s": "tox",
-"t": "Hydrofluoric acid burn",
+"t": "Hot tar burns",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"chemical",
-"hydrofluoric",
-"calcium"
+"burns",
+"tar"
 ],
-"q": "A glass etcher has severe finger pain after a small HF splash, with minimal visible skin change. What is the treatment?",
+"q": "A road worker has hot bitumen adherent to his forearm. It has been cooled with water and has hardened. What is the best way to remove it?",
 "o": [
-"Water irrigation only",
-"Irrigation then topical calcium gluconate gel; if pain persists, intradermal/subcutaneous or intra-arterial/Bier block calcium gluconate; monitor Ca²⁺, Mg²⁺ and ECG for systemic toxicity in larger exposures",
-"Topical steroids",
-"Neutralise with sodium bicarbonate"
+"Peel it off immediately, taking the skin with it",
+"Apply a lipophilic agent (e.g. petroleum-based or antibiotic ointment, or a polysorbate emulsifier) under dressings to dissolve it over hours",
+"Use acetone or petrol to dissolve it",
+"Leave it permanently as a biological dressing"
 ],
 "a": 1,
 "w": [
-"Irrigation alone doesn't neutralise fluoride ions.",
+"Forcible removal avulses viable skin and deepens the injury.",
 null,
-"Steroids don't treat HF burns.",
-"Bicarbonate isn't used for HF."
+"Solvents like petrol or acetone are toxic and irritant to the burn.",
+"Tar must be removed to assess burn depth and prevent infection."
 ],
-"e": "Rosen's describes how fluoride ions bind calcium and magnesium, causing deep tissue injury and potentially fatal hypocalcaemia and arrhythmias. Pain out of proportion to visible injury is typical. Relief of pain is the endpoint of treatment.",
+"e": "Rosen's notes that tar should first be cooled with water to limit tissue damage, and adherent tar shouldn't be removed at the scene. In the ED, use agents with structural affinity to tar: petroleum-based ointments, antibiotic ointments or surfactants such as polysorbate. Apply under a dressing and reapply until the tar has dissolved, typically over 12–48 hours. Then assess and manage the underlying thermal burn.",
 "p": [
-"HF: pain out of proportion. Give calcium."
+"Hot tar: cool it, then dissolve it with ointment, not force."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 820–821"
-]
-},
-{
-"id": "tox-62",
-"s": "tox",
-"t": "Alkali eye injury",
-"y": "scq",
-"d": "advanced",
-"g": [
-"chemical",
-"eye",
-"irrigation"
-],
-"q": "A worker has an alkali splash to both eyes. What is the immediate management?",
-"o": [
-"Wait for pH paper",
-"Immediate copious irrigation (litres of saline/water, with topical anaesthetic and a Morgan lens if available) until conjunctival pH is 7.0–7.5 after 5–10 minutes' pause, sweep the fornices, then ophthalmology",
-"Antibiotic drops",
-"Patch the eye"
-],
-"a": 1,
-"w": [
-"Delay worsens injury.",
-null,
-"Irrigation comes first.",
-"Patching traps the chemical against the eye."
-],
-"e": "Rosen's notes that alkalis cause liquefactive necrosis and penetrate deeply. Speed of irrigation determines outcome. Limbal ischaemia indicates a poor prognosis.",
-"p": [
-"Chemical in the eye: irrigate first, everything else later."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, pp 818–821",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, pp 910–912"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 64 Chemical Injuries, p 824"
 ]
 },
 {
@@ -294,34 +259,33 @@ null,
 {
 "id": "obs-69",
 "s": "og",
-"t": "Emergency contraception after sexual assault",
+"t": "Suspected drug-facilitated sexual assault",
 "y": "scq",
 "d": "advanced",
 "g": [
-"sexual-assault",
-"contraception"
+"sexual assault",
+"toxicology"
 ],
-"q": "A woman presents 90 hours after sexual assault. BMI 33. Which emergency contraception is most effective?",
+"q": "A 20-year-old woman woke in an unfamiliar place with amnesia for the night and believes she was sexually assaulted. She is now alert. Which step is most important to arrange early, with her consent?",
 "o": [
-"Levonorgestrel 1.5 mg",
-"Copper IUD (most effective, up to 5 days) or ulipristal acetate 30 mg (effective up to 120 hours, less affected by BMI than levonorgestrel)",
-"No effective option beyond 72 hours",
-"Combined pill"
+"No testing, because she is now alert",
+"Collect blood and urine for toxicology as early as possible (urine ideally from the first void), as many sedative drugs are cleared quickly",
+"A standard hospital urine drug screen alone is enough to exclude drug facilitation",
+"Wait 72 hours and then collect samples"
 ],
 "a": 1,
 "w": [
-"Less effective beyond 72 hours and with higher BMI.",
+"Being alert now doesn't exclude earlier drug exposure; drugs such as GHB clear within hours.",
 null,
-"Options exist up to 120 hours.",
-"The Yuzpe method is inferior."
+"Routine immunoassay screens miss many relevant drugs (GHB, some benzodiazepines, ketamine); forensic toxicology is needed.",
+"Delay lets drugs clear; samples should be taken as soon as possible."
 ],
-"e": "Rosen's discusses emergency contraception after sexual assault. Australian guidance supports ulipristal or the copper IUD in this situation.",
+"e": "Rosen's recommends drug screening when the person reports loss of consciousness or forced ingestion, is confused or amnesic, or has suspicious physical signs. It also recommends routine surveillance because self-report is inaccurate and drug-facilitated assault appears to be increasing. Screening should include blood and urine, and hair with newer techniques. Alcohol, cannabis and benzodiazepines are the most common. Collect early (first-void urine), with informed consent, through the local sexual assault service and with chain of custody.",
 "p": [
-"Late or higher BMI: copper IUD or ulipristal."
+"Amnesia after a night out + suspected assault: early blood and urine for forensic toxicology."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, pp 857, 868–869",
-"Australian Medicines Handbook. Emergency contraception (current)"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 67 Sexual Assault, p 862"
 ]
 },
 {
@@ -649,38 +613,6 @@ null,
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 69 Elder Abuse and Neglect, pp 886, 888, 890–892",
 "Aged Care Quality and Safety Commission. Serious Incident Response Scheme (2021)"
-]
-},
-{
-"id": "eye-40",
-"s": "entoph",
-"t": "Avulsed permanent tooth",
-"y": "scq",
-"d": "advanced",
-"g": [
-"dental",
-"trauma"
-],
-"q": "A 12-year-old's permanent incisor was avulsed 20 minutes ago. What is the best management?",
-"o": [
-"Store in water and see a dentist in 24 hours",
-"Handle by the crown, rinse gently, replant immediately (or store in milk/saline/Hank's solution if not possible), splint, tetanus, antibiotics and urgent dental follow-up",
-"Do not replant",
-"Scrub the root"
-],
-"a": 1,
-"w": [
-"Water damages the periodontal ligament cells.",
-null,
-"Replant permanent teeth.",
-"Destroys the periodontal ligament."
-],
-"e": "Rosen's describes the time-critical replantation of avulsed permanent teeth. Do not replant primary teeth.",
-"p": [
-"Permanent tooth out: put it back in now."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 70 Oral Medicine, pp 897–902"
 ]
 },
 {

@@ -444,39 +444,6 @@ null,
 ]
 },
 {
-"id": "eye-19",
-"s": "entoph",
-"t": "Orbital floor fracture with entrapment",
-"y": "scq",
-"d": "advanced",
-"g": [
-"eye",
-"trauma",
-"paediatric"
-],
-"q": "A 12-year-old hit in the eye has little bruising but painful upgaze restriction, nausea and bradycardia. What is the concern?",
-"o": [
-"Concussion",
-"'White-eyed' blowout fracture with inferior rectus entrapment: urgent maxillofacial surgery (muscle ischaemia)",
-"Simple bruising",
-"Retinal detachment"
-],
-"a": 1,
-"w": [
-"Doesn't explain the restricted upgaze.",
-null,
-"Simple bruising doesn't cause restriction with bradycardia.",
-"Detachment doesn't restrict eye movement."
-],
-"e": "Children's bones are flexible and trapdoor fractures entrap muscle. The oculocardiac reflex causes bradycardia, nausea and syncope. Get CT orbits. Rosen's describes blowout fractures.",
-"p": [
-"Bradycardia after eye injury = entrapment."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 71 Ophthalmology, pp 909, 916"
-]
-},
-{
 "id": "eye-20",
 "s": "entoph",
 "t": "Scleritis vs episcleritis",
@@ -669,38 +636,6 @@ null,
 ]
 },
 {
-"id": "ent-05",
-"s": "entoph",
-"t": "Posterior epistaxis",
-"y": "scq",
-"d": "advanced",
-"g": [
-"ent",
-"epistaxis"
-],
-"q": "Epistaxis continues down the pharynx despite good bilateral anterior packing. What is next?",
-"o": [
-"Discharge with the anterior packs in place and ENT review in 48 hours",
-"Posterior packing (balloon catheter or Foley), admission with monitoring, ENT for possible arterial ligation or embolisation",
-"More compression only",
-"Oral TXA and discharge"
-],
-"a": 1,
-"w": [
-"Ongoing bleeding down the pharynx means a posterior source. It can cause airway compromise and haemorrhagic shock, so the patient must stay.",
-null,
-"Compression alone doesn't stop posterior bleeding.",
-"TXA may help but doesn't replace posterior packing and admission."
-],
-"e": "Rosen's notes posterior packing can cause hypoxia, arrhythmia and aspiration. Admit with monitoring. Sphenopalatine artery ligation or embolisation is definitive.",
-"p": [
-"Posterior pack = admission."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 72 Otolaryngology, pp 937–939"
-]
-},
-{
 "id": "ent-06",
 "s": "entoph",
 "t": "Septal haematoma",
@@ -794,38 +729,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 42 Facial Trauma, pp 368, 378"
-]
-},
-{
-"id": "ent-09",
-"s": "entoph",
-"t": "Sudden sensorineural hearing loss",
-"y": "scq",
-"d": "advanced",
-"g": [
-"ent"
-],
-"q": "A patient wakes with sudden unilateral hearing loss. Weber lateralises to the normal ear and the ear canal is clear. What is the management?",
-"o": [
-"Reassure: likely wax",
-"Treat as sudden sensorineural hearing loss: early oral steroids (within 2 weeks), urgent audiology and ENT, MRI for retrocochlear lesion",
-"Oral amoxicillin for presumed otitis media",
-"Grommets"
-],
-"a": 1,
-"w": [
-"The canal is clear, so wax isn't the cause.",
-null,
-"The drum is normal and there's no infection.",
-"Grommets aren't indicated."
-],
-"e": "Weber lateralising to the normal ear indicates sensorineural loss in the affected ear. Rosen's discusses sudden hearing loss. Exclude stroke (AICA) if vertigo or neurological signs are present.",
-"p": [
-"Sudden deafness is an ENT emergency."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 72 Otolaryngology, p 936",
-"Chandrasekhar SS et al. Clinical practice guideline: sudden hearing loss. Otolaryngol Head Neck Surg 2019"
 ]
 },
 {

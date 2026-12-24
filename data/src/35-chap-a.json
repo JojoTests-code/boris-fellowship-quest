@@ -168,34 +168,34 @@ null,
 {
 "id": "res-70",
 "s": "resus",
-"t": "Post-arrest ventilation targets",
+"t": "Neuroprognostication after cardiac arrest",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"post-rosc",
-"neuroprotection"
+"post-arrest",
+"prognosis"
 ],
-"q": "After ROSC, an intubated patient has PaO2 380 mmHg and PaCO2 26 mmHg. What adjustment is most appropriate for brain protection?",
+"q": "A 58-year-old remains comatose 12 hours after ROSC from a VF arrest. Relatives ask whether he will recover. What is the most appropriate approach to prognosis?",
 "o": [
-"No change; high PaO2 and low PaCO2 protect the brain after arrest",
-"Reduce FiO2 (target SpO2 92–98%) and reduce minute ventilation to normocapnia (PaCO2 35–45 mmHg), as hypocapnia causes cerebral vasoconstriction and hyperoxia is associated with harm",
-"Increase the rate further",
-"Give bicarbonate"
+"Tell them prognosis is hopeless because he is still comatose at 12 hours",
+"Defer formal neuroprognostication until at least 72 hours after ROSC, once sedation has cleared, using several modalities",
+"Base the prognosis on the duration of CPR alone",
+"Withdraw treatment if pupils were fixed and dilated during the arrest"
 ],
 "a": 1,
 "w": [
-"Both are associated with worse neurological outcome.",
+"Early coma after ROSC is expected and doesn't predict a poor outcome; many such patients recover.",
 null,
-"Worsens cerebral ischaemia.",
-"Bicarbonate doesn't correct the ventilator settings and isn't indicated."
+"CPR duration is associated with outcome but is not reliable enough on its own to predict a poor outcome.",
+"Pupils during CPR are affected by adrenaline and hypoxia, and don't predict outcome."
 ],
-"e": "Rosen's describes the harm of hyperventilation and hypocapnia from cerebral vasoconstriction. Observational data associate post-arrest hyperoxia with worse outcomes. ANZCOR recommends normoxia and normocapnia.",
+"e": "Most patients are comatose on admission after cardiac arrest, and there are no early findings that reliably predict a good or bad outcome. Rosen's advises minimising sedation and allowing time, with neurological evaluation at about 72 hours, so that prognostication is accurate. Current ANZCOR/ERC guidance uses a multimodal approach (examination, EEG, SSEPs, biomarkers such as NSE, and imaging) no earlier than 72 hours. Self-fulfilling prophecies from premature withdrawal are a recognised harm.",
 "p": [
-"After ROSC: normal oxygen and normal CO2."
+"Comatose after ROSC: don't prognosticate before 72 hours, and use more than one test."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 8 Brain Resuscitation, pp 83–84",
-"ANZCOR Guideline 11.7 – Post-resuscitation therapy in adult advanced life support"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 8 Brain Resuscitation, pp 85–86",
+"ANZCOR Guideline 11.7 – Post-resuscitation Therapy in Adult Advanced Life Support"
 ]
 },
 {
@@ -301,33 +301,33 @@ null,
 {
 "id": "inf-63",
 "s": "id",
-"t": "Fever with a new murmur",
+"t": "Antipyretics in febrile adults",
 "y": "scq",
 "d": "advanced",
 "g": [
 "fever",
-"endocarditis"
+"antipyretics"
 ],
-"q": "A febrile injecting drug user has a new systolic murmur and is haemodynamically stable. What is the most important step before antibiotics?",
+"q": "A 40-year-old with pneumonia has a temperature of 39.2 °C and is otherwise stable. Which statement about antipyretic treatment is correct?",
 "o": [
-"CT chest",
-"Three sets of blood cultures from separate venepunctures (ideally before antibiotics, without delaying if septic), then empirical therapy covering S. aureus",
-"Single blood culture only",
-"Urine culture only"
+"Antipyretics are essential because fever at this level damages neurons",
+"Routine antipyretics haven't been shown to improve outcomes but are reasonable for comfort; temperatures above about 41 °C need prompt antipyretics and external cooling",
+"Antipyretics should be withheld because fever is always protective",
+"Response to paracetamol distinguishes bacterial from viral infection"
 ],
 "a": 1,
 "w": [
-"Imaging can follow. Cultures before antibiotics are the priority in suspected endocarditis.",
+"Neuronal injury is a concern at extreme temperatures (above about 41 °C), not at 39 °C.",
 null,
-"Insufficient sensitivity.",
-"Misses the likely diagnosis."
+"Antipyretics aren't harmful and help symptoms; withholding them isn't required.",
+"Defervescence after antipyretics doesn't reliably separate bacterial from viral causes."
 ],
-"e": "Rosen's lists endocarditis as a key cause of fever without an obvious source. Multiple cultures maximise yield and help separate true bacteraemia from contamination. Arrange echocardiography and look for embolic phenomena.",
+"e": "Rosen's states that temperatures above 41.0 °C need prompt, vigorous treatment with antipyretics and possibly external cooling, because higher temperatures can damage neural tissue. There is no evidence that routine antipyretics such as paracetamol improve outcome without extreme temperature elevation, but they aren't harmful and improve comfort. Antibiotic choice depends on the likely source and host factors such as neutropenia. Hyperthermia (heatstroke, NMS) doesn't respond to antipyretics.",
 "p": [
-"Fever + new murmur = three culture sets first."
+"Treat fever for comfort; treat >41 °C urgently with cooling."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 12 Fever in the Adult Patient, pp 122–123"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 12 Fever in the Adult Patient, p 123"
 ]
 },
 {

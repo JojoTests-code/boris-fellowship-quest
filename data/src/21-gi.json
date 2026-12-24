@@ -1,37 +1,5 @@
 [
 {
-"id": "gas-07",
-"s": "gi",
-"t": "Glasgow-Blatchford score",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"ugib"
-],
-"q": "A 30-year-old had one small coffee-ground vomit. Glasgow-Blatchford score is 0. What is appropriate?",
-"o": [
-"Admit for urgent endoscopy",
-"Consider discharge with outpatient endoscopy follow-up",
-"Transfuse",
-"Start an octreotide infusion"
-],
-"a": 1,
-"w": [
-"Not needed when the score is 0 or 1.",
-null,
-"A GBS of 0 means a very low-risk bleed. Transfusion is not indicated.",
-"Octreotide is for suspected variceal bleeding, which isn't suggested here."
-],
-"e": "The Glasgow-Blatchford score combines urea, haemoglobin, systolic BP, pulse, melaena, syncope, liver disease and heart failure. Rosen's describes the score in Table 30-3. A score of 0 (international guidance now accepts 0–1) identifies very-low-risk patients who are safe for outpatient management. Unlike Rockall, it doesn't need endoscopy findings.",
-"p": [
-"A raised urea relative to creatinine suggests an upper GI source (digested blood)."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, p 253",
-"Barkun AN et al. International consensus on upper GI bleeding. Ann Intern Med 2019"
-]
-},
-{
 "id": "gas-08",
 "s": "gi",
 "t": "Transfusion threshold in UGIB",
@@ -61,7 +29,8 @@ null,
 ],
 "r": [
 "Villanueva C et al. Transfusion strategies for acute upper GI bleeding. NEJM 2013",
-"National Blood Authority. PBM Guidelines Module 3"
+"National Blood Authority. PBM Guidelines Module 3",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, p 252"
 ]
 },
 {
@@ -127,7 +96,7 @@ null,
 ],
 "r": [
 "de Franchis R et al. Baveno VII. J Hepatol 2022",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, p 252"
 ]
 },
 {
@@ -195,72 +164,6 @@ null,
 ]
 },
 {
-"id": "gas-13",
-"s": "gi",
-"t": "Button battery ingestion",
-"y": "scq",
-"d": "advanced",
-"g": [
-"foreign-body",
-"paediatric"
-],
-"q": "A 2-year-old swallowed a button battery 1 hour ago. X-ray shows a 'halo' sign in the oesophagus. What is the priority?",
-"o": [
-"Observe for passage",
-"Emergency endoscopic removal (within 2 hours); give honey (from 1 year, within 12 hours of ingestion) en route if no delay",
-"Give charcoal",
-"Repeat X-ray in 24 h"
-],
-"a": 1,
-"w": [
-"Oesophageal batteries cause severe burns within 2 hours.",
-null,
-"Charcoal doesn't bind batteries and impairs endoscopic view.",
-"Oesophageal burns from a lodged battery begin within 2 hours."
-],
-"e": "Rosen's says an impacted button battery can cause fatal electrochemical injury. Batteries in the oesophagus need immediate removal. Honey or sucralfate can reduce injury before removal. Late complications are aorto-oesophageal fistula and perforation. A battery in the stomach of a well child may pass, but follow local guidelines.",
-"p": [
-"A double rim ('halo') distinguishes a battery from a coin."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 60 Foreign Bodies, pp 767, 775",
-"Australian Competition and Consumer Commission / Royal Children's Hospital: Button battery ingestion guideline"
-]
-},
-{
-"id": "gas-14",
-"s": "gi",
-"t": "Multiple magnets",
-"y": "scq",
-"d": "advanced",
-"g": [
-"foreign-body",
-"paediatric"
-],
-"q": "A child swallowed several small magnets. X-ray shows them in the small bowel. Why is this concerning?",
-"o": [
-"They're toxic",
-"Magnets can attract across bowel walls, causing pressure necrosis, perforation, fistula and volvulus",
-"They're radiolucent",
-"They always pass"
-],
-"a": 1,
-"w": [
-"Magnets aren't chemically toxic. The danger is mechanical.",
-null,
-"Magnets are radio-opaque.",
-"Multiple magnets often don't pass safely."
-],
-"e": "Single magnets usually pass. Multiple magnets (or a magnet plus metal) attract across loops of bowel. Arrange urgent surgical and gastroenterology consultation: endoscopic removal if within reach, or serial imaging and surgery if needed.",
-"p": [
-"Ask: 'one or more than one?'"
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 60 Foreign Bodies",
-"NASPGHAN Position Paper: Management of ingested magnets in children. J Pediatr Gastroenterol Nutr 2021"
-]
-},
-{
 "id": "gas-15",
 "s": "gi",
 "t": "Perforated peptic ulcer",
@@ -294,33 +197,33 @@ null,
 {
 "id": "gas-16",
 "s": "gi",
-"t": "Gallstone pancreatitis with cholangitis",
+"t": "Lipase and pancreatitis severity",
 "y": "scq",
 "d": "advanced",
 "g": [
-"pancreas",
-"biliary"
+"pancreatitis",
+"severity"
 ],
-"q": "A patient with gallstone pancreatitis has fever, jaundice and hypotension. What is needed?",
+"q": "A patient with acute pancreatitis has lipase 40 times the upper limit of normal. What does the magnitude of lipase indicate?",
 "o": [
-"Supportive care only",
-"Urgent ERCP (within 24 h) with IV antibiotics and resuscitation",
-"Cholecystectomy today",
-"CT-guided drainage"
+"The disease is severe and needs ICU",
+"It confirms the diagnosis but doesn't correlate with severity; assess severity clinically (organ failure, SIRS, comorbidity)",
+"Pancreatic necrosis is present",
+"A gallstone cause is certain"
 ],
 "a": 1,
 "w": [
-"Cholangitis needs biliary drainage.",
+"Enzyme levels don't predict severity; many with very high lipase have mild disease.",
 null,
-"Interval cholecystectomy later.",
-"Cholangitis from an obstructing stone needs biliary drainage by ERCP."
+"Necrosis is diagnosed on contrast CT, not by enzyme level.",
+"The cause needs ultrasound and history; very high levels are only weakly associated with gallstones."
 ],
-"e": "Rosen's recommends early ERCP and stone removal for cholangitis, sepsis and severe obstructive pancreatitis. Without cholangitis, routine early ERCP doesn't help gallstone pancreatitis. Cholecystectomy during the same admission prevents recurrence.",
+"e": "Lipase over 3× the upper limit of normal supports the diagnosis of acute pancreatitis. Neither the enzyme level nor the degree of pain correlates with severity; Rosen's notes this for pain. Severity depends on organ failure (persistent beyond 48 hours means severe disease), SIRS, local complications and patient factors such as age and obesity. Serial enzyme measurement doesn't guide management.",
 "p": [
-"Charcot's triad: fever, jaundice, RUQ pain."
+"Lipase makes the diagnosis; organ failure decides severity."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 91 Disorders of the Pancreas, p 1212"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 91 Disorders of the Pancreas, pp 1205–1206, 1208"
 ]
 },
 {
@@ -352,7 +255,7 @@ null,
 ],
 "r": [
 "de-Madaria E et al. Aggressive or moderate fluid resuscitation in acute pancreatitis (WATERFALL). NEJM 2022",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 91 Disorders of the Pancreas"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 91 Disorders of the Pancreas, p 1211"
 ]
 },
 {
@@ -639,38 +542,6 @@ null,
 ]
 },
 {
-"id": "gas-27",
-"s": "gi",
-"t": "Sigmoid volvulus",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"surgical",
-"colon"
-],
-"q": "An elderly nursing-home patient has massive abdominal distension. X-ray shows a 'coffee bean' sign. What is initial management if there are no signs of peritonitis?",
-"o": [
-"Laparotomy",
-"Endoscopic (sigmoidoscopic) decompression, with later elective surgery",
-"Laxatives",
-"Barium enema only"
-],
-"a": 1,
-"w": [
-"For gangrene or failed decompression.",
-null,
-"Laxatives are contraindicated in mechanical obstruction.",
-"A contrast enema can diagnose but doesn't reliably decompress, and it delays treatment."
-],
-"e": "Rosen's: sigmoid volvulus can be decompressed endoscopically and eventually needs elective surgery because recurrence is common. Caecal volvulus usually needs surgery. Peritonitis or gangrene: urgent laparotomy.",
-"p": [
-"Constipation and neuro or psychiatric illness are risk factors."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 95 Disorders of the Large Intestine, pp 1266–1268"
-]
-},
-{
 "id": "gas-28",
 "s": "gi",
 "t": "Colonic pseudo-obstruction",
@@ -735,37 +606,6 @@ null,
 ]
 },
 {
-"id": "gas-30",
-"s": "gi",
-"t": "Toxic megacolon",
-"y": "scq",
-"d": "advanced",
-"g": [
-"ibd"
-],
-"q": "A patient with ulcerative colitis is febrile and tachycardic with abdominal distension. X-ray shows the transverse colon at 7 cm. What is the diagnosis and key management?",
-"o": [
-"Simple flare; oral steroids",
-"Toxic megacolon: IV steroids, IV fluids, antibiotics, bowel rest, stop opioids/anticholinergics, and early surgical involvement",
-"Constipation",
-"Gastroenteritis"
-],
-"a": 1,
-"w": [
-"Toxic megacolon is life-threatening and needs IV therapy and surgical input.",
-null,
-"Constipation doesn't cause fever, tachycardia and colonic dilation.",
-"Colonic dilation with systemic toxicity in UC is toxic megacolon."
-],
-"e": "Rosen's: toxic megacolon is colonic dilation of 6 cm or more in a patient with inflammatory or infectious colitis plus systemic toxicity. Exclude C. difficile and CMV. Perforation carries high mortality. Give VTE prophylaxis: IBD flares are prothrombotic.",
-"p": [
-"Avoid antimotility drugs and opioids in severe colitis."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 95 Disorders of the Large Intestine, p 1270"
-]
-},
-{
 "id": "gas-31",
 "s": "gi",
 "t": "Acute severe ulcerative colitis",
@@ -795,37 +635,6 @@ null,
 "r": [
 "Truelove SC, Witts LJ. BMJ 1955",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 95 Disorders of the Large Intestine, p 1270"
-]
-},
-{
-"id": "gas-32",
-"s": "gi",
-"t": "Thrombosed external haemorrhoid",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"anorectal"
-],
-"q": "A patient has a very painful perianal lump for 36 hours: a thrombosed external haemorrhoid. What is reasonable?",
-"o": [
-"Simple incision and drainage of the clot",
-"Elliptical excision of the thrombosed haemorrhoid under local anaesthetic (within about 72 h of onset)",
-"Banding",
-"Oral antibiotics and sitz baths"
-],
-"a": 1,
-"w": [
-"Simple incision has higher recurrence; excision is preferred (Rosen's).",
-null,
-"Banding is for internal haemorrhoids.",
-"A thrombosed haemorrhoid isn't infected. Excision within 72 hours gives the best relief."
-],
-"e": "Rosen's Figure 96-4 shows elliptical excision. After 72 hours, pain is resolving and conservative management (sitz baths, analgesia, stool softeners) is preferred.",
-"p": [
-"Don't band external haemorrhoids: they're innervated by somatic nerves."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 96 Disorders of the Anorectum, pp 1279–1280"
 ]
 },
 {
@@ -950,8 +759,10 @@ null,
 "Ask when the last dose was taken and check renal function."
 ],
 "r": [
-"Tran HA et al. An update of consensus guidelines for warfarin reversal and DOACs. Med J Aust 2019",
-"Pollack CV et al. RE-VERSE AD. NEJM 2017"
+"Tran HA et al. An update of consensus guidelines for warfarin reversal. Med J Aust 2013;198:198–199",
+"Tran H et al. New oral anticoagulants: a practical guide on prescription, laboratory testing and peri-procedural/bleeding management (Australasian Society of Thrombosis and Haemostasis). Intern Med J 2014;44:525–536",
+"Pollack CV et al. RE-VERSE AD. NEJM 2017",
+"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, pp 249–250"
 ]
 },
 {
@@ -1077,80 +888,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 89 Esophagus, Stomach, and Duodenum, p 1179"
-]
-},
-{
-"id": "gas-41",
-"s": "gi",
-"t": "UGIB SAQ",
-"y": "saq",
-"d": "advanced",
-"g": [
-"ugib"
-],
-"q": "A 60-year-old with alcohol-related cirrhosis has haematemesis. HR 125, BP 85/50, Hb 72. Outline your management.",
-"m": [
-[
-"Airway protection (consider intubation for ongoing haematemesis/encephalopathy); 2 large-bore IVs",
-1,
-[
-"airway",
-"intubat",
-"iv"
-]
-],
-[
-"Blood products: transfuse (restrictive target 70–80 once stable), MTP if massive; avoid over-transfusion",
-2,
-[
-"transfus",
-"70",
-"mtp",
-"blood"
-]
-],
-[
-"Vasoactive drug: terlipressin 2 mg IV 4-hourly or octreotide 50 µg bolus + 50 µg/h",
-2,
-[
-"terlipressin",
-"octreotide"
-]
-],
-[
-"Antibiotics: ceftriaxone 1 g IV daily",
-1,
-[
-"ceftriaxone",
-"antibiotic"
-]
-],
-[
-"Urgent endoscopy within 12 h (band ligation); balloon tamponade as bridge if uncontrolled",
-2,
-[
-"endoscop",
-"band",
-"balloon"
-]
-],
-[
-"Lactulose to prevent encephalopathy; correct platelets if <50; avoid FFP to correct INR",
-1,
-[
-"lactulose",
-"platelet",
-"ffp"
-]
-]
-],
-"e": "Variceal bleeding in cirrhosis: vasoactive therapy, antibiotics and early endoscopy reduce mortality. Pre-emptive TIPS for high-risk patients (Child-Pugh C 10–13 or B with active bleeding) improves survival.",
-"p": [
-"Rosen's recommends octreotide empirically in suspected variceal bleeding."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 30 Gastrointestinal Bleeding, p 252",
-"de Franchis R et al. Baveno VII. J Hepatol 2022"
 ]
 },
 {

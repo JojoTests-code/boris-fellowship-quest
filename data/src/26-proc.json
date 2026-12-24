@@ -1,37 +1,5 @@
 [
 {
-"id": "pro-06",
-"s": "proc",
-"t": "Fasting before procedural sedation",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"sedation"
-],
-"q": "A patient with a dislocated shoulder ate 2 hours ago. Should procedural sedation be delayed?",
-"o": [
-"Yes: must wait 6 hours",
-"Not necessarily: recent food intake isn't a reason to delay sedation in most ED patients; consider aspiration risk factors and depth of sedation",
-"Yes; delay until 6 hours of fasting",
-"Intubate"
-],
-"a": 1,
-"w": [
-"Evidence doesn't support fasting delays for ED sedation.",
-null,
-"Sedation can be done safely after recent intake. Decide on risk, not on fasting time alone.",
-"Intubation adds its own risks and isn't needed for a shoulder reduction."
-],
-"e": "ACEP clinical policy and Rosen's note that ED aspiration is rare and fasting status doesn't predict it. Consider delaying for deep sedation in high-risk patients: bowel obstruction, GORD, extremes of age, difficult airway.",
-"p": [
-"Judge the risk, not the clock."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 4 Procedural Sedation and Analgesia, pp 52, 57",
-"Godwin SA et al. ACEP Clinical Policy: Procedural sedation and analgesia in the ED. Ann Emerg Med 2014"
-]
-},
-{
 "id": "pro-07",
 "s": "proc",
 "t": "Propofol sedation",
@@ -92,38 +60,6 @@ null,
 "r": [
 "Green SM et al. Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update. Ann Emerg Med 2011",
 "Rosen's Emergency Medicine 8th ed (2014), Ch 4 Procedural Sedation and Analgesia, pp 54–57"
-]
-},
-{
-"id": "pro-09",
-"s": "proc",
-"t": "Capnography in sedation",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"sedation",
-"monitoring"
-],
-"q": "Why is waveform capnography useful during procedural sedation?",
-"o": [
-"It measures oxygenation",
-"It detects hypoventilation and apnoea earlier than pulse oximetry, especially with supplemental oxygen",
-"It measures depth of sedation",
-"It confirms adequate sedation depth"
-],
-"a": 1,
-"w": [
-"Capnography measures ventilation. SpO2 measures oxygenation.",
-null,
-"It doesn't measure sedation depth.",
-"Capnography reflects ventilation, not depth of sedation."
-],
-"e": "Rosen's describes capnography for detecting respiratory depression. A loss of waveform means apnoea or obstruction; rising ETCO2 means hypoventilation. Desaturation is a late sign, especially with supplemental oxygen.",
-"p": [
-"Flat line = airway problem now."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 4 Procedural Sedation and Analgesia, p 53"
 ]
 },
 {
@@ -318,38 +254,6 @@ null,
 ]
 },
 {
-"id": "pro-16",
-"s": "proc",
-"t": "Wound irrigation",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"wounds"
-],
-"q": "What is true about wound irrigation?",
-"o": [
-"Only sterile saline should be used",
-"Potable tap water is as effective as sterile saline; high volume and adequate pressure matter",
-"Povidone-iodine full strength is best",
-"Irrigation is unnecessary"
-],
-"a": 1,
-"w": [
-"Tap water is equivalent.",
-null,
-"Full-strength antiseptics are toxic to tissue.",
-"It reduces infection."
-],
-"e": "Rosen's describes irrigation as key to reducing infection. Use a syringe and splash guard for pressure. Debride devitalised tissue.",
-"p": [
-"Dilution is the solution to pollution."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 59 Wound Management Principles, pp 754–756",
-"Fernandez R, Griffiths R. Water for wound cleansing. Cochrane Database Syst Rev 2012"
-]
-},
-{
 "id": "pro-17",
 "s": "proc",
 "t": "Tissue adhesive",
@@ -409,39 +313,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 59 Wound Management Principles, p 761"
-]
-},
-{
-"id": "pro-19",
-"s": "proc",
-"t": "Tetanus prophylaxis",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"wounds",
-"immunisation"
-],
-"q": "An adult has a contaminated (tetanus-prone) wound. They had 3 or more tetanus vaccine doses, the last 7 years ago. What is needed?",
-"o": [
-"No booster, as 3 or more doses give lifelong protection",
-"A tetanus-containing vaccine booster (last dose more than 5 years ago); TIG not needed",
-"TIG and vaccine",
-"TIG only"
-],
-"a": 1,
-"w": [
-"Booster needed for tetanus-prone wounds after 5 years.",
-null,
-"TIG is for fewer than 3 doses or unknown history.",
-"TIG isn't needed with a complete primary course. A booster suffices."
-],
-"e": "Australian Immunisation Handbook:\n- Clean minor wounds: booster if more than 10 years since the last dose.\n- Tetanus-prone wounds: booster if more than 5 years.\n- TIG if fewer than 3 doses or unknown history (or immunosuppressed).\nRosen's discusses tetanus prophylaxis.",
-"p": [
-"Tetanus-prone + unknown history = vaccine + TIG."
-],
-"r": [
-"Australian Immunisation Handbook: Tetanus (accessed 2026)",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 59 Wound Management Principles, pp 765–766"
 ]
 },
 {
@@ -852,37 +723,6 @@ null,
 ]
 },
 {
-"id": "pro-33",
-"s": "proc",
-"t": "Paraphimosis",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"urology"
-],
-"q": "A man has a retracted, swollen foreskin that can't be reduced. What is first-line?",
-"o": [
-"Circumcision immediately",
-"Analgesia (penile block), compression to reduce oedema, then manual reduction; dorsal slit by urology if unsuccessful",
-"Oral antibiotics and outpatient urology review",
-"Ice only"
-],
-"a": 1,
-"w": [
-"Circumcision isn't first-line in the emergency.",
-null,
-"This is mechanical. It needs reduction.",
-"Insufficient on its own."
-],
-"e": "Rosen's describes paraphimosis as an emergency (glans ischaemia). Techniques include compression, ice, sugar or osmotic agents, and needle puncture. Always replace the foreskin after catheterisation.",
-"p": [
-"Put the foreskin back after catheterisation."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 99 Selected Urologic Problems, pp 1349–1350"
-]
-},
-{
 "id": "pro-34",
 "s": "proc",
 "t": "Skin abscess drainage",
@@ -944,37 +784,6 @@ null,
 ],
 "r": [
 "Rosen's Emergency Medicine 8th ed (2014), Ch 196 Emergency Ultrasound, pp 2492–2497"
-]
-},
-{
-"id": "pro-36",
-"s": "proc",
-"t": "Ultrasound for pneumothorax",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"ultrasound"
-],
-"q": "Which ultrasound finding is most specific for pneumothorax?",
-"o": [
-"Absent lung sliding",
-"Lung point",
-"B-lines",
-"Pleural effusion"
-],
-"a": 1,
-"w": [
-"Sensitive but not specific (bullae, adhesions, mainstem intubation).",
-null,
-"Exclude pneumothorax at that point.",
-"An effusion is a different diagnosis."
-],
-"e": "Rosen's describes lung ultrasound for pneumothorax. Ultrasound is more sensitive than supine CXR. The presence of B-lines or lung pulse excludes pneumothorax at that spot.",
-"p": [
-"B-lines exclude pneumothorax at that spot."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 196 Emergency Ultrasound, pp 2498–2499"
 ]
 },
 {

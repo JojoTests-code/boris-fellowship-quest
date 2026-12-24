@@ -412,39 +412,6 @@ null,
 ]
 },
 {
-"id": "gov-20",
-"s": "gov",
-"t": "ISBAR",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"communication",
-"handover"
-],
-"q": "What does the ISBAR handover framework stand for?",
-"o": [
-"Introduce, Situation, Background, Assessment, Recommendation",
-"Identify, Stabilise, Bleed, Airway, Resuscitate",
-"Inform, Summarise, Brief, Act, Review",
-"Investigate, Screen, Book, Admit, Refer"
-],
-"a": 0,
-"w": [
-null,
-"A made-up trauma mnemonic, not ISBAR.",
-"Not the ISBAR elements. ISBAR ends with a specific Recommendation.",
-"Not the ISBAR elements."
-],
-"e": "ISBAR is used widely in Australia and supports NSQHS Standard 6 (Communicating for Safety). Rosen's notes handovers are a high-risk point.",
-"p": [
-"End with a clear request."
-],
-"r": [
-"Australian Commission on Safety and Quality in Health Care. NSQHS Standards, 2nd ed – Communicating for Safety Standard",
-"Rosen's Emergency Medicine 8th ed (2014), Ch 197 Process Improvement and Patient Safety, p 2510"
-]
-},
-{
 "id": "gov-21",
 "s": "gov",
 "t": "Interruptions in ED",
@@ -832,37 +799,6 @@ null,
 ]
 },
 {
-"id": "gov-33",
-"s": "gov",
-"t": "Fitness to drive",
-"y": "scq",
-"d": "intermediate",
-"g": [
-"legal"
-],
-"q": "A patient has a first unprovoked seizure. What driving advice applies in Australia?",
-"o": [
-"Can drive if he feels well and has no further seizures",
-"Shouldn't drive a private vehicle for a minimum period (generally 6 months) per Austroads 'Assessing Fitness to Drive'; longer for commercial licences; document advice",
-"Drive only locally",
-"Drive only in daytime"
-],
-"a": 1,
-"w": [
-"Austroads guidance sets a minimum non-driving period after a first seizure.",
-null,
-"Short local trips are still driving and carry the same risk.",
-"Daylight doesn't reduce seizure risk."
-],
-"e": "Austroads guidelines set national standards. The licence holder is responsible for notifying the licensing authority. Doctors may report in some states when public safety is at risk.",
-"p": [
-"Document driving advice."
-],
-"r": [
-"Austroads. Assessing Fitness to Drive (2022)"
-]
-},
-{
 "id": "gov-34",
 "s": "gov",
 "t": "Organ donation",
@@ -1023,65 +959,35 @@ null,
 ]
 },
 {
-"id": "gov-39",
-"s": "gov",
-"t": "Fractures suggesting abuse",
-"y": "scq",
-"d": "advanced",
-"g": [
-"child-protection"
-],
-"q": "Which fracture is most specific for child abuse?",
-"o": [
-"Clavicle fracture in a toddler",
-"Classic metaphyseal lesion or posterior rib fractures in an infant",
-"Toddler's fracture",
-"Supracondylar fracture in a 6-year-old"
-],
-"a": 1,
-"w": [
-"Common accidental injury.",
-null,
-"Toddler's fractures are typical accidental injuries in newly walking children.",
-"Supracondylar fractures are common accidental injuries from falls."
-],
-"e": "Rosen's describes high-specificity fractures (metaphyseal corner/bucket-handle, posterior rib, scapular, spinous process, sternal) and multiple fractures of different ages.",
-"p": [
-"Rib fractures in an infant: think squeezing."
-],
-"r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 847, 852–854"
-]
-},
-{
 "id": "gov-40",
 "s": "gov",
-"t": "Abusive head trauma",
+"t": "Repeat skeletal survey",
 "y": "scq",
 "d": "advanced",
 "g": [
-"child-protection"
+"child abuse",
+"imaging"
 ],
-"q": "An infant presents with lethargy and vomiting. CT shows subdural haematomas of different ages. What else should be done?",
+"q": "A 3-month-old with suspected physical abuse has a normal initial skeletal survey, but concern remains high. What further imaging step can reveal occult fractures?",
 "o": [
-"Neurosurgical review only",
-"Ophthalmology review for retinal haemorrhages, skeletal survey, coagulation studies, child protection notification",
-"MRI only",
-"Admit for observation without child protection involvement"
+"No further imaging; a normal survey excludes fractures",
+"Repeat the skeletal survey about 2 weeks later (healing callus makes subtle fractures visible), or a radionuclide bone scan",
+"A single chest X-ray only",
+"Ultrasound of every long bone in the ED"
 ],
 "a": 1,
 "w": [
-"Subdurals of different ages in an infant need a full abuse evaluation and child protection.",
+"Acute rib and metaphyseal fractures are often invisible on the first survey.",
 null,
-"MRI helps date the bleeds but doesn't replace the skeletal survey, eye examination and child protection referral.",
-"Mandatory reporting applies, and siblings may be at risk."
+"A chest X-ray alone misses many abusive fractures, including metaphyseal lesions.",
+"Ultrasound isn't a validated substitute for a skeletal survey in suspected abuse."
 ],
-"e": "Rosen's describes abusive head trauma: subdural haematoma, retinal haemorrhages and fractures. Presentations may be non-specific (vomiting, irritability, lethargy).",
+"e": "Rosen's notes that some injuries, such as rib fractures, may not be visible initially. When concern for skeletal injury remains high, a repeat skeletal survey about 2 weeks later may show callus formation. Alternatively, do a radionuclide bone scan if the survey is negative. Screen for occult abdominal injury with urinalysis, LFTs, amylase and lipase. Notify child protection services whatever the imaging shows if the concern is reasonable.",
 "p": [
-"Non-specific symptoms in infants can hide abuse."
+"Normal first skeletal survey + high concern: repeat it at 2 weeks."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, pp 848–849"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 66 Child Maltreatment, p 850"
 ]
 },
 {
@@ -1212,33 +1118,33 @@ null,
 {
 "id": "gov-45",
 "s": "gov",
-"t": "Nerve agent exposure",
+"t": "Pulmonary (choking) agents",
 "y": "scq",
 "d": "advanced",
 "g": [
-"disaster",
-"toxicology"
+"chemical",
+"mass casualty"
 ],
-"q": "Multiple patients have miosis, rhinorrhoea, bronchorrhoea and fasciculations after a chemical release. What is the treatment?",
+"q": "After a chlorine gas release, several people have eye irritation, cough and wheeze. What is the mainstay of management?",
 "o": [
-"Naloxone",
-"Atropine titrated to drying of secretions, plus pralidoxime and benzodiazepines for seizures",
-"Antihistamines",
-"IV hydrocortisone and nebulised salbutamol"
+"A specific antidote given to all exposed",
+"Removal from the source, decontamination, airway support, bronchodilators and eye irrigation; observe for delayed pulmonary oedema",
+"Atropine and pralidoxime",
+"Hydroxocobalamin"
 ],
 "a": 1,
 "w": [
-"Not opioid toxicity.",
+"There is no specific antidote for pulmonary agents.",
 null,
-"The picture is cholinergic (organophosphate or nerve agent), not histamine-mediated.",
-"The bronchorrhoea is cholinergic. Atropine dries secretions, and steroids don't help."
+"Atropine and oximes are for nerve agents, which cause a cholinergic syndrome.",
+"Hydroxocobalamin is for cyanide."
 ],
-"e": "Rosen's describes nerve agents (cholinesterase inhibitors). Large doses of atropine may be needed. Treat secretions, not pupils or heart rate.",
+"e": "Rosen's describes pulmonary or choking agents (phosgene and chlorine) causing inflammation of the eyes, airway and lungs. Chlorine is more water-soluble and irritates the upper airway early. Phosgene is less soluble and can cause delayed pulmonary oedema hours later. Treatment is supportive: remove from the source, decontaminate, maintain the airway, give bronchodilators and oxygen, and irrigate the eyes.",
 "p": [
-"Dry the lungs."
+"Chlorine/phosgene: no antidote; supportive care and watch for late pulmonary oedema."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, pp 2476–2478"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 194 Weapons of Mass Destruction, p 2478"
 ]
 },
 {
@@ -1301,7 +1207,6 @@ null,
 "Look after each other."
 ],
 "r": [
-"ACEM. Wellbeing resources (accessed 2026)",
 "Medical Board of Australia. Guidelines: Mandatory notifications about registered health practitioners (2020)"
 ]
 },

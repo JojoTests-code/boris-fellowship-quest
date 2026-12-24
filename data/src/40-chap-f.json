@@ -35,66 +35,66 @@ null,
 {
 "id": "car-66",
 "s": "cardio",
-"t": "LVAD patient in the ED",
+"t": "Pacemaker failure to capture",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"devices",
-"lvad",
-"heart-failure"
+"pacemaker",
+"ECG"
 ],
-"q": "A patient with a continuous-flow LVAD is drowsy with no palpable pulse. What is the correct initial assessment?",
+"q": "A patient with a permanent pacemaker has bradycardia and pacing spikes on the ECG that are not followed by QRS complexes. What does this show, and what are typical causes?",
 "o": [
-"Start CPR immediately",
-"Pulselessness is expected; assess perfusion (mental state, skin, capillary refill), auscultate for a pump hum, check controller alarms, measure MAP by Doppler (target ~70–90 mmHg), and contact the VAD team; chest compressions only if no pump function and no perfusion, per local protocol",
-"Defibrillate",
-"Give adrenaline 1 mg"
+"Oversensing; caused by muscle activity only",
+"Failure to capture; causes include lead displacement or fracture, exit block (e.g. hyperkalaemia, ischaemia) and battery depletion",
+"Normal pacemaker function",
+"Pacemaker-mediated tachycardia"
 ],
 "a": 1,
 "w": [
-"Compressions can dislodge the cannula and are not first-line if the pump is working.",
+"Oversensing inhibits pacing, so spikes are absent rather than present without capture.",
 null,
-"Only for VF or VT with poor perfusion.",
-"Pulselessness is normal with a continuous-flow LVAD. Adrenaline without assessing perfusion and device function may be harmful."
+"Spikes without capture are never normal function.",
+"Pacemaker-mediated tachycardia causes a fast paced rhythm, not bradycardia."
 ],
-"e": "Rosen's describes the assessment of patients with ventricular assist devices. Common complications are bleeding (anticoagulation, acquired von Willebrand), driveline infection, pump thrombosis (haemolysis, high power), RV failure, arrhythmias and stroke.",
+"e": "Rosen's divides pacemaker malfunction into failure to capture, inappropriate sensing (under- or oversensing) and failure to pace. Failure to capture shows spikes not followed by a P wave or QRS. Causes include lead disconnection, fracture or displacement, exit block from raised thresholds (hyperkalaemia, ischaemia, antiarrhythmics) and battery depletion. Get a chest X-ray for leads, check electrolytes, interrogate the device, and use transcutaneous pacing if the patient is unstable.",
 "p": [
-"LVAD: no pulse is normal. Listen for the hum and call the VAD team."
+"Spikes without QRS = failure to capture: check leads, potassium and battery."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 80 Implantable Cardiac Devices, pp 1073–1074"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 80 Implantable Cardiac Devices, p 1068"
 ]
 },
 {
 "id": "car-67",
 "s": "cardio",
-"t": "High-dose nitrates in SCAPE",
+"t": "NIV in acute pulmonary oedema",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"heart-failure",
-"pulmonary-oedema"
+"heart failure",
+"NIV"
 ],
-"q": "A hypertensive patient (BP 210/120) has sympathetic crashing acute pulmonary oedema (SCAPE). What is the most effective initial therapy?",
+"q": "A 74-year-old with acute cardiogenic pulmonary oedema remains hypoxic (SpO2 86%) and tachypnoeic on high-flow mask oxygen, but is alert with BP 170/95. What respiratory support is most appropriate next?",
 "o": [
-"Furosemide 80 mg IV alone",
-"High-dose nitroglycerin (sublingual then IV infusion with boluses, rapidly titrated) plus CPAP/NIV; diuretics are secondary",
-"Morphine",
-"IV fluids"
+"Immediate rapid sequence intubation",
+"Non-invasive ventilation (CPAP or bilevel), alongside nitrates",
+"Nasal prongs at 2 L/min to avoid CO2 retention",
+"Nebulised salbutamol"
 ],
 "a": 1,
 "w": [
-"Many patients are euvolaemic, and nitrates act faster.",
+"An alert patient with preserved BP usually avoids intubation with NIV; intubation is for failure or contraindication.",
 null,
-"Associated with harm.",
-"SCAPE is fluid redistribution, often with euvolaemia. Fluids worsen pulmonary oedema."
+"Low-flow oxygen won't correct significant hypoxia; CO2 retention isn't the issue here.",
+"Bronchodilators don't treat cardiogenic pulmonary oedema and may cause tachycardia."
 ],
-"e": "Rosen's describes vasodilator therapy and NIV in acute heart failure with hypertension. Afterload reduction relieves pulmonary oedema rapidly. Avoid nitrates with recent PDE5 inhibitor use or severe aortic stenosis.",
+"e": "Rosen's recommends a stepped approach to oxygenation in acute heart failure (nasal cannula, mask, NIV, intubation). NIV is effective in severely compromised patients: it reduces work of breathing, recruits alveoli and lowers preload and afterload. It reduces the need for intubation. Mortality benefit is inconsistent across trials (3CPO showed faster symptom relief but no mortality difference). Intubate if the patient tires, becomes obtunded or can't protect the airway.",
 "p": [
-"SCAPE: high-dose GTN + CPAP. Furosemide comes later."
+"Pulmonary oedema with hypoxia: CPAP/bilevel plus nitrates; intubate only if NIV fails."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1077, 1082–1085, 1087–1088"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, p 1084",
+"Gray A et al. Noninvasive ventilation in acute cardiogenic pulmonary edema (3CPO). NEJM 2008"
 ]
 },
 {
@@ -134,65 +134,66 @@ null,
 {
 "id": "car-69",
 "s": "cardio",
-"t": "BNP in dyspnoea",
+"t": "Loop diuretic dosing in acute heart failure",
 "y": "scq",
 "d": "advanced",
 "g": [
-"heart-failure",
-"biomarkers"
+"heart failure",
+"diuretics"
 ],
-"q": "How should natriuretic peptides be interpreted in an acutely dyspnoeic patient?",
+"q": "A patient on furosemide 80 mg orally daily presents with decompensated heart failure and fluid overload (not shocked). What is a reasonable initial IV furosemide dose?",
 "o": [
-"High BNP confirms heart failure regardless of context",
-"Low BNP/NT-proBNP has high negative predictive value for acute heart failure; levels are raised by age, renal failure, PE, sepsis, AF, and lowered by obesity",
-"BNP is unaffected by renal function",
-"BNP replaces echocardiography"
+"10 mg IV once",
+"About 1–2.5 times the usual daily oral dose given IV (e.g. 80–200 mg), adjusted to urine output",
+"Withhold diuretics until an echo is done",
+"500 mg IV bolus"
 ],
 "a": 1,
 "w": [
-"Many conditions raise it.",
+"Diuretic-experienced patients need higher doses; 10 mg is unlikely to have an effect.",
 null,
-"Renal failure raises it.",
-"BNP doesn't replace echo, which defines structure and function."
+"Delaying decongestion prolongs symptoms; echo isn't needed before diuresis.",
+"Very large boluses risk ototoxicity and aren't needed initially."
 ],
-"e": "Rosen's discusses BNP and NT-proBNP. Age-adjusted NT-proBNP cut-offs are used. Use them to support the diagnosis together with clinical assessment and lung ultrasound.",
+"e": "Rosen's lists furosemide 0.5–1 mg/kg IV as a starting dose and notes that diuretic-naive patients respond to lower doses. Patients already on loop diuretics need more. DOSE trial data support an IV dose of 1–2.5 times the oral daily dose, with bolus and infusion being similar. Higher doses gave faster decongestion with transient creatinine rises. Monitor urine output, potassium and renal function.",
 "p": [
-"A low BNP argues against heart failure. A high BNP needs context."
+"On oral furosemide already? Give at least that dose IV, and up to 2.5×."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1075, 1078–1079, 1083, 1085–1086"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 81 Heart Failure, pp 1084–1085",
+"Felker GM et al. Diuretic strategies in acute decompensated heart failure (DOSE). NEJM 2011"
 ]
 },
 {
 "id": "car-70",
 "s": "cardio",
-"t": "Hypertensive emergency – BP targets",
+"t": "Assessing end-organ damage in severe hypertension",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "hypertension",
-"emergency"
+"end-organ"
 ],
-"q": "A patient has BP 230/130 with papilloedema, confusion and AKI (hypertensive encephalopathy). What is the BP target?",
+"q": "A 52-year-old has BP 210/125 with headache. Which statement about deciding whether this is a hypertensive emergency is correct?",
 "o": [
-"Normalise BP within 1 hour",
-"Reduce MAP by no more than about 20–25% in the first hour with a titratable IV agent (e.g. labetalol, nicardipine, clevidipine, GTN), then towards 160/100 over the next 2–6 hours",
-"Avoid any BP lowering; treat the encephalopathy with sedation",
-"Oral amlodipine"
+"The BP level alone defines a hypertensive emergency",
+"Look for acute target-organ injury (fundoscopy, neurological exam, ECG, troponin, creatinine and urinalysis); headache alone is not evidence of end-organ damage",
+"All patients need IV labetalol to reach a normal BP within an hour",
+"Fundoscopy is unhelpful and should be skipped"
 ],
 "a": 1,
 "w": [
-"Risks cerebral, renal and coronary ischaemia because autoregulation has shifted.",
+"It is acute end-organ injury, not a particular number, that defines an emergency.",
 null,
-"Hypertensive encephalopathy requires controlled BP reduction.",
-"Too slow and not titratable."
+"Rapid normalisation can cause cerebral, coronary or renal ischaemia; most patients without end-organ injury need no IV therapy.",
+"Fundoscopy findings (haemorrhages, exudates, papilloedema) are diagnostic evidence of target-organ damage."
 ],
-"e": "Rosen's describes the controlled lowering of BP in hypertensive emergency. Exceptions: aortic dissection (rapid lowering to SBP under 120), and stroke and pre-eclampsia, which have specific targets.",
+"e": "Rosen's stresses that headache, epistaxis and dizziness are not, in isolation, evidence of end-organ injury. A hypertensive emergency requires acute target-organ damage: encephalopathy, stroke, ACS, acute pulmonary oedema, dissection, AKI or eclampsia. Assess with fundoscopy, neurological examination, ECG, troponin, creatinine and urinalysis, and CT if neurological signs are present. Fundoscopy is often skipped, but it gives useful evidence.",
 "p": [
-"Hypertensive emergency: 25% in the first hour, slowly after that."
+"High number plus headache ≠ emergency; look for target-organ damage."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1115–1118, 1120–1121"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 84 Hypertension, pp 1116–1117"
 ]
 },
 {
@@ -264,33 +265,33 @@ null,
 {
 "id": "car-73",
 "s": "cardio",
-"t": "Anti-impulse therapy in dissection",
+"t": "Complicated type B dissection",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"dissection",
-"pharmacology"
+"aortic dissection",
+"TEVAR"
 ],
-"q": "A patient with type B aortic dissection has HR 105 and BP 175/100. What is the correct order of therapy?",
+"q": "A patient with acute type B aortic dissection develops abdominal pain, rising lactate and a cold leg despite good BP and heart rate control. What is the most appropriate management?",
 "o": [
-"Vasodilator first (e.g. GTN or nitroprusside)",
-"Beta-blockade first (e.g. IV esmolol or labetalol) to HR <60, then a vasodilator if SBP remains >120 mmHg; adequate analgesia",
-"Fluids",
-"Heparin"
+"Continue medical therapy alone and reassess in 24 hours",
+"Urgent vascular/cardiothoracic referral for endovascular repair (TEVAR/fenestration): this is a complicated dissection with malperfusion",
+"Thrombolysis for the limb ischaemia",
+"Increase the BP target to improve perfusion"
 ],
 "a": 1,
 "w": [
-"Vasodilation without beta-blockade causes reflex tachycardia and raises shear stress (dP/dt).",
+"Malperfusion is an indication for intervention; delay risks bowel infarction and limb loss.",
 null,
-"Fluids raise shear stress.",
-"Anticoagulation in dissection risks catastrophic bleeding."
+"Thrombolysis is contraindicated in aortic dissection and may cause rupture.",
+"Raising BP increases shear stress and the risk of propagation or rupture."
 ],
-"e": "Rosen's describes anti-impulse therapy in dissection. Type A needs emergency surgery. Uncomplicated type B is managed medically or with TEVAR.",
+"e": "Uncomplicated type B dissections are usually managed medically with impulse control. Rosen's notes that endovascular stent-graft and fenestration techniques are replacing surgery for complicated type B dissections, especially those with renal or mesenteric malperfusion. Other complications that need intervention include rupture, rapid expansion and refractory pain or hypertension.",
 "p": [
-"Dissection: beta-blocker first, then vasodilator."
+"Type B plus malperfusion = complicated: needs TEVAR, not just beta-blockers."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, pp 1125–1128"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 85 Aortic Dissection, p 1128"
 ]
 },
 {
@@ -426,98 +427,97 @@ null,
 {
 "id": "car-78",
 "s": "cardio",
-"t": "Aortoenteric fistula",
+"t": "Limits of bedside ultrasound in AAA",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"aaa",
-"gi-bleed",
-"graft"
+"AAA",
+"ultrasound"
 ],
-"q": "A patient with a previous open AAA repair has a small 'herald' haematemesis that has stopped. What diagnosis must be considered?",
+"q": "In a hypotensive 72-year-old with back pain, bedside ultrasound shows a 6 cm AAA but no free fluid. What is correct?",
 "o": [
-"Mallory–Weiss tear; discharge",
-"Aortoenteric fistula (usually third/fourth part of duodenum): urgent CT angiography and vascular surgery; the herald bleed precedes massive haemorrhage",
-"Peptic ulcer; PPI",
-"Oesophageal varices"
+"No free fluid excludes rupture",
+"Ultrasound confirms the aneurysm but is insensitive for retroperitoneal rupture; with this clinical picture, treat as ruptured and call vascular surgery",
+"Repeat ultrasound in 6 hours before referral",
+"Diagnose renal colic"
 ],
 "a": 1,
 "w": [
-"A herald bleed with a graft history may precede exsanguination.",
+"Most ruptures bleed into the retroperitoneum, which ultrasound shows poorly.",
 null,
-"May coexist, but don't anchor on it.",
-"Varices don't fit a graft history with a herald bleed."
+"Delay in a hypotensive patient with an AAA risks death; immediate vascular involvement is needed.",
+"Assuming renal colic is a classic and fatal misdiagnosis in older patients with an AAA."
 ],
-"e": "Rosen's describes aortoenteric fistula and graft complications. Endoscopy may miss it.",
+"e": "Rosen's notes that ultrasound is virtually 100% sensitive for detecting an AAA when technically adequate. Free intra- or retroperitoneal blood with an AAA confirms rupture, but sensitivity for extraluminal blood is very low. The purpose of ED ultrasound is to confirm or exclude the aneurysm. The likelihood of rupture must be judged clinically, or by CT in a stable patient. An unstable patient with an AAA and compatible symptoms goes to theatre.",
 "p": [
-"GI bleed + aortic graft = aortoenteric fistula."
+"AAA on ultrasound + shock = rupture until proven otherwise; no free fluid doesn't help."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1131, 1134–1137"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 86 Abdominal Aortic Aneurysm, pp 1131–1132"
 ]
 },
 {
 "id": "car-79",
 "s": "cardio",
-"t": "Acute limb ischaemia",
+"t": "Embolic vs thrombotic limb ischaemia",
 "y": "scq",
 "d": "advanced",
 "g": [
 "vascular",
 "ischaemia"
 ],
-"q": "A patient with AF has a sudden cold, pale, pulseless leg with sensory loss and mild weakness. What is the initial management?",
+"q": "Which feature most suggests an embolic (rather than in situ thrombotic) cause of acute limb ischaemia?",
 "o": [
-"Outpatient vascular review",
-"IV unfractionated heparin bolus and infusion, analgesia, and emergency vascular surgery (embolectomy/thrombolysis); sensory/motor deficit indicates threatened limb (Rutherford IIb)",
-"Aspirin only",
-"Elevation"
+"Long history of claudication with absent contralateral pulses",
+"Sudden onset in a patient with AF, with normal pulses in the other leg",
+"Gradual worsening over several weeks",
+"Extensive collateral vessels on angiography"
 ],
 "a": 1,
 "w": [
-"Acute limb ischaemia with sensory loss needs urgent revascularisation.",
+"A claudication history and bilateral disease point to atherosclerotic in situ thrombosis.",
 null,
-"Aspirin alone doesn't prevent clot propagation.",
-"Elevation reduces perfusion."
+"Gradual onset suggests progression of chronic atherosclerotic disease.",
+"Collaterals develop with chronic atherosclerosis, which is why thrombotic occlusion is often less severe."
 ],
-"e": "Rosen's describes the six Ps and embolic and thrombotic causes. Revascularisation within hours preserves the limb. Look for reperfusion injury and compartment syndrome afterwards.",
+"e": "Rosen's explains that emboli, usually from cardiac thrombus (AF, recent MI), lodge at arterial bifurcations. In a previously normal artery without collaterals they cause sudden, severe ischaemia. In situ thrombosis occurs on existing atherosclerotic plaque in patients with well-developed collaterals, so onset is often less abrupt. The distinction helps plan embolectomy versus thrombolysis or bypass, but both need urgent heparin and vascular review.",
 "p": [
-"Cold, pulseless leg: heparin and a vascular surgeon now."
+"Sudden, AF, normal other leg = embolus; claudicant with bilateral disease = thrombosis."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1138–1141, 1143"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1138–1139"
 ]
 },
 {
 "id": "car-80",
 "s": "cardio",
-"t": "Phlegmasia cerulea dolens",
+"t": "Distal ischaemic ulcers",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "vascular",
-"dvt"
+"ulcer"
 ],
-"q": "A patient with extensive iliofemoral DVT has a massively swollen, painful, blue leg with weakening distal pulses. What is the diagnosis and management?",
+"q": "A 70-year-old smoker has a painful, punched-out ulcer on the tip of a toe with absent foot pulses. What is the most likely cause?",
 "o": [
-"Cellulitis; antibiotics",
-"Phlegmasia cerulea dolens (venous gangrene risk): anticoagulation, elevation, and urgent vascular review for catheter-directed thrombolysis/thrombectomy",
-"Compartment syndrome only",
-"Lymphoedema"
+"Venous insufficiency",
+"Fixed distal arterial occlusive disease (ischaemic ulcer); needs ABI and vascular referral",
+"Vasospasm (Raynaud's phenomenon) alone",
+"Pressure ulcer from footwear with normal circulation"
 ],
 "a": 1,
 "w": [
-"No fever or cellulitic margin, and the DVT explains the findings.",
+"Venous ulcers are usually around the medial malleolus, shallow and less painful, with oedema and stasis changes.",
 null,
-"Can develop, but the underlying cause is venous.",
-"Lymphoedema is chronic and doesn't cause acute cyanosis."
+"Rosen's notes that pure vasospasm doesn't cause tissue loss; digital ulceration means fixed occlusion.",
+"Absent pulses make arterial insufficiency the key problem even if footwear contributed."
 ],
-"e": "Rosen's describes phlegmasia as a limb-threatening complication of DVT. Screen for malignancy.",
+"e": "Rosen's notes that true organic arterial wall changes are absent in vasospastic disorders, whereas digital ulceration and gangrene always mean fixed arterial occlusion of distal vessels. Ischaemic ulcers are painful, punched-out and on toes or pressure points, with absent pulses. Venous ulcers sit in the gaiter area with oedema and stasis dermatitis. Assess with ABI and refer urgently for vascular review because of critical limb ischaemia.",
 "p": [
-"Blue swollen leg after DVT = phlegmasia. It threatens the limb."
+"Painful punched-out toe ulcer + no pulses = critical limb ischaemia."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1143, 1145–1146"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 87 Peripheral Arteriovascular Disease, pp 1140, 1145"
 ]
 },
 {
@@ -685,33 +685,33 @@ null,
 {
 "id": "gas-84",
 "s": "gi",
-"t": "STEC and antibiotics",
+"t": "Antibiotics in Salmonella gastroenteritis",
 "y": "scq",
 "d": "fellowship",
 "g": [
 "gastroenteritis",
-"hus"
+"Salmonella"
 ],
-"q": "A child has bloody diarrhoea after a farm visit; stool PCR detects Shiga toxin-producing E. coli. What is correct?",
+"q": "A healthy 30-year-old has 3 days of fever and diarrhoea, and stool culture grows non-typhoidal Salmonella. He is improving. What is correct?",
 "o": [
-"Start ciprofloxacin",
-"Avoid antibiotics and antimotility agents (may increase HUS risk); monitor FBC, film, creatinine for HUS (haemolysis, thrombocytopaenia, AKI); IV fluids; notify public health",
-"Give loperamide",
-"Discharge without follow-up"
+"Start ciprofloxacin to shorten the illness",
+"Antibiotics aren't routinely indicated: they don't shorten illness and may prolong carriage; treat if severe, bacteraemic or high risk",
+"Give loperamide plus azithromycin",
+"Admit for IV ceftriaxone"
 ],
 "a": 1,
 "w": [
-"May increase toxin release and HUS.",
+"In healthy adults antibiotics don't shorten uncomplicated Salmonella enteritis.",
 null,
-"Antimotility agents increase HUS risk in STEC infection.",
-"HUS develops 5–10 days later and needs monitoring."
+"Neither antimotility agents nor routine antibiotics are needed in an improving patient.",
+"IV therapy is for severe illness, bacteraemia or immunocompromise."
 ],
-"e": "Rosen's describes the association between STEC and HUS. Fluids may protect the kidneys.",
+"e": "Rosen's states that empirical antibiotics aren't recommended for otherwise healthy patients with suspected Salmonella enteritis. They don't shorten the illness and may prolong carriage. Treat those with severe illness, bacteraemia, extremes of age, immunocompromise, vascular grafts or prosthetic material, sickle cell disease, or occupations needing clearance (e.g. food handlers). Choose agents by sensitivity (e.g. ciprofloxacin or azithromycin).",
 "p": [
-"STEC: no antibiotics, no loperamide. Watch for HUS."
+"Uncomplicated Salmonella in a healthy adult: no antibiotics."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1234–1235, 1237, 1239–1240, 1256"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 94 Gastroenteritis, pp 1235–1236"
 ]
 },
 {
@@ -847,35 +847,34 @@ null,
 {
 "id": "inf-64",
 "s": "id",
-"t": "Syphilis",
+"t": "Jarisch–Herxheimer reaction",
 "y": "scq",
 "d": "fellowship",
 "g": [
-"sti",
 "syphilis",
-"public-health"
+"treatment"
 ],
-"q": "A man has a painless, indurated genital ulcer and later a non-itchy rash on the palms and soles. What is the diagnosis and treatment?",
+"q": "A few hours after benzathine penicillin for secondary syphilis, a patient develops fever, rigors, myalgia and a flare of the rash. What is this, and how is it managed?",
 "o": [
-"Herpes; aciclovir",
-"Syphilis (primary chancre then secondary): treponemal and non-treponemal serology; benzathine benzylpenicillin 2.4 million units IM; notify, partner tracing, HIV test; warn of Jarisch–Herxheimer reaction",
-"Chancroid",
-"Fixed drug eruption"
+"Penicillin anaphylaxis: give adrenaline and avoid penicillin lifelong",
+"Jarisch–Herxheimer reaction: self-limiting (within 24 hours), treat symptomatically with antipyretics; it is not allergy",
+"Treatment failure: double the penicillin dose",
+"Neurosyphilis: perform urgent LP"
 ],
 "a": 1,
 "w": [
-"HSV ulcers are painful vesicles, not a painless chancre.",
+"Anaphylaxis is rapid, with urticaria, angioedema, bronchospasm or hypotension, not fever and rash flare hours later.",
 null,
-"Chancroid ulcers are painful.",
-"Doesn't fit the sequence of chancre then rash."
+"The reaction reflects spirochaete lysis and indicates the treatment is working.",
+"Fever and myalgia after treatment don't indicate neurosyphilis."
 ],
-"e": "Rosen's describes the stages of syphilis. There is an ongoing outbreak in Australia, including congenital syphilis, so screen in pregnancy.",
+"e": "Rosen's lists benzathine penicillin 2.4 million units IM as a single dose for primary, secondary and early latent syphilis. The Jarisch–Herxheimer reaction is an acute febrile reaction within 24 hours of treatment, from cytokine release as spirochaetes die. It is most common in secondary syphilis. Warn patients beforehand. It is managed with antipyretics; in pregnancy it can trigger contractions, so obstetric advice is needed.",
 "p": [
-"Painless ulcer, then a palm rash = syphilis. Penicillin."
+"Fever hours after syphilis treatment = Jarisch–Herxheimer, not allergy."
 ],
 "r": [
-"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, pp 1312–1313, 1315–1318",
-"ASHM. Australian STI Management Guidelines: Syphilis"
+"Rosen's Emergency Medicine 8th ed (2014), Ch 98 Sexually Transmitted Diseases, p 1315",
+"Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine (ASHM) – Australian STI Management Guidelines: Syphilis"
 ]
 },
 {

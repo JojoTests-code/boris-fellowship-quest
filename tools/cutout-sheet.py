@@ -48,7 +48,7 @@ while merged:
             ba = (min(p[2] for p in A), min(p[3] for p in A), max(p[4] for p in A), max(p[5] for p in A))
             bb = (min(p[2] for p in B), min(p[3] for p in B), max(p[4] for p in B), max(p[5] for p in B))
             gap = max(bb[1] - ba[3], ba[1] - bb[3])
-            if overlap((0, 0, ba[0], 0, ba[2]), (0, 0, bb[0], 0, bb[2])) > 0.8 and gap < 60 and min(sum(p[1] for p in A), sum(p[1] for p in B)) < 0.3 * max(sum(p[1] for p in A), sum(p[1] for p in B)):
+            if overlap((0, 0, ba[0], 0, ba[2]), (0, 0, bb[0], 0, bb[2])) > 0.8 and gap < 60 and min(sum(p[1] for p in A), sum(p[1] for p in B)) < 0.45 * max(sum(p[1] for p in A), sum(p[1] for p in B)):
                 groups[i] = A + B; del groups[j]; merged = True; break
         if merged: break
 big = [(tuple(p[0] for p in g), sum(p[1] for p in g), min(p[2] for p in g), min(p[3] for p in g), max(p[4] for p in g), max(p[5] for p in g)) for g in groups]

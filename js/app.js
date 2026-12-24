@@ -405,6 +405,12 @@ function checkAchievements(extra = {}) {
   if (fresh.length > 3) return celebrate(`<p class="tiny muted" style="letter-spacing:.08em">NEW STICKERS UNLOCKED</p><h2>${fresh.length} at once</h2><p>You've been busy, mister. The chick has been keeping score.</p><div class="ach-few">${fresh.map(a => achImg(a)).join('')}</div>${buttons}`);
   for (const a of fresh) celebrate(`<p class="tiny muted" style="letter-spacing:.08em">NEW STICKER UNLOCKED</p>${achImg(a, 'ach-big')}<h2>${esc(a.name)}</h2><p>${esc(a.line)}</p>${buttons}`);
 }
+// Seasonal groups move to the top of the book while they can be unlocked: New Year (31 Dec to 31 Jan) above Festive.
+function achOrder() {
+  const d = new Date(), ny = (d.getMonth() === 11 && d.getDate() === 31) || d.getMonth() === 0;
+  const rank = g => g === 'newyear' && ny ? 0 : g === 'festive' && E.festive() ? 1 : 2;
+  return [...ACH_GROUPS].sort((a, b) => rank(a[0]) - rank(b[0]));
+}
 function vAch() {
   const c = E.achievementContext(S(), bank), at = S().profile.achAt || {};
   const got = ACHIEVEMENTS.filter(a => has(a.key)).length;
@@ -422,7 +428,7 @@ function vAch() {
   app.innerHTML = `${topbar('Achievements book')}
   <div class="stack enter">
     <section class="card"><h2>${got} of ${ACHIEVEMENTS.length} stickers</h2><p class="muted small">${got === ACHIEVEMENTS.length ? 'Every single one. The chick has nothing left to give you. Go pass the exam.' : got ? 'Keep going, mister. The empty spaces are watching you.' : 'Empty. Completely empty. Answer some questions and this fills up.'}</p></section>
-    ${(E.festive() ? [...ACH_GROUPS].sort((a, b) => (b[0] === 'festive') - (a[0] === 'festive')) : ACH_GROUPS).map(([g, name]) => { const list = ACHIEVEMENTS.filter(a => a.group === g); return `<section class="card stack"><h3>${name} <span class="small muted" style="font-family:var(--sans)">${list.filter(a => has(a.key)).length} / ${list.length}</span></h3><div class="achs">${list.map(tile).join('')}</div></section>`; }).join('')}
+    ${achOrder().map(([g, name]) => { const list = ACHIEVEMENTS.filter(a => a.group === g); return `<section class="card stack"><h3>${name} <span class="small muted" style="font-family:var(--sans)">${list.filter(a => has(a.key)).length} / ${list.length}</span></h3><div class="achs">${list.map(tile).join('')}</div></section>`; }).join('')}
   </div>`;
 }
 function finish() {
@@ -488,7 +494,8 @@ function vResults() {
   if (!view.sticker && xmasWeek() && !speed(s) && (Q.resHigh.includes(view.line) || Q.resMid.includes(view.line) || Q.resLow.includes(view.line))) view.sticker = xmasResult(sm.pct);
   if (!view.sticker) view.sticker = (art(view.line) || '').replace(/^img\/react-|\.webp$/g, '') || (perfectRun ? 'book-party' : pick(sm.pct >= .75 ? ['halo-tick', 'party-cat', 'heart', 'angel'] : sm.pct >= .5 ? ['tired-tea', 'fire-flower', 'cat-halo', 'book-nap'] : ['fire-sulk', 'rage-aura', 'devil-fail']));
   const perfect = sm.total > 0 && sm.correct === sm.total;
-  const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct, mode: s.mode, spec: sessionSpecs(s) } : null;
+  const fin = view.fresh ? { hour: new Date(s.finishedAt || Date.now()).getHours(), total: sm.total, correct: sm.correct, mode: s.mode, spec: sessionSpecs(s),
+    firstOfYear: !speed(s) && !Object.values(S().sessions).some(x => x.id !== s.id && x.status === 'done' && x.finishedAt && new Date(x.finishedAt).getFullYear() === new Date().getFullYear()) } : null;
   if (view.fresh) { if (perfect || view.best?.record && view.best.n) { petals(); sfx('perfect'); } view.fresh = false; }
   const mins = Math.round((s.activeMs || 0) / 1000);
   const time = mins >= 60 ? `${Math.floor(mins / 60)} min ${mins % 60} s` : `${mins} s`;

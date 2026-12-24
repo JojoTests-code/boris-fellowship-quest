@@ -168,7 +168,7 @@ export function dashboardStats(state, bank) {
   const paeds = specs.find(s => s.key === 'paeds');
   return { total, acc, week, weakList, weakest: weakList[0], sessions, active, unanswered,
     queue: q.length, due: q.filter(x => x.due).length, dailyDone: !!(daily && daily.date === today() && daily.done),
-    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, mastered: specs.filter(x => x.n >= 15 && x.acc >= 0.8).length, exam: examDays(state.profile), dailyN: daily && daily.date === today() ? daily.ids.length : dailySize(state.profile), gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
+    paedsWeak: paeds && paeds.n >= 2 && paeds.acc < 0.6, examDate: state.profile.examDate, mastered: specs.filter(x => x.n >= 15 && x.acc >= 0.8).length, exam: examDays(state.profile), dailyN: daily && daily.date === today() ? daily.ids.length : dailySize(state.profile), gap: daysSinceStudy(state.profile), ...streakInfo(state.profile) };
 }
 
 export const isDone = i => i.submitted && (i.confirmed || i.result != null);
@@ -215,6 +215,6 @@ export function achievementContext(state, bank, extra = {}) {
   const spec = Object.fromEntries(specialtyStats(bank, state.stats).map(s => [s.key, { n: s.n, acc: s.acc || 0 }]));
   const before = Object.keys(p.dayCounts || {}).filter(d => d < t && p.dayCounts[d] > 0).sort().pop();
   return { total: st.reduce((a, s) => a + s.attempts, 0), bookmarks: st.filter(s => s.bookmarked).length, spec, sb: sbOf(p),
-    streak: streakInfo(p).streak, month: now.getMonth() + 1, day: now.getDate(), festive: festive(now),
+    streak: streakInfo(p).streak, month: now.getMonth() + 1, day: now.getDate(), festive: festive(now), year: now.getFullYear(), dayCounts: p.dayCounts || {},
     gap: before && !(p.dayCounts || {})[t] ? dayDiff(before, t) : 0, ...extra };
 }

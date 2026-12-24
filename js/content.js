@@ -64,14 +64,16 @@ const LINE_REACT = {
   'Finally! The chick can put the knife down.': ['cat-hug'],
   'Hot. We love a redemption arc.': ['angel'],
   // New Year week answer lines
-  "Starting the year strong. Suspicious.": ['detective'],
-  [`That's the energy we're bringing into ${new Date().getMonth() === 11 ? new Date().getFullYear() + 1 : new Date().getFullYear()}.`]: ['sunglasses'],
-  "You're getting there, mister. Keep going.": ['rope-climb'],
-  "Look at you, learning things and everything. ❤️": ['book-party'],
-  "New year, same mistakes. We should probably work on that.": ['head-knock'],
-  "Mister. We literally just started the year.": ['calendar'],
-  "Not the fresh start I had in mind.": ['fire-sulk'],
-  "The chick's resolution was to be more patient. You're making it difficult.": ['rage-aura'],
+  "Starting the year strong. Suspicious.": ['ny-suspicious'],
+  [`That's the energy we're bringing into ${new Date().getMonth() === 11 ? new Date().getFullYear() + 1 : new Date().getFullYear()}.`]: ['ny-sparkler'],
+  "You're getting there, mister. Keep going.": ['ny-stairs'],
+  "Look at you, learning things and everything. ❤️": ['ny-learning'],
+  "New year, same mistakes. We should probably work on that.": ['ny-same-mistakes'],
+  "Mister. We literally just started the year.": ['ny-jan1'],
+  "Not the fresh start I had in mind.": ['ny-fizzled'],
+  "The chick's resolution was to be more patient. You're making it difficult.": ['ny-patient'],
+  "Resolution: get it right. Achieved.": ['ny-foam-finger'],
+  "Can we pretend that one happened last year?": ['ny-same-mistakes'],
   // Christmas week answer lines
   "A Christmas miracle! Correct.": ['xmas-trophy'],
   "Correct. Consider this your tiny festive applause.": ['xmas-party'],
@@ -107,8 +109,8 @@ const XMAS_LINES = {
 export const nyWeek = (d = new Date()) => (d.getMonth() === 11 && d.getDate() === 31) || (d.getMonth() === 0 && d.getDate() <= 7);
 const _d = new Date(), NY_YEAR = _d.getMonth() === 11 ? _d.getFullYear() + 1 : _d.getFullYear();
 const NY_LINES = {
-  correct: ['Starting the year strong. Suspicious.', `That's the energy we're bringing into ${NY_YEAR}.`, "You're getting there, mister. Keep going.", 'Look at you, learning things and everything. ❤️'],
-  wrong: ['New year, same mistakes. We should probably work on that.', 'Mister. We literally just started the year.', 'Not the fresh start I had in mind.', "The chick's resolution was to be more patient. You're making it difficult."],
+  correct: ['Resolution: get it right. Achieved.', 'Starting the year strong. Suspicious.', `That's the energy we're bringing into ${NY_YEAR}.`, "You're getting there, mister. Keep going.", 'Look at you, learning things and everything. ❤️'],
+  wrong: ['Can we pretend that one happened last year?', 'New year, same mistakes. We should probably work on that.', 'Mister. We literally just started the year.', 'Not the fresh start I had in mind.', "The chick's resolution was to be more patient. You're making it difficult."],
 };
 export const xmasWeek = (d = new Date()) => d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
 const XMAS_KEEP = new Set(['Hot. Next.']); // these keep their usual sticker in Christmas week
@@ -131,16 +133,20 @@ export const reaction = (kind, line) => stickerFor(line);
 // art(line) returns the image for a line, or null when the line has no sticker of its own.
 const LINE_ART = {
   // New Year week dashboard lines
-  "New year, new me? Let's start with five questions.": 'cards',
-  "New year, new me? Let's start with ten questions.": 'cards',
-  "Your resolution was to study more. The chick has screenshots.": 'cabinet',
-  "Another year, another opportunity to develop a normal sleep schedule. Or pass your exam. One thing at a time.": 'laptop-nap',
-  "There you are. Shall we make this year count?": 'door-wait',
-  "New year, mister. I have a feeling this one's going to be yours. ❤️": 'wave-heart',
-  "Another year closer to becoming the doctor you've worked so hard to be.": 'grad-cap',
-  "The chick believes in you. Obviously. Let's get to work.": 'foam-finger',
-  "Look at that streak! Small steps, big things.": 'stepping-stones',
-  "Big dreams require lots of little steps. Here's another one.": 'rope-climb',
+  "New year, new me? Let's start with five questions.": 'ny-five',
+  "New year, new me? Let's start with ten questions.": 'ny-five',
+  "Your resolution was to study more. The chick has screenshots.": 'ny-screenshots',
+  "Another year, another opportunity to develop a normal sleep schedule. Or pass your exam. One thing at a time.": 'ny-laptop-nap',
+  "There you are. Shall we make this year count?": 'ny-door',
+  "New year, mister. I have a feeling this one's going to be yours. ❤️": 'ny-2027-hug',
+  "Another year closer to becoming the doctor you've worked so hard to be.": 'ny-grad',
+  "The chick believes in you. Obviously. Let's get to work.": 'ny-foam-finger',
+  "Look at that streak! Small steps, big things.": 'ny-stepping-stones',
+  "Big dreams require lots of little steps. Here's another one.": 'ny-star',
+  "Last day of the year. Finish it with a few questions. Go out on a high.": 'ny-sparkler',
+  "Happy New Year, mister. The chick stayed up for this. Don't waste it.": 'ny-laptop-nap',
+  "Your exam is this year now, mister. Not next year. This year.": 'ny-jan1',
+  "New year, and you've already gone missing. Impressive.": 'door-wait',
   // Christmas week dashboard lines (Christmas stickers, plus the clapping one for "across the ocean")
   "The chick is wearing a hat. You could at least open a question.": 'xmas-grumpy-lights',
   "Christmas Eve study session? Bold. I respect it.": 'xmas-gift-box',
@@ -545,6 +551,10 @@ export function chickMessage(ctx) {
     "The chick believes in you. Obviously. Let's get to work."], 'love']);
     if (ctx.streak >= 3) c.push([6, ["Look at that streak! Small steps, big things."], 'love']);
     if (ctx.studiedToday) c.push([5.5, ["Big dreams require lots of little steps. Here's another one."], 'love']);
+    if (mo === 12) c.push([7, ["Last day of the year. Finish it with a few questions. Go out on a high."], 'love']);
+    if (mo === 1 && dd === 1) c.push([7, ["Happy New Year, mister. The chick stayed up for this. Don't waste it."], 'love']);
+    if (mo === 1 && ctx.examDate && +ctx.examDate.slice(0, 4) === now.getFullYear() && ctx.exam > 0) c.push([6.5, ["Your exam is this year now, mister. Not next year. This year."], 'suspicious']);
+    if (ctx.gap != null && ctx.gap >= 3) c.push([8, ["New year, and you've already gone missing. Impressive."], 'angry']);
   }
   if (mo === 12 && dd === 24) c.push([7, [
     "It's Christmas Eve. Santa is working tonight. So are you, mister.",
@@ -599,11 +609,15 @@ function chooseLine(c, recent) {
 // the book shows a placeholder until the image is added (see tools/cutout-stickers.py).
 // test(c) gets the context from engine.achievementContext(); c.fin is set only when a session just finished,
 // c.open only when the dashboard opens. prog(c) returns [have, need] for the progress hint on locked entries.
+// January counts from profile.dayCounts (keys are YYYY-MM-DD, values are questions answered that day).
+const janKeys = c => Object.keys(c.dayCounts || {}).filter(k => k.startsWith(`${c.year}-01-`) && c.dayCounts[k] > 0);
+const janDays = c => janKeys(c).filter(k => +k.slice(8) <= 7).length;
+const janTotal = c => janKeys(c).reduce((t, k) => t + c.dayCounts[k], 0);
 const festiveSpec = (c, k) => { const x = c.fin.spec?.[k]; return !!x && x.n >= 5 && x.correct / x.n >= 0.8; };
 const spec = (key, name, line, art = true) => ({ key, name, group: 'spec', art,
   how: `Score 80% or more over at least 15 ${SPEC[key].toLowerCase()} questions.`,
   test: c => c.spec[key].n >= 15 && c.spec[key].acc >= 0.8, prog: c => [Math.min(c.spec[key].n, 15), 15], line });
-export const ACH_GROUPS = [['common', 'Getting started'], ['spec', 'Specialties'], ['rare', 'Rare'], ['festive', 'Festive'], ['secret', 'Secret']];
+export const ACH_GROUPS = [['common', 'Getting started'], ['spec', 'Specialties'], ['rare', 'Rare'], ['festive', 'Festive'], ['newyear', 'New Year'], ['secret', 'Secret']];
 export const ACHIEVEMENTS = [
   { key: 'fledgling', name: 'Fledgling', group: 'common', how: 'Finish your first session.', test: c => !!c.fin,
     line: 'First session completed. Look at you, mister. The egg has hatched. Try not to make me regret this.' },
@@ -665,6 +679,25 @@ export const ACHIEVEMENTS = [
   { key: 'silent-night', name: 'Silent Night', group: 'festive', how: 'Finish a session late at night (10 pm to 5 am) on Christmas Eve or Christmas night.',
     test: c => c.fin && c.month === 12 && ((c.day === 24 && c.fin.hour >= 22) || (c.day === 25 && (c.fin.hour < 5 || c.fin.hour >= 22)) || (c.day === 26 && c.fin.hour < 5)),
     line: 'All is calm, all is bright, and you\'re doing questions at midnight. The chick will allow it. Once. 🔪' },
+  // New Year: 31 Dec to 7 Jan, except January Marathon (all of January) and Clean Slate (first session of any year).
+  { key: 'fresh-start', name: 'Fresh Start', group: 'newyear', how: 'Finish a session on 1 January.',
+    test: c => c.fin && c.month === 1 && c.day === 1,
+    line: 'First session of the year, on the first day of the year. The chick approves. Don\'t peak too early. 🎉' },
+  { key: 'midnight-countdown', name: 'Midnight Countdown', group: 'newyear', how: 'Finish a session between 11 pm on 31 December and 1 am on 1 January.',
+    test: c => c.fin && ((c.month === 12 && c.day === 31 && c.fin.hour >= 23) || (c.month === 1 && c.day === 1 && c.fin.hour < 1)),
+    line: 'You welcomed the new year with questions. That\'s either dedication or a cry for help. Happy New Year, mister. 🎆' },
+  { key: 'clean-slate', name: 'Clean Slate', group: 'newyear', how: 'Score 80% or more on your first session of the year (5 or more questions).',
+    test: c => c.fin && c.fin.firstOfYear && c.fin.total >= 5 && c.fin.correct / c.fin.total >= 0.8,
+    line: 'First session of the year and 80% or more. A clean slate, and you didn\'t scribble all over it. Yet.' },
+  { key: 'resolution-kept', name: 'Resolution Kept', group: 'newyear', how: 'Study on 5 of the first 7 days of January.',
+    test: c => c.month === 1 && janDays(c) >= 5, prog: c => c.month === 1 ? [Math.min(janDays(c), 5), 5] : null,
+    line: 'Five days out of seven. A resolution that actually survived the first week. Historic.' },
+  { key: 'sparkler', name: 'Sparkler', group: 'newyear', how: 'Get 15 in a row between 1 and 7 January.',
+    test: c => c.month === 1 && c.day <= 7 && c.sb.run >= 15,
+    line: 'Fifteen in a row. Bright, fast and slightly dangerous. Just like the chick. ✨' },
+  { key: 'january-marathon', name: 'January Marathon', group: 'newyear', how: 'Answer 300 questions in January.',
+    test: c => c.month === 1 && janTotal(c) >= 300, prog: c => c.month === 1 ? [Math.min(janTotal(c), 300), 300] : null,
+    line: 'Three hundred questions in January. Mister. Who ARE you? 🏅' },
   { key: 'knife-down', name: 'Knife Down', group: 'secret', how: 'Open the app on Christmas Day.', test: c => c.open && c.month === 12 && c.day === 25,
     line: 'It\'s Christmas, mister. The knife is down. For today. Merry Christmas. ❤️' },
   { key: 'chaos', name: 'Chaos', group: 'secret', how: 'Press "Surprise me" 10 times.', test: c => c.sb.surprise >= 10,

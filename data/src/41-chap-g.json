@@ -54,7 +54,7 @@ null,
 "Misses the zoster.",
 null,
 "Does not explain the palsy.",
-"Wrong."
+"Cholesteatoma causes chronic discharge and conductive hearing loss, not acute vesicles."
 ],
 "e": "Rosen's describes Ramsay Hunt syndrome.",
 "p": [
@@ -78,14 +78,14 @@ null,
 "o": [
 "Opioids",
 "Carbamazepine (check for HLA-B*1502 in at-risk Asian ancestry); MRI to exclude secondary causes (MS, tumour), especially if under 40 or abnormal examination",
-"Antibiotics",
+"Amoxicillin for dental infection",
 "Triptans"
 ],
 "a": 1,
 "w": [
 "Ineffective.",
 null,
-"Wrong.",
+"Normal dental and neurological findings with brief electric-shock pain point to neuralgia.",
 "Ineffective."
 ],
 "e": "Rosen's describes trigeminal neuralgia and carbamazepine. Bilateral symptoms or sensory loss suggest a secondary cause.",
@@ -119,7 +119,7 @@ null,
 "Anticoagulation is still indicated.",
 null,
 "Exclude it, but the imaging fits CVST.",
-"Wrong."
+"Migraine does not cause haemorrhagic infarction or papilloedema."
 ],
 "e": "Rosen's describes CVST. Risk factors include the puerperium, the oral contraceptive pill, thrombophilia and dehydration. Venous haemorrhage is not a contraindication to heparin.",
 "p": [
@@ -207,14 +207,14 @@ null,
 "o": [
 "Brachial plexus",
 "Radial nerve at the spiral groove of the humerus ('Saturday night palsy')",
-"Median nerve",
+"Median nerve at the elbow",
 "C7 radiculopathy"
 ],
 "a": 1,
 "w": [
 "Wrong level.",
 null,
-"Wrong nerve.",
+"Median lesions cause thenar weakness and lateral palm numbness, not wrist drop.",
 "Would affect triceps."
 ],
 "e": "Rosen's describes radial neuropathy at the spiral groove. Splint the wrist in extension. Most recover.",
@@ -278,8 +278,8 @@ null,
 "w": [
 "Usually symmetric and length-dependent.",
 null,
-"Wrong.",
-"Wrong."
+"A single compressive neuropathy, not sequential multifocal deficits.",
+"Systemic inflammation and objective deficits argue against it."
 ],
 "e": "Rosen's discusses neuropathies associated with systemic disease.",
 "p": [
@@ -311,8 +311,8 @@ null,
 "w": [
 "Worsens cholinergic crisis.",
 null,
-"Wrong.",
-"Wrong."
+"Botulism causes dilated pupils and dry secretions.",
+"Doesn't explain the muscarinic signs."
 ],
 "e": "Rosen's describes both crises. Muscarinic signs suggest cholinergic excess. In any crisis, secure the airway first, and avoid drugs that worsen myasthenia.",
 "p": [
@@ -338,14 +338,14 @@ null,
 "IVIG",
 "Wound botulism: botulinum antitoxin (via public health) without waiting for confirmation, airway/respiratory monitoring (FVC), wound debridement and penicillin/metronidazole; notify",
 "Pyridostigmine",
-"Steroids"
+"High-dose IV methylprednisolone"
 ],
 "a": 1,
 "w": [
 "For GBS.",
 null,
 "Ineffective.",
-"Wrong."
+"Steroids do not neutralise botulinum toxin."
 ],
 "e": "Rosen's describes botulism: descending paralysis, normal sensation and mental state, dilated pupils. In infants, honey is the classic source.",
 "p": [
@@ -376,7 +376,7 @@ null,
 "w": [
 "Onset at 45 with visual hallucinations and confusion suggests an organic cause.",
 null,
-"Wrong.",
+"Objective fluctuating attention and disorientation are not features of malingering.",
 "Possible, but does not fit."
 ],
 "e": "Rosen's lists the features favouring organic psychosis: age over 40 at first onset, visual or tactile hallucinations, disorientation, abnormal vital signs, and no psychiatric history.",
@@ -399,16 +399,16 @@ null,
 ],
 "q": "Which consideration is most important when giving droperidol or haloperidol to an agitated patient?",
 "o": [
-"No monitoring needed",
+"No monitoring is required with IM dosing",
 "Check for risks of QT prolongation and torsades (ECG when feasible), extrapyramidal reactions (dystonia, akathisia), NMS, and Parkinson disease/Lewy body dementia where antipsychotics should be avoided",
 "They are contraindicated in all psychosis",
-"Always use IV"
+"IV is always preferred over IM"
 ],
 "a": 1,
 "w": [
-"Monitoring is needed.",
+"QT, dystonia and respiratory status need monitoring.",
 null,
-"Wrong.",
+"They are first-line in many agitated psychotic presentations.",
 "IM is often used."
 ],
 "e": "Rosen's describes antipsychotic use in thought disorders. DORM II (Australia) supports droperidol IM for agitation, with a low incidence of QT problems.",
@@ -475,8 +475,8 @@ null,
 "w": [
 "Not supported.",
 null,
-"Wrong.",
-"Wrong."
+"No tool should replace clinical assessment.",
+"Their use is discouraged, not mandated."
 ],
 "e": "Rosen's discusses suicide risk factors. Current Australian guidance (NICE, RANZCP) discourages relying on risk scales. Focus on needs, means restriction and follow-up.",
 "p": [
@@ -535,14 +535,14 @@ null,
 "Psychological debriefing for all trauma survivors",
 "Avoid routine single-session debriefing (may worsen outcomes); provide information, screen for risk, and refer for trauma-focused psychological therapy if symptoms persist beyond a month",
 "Benzodiazepines long-term",
-"No action"
+"No ED action, as symptoms always settle"
 ],
 "a": 1,
 "w": [
 "Not supported.",
 null,
 "May worsen outcomes.",
-"Missed opportunity."
+"Many people develop PTSD. Early information and referral help."
 ],
 "e": "Rosen's discusses PTSD. Phoenix Australia guidelines recommend against routine debriefing.",
 "p": [
@@ -638,8 +638,8 @@ null,
 "w": [
 "A consideration, but not the main pitfall.",
 null,
-"Wrong.",
-"Wrong."
+"Misdiagnosis is a well-documented pitfall.",
+"Many persist without treatment."
 ],
 "e": "Rosen's highlights the risk of misdiagnosis in conversion disorder.",
 "p": [
@@ -693,17 +693,17 @@ null,
 ],
 "q": "What distinguishes malingering from factitious disorder?",
 "o": [
-"Nothing",
+"They are the same condition",
 "Malingering involves feigning illness for external gain (e.g. compensation, drugs, avoiding legal action); factitious disorder involves feigning for the sick role without obvious external incentive",
 "Malingering is a psychiatric disorder",
 "Factitious disorder is always conscious and for money"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"The motivation differs.",
 null,
 "Malingering is not a mental disorder.",
-"Wrong."
+"In factitious disorder the motive is the sick role, not money."
 ],
 "e": "Rosen's describes these entities. Both involve conscious production of symptoms, but the motivation differs.",
 "p": [
@@ -726,14 +726,14 @@ null,
 "o": [
 "Immunodeficiency only",
 "Factitious disorder: careful documentation, involve psychiatry, avoid confrontation without team planning, minimise iatrogenic harm while excluding organic disease",
-"Discharge",
+"Discharge with antibiotics and no further assessment",
 "Accuse the patient"
 ],
 "a": 1,
 "w": [
 "Should be excluded, but consider factitious disorder.",
 null,
-"Unsafe.",
+"Misses the diagnosis and its risks.",
 "Unhelpful."
 ],
 "e": "Rosen's notes that factitious disorder is more common among healthcare workers. Self-injection causes polymicrobial abscesses.",
@@ -827,10 +827,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Bilateral heel pain with fluoroquinolone and steroid exposure fits tendinopathy.",
 null,
-"Wrong.",
-"Wrong."
+"Plantar fasciitis is usually unilateral and not drug-related.",
+"DVT does not cause bilateral heel pain."
 ],
 "e": "Rosen's notes the association between fluoroquinolones and tendon rupture.",
 "p": [
@@ -861,8 +861,8 @@ null,
 "w": [
 "No trauma.",
 null,
-"Wrong.",
-"Wrong."
+"Causes median nerve paraesthesia, not radial-side tenosynovitis.",
+"Gout is unlikely in a new mother with a positive Finkelstein test."
 ],
 "e": "Rosen's describes de Quervain tenosynovitis.",
 "p": [
@@ -919,14 +919,14 @@ null,
 "Assume a lupus flare and increase steroids",
 "Infection is a leading cause of death in SLE and can mimic a flare: culture and start empirical antibiotics; consider PE, pericarditis, CNS lupus, and antiphospholipid syndrome; low complement and rising dsDNA suggest flare, while high CRP suggests infection",
 "Stop all immunosuppression permanently",
-"Discharge"
+"Discharge with increased prednisolone"
 ],
 "a": 1,
 "w": [
 "Dangerous if the cause is infection.",
 null,
-"Wrong.",
-"Unsafe."
+"Abrupt cessation risks a flare and adrenal crisis.",
+"Unsafe with fever and confusion."
 ],
 "e": "Rosen's discusses the complications of SLE. CRP is often normal in flares but raised in infection.",
 "p": [
@@ -958,7 +958,7 @@ null,
 "w": [
 "Incomplete.",
 null,
-"Wrong.",
+"PE does not cause sinusitis or haematuria.",
 "Possible, but does not explain the renal findings."
 ],
 "e": "Rosen's describes GPA (Wegener's). Diffuse alveolar haemorrhage can be fatal.",
@@ -981,14 +981,14 @@ null,
 ],
 "q": "A 6-year-old has palpable purpura on the buttocks and legs, arthralgia and colicky abdominal pain. Platelets are normal. What complications must be monitored?",
 "o": [
-"None",
+"No monitoring; HSP is benign",
 "Intussusception (ileoileal), renal involvement (haematuria, proteinuria, hypertension, nephritis), and testicular involvement; serial urinalysis and BP for months",
 "ITP",
 "Leukaemia"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Renal involvement can cause long-term kidney damage.",
 null,
 "Platelets would be low.",
 "Unlikely with a normal FBC."
@@ -1174,17 +1174,17 @@ null,
 ],
 "q": "In suspected rhabdomyolysis, a urine dipstick is strongly positive for blood but microscopy shows no red cells. What does this indicate?",
 "o": [
-"Lab error",
+"Laboratory error; repeat the dipstick",
 "Myoglobinuria (dipstick detects haem pigment); confirm with CK",
 "Glomerulonephritis",
-"UTI"
+"Urinary tract infection"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"A recognised pattern, not an error.",
 null,
 "Red cells and casts would be seen.",
-"Wrong."
+"UTI causes pyuria, often with red cells on microscopy."
 ],
 "e": "Rosen's describes this classic finding.",
 "p": [

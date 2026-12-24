@@ -13,14 +13,14 @@
 "o": [
 "Tetanus toxoid only",
 "Tetanus-containing vaccine (e.g. dTpa) plus tetanus immunoglobulin (250 IU IM at a different site), wound debridement, and complete primary course",
-"Nothing if wound looks clean",
+"No action needed if the wound is cleaned well",
 "Antibiotics only"
 ],
 "a": 1,
 "w": [
 "Immunoglobulin is also needed for a tetanus-prone wound with uncertain vaccination.",
 null,
-"Unsafe.",
+"Cleaning does not remove the risk from a soil-contaminated puncture in a person who may never have been immunised.",
 "Insufficient."
 ],
 "e": "Rosen's describes tetanus prevention. The Australian Immunisation Handbook gives the wound management table. Older people are often under-immunised.",
@@ -46,15 +46,15 @@ null,
 "o": [
 "Antibiotics only",
 "Remove the source (tampon), aggressive resuscitation, and antibiotics including a protein synthesis inhibitor (clindamycin or lincomycin) plus an anti-staphylococcal agent; consider IVIG for refractory cases",
-"Antihistamine",
-"Steroids"
+"IV antihistamine and adrenaline for anaphylaxis",
+"High-dose IV hydrocortisone as primary therapy"
 ],
 "a": 1,
 "w": [
 "Clindamycin is needed to stop toxin production.",
 null,
-"Wrong.",
-"Not first-line."
+"Erythroderma with shock and GI symptoms after tampon use fits toxin-mediated shock, not anaphylaxis.",
+"Steroids do not treat the infection or the toxin source."
 ],
 "e": "Rosen's describes staphylococcal and streptococcal toxic shock syndrome. Desquamation follows at 1–2 weeks.",
 "p": [
@@ -112,15 +112,15 @@ null,
 "o": [
 "HRIG plus 4 doses of vaccine",
 "Wound care plus 2 booster doses of vaccine (days 0 and 3); HRIG not required",
-"Nothing",
-"HRIG only"
+"No further vaccine; pre-exposure doses give lifelong protection",
+"HRIG alone without further vaccine"
 ],
 "a": 1,
 "w": [
 "HRIG is not needed after pre-exposure vaccination.",
 null,
-"Boosters are needed.",
-"Wrong."
+"Boosters are still required after any category II/III exposure.",
+"HRIG is not given to previously vaccinated people because it can blunt the anamnestic response, and boosters are what they need."
 ],
 "e": "Rosen's discusses post-exposure regimens. Bali is rabies-endemic.",
 "p": [
@@ -149,10 +149,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Hydrophobia and hypersalivation with an exposure history are characteristic of rabies, not viral meningitis.",
 null,
 "Trismus, without hydrophobia.",
-"Wrong."
+"Withdrawal causes tremor and autonomic features but not hydrophobia, and needs a drinking history."
 ],
 "e": "Rosen's describes the clinical stages of rabies and the long incubation period.",
 "p": [
@@ -174,17 +174,17 @@ null,
 ],
 "q": "For an unvaccinated immunocompetent person with a category III exposure, how many vaccine doses are given in the Australian schedule?",
 "o": [
-"One",
+"One dose plus HRIG",
 "Four doses (days 0, 3, 7, 14) plus HRIG on day 0 (a fifth dose at day 28 if immunocompromised)",
-"Two",
-"Ten"
+"Two doses (days 0 and 3)",
+"Five doses plus HRIG for every patient"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Insufficient.",
 null,
-"For pre-vaccinated people.",
-"Wrong."
+"That is the schedule for previously vaccinated people.",
+"The fifth dose is reserved for immunocompromised patients."
 ],
 "e": "Rosen's discusses regimens. The Australian Immunisation Handbook gives the details.",
 "p": [
@@ -207,17 +207,17 @@ null,
 ],
 "q": "A patient with newly diagnosed HIV (CD4 60) has progressive dyspnoea, dry cough, desaturation on exertion and PaO2 60 mmHg on air. What is the management?",
 "o": [
-"Amoxicillin",
+"IV ceftriaxone and azithromycin for CAP",
 "Trimethoprim–sulfamethoxazole high dose plus adjunctive prednisolone (PaO2 <70 mmHg or A–a gradient >35); start ART within 2 weeks",
-"Fluconazole",
-"Steroids alone"
+"IV fluconazole",
+"Prednisolone without antimicrobials"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Does not cover Pneumocystis.",
 null,
-"Wrong.",
-"Wrong."
+"Pneumocystis does not respond to azoles.",
+"Steroids are adjunctive only. Without trimethoprim–sulfamethoxazole the infection progresses."
 ],
 "e": "Rosen's describes PCP. Adjunctive steroids reduce mortality in moderate to severe disease. Look for pneumothorax.",
 "p": [
@@ -248,7 +248,7 @@ null,
 "w": [
 "Possible, but timing suggests IRIS.",
 null,
-"Wrong.",
+"Drug reactions cause rash, fever and hepatitis, but not enlarging lymph nodes at sites of known TB.",
 "Consider, but less likely."
 ],
 "e": "Rosen's describes IRIS.",
@@ -303,17 +303,17 @@ null,
 ],
 "q": "A patient from a remote NT community starts high-dose steroids and develops gram-negative sepsis, pneumonitis and abdominal pain. What should be considered?",
 "o": [
-"Steroid side effects",
+"Steroid-induced hyperglycaemia",
 "Strongyloides hyperinfection syndrome: ivermectin, and broad-spectrum antibiotics for enteric gram-negative sepsis; screen (serology) and treat before immunosuppression in at-risk patients",
 "Pneumocystis",
-"Viral illness"
+"Viral pneumonitis"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Does not explain gram-negative sepsis and pneumonitis.",
 null,
 "Possible, but the pattern fits strongyloides.",
-"Wrong."
+"Doesn't explain the gram-negative bacteraemia, which comes from larvae carrying gut flora."
 ],
 "e": "Rosen's describes strongyloides hyperinfection. It is endemic in remote Aboriginal communities and in migrants from endemic regions.",
 "p": [
@@ -338,14 +338,14 @@ null,
 "o": [
 "Amoxicillin",
 "Doxycycline (also in children for suspected rickettsial infection), started empirically",
-"No treatment",
+"Supportive care only; it is self-limiting",
 "Ciprofloxacin"
 ],
 "a": 1,
 "w": [
 "Ineffective.",
 null,
-"Unsafe.",
+"Rickettsial infections can be severe. Doxycycline shortens illness.",
 "Not first-line."
 ],
 "e": "Rosen's describes rickettsial diseases and doxycycline. Queensland tick typhus is caused by Rickettsia australis.",
@@ -401,17 +401,17 @@ null,
 ],
 "q": "A patient with weight loss, night sweats and an upper lobe cavitating lesion is in the ED. What is the immediate priority?",
 "o": [
-"Routine bed",
+"Standard cubicle with droplet precautions",
 "Airborne isolation (negative-pressure room, N95/P2 masks for staff, surgical mask for patient during transport), sputum for AFB smear/PCR/culture ×3, and notify the TB service",
 "Start four-drug therapy before sampling",
-"Discharge"
+"Discharge with outpatient sputum testing"
 ],
 "a": 1,
 "w": [
-"Exposes others.",
+"TB is airborne, so droplet precautions are not enough.",
 null,
 "Sample first if stable.",
-"Unsafe."
+"Exposes the community and delays diagnosis."
 ],
 "e": "Rosen's describes TB isolation. Check HIV status and a drug resistance history.",
 "p": [
@@ -433,16 +433,16 @@ null,
 ],
 "q": "How does HIV infection alter the presentation of TB?",
 "o": [
-"No difference",
+"No difference in presentation",
 "Advanced HIV causes atypical TB: lower lobe or miliary disease, lymphadenopathy, extrapulmonary disease, less cavitation, negative smear; the chest X-ray may be normal",
-"Only latent TB occurs",
+"HIV prevents active TB, causing only latent infection",
 "TB is less common"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Presentation changes markedly with low CD4.",
 null,
-"Wrong.",
+"HIV greatly increases the risk of active TB.",
 "More common."
 ],
 "e": "Rosen's discusses TB in HIV.",
@@ -465,17 +465,17 @@ null,
 ],
 "q": "A patient from a TB-endemic country has 2 weeks of headache, fever, cranial nerve palsy and confusion. CSF shows lymphocytes, very high protein and low glucose. What is the treatment?",
 "o": [
-"Viral; supportive",
+"Viral meningitis; supportive care",
 "Empirical TB meningitis treatment (four-drug therapy) plus adjunctive dexamethasone; imaging for hydrocephalus and tuberculomas",
 "Ceftriaxone alone",
-"Aciclovir"
+"Aciclovir for HSV encephalitis"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Low glucose and cranial nerve palsies argue against a viral cause.",
 null,
 "Insufficient.",
-"Wrong."
+"HSV typically has normal glucose and a temporal lobe picture."
 ],
 "e": "Rosen's describes extrapulmonary TB, including meningitis. Delay worsens outcome.",
 "p": [
@@ -497,17 +497,17 @@ null,
 ],
 "q": "A diabetic patient has a plantar ulcer that probes to bone. What does this indicate?",
 "o": [
-"Superficial infection",
+"Superficial ulcer needing dressings only",
 "High likelihood of osteomyelitis: X-ray, MRI, bone biopsy/culture, tailored antibiotics, high-risk foot team review",
-"Gout",
-"Normal finding"
+"Gouty tophus",
+"A normal finding in diabetic ulcers"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"A positive probe-to-bone test makes osteomyelitis likely.",
 null,
-"Wrong.",
-"Wrong."
+"Not consistent.",
+"Not normal."
 ],
 "e": "Rosen's describes the probe-to-bone test in diabetic foot osteomyelitis.",
 "p": [
@@ -596,14 +596,14 @@ null,
 "X-ray",
 "Technetium-99m bone scan or MRI/MRA (within days) to assess perfusion and guide thrombolysis and surgery",
 "CT",
-"No investigation helps"
+"No test predicts viability; wait for demarcation"
 ],
 "a": 1,
 "w": [
 "Not useful early.",
 null,
 "Not useful.",
-"Wrong."
+"Early perfusion imaging predicts tissue loss and guides thrombolysis."
 ],
 "e": "Rosen's discusses imaging in frostbite.",
 "p": [
@@ -627,15 +627,15 @@ null,
 "o": [
 "Those moving and talking",
 "'Reverse triage': prioritise those in cardiac/respiratory arrest, as many have primary respiratory arrest and survive with prompt ventilation and CPR",
-"Children only",
-"No one"
+"Children first, regardless of status",
+"Moving victims first, then arrests if resources allow"
 ],
 "a": 1,
 "w": [
 "Moving patients usually survive.",
 null,
-"Wrong.",
-"Wrong."
+"Triage by physiology.",
+"The opposite of reverse triage. Arrested patients have the most to gain."
 ],
 "e": "Rosen's describes reverse triage in lightning injury. Keraunoparalysis (transient limb paralysis) is common.",
 "p": [
@@ -660,14 +660,14 @@ null,
 "Acetazolamide alone",
 "Immediate descent (or portable hyperbaric bag), oxygen, nifedipine as adjunct; avoid exertion",
 "Diuretics",
-"Antibiotics"
+"Antibiotics for high-altitude pneumonia"
 ],
 "a": 1,
 "w": [
 "Prevention, not treatment.",
 null,
 "Not indicated.",
-"Not indicated."
+"HAPE is non-infective. Descent and oxygen are key."
 ],
 "e": "Rosen's describes HAPE. Descent is definitive. Phosphodiesterase inhibitors are an alternative.",
 "p": [
@@ -689,14 +689,14 @@ null,
 ],
 "q": "A climber at altitude has ataxia, confusion and headache. What is the treatment?",
 "o": [
-"Rest",
+"Rest at the same altitude for 24 hours",
 "High-altitude cerebral oedema: immediate descent, oxygen, dexamethasone 8 mg then 4 mg 6-hourly, hyperbaric bag if descent impossible",
 "Ibuprofen only",
 "Stay and acclimatise"
 ],
 "a": 1,
 "w": [
-"Dangerous.",
+"HACE can progress to coma and death without descent.",
 null,
 "Insufficient.",
 "Dangerous."
@@ -732,7 +732,7 @@ null,
 "Premature.",
 null,
 "Premature.",
-"Wrong."
+"Surfactant has no established role in drowning resuscitation."
 ],
 "e": "Rosen's describes drowning prognosis, which is better in cold water.",
 "p": [
@@ -755,17 +755,17 @@ null,
 ],
 "q": "After a radiation accident, which test best estimates absorbed dose in the first 48 hours?",
 "o": [
-"CT",
+"CT whole body",
 "Absolute lymphocyte count kinetics (a fall to <1.0 ×10⁹/L within 48 h suggests significant dose), time to onset of vomiting (earlier means higher dose), and cytogenetic dosimetry",
-"Thyroid function",
-"Urine drug screen"
+"Thyroid function tests",
+"Serum electrolytes"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Does not estimate the dose.",
 null,
-"Wrong.",
-"Wrong."
+"Not useful.",
+"Not specific."
 ],
 "e": "Rosen's describes acute radiation syndrome and dose estimation. Vomiting within 1 hour suggests a high dose.",
 "p": [
@@ -819,16 +819,16 @@ null,
 ],
 "q": "In a nuclear reactor accident with release of radioactive iodine, what is the role of potassium iodide?",
 "o": [
-"It protects all organs",
+"It protects all organs from radiation",
 "It blocks thyroid uptake of radioactive iodine; most effective given before or within hours of exposure; highest priority for children and pregnant women",
 "It treats acute radiation syndrome",
 "It removes caesium"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"It protects only the thyroid.",
 null,
-"Wrong.",
+"It has no role in ARS.",
 "That is Prussian blue."
 ],
 "e": "Rosen's describes radiation countermeasures: KI for iodine, Prussian blue for caesium and thallium, DTPA for plutonium and americium.",
@@ -851,14 +851,14 @@ null,
 ],
 "q": "Which principles reduce radiation exposure to staff?",
 "o": [
-"None are needed",
+"Standard PPE alone eliminates radiation exposure",
 "Minimise time near the source, maximise distance (inverse square law), use shielding; standard PPE and dosimetry",
 "Only lead aprons",
 "Only distance"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"PPE prevents contamination but does not stop penetrating radiation.",
 null,
 "Incomplete.",
 "Incomplete."
@@ -883,17 +883,17 @@ null,
 ],
 "q": "What does a dose of 4 Gy whole-body radiation imply?",
 "o": [
-"Minimal effect",
+"Minimal effect, with only transient nausea",
 "Around the LD50/60 without treatment (haematopoietic syndrome); supportive care with growth factors and possibly stem cell transplant improves survival",
 "Certain death",
-"Cutaneous only"
+"Cutaneous injury only"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"That describes much lower doses.",
 null,
 "Not certain.",
-"Wrong."
+"Whole-body exposure causes haematopoietic syndrome."
 ],
 "e": "Rosen's describes dose–response in acute radiation syndrome.",
 "p": [

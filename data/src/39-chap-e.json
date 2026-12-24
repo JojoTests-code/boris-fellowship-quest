@@ -145,14 +145,14 @@ null,
 "Allow to dry",
 "Keep wounds wet (saline-soaked dressings or submersion), remove particles mechanically; avoid oily dressings; monitor calcium/phosphate and ECG",
 "Apply oil-based ointment",
-"Irrigate with sodium metal"
+"Irrigate briefly, then allow to air-dry"
 ],
 "a": 1,
 "w": [
 "White phosphorus ignites on contact with air.",
 null,
 "Increases absorption.",
-"Absurd."
+"Drying lets the particles reignite."
 ],
 "e": "Rosen's describes white phosphorus and elemental metals (sodium, potassium, lithium). For the metals, water causes violent reactions: cover them with mineral oil and remove the fragments.",
 "p": [
@@ -305,7 +305,7 @@ null,
 "o": [
 "Levonorgestrel 1.5 mg",
 "Copper IUD (most effective, up to 5 days) or ulipristal acetate 30 mg (effective up to 120 hours, less affected by BMI than levonorgestrel)",
-"No option beyond 72 hours",
+"No effective option beyond 72 hours",
 "Combined pill"
 ],
 "a": 1,
@@ -374,14 +374,14 @@ null,
 "Notify police without consent",
 "Prioritise medical care and safety; offer a forensic examination by trained staff with informed consent for each component; in many Australian jurisdictions, evidence can be collected and stored while the patient decides about reporting",
 "Refuse forensic examination unless she reports now",
-"Discharge"
+"Discharge with a pamphlet and advice to return if she decides to report"
 ],
 "a": 1,
 "w": [
 "Adults generally decide about reporting, except where mandatory reporting applies.",
 null,
 "Not necessary.",
-"Inappropriate."
+"Misses medical care (PEP, emergency contraception, injuries) and the time-sensitive collection of evidence."
 ],
 "e": "Rosen's notes that informed consent and patient autonomy are central. Get specialist sexual assault services involved early.",
 "p": [
@@ -438,14 +438,14 @@ null,
 "Ask in front of the partner",
 "Ask privately (separating from partner, using professional interpreters not family), in a non-judgemental way, with a plan for positive disclosures (safety assessment, social work, referral)",
 "Only ask if injuries are visible",
-"Never ask"
+"Avoid asking, as it may offend"
 ],
 "a": 1,
 "w": [
 "Dangerous.",
 null,
 "Misses many cases.",
-"Misses opportunities."
+"Patients generally find screening acceptable, and many disclose only when asked."
 ],
 "e": "Rosen's discusses screening and the safety of asking. Pregnancy is a high-risk period. In many Australian states, routine antenatal screening is standard.",
 "p": [
@@ -630,17 +630,17 @@ null,
 ],
 "q": "An aged care resident has unexplained bruising and a disclosure of rough handling by staff. What reporting applies in Australia?",
 "o": [
-"No reporting",
+"No reporting obligation if the resident has dementia",
 "The approved provider must report under the Serious Incident Response Scheme (SIRS) to the Aged Care Quality and Safety Commission (and police for unlawful/assault); ED clinicians should document, ensure safety, and inform the appropriate authorities per local policy",
-"Only family can report",
-"Report only if fracture"
+"Only family members can make a report",
+"Report only if there is a fracture"
 ],
 "a": 1,
 "w": [
-"Mandatory reporting exists for providers.",
+"Dementia increases vulnerability. Reporting still applies.",
 null,
-"Wrong.",
-"Wrong."
+"Providers and clinicians have obligations.",
+"Any reportable incident applies, not just a fracture."
 ],
 "e": "Rosen's elder abuse chapter discusses reporting requirements, which differ by jurisdiction. In Australia, SIRS has applied since 2021.",
 "p": [

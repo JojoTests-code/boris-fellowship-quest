@@ -114,14 +114,14 @@ null,
 "Non-bloody watery diarrhoea in an adult",
 "Bloody diarrhoea, high fever or suspected invasive infection (e.g. STEC, Shigella, C. difficile), and in young children",
 "After travel",
-"Never"
+"It is safe in all adults and children"
 ],
 "a": 1,
 "w": [
 "Loperamide is safe and effective here.",
 null,
 "Fine without blood or fever.",
-"There are clear contraindications."
+"It is contraindicated in invasive or bloody diarrhoea and in young children."
 ],
 "e": "Rosen's discusses the role of antimotility agents and their risks in invasive infection, including toxic megacolon and HUS.",
 "p": [
@@ -252,7 +252,7 @@ null,
 "Delayed meconium (beyond 48 hours) is a red flag.",
 null,
 "A dangerous misdiagnosis.",
-"Wrong."
+"Lactose intolerance doesn't cause delayed meconium, fever or toxicity."
 ],
 "e": "Rosen's notes that delayed passage of meconium suggests Hirschsprung disease. Enterocolitis is the main cause of death and can occur before or after surgery.",
 "p": [
@@ -510,14 +510,14 @@ null,
 "Reassure; atrophy is common",
 "Arrange urgent gynaecology referral for transvaginal ultrasound (endometrial thickness) and endometrial sampling, as endometrial cancer must be excluded",
 "Start HRT",
-"Antibiotics"
+"Treat empirically for cervicitis"
 ],
 "a": 1,
 "w": [
 "Cancer must be excluded first.",
 null,
 "Inappropriate.",
-"Not indicated."
+"Infection is an uncommon cause. Endometrial cancer must be excluded."
 ],
 "e": "Rosen's notes that postmenopausal bleeding is malignant until proven otherwise. Endometrial cancer is the most common gynaecological cancer in Australia.",
 "p": [
@@ -542,14 +542,14 @@ null,
 "Pelvic MRI",
 "Screen for an inherited bleeding disorder (von Willebrand panel, FBC, coagulation, ferritin), ideally before transfusion or hormonal therapy affects results; haematology input",
 "Thyroid ultrasound",
-"No investigation"
+"No testing; heavy bleeding is normal early after menarche"
 ],
 "a": 1,
 "w": [
 "Structural causes are uncommon at this age.",
 null,
 "Not the priority.",
-"Misses a common cause."
+"Bleeding needing transfusion is never normal. Up to 20% of these girls have a bleeding disorder."
 ],
 "e": "Rosen's notes that bleeding disorders, especially von Willebrand disease, are a common cause of heavy bleeding in adolescents. VWF levels rise with stress, oestrogen and pregnancy, so repeat testing may be needed.",
 "p": [
@@ -575,14 +575,14 @@ null,
 "Menarche",
 "Vaginal foreign body (commonly toilet paper), trauma including sexual abuse, urethral prolapse, vulvovaginitis (e.g. Group A strep, Shigella), precocious puberty, or tumour; a sensitive examination by an experienced clinician and child protection consideration",
 "Ovulation",
-"Nothing; observe"
+"Reassure that it is early menarche"
 ],
 "a": 1,
 "w": [
 "Abnormal at this age.",
 null,
 "Not applicable.",
-"Unsafe."
+"Menarche at 6 is precocious and needs investigation in any case. Foreign body and abuse must be considered."
 ],
 "e": "Rosen's lists foreign bodies, trauma and abuse among the causes of vaginal bleeding in children. Examination under anaesthesia may be needed. Follow child protection reporting requirements where abuse is suspected.",
 "p": [
@@ -807,14 +807,14 @@ null,
 "Normal BP means no shock",
 "Compensated haemorrhagic shock (hypotension is a late sign in children): blood (10 mL/kg PRBC, or balanced products) early, avoid large crystalloid volumes, identify the source, paediatric trauma team",
 "Give 60 mL/kg crystalloid",
-"Observe"
+"Observe with repeat vitals every 30 minutes"
 ],
 "a": 1,
 "w": [
 "Children maintain BP until about 30–40% of blood volume is lost.",
 null,
 "Excess crystalloid worsens coagulopathy.",
-"Dangerous."
+"Waiting for hypotension means waiting for decompensation."
 ],
 "e": "Rosen's describes children's physiological reserve and late hypotension. Tachycardia and poor perfusion are the key signs. Current practice favours early blood.",
 "p": [
@@ -839,14 +839,14 @@ null,
 "Muscle strain only",
 "Pancreatic or duodenal injury (including duodenal haematoma), which may have delayed presentation: lipase, CT with IV contrast, admit under surgery",
 "Splenic laceration only",
-"No injury"
+"Abdominal wall contusion only, with simple analgesia"
 ],
 "a": 1,
 "w": [
 "Dangerous assumption.",
 null,
 "Possible, but the vomiting and epigastric focus suggest the duodenum or pancreas.",
-"Unsafe."
+"The handlebar mark with vomiting needs imaging for duodenal or pancreatic injury."
 ],
 "e": "Rosen's highlights handlebar injuries as a cause of pancreatic, duodenal and bowel injury in children. FAST is insensitive for retroperitoneal injury, and symptoms may develop late.",
 "p": [
@@ -904,14 +904,14 @@ null,
 "No reversal; recheck INR tomorrow",
 "Urgent reversal (4F-PCC plus IV vitamin K), neurosurgical discussion, admission for neurological observation, and review of the anticoagulation indication",
 "FFP only and wait",
-"Discharge"
+"Admit without reversal, as the bleed is small"
 ],
 "a": 1,
 "w": [
 "Haematoma expansion risk is high.",
 null,
 "Slower and less effective than PCC.",
-"Unsafe."
+"Small anticoagulated bleeds often expand. Reversal is the priority."
 ],
 "e": "Rosen's notes higher mortality in anticoagulated older trauma patients and the importance of early reversal. Delay increases haematoma expansion.",
 "p": [
@@ -933,17 +933,17 @@ null,
 ],
 "q": "The Haddon matrix is used in injury prevention. What does it describe?",
 "o": [
-"A triage tool",
+"A triage tool for mass casualties",
 "A framework crossing phases (pre-event, event, post-event) with factors (host, agent/vehicle, physical environment, social environment) to identify prevention strategies",
-"A burns formula",
-"A trauma score"
+"A formula for burns fluid resuscitation",
+"A trauma severity score"
 ],
 "a": 1,
 "w": [
-"No.",
+"That describes START or SALT.",
 null,
-"No.",
-"No."
+"That describes the Parkland formula.",
+"That describes the ISS."
 ],
 "e": "Rosen's injury prevention chapter describes the Haddon matrix and the public health approach to injury. For example, for motor vehicle crashes: pre-event (driver fatigue, road design), event (seatbelts, airbags), post-event (trauma systems).",
 "p": [
@@ -1032,7 +1032,7 @@ null,
 ],
 "q": "An 80-year-old is discharged after a fall without serious injury. Which ED action best reduces future falls and injury?",
 "o": [
-"None, as no injury was found",
+"Discharge without follow-up, as there was no injury",
 "Identify risk factors (medications such as sedatives and antihypertensives, orthostasis, vision, gait, home hazards) and refer for multifactorial falls assessment (GP/falls clinic/physiotherapy/OT)",
 "Prescribe a walking stick only",
 "Advise bed rest"

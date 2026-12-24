@@ -15,14 +15,14 @@
 "It converts the ICD to asynchronous pacing",
 "It suspends tachyarrhythmia detection and therapy (shocks) while in place, but usually does not affect bradycardia pacing; the patient must be monitored with external defibrillation available",
 "It permanently disables the device",
-"It has no effect"
+"It has no effect on a modern ICD"
 ],
 "a": 1,
 "w": [
 "That is the effect on pacemakers, not ICDs, for most manufacturers.",
 null,
 "Removing the magnet restores function.",
-"Wrong."
+"Magnets suspend tachy-therapy on most ICDs."
 ],
 "e": "Rosen's describes magnet responses: on a pacemaker, asynchronous pacing; on an ICD, suspension of shock therapy. Arrange interrogation of the device and treat the cause of the tachycardia. Electrical storm needs antiarrhythmics and sedation.",
 "p": [
@@ -177,14 +177,14 @@ null,
 "o": [
 "Normalise BP within 1 hour",
 "Reduce MAP by no more than about 20–25% in the first hour with a titratable IV agent (e.g. labetalol, nicardipine, clevidipine, GTN), then towards 160/100 over the next 2–6 hours",
-"No treatment",
+"Avoid any BP lowering; treat the encephalopathy with sedation",
 "Oral amlodipine"
 ],
 "a": 1,
 "w": [
 "Risks cerebral, renal and coronary ischaemia because autoregulation has shifted.",
 null,
-"Dangerous.",
+"Hypertensive encephalopathy requires controlled BP reduction.",
 "Too slow and not titratable."
 ],
 "e": "Rosen's describes the controlled lowering of BP in hypertensive emergency. Exceptions: aortic dissection (rapid lowering to SBP under 120), and stroke and pre-eclampsia, which have specific targets.",
@@ -308,14 +308,14 @@ null,
 "Isolated descending aorta (type B) without complications",
 "Stanford type A (ascending aorta involvement), due to risks of rupture, tamponade, coronary involvement and aortic regurgitation",
 "All dissections",
-"None"
+"Only dissections with malperfusion"
 ],
 "a": 1,
 "w": [
 "Usually managed medically.",
 null,
 "Not all.",
-"Wrong."
+"Complicated type B may need intervention, but every type A needs surgery."
 ],
 "e": "Rosen's describes the Stanford and DeBakey classifications. Untreated type A dissection has a mortality of roughly 1–2% per hour early on.",
 "p": [
@@ -507,10 +507,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"No fever or cellulitic margin, and the DVT explains the findings.",
 null,
 "Can develop, but the underlying cause is venous.",
-"Wrong."
+"Chronic, not acute."
 ],
 "e": "Rosen's describes phlegmasia as a limb-threatening complication of DVT. Screen for malignancy.",
 "p": [
@@ -539,10 +539,10 @@ null,
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Venous distension and cyanosis after exertion fit thrombosis.",
 null,
 "Episodic colour change, not persistent swelling.",
-"Wrong."
+"Lymphangitis causes red streaks and fever."
 ],
 "e": "Rosen's describes thoracic outlet syndromes. Venous TOS presents with acute DVT of the subclavian or axillary vein.",
 "p": [
@@ -801,8 +801,8 @@ null,
 "w": [
 "Less typical for an institutional outbreak.",
 null,
-"Wrong.",
-"Wrong."
+"Incubation period of 1–2 weeks, with a subacute illness.",
+"Not endemic in Australian aged care."
 ],
 "e": "Rosen's describes norovirus as the most common cause of epidemic gastroenteritis.",
 "p": [
@@ -827,14 +827,14 @@ null,
 "Haemorrhoids; topical cream",
 "Deep (ischiorectal/intersphincteric/supralevator) abscess: CT/MRI if unclear, surgical drainage in theatre, antibiotics if systemic illness/diabetes/immunocompromise; watch for Fournier gangrene",
 "Fissure; GTN ointment",
-"Discharge"
+"Oral antibiotics and outpatient review"
 ],
 "a": 1,
 "w": [
-"Wrong.",
+"Haemorrhoids don't explain the fever with deep tenderness.",
 null,
-"Wrong.",
-"Unsafe."
+"Fissures cause pain on defecation, without fever.",
+"Deep abscesses need surgical drainage."
 ],
 "e": "Rosen's describes perirectal abscesses. Deep abscesses may have few external signs. Diabetes increases the risk of necrotising infection.",
 "p": [
@@ -867,7 +867,7 @@ null,
 "Painful vesicles.",
 null,
 "Painful ulcers.",
-"Wrong."
+"Doesn't fit the sequence of chancre then rash."
 ],
 "e": "Rosen's describes the stages of syphilis. There is an ongoing outbreak in Australia, including congenital syphilis, so screen in pregnancy.",
 "p": [
@@ -899,7 +899,7 @@ null,
 "w": [
 "Possible differential.",
 null,
-"Wrong.",
+"Not acute with pustules and tenosynovitis.",
 "Not in Australia."
 ],
 "e": "Rosen's describes the arthritis–dermatitis syndrome of gonococcal infection.",
@@ -932,7 +932,7 @@ null,
 "w": [
 "May complicate OHSS, but this is the syndrome itself.",
 null,
-"Wrong.",
+"PID doesn't explain the enlarged ovaries, haemoconcentration and IVF history.",
 "Possible, so check the hCG, but this is OHSS."
 ],
 "e": "Rosen's mentions OHSS. Haemoconcentration, AKI and thrombosis are the main dangers. Enlarged ovaries also raise the risk of torsion.",

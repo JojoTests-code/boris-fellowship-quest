@@ -48,7 +48,7 @@ null,
 "Discharge with analgesia",
 "Recognise high risk: assess airway (laryngeal injury, delayed oedema), consider CT angiography of the neck for carotid/vertebral dissection, observe, and address IPV (non-fatal strangulation strongly predicts future homicide); document carefully",
 "Only a soft-tissue X-ray",
-"No imaging if GCS 15"
+"No imaging needed if GCS is 15 and the voice is normal"
 ],
 "a": 1,
 "w": [
@@ -113,14 +113,14 @@ null,
 "Insert a catheter gently",
 "Retrograde urethrogram to exclude urethral injury; if present, urology (suprapubic catheter)",
 "CT abdomen only",
-"Ignore it"
+"Catheterise with a smaller-gauge catheter"
 ],
 "a": 1,
 "w": [
 "Risks converting a partial tear into a complete transection.",
 null,
 "Does not assess the urethra.",
-"Dangerous."
+"Still risks completing a partial tear. Image first."
 ],
 "e": "Rosen's describes the signs of posterior urethral injury and retrograde urethrography. One gentle attempt by an experienced clinician is sometimes acceptable, but follow local practice.",
 "p": [
@@ -177,14 +177,14 @@ null,
 "o": [
 "Nephrectomy",
 "Non-operative management in a trauma centre with angioembolisation if active bleeding, serial Hb, and urology input; surgery for haemodynamic instability",
-"Discharge",
+"Discharge with urology follow-up, as the patient is stable",
 "Retrograde pyelogram only"
 ],
 "a": 1,
 "w": [
 "Most renal injuries are managed non-operatively, even high-grade ones.",
 null,
-"Unsafe.",
+"Active extravasation needs admission and IR.",
 "Not the definitive approach."
 ],
 "e": "Rosen's discusses renal trauma imaging and management. The trend is strongly towards non-operative and IR-based management of most injuries in stable patients.",
@@ -239,7 +239,7 @@ null,
 ],
 "q": "After a gunshot wound to the thigh, the patient has palpable pedal pulses and no hard signs. What screening test is recommended?",
 "o": [
-"No testing needed with palpable pulses",
+"No further testing; palpable pulses exclude injury",
 "Arterial pressure index (injured limb systolic/brachial systolic); API <0.9 warrants CT angiography",
 "MRI",
 "Venography"
@@ -272,7 +272,7 @@ null,
 ],
 "q": "A knee dislocation reduced spontaneously before arrival. Pedal pulses are present. What is required?",
 "o": [
-"Nothing; pulses present",
+"No vascular assessment needed as pulses are present",
 "Assessment for popliteal artery injury regardless of pulses: serial examination plus API (ABI); CT angiography if API <0.9 or any abnormal finding; vascular surgery if ischaemic (revascularisation within 6–8 hours)",
 "MRI only",
 "Discharge in a splint"
@@ -373,14 +373,14 @@ null,
 "Conservative management only",
 "Likely distal biceps tendon rupture: early orthopaedic referral (ideally repair within 2–3 weeks for active patients), as delayed repair is harder and supination strength is lost",
 "Steroid injection",
-"No follow-up"
+"Sling and review in 6 weeks"
 ],
 "a": 1,
 "w": [
 "Reduces supination and flexion strength.",
 null,
 "Not indicated.",
-"Risks a missed repair window."
+"By 6 weeks, retraction makes repair difficult."
 ],
 "e": "Rosen's describes distal biceps rupture and the need for early referral. The hook test is sensitive. MRI or ultrasound confirms the diagnosis.",
 "p": [

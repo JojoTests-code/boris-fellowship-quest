@@ -279,14 +279,14 @@ null,
 "No STI testing needed",
 "Pharyngeal NAAT (and full STI/HIV screen) for gonorrhoea and chlamydia; ceftriaxone-based regimen per ASHM if positive (pharyngeal gonorrhoea is harder to eradicate); test of cure",
 "Oral penicillin",
-"Oral fluconazole"
+"Oral fluconazole for oropharyngeal candidiasis"
 ],
 "a": 1,
 "w": [
 "Misses a common STI that may also be the presentation of acute HIV.",
 null,
 "Insufficient for gonorrhoea.",
-"Wrong."
+"Candidiasis causes plaques, not exudative pharyngitis. Missing gonorrhoea or HIV is the risk."
 ],
 "e": "Rosen's includes gonococcal pharyngitis in the sore throat differential. Pharyngeal infection is a reservoir for antimicrobial resistance. Consider acute HIV seroconversion and syphilis.",
 "p": [
@@ -377,14 +377,14 @@ null,
 "Pneumonia and pulmonary oedema only",
 "Pulmonary embolism, metabolic acidosis (e.g. DKA, toxic ingestion), severe anaemia, tamponade, early asthma (silent chest), upper airway obstruction, neuromuscular weakness, and anxiety as a diagnosis of exclusion",
 "Asthma only",
-"Nothing serious"
+"Panic disorder, as the investigations are normal"
 ],
 "a": 1,
 "w": [
 "Those cause abnormal films or signs.",
 null,
 "One cause among many.",
-"Dangerous."
+"A dangerous diagnosis of exclusion when PE, acidosis and tamponade haven't been considered."
 ],
 "e": "Rosen's dyspnoea framework includes cardiac, pulmonary, metabolic, haematological and neuromuscular causes. A clear film should broaden the search: VBG for acidosis, haemoglobin, D-dimer or CTPA, echo and FVC.",
 "p": [

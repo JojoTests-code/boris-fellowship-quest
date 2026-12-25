@@ -173,7 +173,7 @@ null,
 "q": "Which combination is evidence-based for a moderate COPD exacerbation with increased sputum purulence?",
 "o": [
 "Bronchodilators, oral prednisolone for 5 days and an oral antibiotic",
-"IV aminophylline infusion plus IV ceftriaxone and azithromycin",
+"IV aminophylline infusion plus IV ceftriaxone and azithromycin, then admit",
 "Nebulised budesonide alone, without systemic corticosteroids",
 "IV furosemide plus bronchodilators, without antibiotics"
 ],
@@ -306,7 +306,7 @@ null,
 "Immediate broad-spectrum antibiotics for every patient",
 "Supportive care; antibiotics only if it persists beyond 48 hours",
 "High-dose IV methylprednisolone to limit lung inflammation",
-"Bronchoscopic lavage with saline to wash out the gastric acid"
+"Bronchoscopic lavage with saline to wash out the gastric acid from the airways"
 ],
 "a": 1,
 "w": [
@@ -464,7 +464,7 @@ null,
 ],
 "q": "A patient with known right upper lobe cavitating TB coughs up 300 mL of blood and is desaturating. What position is best while preparing definitive management?",
 "o": [
-"Left lateral decubitus (left side down)",
+"Left lateral decubitus (the healthy left side down)",
 "Right lateral decubitus (bleeding side down)",
 "Supine flat with the head of bed at 0°",
 "Prone with the head turned to the right"
@@ -561,7 +561,7 @@ null,
 ],
 "q": "A 35-year-old has a 3-week paroxysmal cough with post-tussive vomiting. Her sister has a 4-week-old baby. What is the most important public health action?",
 "o": [
-"Reassure her that it is a post-viral cough that will settle",
+"Reassure her that it is a post-viral cough that will settle within weeks",
 "PCR test, azithromycin, notify, and prophylaxis for the household",
 "Chest X-ray, with antibiotics only if consolidation is seen",
 "Prescribe codeine linctus to suppress the cough at night"
@@ -758,7 +758,7 @@ null,
 "o": [
 "A partial response to nebulised salbutamol",
 "Orthopnoea, raised JVP, bilateral B-lines and an S3",
-"Prolonged expiration with expiratory wheeze",
+"Prolonged expiration with widespread expiratory wheeze",
 "A productive cough with white frothy sputum"
 ],
 "a": 1,
@@ -823,7 +823,7 @@ null,
 "o": [
 "It provides a guaranteed tidal volume with each breath",
 "Reliable humidified FiO2, dead-space washout and a little PEEP",
-"It's an adequate substitute for intubation during apnoea",
+"It's an adequate substitute for intubation during prolonged apnoea",
 "It works only for hypercapnic, not hypoxaemic, failure"
 ],
 "a": 1,
@@ -854,7 +854,7 @@ null,
 ],
 "q": "A 50-year-old with diabetes and heavy alcohol use from Darwin presents in February with severe pneumonia and septic shock. What must the empirical regimen cover?",
 "o": [
-"Pneumococcus only: IV benzylpenicillin",
+"Pneumococcus only: IV benzylpenicillin 1.2 g 4-hourly",
 "Melioidosis: meropenem plus azithromycin",
 "Tuberculosis: start four-drug therapy",
 "Pneumocystis: high-dose co-trimoxazole"
@@ -986,7 +986,7 @@ null,
 "o": [
 "A layering pleural effusion",
 "Anterior pneumothorax (deep sulcus sign)",
-"A normal finding on a supine film",
+"A normal finding on a supine portable chest film",
 "Traumatic diaphragmatic rupture"
 ],
 "a": 1,
@@ -1308,7 +1308,7 @@ null,
 "o": [
 "Late-onset asthma with mucus plugging",
 "An aspirated foreign body in the right bronchus",
-"Recurrent pulmonary emboli with infarction",
+"Recurrent small pulmonary emboli with lung infarction",
 "Left ventricular failure with effusions"
 ],
 "a": 1,
@@ -1370,7 +1370,7 @@ null,
 ],
 "q": "In Australia, which patient with sore throat should receive antibiotics for presumed streptococcal pharyngitis?",
 "o": [
-"A healthy 30-year-old with sore throat, cough and coryza",
+"A healthy 30-year-old with sore throat, cough, coryza and low-grade fever",
 "An 8-year-old Aboriginal child in a high-risk remote community",
 "All adults with sore throat, to prevent complications",
 "Anyone with a sore throat and a fever over 38 °C"
@@ -1471,7 +1471,7 @@ null,
 "o": [
 "Drain the effusion as fast as possible",
 "Limit drainage to about 1–1.5 L at a time",
-"Clamp the drain permanently after 500 mL",
+"Clamp the drain permanently after the first 500 mL",
 "Apply −40 cmH2O suction to the drain"
 ],
 "a": 1,
@@ -1502,7 +1502,7 @@ null,
 "q": "A 40-year-old Aboriginal man with known bronchiectasis has increased purulent sputum and fever. Which organism is most important to cover if he has prior positive cultures?",
 "o": [
 "Pseudomonas aeruginosa",
-"Mycoplasma",
+"Mycoplasma pneumoniae infection",
 "Legionella",
 "Candida"
 ],

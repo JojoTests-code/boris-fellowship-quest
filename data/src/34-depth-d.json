@@ -46,7 +46,7 @@ null,
 ],
 "q": "An asymptomatic man arrested at the airport has 40 cocaine packets visible on CT, after 6 hours. Later he becomes agitated, tachycardic (150) and hypertensive with seizures. What is the definitive management?",
 "o": [
-"Endoscopic retrieval of the packets",
+"Endoscopic retrieval of the packets in the ED today",
 "Benzodiazepines, cooling and emergency surgery",
 "Whole bowel irrigation and observe",
 "A naloxone infusion"
@@ -410,7 +410,7 @@ null,
 ],
 "q": "What did the Australian-led PATCH-Trauma trial show about prehospital tranexamic acid in major trauma patients at risk of coagulopathy?",
 "o": [
-"Improved favourable outcome at 6 months",
+"Improved favourable neurological outcome at 6 months",
 "No improvement in favourable outcome at 6 months",
 "A substantial increase in VTE",
 "Specific harm in patients with TBI"
@@ -447,7 +447,7 @@ null,
 "o": [
 "TXA is harmful in all TBI",
 "It reduced death in mild–moderate TBI",
-"TXA benefits only severe TBI",
+"TXA benefits only severe TBI (GCS 3–8)",
 "No effect at any time point"
 ],
 "a": 1,
@@ -579,7 +579,7 @@ null,
 ],
 "q": "An 82-year-old on metoprolol has a fall from standing height and has a fractured pelvis. BP 118/70, HR 72. Lactate 4.8 mmol/L. How should you interpret this?",
 "o": [
-"Normal vital signs exclude haemorrhage",
+"Normal vital signs reliably exclude significant haemorrhage",
 "Occult hypoperfusion masked by beta-blockade",
 "The lactate is due to metformin only",
 "Discharge after analgesia"
@@ -820,7 +820,7 @@ null,
 ],
 "q": "Which statement about mechanical chest compression devices is best supported?",
 "o": [
-"They improve survival in all settings",
+"They improve survival in all settings over manual CPR",
 "No survival benefit over good manual CPR",
 "They should never be used",
 "They worsen survival in all trials"
@@ -889,7 +889,7 @@ null,
 ],
 "q": "A spontaneously breathing hypotensive patient in AF has had 2 L of fluid. You want to know whether more fluid will increase cardiac output. Which test is most valid?",
 "o": [
-"Pulse pressure variation on the arterial line",
+"Pulse pressure variation on the arterial line trace",
 "Passive leg raise with stroke volume measurement",
 "Central venous pressure trend after a bolus",
 "IVC diameter and collapsibility alone"
@@ -923,7 +923,7 @@ null,
 ],
 "q": "The family of a man in cardiac arrest asks to be present. What does evidence suggest?",
 "o": [
-"Family presence impairs resuscitation; refuse",
+"Family presence impairs resuscitation, so refuse politely",
 "Offering presence reduced PTSD symptoms in relatives",
 "Family should be present only after death",
 "Only physicians decide, without discussion"

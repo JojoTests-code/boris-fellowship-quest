@@ -110,7 +110,7 @@ null,
 ],
 "q": "A 3-year-old has fever, irritability, crusting around the mouth and nose, and tender generalised erythema with superficial peeling in the flexures. The lips and oral mucosa are not involved. What is the most likely diagnosis and treatment?",
 "o": [
-"TEN: stop all drugs and transfer to burns",
+"TEN: stop all drugs and transfer to a burns unit",
 "Staphylococcal scalded skin: IV flucloxacillin",
 "Scarlet fever: oral penicillin",
 "Kawasaki disease: IVIG and aspirin"
@@ -209,7 +209,7 @@ null,
 ],
 "q": "A 2-year-old with atopic eczema has fever and a rapidly spreading eruption of clustered, monomorphic, punched-out erosions on the face and neck. What is the next step?",
 "o": [
-"Increase the topical steroid strength",
+"Increase the strength of the topical steroid cream",
 "Start aciclovir (IV if unwell or extensive)",
 "Oral cefalexin alone",
 "Wet wraps and review in a week"
@@ -307,7 +307,7 @@ null,
 ],
 "q": "A 45-year-old Aboriginal man from a remote Northern Territory community, with HTLV-1 infection, has thick hyperkeratotic crusts on the hands, elbows and buttocks, and recurrent sepsis. Skin scrapings show numerous mites. What is the correct approach?",
 "o": [
-"One application of permethrin and discharge",
+"A single application of permethrin cream and discharge",
 "Crusted scabies: admit, ivermectin and permethrin",
 "Topical steroids for presumed psoriasis",
 "Oral antihistamines and GP follow-up"
@@ -410,7 +410,7 @@ null,
 "o": [
 "Excision biopsy of each nodule",
 "ASOT, chest X-ray, pregnancy test and drug history",
-"Doppler ultrasound of both legs for DVT",
+"Doppler ultrasound of both legs to exclude bilateral DVT",
 "Blood cultures and IV vancomycin"
 ],
 "a": 1,

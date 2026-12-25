@@ -44,7 +44,7 @@ null,
 ],
 "q": "An 85-year-old in the last days of life from dementia is restless and has noisy rattling breathing. Family are distressed. Which management is most appropriate?",
 "o": [
-"Deep oropharyngeal suctioning every 30 minutes",
+"Deep oropharyngeal suctioning every 30 minutes and IV fluids",
 "Reposition, explain, and consider an SC anticholinergic",
 "IV antibiotics for presumed aspiration",
 "Restraints to prevent falls from bed"
@@ -80,7 +80,7 @@ null,
 "Continue CPR until the family have arrived",
 "Stop and give comfort care: the directive is binding",
 "Continue for 20 minutes and then stop",
-"Let the nursing home doctor decide by phone"
+"Ask the nursing home doctor to decide over the phone now"
 ],
 "a": 1,
 "w": [
@@ -112,7 +112,7 @@ null,
 ],
 "q": "You are preparing an intubated trauma patient with a small traumatic pneumothorax (no drain) for fixed-wing transfer. Which preparation is most important because of the effect of altitude on trapped gas?",
 "o": [
-"No drain; pressurisation keeps gas volume unchanged",
+"No drain needed, as cabin pressurisation keeps gas volume unchanged",
 "Insert a chest drain before flight; saline in the ETT cuff",
 "Increase the tidal volume during the flight",
 "Give prophylactic antibiotics before departure"
@@ -215,7 +215,7 @@ null,
 "Discharge now with oral antihistamines",
 "Observe ≥ 4 hours, then autoinjector and action plan",
 "Admit for 48 hours of observation",
-"A 5-day steroid course instead of an autoinjector"
+"A 5-day oral steroid course instead of an adrenaline autoinjector"
 ],
 "a": 1,
 "w": [
@@ -247,7 +247,7 @@ null,
 "o": [
 "Oral amoxicillin 3 g with probenecid",
 "Ceftriaxone 500 mg IM plus azithromycin 1 g orally",
-"Oral ciprofloxacin 500 mg as a single dose",
+"Oral ciprofloxacin 500 mg as a single dose, then a test of cure",
 "Doxycycline 100 mg twice daily for 7 days"
 ],
 "a": 1,
@@ -281,7 +281,7 @@ null,
 "o": [
 "Pityriasis rosea: reassure",
 "Secondary syphilis: benzathine penicillin IM",
-"Drug eruption: stop all medications",
+"Drug eruption: stop all current medications now",
 "Scabies: permethrin to all contacts"
 ],
 "a": 1,
@@ -314,7 +314,7 @@ null,
 ],
 "q": "A 30-year-old man presents 20 hours after condomless receptive anal intercourse with a casual male partner of unknown HIV status. What is the right approach?",
 "o": [
-"Reassure him that the risk is negligible",
+"Reassure him that the risk of HIV transmission is negligible",
 "Offer nPEP now, with baseline HIV and STI tests",
 "Wait until the partner can be tested",
 "Give a single dose of azithromycin"
@@ -384,7 +384,7 @@ null,
 "o": [
 "Start 4 weeks of IV ceftriaxone",
 "Acknowledge symptoms and look for treatable causes",
-"Tell her it's psychological and discharge",
+"Tell her the symptoms are psychological and discharge her",
 "Order overseas 'Lyme' serology"
 ],
 "a": 1,
@@ -415,7 +415,7 @@ null,
 ],
 "q": "A kidney transplant recipient 3 months post-transplant (on tacrolimus, mycophenolate and prednisolone) has fever, dry cough and hypoxia. Which pathogens are most characteristic of this time window?",
 "o": [
-"Only community-acquired pathogens",
+"Only the usual community-acquired respiratory pathogens",
 "Opportunistic infections such as CMV and PJP",
 "Nosocomial wound infections only",
 "Varicella zoster only"
@@ -482,7 +482,7 @@ null,
 "o": [
 "Azithromycin and loperamide for 3 days",
 "Supportive care; avoid antibiotics; watch for HUS",
-"Oral ciprofloxacin for 3 days to clear it",
+"Oral ciprofloxacin for 3 days to clear the infection quickly",
 "Discharge without any follow-up"
 ],
 "a": 1,
@@ -546,7 +546,7 @@ null,
 ],
 "q": "A 4-month-old has 7 days of fever, irritability and only conjunctival injection. CRP 120 mg/L, platelets 520 ×10⁹/L, albumin 28 g/L, sterile pyuria. No other source is found. What is the next step?",
 "o": [
-"Discharge, as Kawasaki criteria aren't met",
+"Discharge, as the full criteria for Kawasaki disease aren't met",
 "Incomplete Kawasaki: urgent echo and IVIG discussion",
 "Repeat blood tests in a week",
 "Oral antibiotics for a presumed UTI"
@@ -614,7 +614,7 @@ null,
 ],
 "q": "A 50-year-old has a swollen left calf. Wells DVT score is 2 (likely). What is the best diagnostic and treatment pathway?",
 "o": [
-"D-dimer alone; discharge if negative",
+"D-dimer alone; discharge if negative without further imaging",
 "Compression ultrasound; a DOAC if DVT confirmed",
 "Admit for IV heparin regardless",
 "CT venogram as first-line test"
@@ -649,7 +649,7 @@ null,
 "o": [
 "It can be repeated without limit",
 "Dosing is capped because of nephrotoxicity",
-"It is safe in malignant hyperthermia",
+"It is safe to use in malignant hyperthermia-susceptible patients",
 "Its analgesia lasts about 12 hours"
 ],
 "a": 1,
@@ -713,7 +713,7 @@ null,
 ],
 "q": "An 82-year-old woman with capacity, living with her adult son, has unexplained bruises of different ages and says her son controls her money. She does not want police involved. What is the most appropriate ED response?",
 "o": [
-"Call the police immediately against her wishes",
+"Call the police immediately, even against her stated wishes",
 "Assess capacity and safety, document, involve social work",
 "Ignore it, as it's a private family matter",
 "Discuss your concerns with the son"
@@ -746,7 +746,7 @@ null,
 ],
 "q": "A busy shift: an intern presents a patient with chest pain. You want to teach efficiently. Which sequence reflects the one-minute preceptor model?",
 "o": [
-"Give a lecture on ACS, then see the patient",
+"Give a short lecture on ACS, then see the patient together",
 "Get a commitment, probe, teach a rule, give feedback",
 "Take over the case and let the intern watch",
 "Ask the intern to read about it later"
@@ -778,7 +778,7 @@ null,
 ],
 "q": "A registrar's handover was disorganised, and a critical result was missed. What is the best way to give feedback?",
 "o": [
-"Point it out loudly at handover to teach the group",
+"Point it out loudly at the next handover to teach the whole group",
 "Privately and soon, with specific, behaviour-based feedback",
 "Wait for the end-of-term assessment",
 "Give general praise to preserve morale"
@@ -811,7 +811,7 @@ null,
 ],
 "q": "After an in-situ simulation, a nurse made a drug-dose error and looks embarrassed. Which debriefing approach is best supported?",
 "o": [
-"Name the error and move on quickly",
+"Name the error clearly and move on quickly to the next case",
 "Psychological safety, then advocacy–inquiry",
 "Ask the group who made the mistake",
 "Skip the debrief to save time"
@@ -847,7 +847,7 @@ null,
 "See one, do one, teach one",
 "Demonstrate, deconstruct, comprehend, perform",
 "Read the manual, then attempt it",
-"Watch a video only, then attempt it"
+"Watch a procedure video only, then attempt it unsupervised"
 ],
 "a": 1,
 "w": [
@@ -879,7 +879,7 @@ null,
 "o": [
 "Allow it, to build his confidence",
 "Weigh competence and risk: supervise directly",
-"Never let juniors do procedures alone",
+"Never let junior doctors perform procedures on their own",
 "Ask the patient to wait until morning"
 ],
 "a": 1,

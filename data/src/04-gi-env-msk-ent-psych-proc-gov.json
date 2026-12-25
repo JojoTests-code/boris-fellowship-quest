@@ -14,7 +14,7 @@
 "Admit for urgent endoscopy within 12 hours",
 "Discharge with outpatient endoscopy follow-up",
 "Start an IV pantoprazole infusion and admit",
-"Transfuse 1 unit of red cells, then reassess",
+"Transfuse 1 unit of red cells, then reassess the Hb and symptoms",
 "Arrange CT mesenteric angiography today"
 ],
 "a": 1,
@@ -268,7 +268,7 @@ null,
 "Douse with vinegar for at least 30 seconds, then remove tentacles",
 "Apply a pressure immobilisation bandage over the stung area",
 "Rub the area with wet sand to scrape off the nematocysts",
-"Immerse in hot water (45 °C) for 20 minutes as the only measure"
+"Immerse in hot water (45 °C) for 20 minutes as the only first aid measure"
 ],
 "a": 1,
 "w": [
@@ -377,7 +377,7 @@ null,
 ],
 "q": "A 30-year-old is found in cardiac arrest after an avalanche-like snow burial in the alpine region of Victoria. Core temperature is 24 °C. Which laboratory finding most strongly suggests that ECLS rewarming would be futile?",
 "o": [
-"Arterial pH of 7.10",
+"An arterial pH of 7.10 on blood gas",
 "Serum potassium 13 mmol/L",
 "Lactate of 8 mmol/L",
 "Haemoglobin 160 g/L",
@@ -1327,7 +1327,7 @@ null,
 ],
 "q": "How does ACEM define access block?",
 "o": [
-"Any patient who waits more than 1 hour to be seen by a doctor",
+"Any patient who waits more than 1 hour to be seen by a doctor after triage",
 "Admitted patients with a total ED stay over 8 hours for lack of a bed",
 "Patients who leave the ED without being seen by a clinician",
 "Ambulance offload (ramping) delays of more than 30 minutes",

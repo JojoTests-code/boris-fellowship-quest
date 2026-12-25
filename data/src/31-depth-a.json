@@ -145,7 +145,7 @@ null,
 ],
 "q": "A 60-year-old has predicted severe gallstone pancreatitis (no cholangitis). Bilirubin is mildly raised. The registrar suggests urgent ERCP within 24 hours to 'prevent complications'. What does the evidence show?",
 "o": [
-"Urgent ERCP reduces mortality in all severe cases",
+"Urgent ERCP reduces mortality in all cases of severe pancreatitis",
 "Urgent ERCP didn't reduce complications or mortality",
 "ERCP is contraindicated in acute pancreatitis",
 "Prophylactic meropenem should be given instead"
@@ -181,7 +181,7 @@ null,
 "o": [
 "Mesenteric arterial embolus",
 "Non-occlusive mesenteric ischaemia",
-"Mesenteric venous thrombosis",
+"Acute superior mesenteric venous thrombosis",
 "Isolated ischaemic colitis"
 ],
 "a": 1,
@@ -247,7 +247,7 @@ null,
 "o": [
 "Agree: cirrhosis precludes ICU admission",
 "Recognise ACLF; advocate an ICU trial with review at 48–72 h",
-"Transfer to the ward for palliative care without discussion",
+"Transfer to the ward for palliative care without a goals discussion",
 "Wait for the MELD score before deciding"
 ],
 "a": 1,
@@ -563,7 +563,7 @@ null,
 ],
 "q": "A diabetic man has a swollen painful thigh with pain beyond the visible erythema, tachycardia and mild hyponatraemia. LRINEC score is 4. What is the right decision?",
 "o": [
-"LRINEC < 6 excludes NSTI; treat as cellulitis",
+"LRINEC < 6 excludes NSTI; treat as cellulitis with IV cefazolin",
 "Clinical suspicion overrides LRINEC: urgent surgery",
 "MRI of the thigh first, then decide",
 "Observe on IV antibiotics for 24 hours"
@@ -599,7 +599,7 @@ null,
 "o": [
 "Oral cefalexin 500 mg four times daily",
 "IV cefazolin within 1 hour plus gram-negative cover",
-"No antibiotics until the surgical washout",
+"No antibiotics until the surgical washout in theatre tomorrow",
 "IV vancomycin alone"
 ],
 "a": 1,
@@ -698,7 +698,7 @@ null,
 ],
 "q": "An 84-year-old with a neck of femur fracture takes apixaban (last dose 10 hours ago); creatinine clearance 45 mL/min. The orthopaedic team want to 'wait until it wears off'. Which approach aligns with the Australian Hip Fracture Clinical Care Standard?",
 "o": [
-"Delay surgery for 5 days off apixaban",
+"Delay surgery for 5 days to allow apixaban to clear",
 "Withhold apixaban; operate within 48 hours",
 "Give andexanet alfa routinely",
 "Give IV vitamin K 10 mg"
@@ -734,7 +734,7 @@ null,
 "Gout flare: oral colchicine and discharge",
 "Treat as septic arthritis until cultures are back",
 "Oral NSAIDs and review in one week",
-"An intra-articular steroid injection today"
+"An intra-articular steroid injection today, then review"
 ],
 "a": 1,
 "w": [
@@ -964,7 +964,7 @@ null,
 ],
 "q": "A patient detained under the state Mental Health Act for psychosis has a paracetamol overdose with a 4-hour level above the treatment line. He refuses acetylcysteine. Which statement is correct?",
 "o": [
-"The Act authorises any treatment, including acetylcysteine",
+"The Act authorises any treatment he needs, including acetylcysteine",
 "The Act covers mental illness; the overdose needs capacity law",
 "He must be discharged if he refuses",
 "Treatment must wait for a tribunal hearing"
@@ -1001,7 +1001,7 @@ null,
 "o": [
 "Maintain confidentiality absolutely",
 "Disclose to lessen a serious threat: warn police",
-"Tell him to calm down and discharge him",
+"Tell him to calm down, then discharge him home tonight",
 "Wait for psychiatry review next morning"
 ],
 "a": 1,
@@ -1034,7 +1034,7 @@ null,
 ],
 "q": "A 30-year-old on methamphetamine is extremely agitated, temperature 40.4 °C, HR 160, being held prone by four security staff. What is the most important immediate action?",
 "o": [
-"Continue prone restraint until he settles",
+"Continue the prone restraint until he settles down",
 "Rapid parenteral sedation and active cooling",
 "Oral diazepam 20 mg, then observe",
 "Restrain him with zip ties and observe"
@@ -1071,7 +1071,7 @@ null,
 "Droperidol commonly causes torsades at ED doses",
 "Australian data show it's effective with rare QT problems",
 "Droperidol is less effective than oral lorazepam",
-"It is contraindicated in all intoxicated patients"
+"It is contraindicated in all intoxicated or alcohol-affected patients"
 ],
 "a": 1,
 "w": [
@@ -1106,7 +1106,7 @@ null,
 "Admit her every time to be safe",
 "Check for acute change; if none, a safety plan",
 "Discharge her without assessment",
-"Detain her under the Mental Health Act"
+"Detain her under the Mental Health Act this time"
 ],
 "a": 1,
 "w": [
@@ -1140,7 +1140,7 @@ null,
 "Accept this as normal ED practice",
 "Escalate via access pathways; keep treating",
 "Discharge him to free up the bed",
-"Move him to the general waiting room"
+"Move him to the general waiting room to free a bed"
 ],
 "a": 1,
 "w": [
@@ -1204,7 +1204,7 @@ null,
 ],
 "q": "A woman at 30 weeks' gestation with known bipolar disorder is severely agitated and attempting to leave, with risk to herself. De-escalation has failed. Which is most appropriate?",
 "o": [
-"No medication is allowed in pregnancy",
+"No sedative medication is allowed at all in pregnancy",
 "An antipsychotic ± benzodiazepine, lowest dose",
 "IM ketamine as the only safe option",
 "An IV valproate loading dose"

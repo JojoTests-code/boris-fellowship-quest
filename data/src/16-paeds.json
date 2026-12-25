@@ -14,7 +14,7 @@
 "Nebulised adrenaline and admission",
 "Oral dexamethasone 0.15 mg/kg, then discharge",
 "Oral amoxicillin for 5 days",
-"Supportive care only, without steroids"
+"Supportive care only, without steroids, and discharge"
 ],
 "a": 1,
 "w": [
@@ -46,7 +46,7 @@ null,
 "Viral croup",
 "Bacterial tracheitis",
 "Asthma",
-"Bronchiolitis"
+"Severe bronchiolitis"
 ],
 "a": 1,
 "w": [
@@ -237,7 +237,7 @@ null,
 "Adhesive collection bag",
 "Clean catch or catheter specimen",
 "Cotton-wool nappy pad",
-"No urine sample is needed"
+"No urine sample is needed at this age"
 ],
 "a": 1,
 "w": [
@@ -300,7 +300,7 @@ null,
 ],
 "q": "A 2-month-old has HR 280, narrow QRS, no P waves, and is pale but has normal BP. What is the first intervention?",
 "o": [
-"Synchronised DC cardioversion at 1 J/kg",
+"Synchronised DC cardioversion at 1 J/kg under sedation",
 "Vagal manoeuvre (ice to face), then adenosine",
 "Verapamil 0.1 mg/kg IV over 2 minutes",
 "Amiodarone 5 mg/kg IV over 30 minutes"
@@ -461,7 +461,7 @@ null,
 "o": [
 "Anal fissure",
 "Meckel's diverticulum",
-"Intussusception",
+"Ileocolic intussusception",
 "Gastroenteritis"
 ],
 "a": 1,
@@ -871,7 +871,7 @@ null,
 "o": [
 "It is more accurate than a scale for every child",
 "It quickly gives weight-based doses and equipment sizes",
-"It replaces the need for clinical judgement in dosing",
+"It replaces the need for clinical judgement in drug dosing",
 "It also estimates the normal blood pressure for age"
 ],
 "a": 1,
@@ -900,7 +900,7 @@ null,
 ],
 "q": "Which treatment is recommended for a 4-month-old with moderate bronchiolitis and poor feeding?",
 "o": [
-"Regular inhaled salbutamol via spacer, then review",
+"Regular inhaled salbutamol via a spacer, then review in an hour",
 "NG or IV hydration, with oxygen if SpO2 stays below 90–92%",
 "Oral prednisolone 1 mg/kg daily for 3 days",
 "Oral amoxicillin to prevent secondary pneumonia"
@@ -968,7 +968,7 @@ null,
 "Admit for a full work-up including EEG and imaging",
 "Lower-risk BRUE: brief observation, ECG and education",
 "CT brain to exclude non-accidental head injury",
-"Lumbar puncture and blood cultures before discharge"
+"Lumbar puncture and blood cultures before any discharge home"
 ],
 "a": 1,
 "w": [
@@ -1028,7 +1028,7 @@ null,
 ],
 "q": "Why is appendicitis more often perforated at diagnosis in children under 5?",
 "o": [
-"Their appendix is larger and more prone to rupture",
+"Their appendix is relatively larger and more prone to rupture",
 "Presentation is non-specific and examination is hard",
 "They rarely develop a fever with appendicitis",
 "Appendicitis in under-5s is always perforated"
@@ -1125,7 +1125,7 @@ null,
 ],
 "q": "In paediatric DKA, which statement about fluids is supported by the PECARN FLUID trial?",
 "o": [
-"Rapid fluid infusion clearly caused more cerebral oedema",
+"Rapid fluid infusion clearly caused more cerebral oedema than slow",
 "Neither fluid rate nor sodium content changed brain injury rates",
 "Fluids should be withheld for the first 2 hours",
 "Hypotonic 0.45% saline was superior to 0.9% saline"

@@ -506,7 +506,7 @@ null,
 ],
 "q": "A term baby is born in the ED, floppy and apnoeic, with a heart rate of 80/min after drying and stimulation. What is the next step?",
 "o": [
-"Start chest compressions at a 3:1 ratio with ventilation breaths",
+"Start chest compressions at a 3:1 ratio with ventilation breaths immediately",
 "Mask ventilation with air, reassessing heart rate after 30 seconds",
 "Intubate and give adrenaline down the endotracheal tube",
 "Give 100% free-flow oxygen by the face and wait for breathing"
@@ -943,7 +943,7 @@ null,
 "Peripheral vasoconstriction makes the probe over-read",
 "Standard oximeters read carboxyhaemoglobin as oxyhaemoglobin",
 "Soot on the finger causes falsely high absorbance readings",
-"Cyanide poisoning raises the venous and arterial saturation"
+"Cyanide poisoning raises both the venous and arterial oxygen saturation"
 ],
 "a": 1,
 "w": [
@@ -1104,7 +1104,7 @@ null,
 ],
 "q": "A 50-year-old remains in VF after five shocks, adrenaline and amiodarone 300 mg. Pads are anterolateral. Which change has RCT evidence of improved survival to discharge?",
 "o": [
-"Three stacked shocks in a row, then resume compressions",
+"Three stacked shocks in a row at maximum energy, then resume compressions",
 "Vector change or double sequential external defibrillation",
 "Routine magnesium sulfate 10 mmol IV, then shock again",
 "Stop CPR for 60 seconds to let the myocardium recover"
@@ -1170,7 +1170,7 @@ null,
 ],
 "q": "Which combination provides the strongest support for stopping resuscitation in an adult in-hospital arrest after 30 minutes of ALS?",
 "o": [
-"Fixed dilated pupils after 30 minutes of ALS, with no other findings considered",
+"Fixed dilated pupils after 30 minutes of ALS, with no other findings considered at all",
 "Persistent asystole, no reversible cause, low ETCO2, no cardiac motion on ultrasound",
 "Patient age over 80 years, regardless of the rhythm or other findings",
 "A single end-tidal CO2 reading of 12 mmHg at 10 minutes into resuscitation"
@@ -1239,7 +1239,7 @@ null,
 "It has no significance while the blood pressure remains normal",
 "It suggests cryptic shock with high mortality; resuscitate and repeat it",
 "It is caused by reduced hepatic clearance and needs no treatment",
-"It indicates mesenteric ischaemia and needs urgent CT angiography"
+"It indicates mesenteric ischaemia and needs urgent CT angiography of the abdomen"
 ],
 "a": 1,
 "w": [

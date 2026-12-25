@@ -13,7 +13,7 @@
 "o": [
 "Migraine aura: analgesia and review",
 "Retinal detachment: same-day ophthalmology",
-"Vitreous haemorrhage: routine review",
+"Vitreous haemorrhage: routine outpatient review",
 "Conjunctivitis: topical antibiotics"
 ],
 "a": 1,
@@ -107,7 +107,7 @@ null,
 ],
 "q": "A child hit in the eye by a cricket ball has a layered hyphaema. What is a key complication to watch for?",
 "o": [
-"A traumatic cataract by the next day",
+"A dense traumatic cataract forming by the next day",
 "Rebleeding and raised intraocular pressure",
 "Retinal detachment in all cases",
 "A secondary corneal abrasion"
@@ -391,7 +391,7 @@ null,
 ],
 "q": "A metallic corneal foreign body was removed with a needle under slit lamp. A rust ring remains. What is appropriate?",
 "o": [
-"Leave it permanently; it will cause no harm",
+"Leave it permanently; it will cause no harm to the cornea",
 "Remove with a burr, or ophthalmology within 24–48 h",
 "Topical steroid drops to dissolve the rust",
 "Patch the eye for a week to allow healing"
@@ -426,7 +426,7 @@ null,
 "Chemical conjunctivitis: reassure",
 "Gonococcus: admit for IV ceftriaxone and irrigation",
 "Adenovirus: supportive care only",
-"Staphylococcus: topical chloramphenicol"
+"Staphylococcus aureus: topical chloramphenicol drops"
 ],
 "a": 1,
 "w": [
@@ -647,7 +647,7 @@ null,
 ],
 "q": "After a nasal injury, there's a boggy purple swelling of the nasal septum. What is the management?",
 "o": [
-"Review in 1 week once swelling settles",
+"Review in 1 week once the swelling has fully settled",
 "Incision and drainage, packing and antibiotics",
 "Ice packs and analgesia only",
 "Reduce the nasal fracture now"
@@ -714,7 +714,7 @@ null,
 "CT facial bones in ED",
 "Analgesia, ice and ENT review in 5–7 days",
 "Immediate open reduction",
-"Immediate closed reduction in ED"
+"Immediate closed reduction in ED under local anaesthetic"
 ],
 "a": 1,
 "w": [
@@ -808,7 +808,7 @@ null,
 ],
 "q": "A swimmer has a painful swollen ear canal with debris and pain on tragal pressure. The canal is too swollen for drops to enter. What is the management?",
 "o": [
-"Oral flucloxacillin 500 mg four times daily",
+"Oral flucloxacillin 500 mg four times daily for 7 days",
 "Aural toilet, a wick and steroid–antibiotic drops",
 "Syringe the ear canal with warm water",
 "Oral amoxicillin alone"
@@ -906,7 +906,7 @@ null,
 ],
 "q": "An adult has 5 days of nasal congestion, purulent discharge and facial pain, with no red flags. What is appropriate?",
 "o": [
-"Amoxicillin–clavulanate for every patient",
+"Amoxicillin–clavulanate for every patient for 7 days",
 "Symptomatic care; antibiotics only if prolonged",
 "CT sinuses to confirm the diagnosis",
 "IV antibiotics and ENT admission"
@@ -1039,7 +1039,7 @@ null,
 "o": [
 "Scrub the root clean and keep it dry",
 "Hold the crown, rinse briefly, reimplant now",
-"Discard the tooth and refer for an implant",
+"Discard the tooth and refer to a dentist for an implant",
 "Store it in tap water for the dentist"
 ],
 "a": 1,
@@ -1131,7 +1131,7 @@ null,
 ],
 "q": "After yawning, a patient can't close their mouth. The jaw is open and protruded. What is the management?",
 "o": [
-"CT before any attempt at reduction",
+"CT of the jaw before any attempt at reduction",
 "Manual reduction, pressing down and back",
 "Surgical reduction in theatre",
 "Wire the jaw shut"
@@ -1298,7 +1298,7 @@ null,
 ],
 "q": "A cockroach is alive in a patient's ear canal. What is the first step?",
 "o": [
-"Remove it with forceps while alive",
+"Remove it with forceps while it's still alive",
 "Kill it with lignocaine or oil first",
 "Syringe the canal with hot water",
 "Leave it to crawl out on its own"

@@ -44,7 +44,7 @@ null,
 ],
 "q": "Which feature in a patient with a red eye most strongly indicates a sight-threatening cause needing same-day ophthalmology?",
 "o": [
-"A gritty sensation with bilateral discharge",
+"A gritty sensation with bilateral sticky morning discharge",
 "Reduced acuity, ciliary flush or an abnormal pupil",
 "Itch with a seasonal pattern",
 "Painless sectoral redness after coughing"
@@ -80,7 +80,7 @@ null,
 "Viral conjunctivitis: reassure",
 "Hyperacute gonococcal conjunctivitis: systemic ceftriaxone",
 "Allergic conjunctivitis: antihistamine drops",
-"Bacterial conjunctivitis: chloramphenicol only"
+"Bacterial conjunctivitis: topical chloramphenicol drops only, 2-hourly"
 ],
 "a": 1,
 "w": [
@@ -212,7 +212,7 @@ null,
 "o": [
 "Cough and rhinorrhoea",
 "Drooling, trismus or a muffled voice",
-"Tender anterior cervical nodes",
+"Tender, enlarged anterior cervical nodes",
 "Tonsillar exudate"
 ],
 "a": 1,
@@ -242,7 +242,7 @@ null,
 ],
 "q": "An 18-year-old has had 3 days of sore throat, fever and tender cervical lymph nodes. When is heterophile (Monospot) testing for EBV most useful?",
 "o": [
-"Routinely on day 1 in every sore throat",
+"Routinely on day 1 in every patient with a sore throat",
 "In prolonged illness; early tests can be negative",
 "Only in children under 2 years",
 "It is never useful in practice"
@@ -307,7 +307,7 @@ null,
 ],
 "q": "A patient reports 'coughing blood' after a nosebleed overnight. How should true haemoptysis be distinguished from pseudo-haemoptysis?",
 "o": [
-"No distinction needed; CT chest for all",
+"No distinction is needed; arrange a CT chest for all",
 "Look for a nasopharyngeal or GI source first",
 "Bronchoscopy in every patient",
 "CT chest for everyone"
@@ -406,7 +406,7 @@ null,
 "o": [
 "Primary lung disease",
 "Compensation for metabolic acidosis",
-"A panic attack with anxiety",
+"A panic attack with anxiety-driven overbreathing",
 "Decompensated heart failure"
 ],
 "a": 1,
@@ -471,7 +471,7 @@ null,
 "o": [
 "D-dimer alone in everyone",
 "ADD-RS ≤ 1 with a negative D-dimer",
-"Mediastinal widening on CXR",
+"Mediastinal widening on the chest X-ray",
 "A negative troponin"
 ],
 "a": 1,
@@ -539,7 +539,7 @@ null,
 "Young men under 40",
 "Older adults, women, diabetics",
 "Endurance athletes",
-"Current heavy smokers"
+"Current heavy smokers under the age of 50"
 ],
 "a": 1,
 "w": [
@@ -704,7 +704,7 @@ null,
 ],
 "q": "A 70-year-old has painless jaundice, pale stools, dark urine, itch and weight loss. Ultrasound shows a dilated common bile duct and a palpable gallbladder. What is the most likely diagnosis?",
 "o": [
-"Gallstone cholecystitis",
+"Acute calculous gallstone cholecystitis",
 "Malignant biliary obstruction",
 "Acute hepatitis A",
 "Gilbert syndrome"
@@ -835,7 +835,7 @@ null,
 ],
 "q": "Which presentation of vomiting most needs a serious non-GI cause excluded?",
 "o": [
-"Vomiting and diarrhoea shared by the family",
+"Vomiting and diarrhoea shared by the whole family after a meal",
 "Vomiting with polyuria and abdominal pain in a child",
 "Vomiting after a large meal",
 "Vomiting with motion sickness"
@@ -901,7 +901,7 @@ null,
 ],
 "q": "Ten minutes after IV metoclopramide, a patient becomes intensely restless and wants to leave. What is happening and what reduces the risk?",
 "o": [
-"Anxiety: more metoclopramide",
+"Anxiety: give more metoclopramide and reassure",
 "Akathisia: benzodiazepine or benztropine",
 "Allergy: IM adrenaline",
 "Hypoglycaemia: IV dextrose"

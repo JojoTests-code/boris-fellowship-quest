@@ -13,7 +13,7 @@
 "o": [
 "Delta wave",
 "Osborn (J) wave",
-"Epsilon wave",
+"Epsilon wave (ARVC)",
 "U wave"
 ],
 "a": 1,
@@ -108,7 +108,7 @@ null,
 "o": [
 "To prevent shivering and further heat loss",
 "Rough handling can precipitate VF and hypotension",
-"To preserve body warmth during the transfer",
+"To preserve body warmth and avoid heat loss during the transfer",
 "To allow faster transport on a stretcher"
 ],
 "a": 1,
@@ -234,7 +234,7 @@ null,
 "Rub the fingers vigorously with snow",
 "Rapid rewarming in circulating water at 37–39 °C",
 "Dry heat from a fan heater",
-"Leave the fingers frozen until surgery"
+"Leave the fingers frozen until definitive surgery"
 ],
 "a": 1,
 "w": [
@@ -263,7 +263,7 @@ null,
 ],
 "q": "A patient has severe frostbite with no perfusion on bone scan or angiography within 24 hours of rewarming. What can reduce amputation?",
 "o": [
-"Early surgical amputation within 48 hours",
+"Early surgical amputation of the affected digits within 48 hours",
 "Thrombolysis or IV iloprost in specialist centres",
 "Hyperbaric oxygen as the first treatment",
 "Early debridement of all blistered tissue"
@@ -298,7 +298,7 @@ null,
 "24 hours of cardiac telemetry",
 "Discharge with advice; no monitoring needed",
 "Troponin and CK for all patients",
-"An echocardiogram before discharge"
+"An echocardiogram and troponin before discharge"
 ],
 "a": 1,
 "w": [
@@ -326,7 +326,7 @@ null,
 ],
 "q": "A linesman sustained an 11 kV injury with small entry and exit burns on the hand and foot. What must be anticipated?",
 "o": [
-"Minimal injury, because the entry and exit burns are small",
+"Minimal injury, because the entry and exit burns are both small",
 "Deep muscle damage, rhabdomyolysis and compartment syndrome",
 "Superficial burns only, needing skin grafts",
 "Discharge after dressing the entry and exit burns"
@@ -391,7 +391,7 @@ null,
 "o": [
 "Deep entry burns",
 "Lichtenberg figures",
-"A ruptured spleen",
+"A ruptured spleen from blast",
 "Sinus bradycardia"
 ],
 "a": 1,
@@ -610,7 +610,7 @@ null,
 ],
 "q": "What is the main physiological problem in drowning?",
 "o": [
-"Electrolyte disturbance from absorbed water",
+"Electrolyte disturbance from the absorbed water",
 "Hypoxaemia from aspiration and surfactant loss",
 "Whether the water was fresh or salt",
 "An associated cervical spine injury"
@@ -642,7 +642,7 @@ null,
 ],
 "q": "A child is pulled from a pool, briefly coughs, and is now asymptomatic with normal SpO2 and chest examination. What is appropriate?",
 "o": [
-"Admit for 48 hours of observation",
+"Admit for 48 hours of observation on the paeds ward",
 "Observe for 4–6 hours, then discharge if well",
 "Discharge immediately with advice",
 "CT chest to exclude aspiration"
@@ -706,7 +706,7 @@ null,
 ],
 "q": "A worker has a hydrofluoric acid splash to the fingers with severe pain despite minimal visible injury. What is the specific treatment?",
 "o": [
-"Neutralise with sodium bicarbonate solution",
+"Neutralise the acid with sodium bicarbonate solution",
 "Copious irrigation, then calcium gluconate gel",
 "Silver sulfadiazine cream and a dressing",
 "Ice packs and oral analgesia only"
@@ -772,7 +772,7 @@ null,
 "o": [
 "ECMO rewarming",
 "External rewarming",
-"Peritoneal lavage",
+"Warm peritoneal lavage",
 "Thoracic lavage"
 ],
 "a": 1,
@@ -867,7 +867,7 @@ null,
 ],
 "q": "What is the role of the snake venom detection kit (SVDK) in Australia?",
 "o": [
-"It decides whether any antivenom should be given at all",
+"It decides whether any antivenom should be given at all, and how much",
 "It may guide antivenom choice; it doesn't diagnose envenomation",
 "A urine test that diagnoses envenomation in children",
 "A reliable test to diagnose clinical envenomation"
@@ -1000,7 +1000,7 @@ null,
 "o": [
 "Blue-ringed octopus antivenom IV",
 "Pressure bandage and ventilatory support",
-"Hot water immersion for 20 minutes",
+"Hot water immersion of the bitten hand for 20 minutes",
 "IV neostigmine with atropine cover"
 ],
 "a": 1,
@@ -1094,7 +1094,7 @@ null,
 ],
 "q": "While awaiting retrieval for DCI, how should the diver be managed?",
 "o": [
-"Head-down position to keep bubbles from the brain",
+"Head-down position to keep gas bubbles away from the brain",
 "100% oxygen, supine, fluids, and call the hyperbaric unit",
 "Nitrous oxide for analgesia during transfer",
 "Fly commercially to the nearest chamber"

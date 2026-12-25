@@ -236,7 +236,7 @@ null,
 ],
 "q": "A man has a 5 mm laceration over the 4th MCP joint after punching someone. What is the management?",
 "o": [
-"Irrigate, suture and discharge with GP review",
+"Irrigate, suture and discharge with GP review in 5 days",
 "X-ray, explore, and give amoxicillin–clavulanate",
 "Steri-strips and a simple dressing only",
 "Oral flucloxacillin and a loose dressing"
@@ -428,7 +428,7 @@ null,
 ],
 "q": "A diabetic patient has an ulcer through which bone can be probed. What does this suggest?",
 "o": [
-"Superficial infection only; oral antibiotics",
+"Superficial infection only; oral antibiotics and dressings",
 "Likely osteomyelitis; image and take a bone biopsy",
 "Gout with a tophaceous ulcer",
 "Cellulitis around a neuropathic ulcer"
@@ -495,7 +495,7 @@ null,
 "o": [
 "Simple community-acquired pneumonia",
 "Strongyloides hyperinfection; give ivermectin",
-"Seasonal influenza with secondary infection",
+"Seasonal influenza with a secondary bacterial infection",
 "Reactivated pulmonary tuberculosis"
 ],
 "a": 1,
@@ -625,7 +625,7 @@ null,
 "A fever above 39 °C on the second day",
 "Persistent vomiting and a rising haematocrit",
 "A generalised blanching rash",
-"Severe headache with retro-orbital pain"
+"Severe frontal headache with retro-orbital pain"
 ],
 "a": 1,
 "w": [
@@ -755,7 +755,7 @@ null,
 "o": [
 "Oral amoxicillin 875 mg twice daily",
 "IV amoxicillin 2 g 6-hourly plus gentamicin",
-"Oral cefalexin 500 mg four times daily",
+"Oral cefalexin 500 mg four times daily for 7 days",
 "Oral nitrofurantoin 100 mg twice daily"
 ],
 "a": 1,
@@ -818,7 +818,7 @@ null,
 ],
 "q": "What is true about meningeal signs in adult bacterial meningitis?",
 "o": [
-"Their absence reliably excludes meningitis",
+"Their absence reliably excludes bacterial meningitis in adults",
 "They are insensitive; don't withhold LP if absent",
 "They are highly sensitive for meningitis",
 "They are only present in young children"
@@ -1199,7 +1199,7 @@ null,
 ],
 "q": "An injecting drug user is septic with a tricuspid regurgitation murmur and multiple lung nodules. What empirical regimen is reasonable?",
 "o": [
-"Oral amoxicillin 1 g three times daily",
+"Oral amoxicillin 1 g three times daily for 6 weeks",
 "Vancomycin plus flucloxacillin or gentamicin",
 "IV ceftriaxone 2 g daily alone",
 "IV metronidazole 500 mg 12-hourly"

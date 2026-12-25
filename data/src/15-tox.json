@@ -45,7 +45,7 @@ null,
 "o": [
 "A single 4-hour level plotted on the nomogram",
 "Start acetylcysteine; take two levels 4 hours apart",
-"Discharge if the first level is below the line",
+"Discharge if the first level, at 4 hours, is below the nomogram line",
 "Whole bowel irrigation for all MR ingestions"
 ],
 "a": 1,
@@ -554,7 +554,7 @@ null,
 ],
 "q": "A patient drank methanol 3 hours ago. Osmolar gap is raised, and the patient isn't yet acidotic. What is the key treatment?",
 "o": [
-"Wait until acidosis develops before treating",
+"Wait until acidosis develops before starting any specific treatment",
 "Fomepizole (or ethanol), plus dialysis if indicated",
 "Activated charcoal 50 g via nasogastric tube",
 "IV thiamine and pyridoxine only"
@@ -587,7 +587,7 @@ null,
 "o": [
 "A high anion gap metabolic acidosis",
 "Oxalate crystalluria, hypocalcaemia and AKI",
-"A raised osmolar gap early after ingestion",
+"A raised osmolar gap early after the ingestion",
 "Inebriation and CNS depression"
 ],
 "a": 1,
@@ -651,7 +651,7 @@ null,
 "o": [
 "A 2 mg IV bolus to fully reverse the opioid",
 "Ventilate, then titrate small IV doses to breathing",
-"Flumazenil 0.2 mg IV for presumed co-ingestion",
+"Flumazenil 0.2 mg IV for a presumed benzodiazepine co-ingestion",
 "No antidote; intubate and ventilate instead"
 ],
 "a": 1,
@@ -838,7 +838,7 @@ null,
 ],
 "q": "In anticholinergic delirium, what is required before physostigmine is given?",
 "o": [
-"No precautions; give it as a rapid IV bolus",
+"No precautions are needed; give it as a rapid IV bolus",
 "A normal QRS and monitoring, with atropine ready",
 "Intubation and ventilation beforehand",
 "A loading dose of a benzodiazepine first"
@@ -870,7 +870,7 @@ null,
 ],
 "q": "In organophosphate poisoning, what is the endpoint for atropine therapy?",
 "o": [
-"Full dilation of both pupils",
+"Full dilation of both pupils to the same size",
 "A dry chest, with HR and SBP over 80",
 "A heart rate above 150/min",
 "Return of full consciousness"
@@ -933,7 +933,7 @@ null,
 ],
 "q": "An adult intentionally ingested a strong alkaline drain cleaner and has drooling and stridor. What is appropriate?",
 "o": [
-"Activated charcoal 50 g to adsorb the remaining alkali",
+"Activated charcoal 50 g to adsorb the remaining alkali in the stomach",
 "Secure the airway early; no decontamination; early endoscopy",
 "Induce vomiting to empty the stomach of the caustic",
 "Give dilute vinegar orally to neutralise the alkali"
@@ -965,7 +965,7 @@ null,
 ],
 "q": "A 2-year-old swallowed a mouthful of kerosene and coughed. What is the main risk?",
 "o": [
-"Liver failure",
+"Acute liver failure (hepatotoxicity)",
 "Aspiration pneumonitis",
 "Renal failure",
 "Hypoglycaemia"
@@ -997,7 +997,7 @@ null,
 ],
 "q": "A toddler ingested an unknown number of iron tablets and is vomiting, with radio-opaque tablets on abdominal X-ray. What is true?",
 "o": [
-"Activated charcoal is the main method of decontamination",
+"Activated charcoal is the main method of gut decontamination here",
 "Over 60 mg/kg elemental iron is severe; whole bowel irrigation",
 "Serum iron levels don't help guide treatment decisions",
 "Iron is generally benign in children, so observe only"

@@ -111,7 +111,7 @@ null,
 "Haloperidol 5 mg IM",
 "Physostigmine, after ECG review",
 "Flumazenil 0.2 mg IV",
-"A propofol infusion alone"
+"A propofol infusion alone, with intubation"
 ],
 "a": 1,
 "w": [
@@ -140,7 +140,7 @@ null,
 ],
 "q": "Which finding best distinguishes anticholinergic from sympathomimetic toxicity?",
 "o": [
-"Tachycardia above 120/min",
+"Tachycardia above 120/min with hypertension",
 "Dry skin and urinary retention",
 "Widely dilated pupils",
 "Hyperthermia above 39 °C"
@@ -429,7 +429,7 @@ null,
 ],
 "q": "A chronic recreational ketamine user has dysuria, frequency, haematuria and suprapubic pain with sterile urine. What is the diagnosis?",
 "o": [
-"Urinary tract infection",
+"A bacterial urinary tract infection",
 "Ketamine-induced cystitis",
 "Bladder cancer",
 "Interstitial nephritis"
@@ -1040,7 +1040,7 @@ null,
 "o": [
 "Inhibition of CYP3A4",
 "Induction of CYP3A4 and P-glycoprotein",
-"No interaction: herbals are inert",
+"No interaction: herbal products are inert",
 "Increased ciclosporin absorption"
 ],
 "a": 1,
@@ -1102,7 +1102,7 @@ null,
 ],
 "q": "A partygoer has GCS 3 with bradycardia, then wakes abruptly 2 hours later. What is typical of GHB?",
 "o": [
-"Prolonged coma for 24–48 hours",
+"Prolonged coma lasting 24–48 hours or more",
 "Deep coma with abrupt waking (GHB)",
 "Seizures as the main feature",
 "Rapid reversal with naloxone"
@@ -1166,7 +1166,7 @@ null,
 ],
 "q": "A patient on long-term high-dose alprazolam stops abruptly. What is the risk and management?",
 "o": [
-"No risk, as alprazolam is short-acting",
+"No risk, as alprazolam is short-acting and clears fast",
 "Seizures: give a long-acting benzodiazepine",
 "Opioid-like withdrawal: buprenorphine",
 "Psychosis only"

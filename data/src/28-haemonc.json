@@ -78,7 +78,7 @@ null,
 "Factor IX concentrate",
 "Desmopressin and tranexamic acid",
 "Vitamin K 10 mg IV",
-"Platelet transfusion first"
+"A platelet transfusion first, then FFP"
 ],
 "a": 1,
 "w": [
@@ -205,7 +205,7 @@ null,
 ],
 "q": "A 4-year-old had bloody diarrhoea a week ago and now has pallor, reduced urine output, platelets 40 and schistocytes. What is true?",
 "o": [
-"Antibiotics for the STEC infection",
+"Oral antibiotics to treat the STEC infection",
 "STEC-HUS: supportive care, no antibiotics",
 "Plasma exchange as first-line",
 "A platelet transfusion"
@@ -269,7 +269,7 @@ null,
 ],
 "q": "A sickle cell patient admitted with pain develops fever, chest pain, hypoxia and a new infiltrate. What is the management?",
 "o": [
-"Simple pneumonia: oral amoxicillin at home",
+"Simple pneumonia: oral amoxicillin and discharge home",
 "Acute chest syndrome: oxygen and antibiotics",
 "Fluid overload: IV furosemide",
 "Vaso-occlusive crisis: analgesia only"
@@ -303,7 +303,7 @@ null,
 "o": [
 "Aplastic crisis",
 "Acute splenic sequestration",
-"Vaso-occlusive crisis",
+"A severe vaso-occlusive crisis",
 "Acute hepatitis"
 ],
 "a": 1,
@@ -428,7 +428,7 @@ null,
 ],
 "q": "A stable 65-year-old man has Hb 82 with microcytosis and low ferritin. No active bleeding. What is appropriate?",
 "o": [
-"Transfuse 2 units of red cells",
+"Transfuse 2 units of red cells before discharge",
 "Iron replacement and GI investigation",
 "Discharge with no follow-up",
 "Arrange a bone marrow biopsy"
@@ -493,7 +493,7 @@ null,
 ],
 "q": "A 40-year-old has gum bleeding, bruising, pancytopenia with abnormal promyelocytes on film, low fibrinogen and raised INR. What is the key early step?",
 "o": [
-"Wait for the bone marrow result",
+"Wait for the bone marrow result before treating",
 "Suspect APML: start ATRA immediately",
 "Start therapeutic heparin",
 "Platelets and outpatient review"
@@ -557,7 +557,7 @@ null,
 ],
 "q": "Two days after starting chemotherapy for Burkitt lymphoma, which laboratory pattern indicates tumour lysis syndrome?",
 "o": [
-"Low potassium and low phosphate",
+"Low potassium, low phosphate and low uric acid",
 "High K+, phosphate and urate, low calcium",
 "High calcium with low phosphate",
 "Normal electrolytes and urate"
@@ -590,7 +590,7 @@ null,
 "o": [
 "High-dose dexamethasone immediately",
 "CT chest and a tissue diagnosis before steroids",
-"Emergency radiotherapy before diagnosis",
+"Emergency radiotherapy to the mediastinum before diagnosis",
 "IV furosemide as the only treatment"
 ],
 "a": 1,
@@ -650,7 +650,7 @@ null,
 ],
 "q": "A melanoma patient on pembrolizumab has 8 watery stools a day and abdominal pain. What is the likely cause and management?",
 "o": [
-"Viral gastroenteritis: supportive care",
+"Viral gastroenteritis: supportive care and fluids",
 "Immune-related colitis: high-dose steroids",
 "Chemotherapy neutropenia: antibiotics",
 "Bacterial colitis: antibiotics only"
@@ -812,7 +812,7 @@ null,
 ],
 "q": "In massive haemorrhage, fibrinogen is 1.0 g/L. What product is given?",
 "o": [
-"Platelets",
+"Platelet transfusion",
 "Cryoprecipitate",
 "Albumin",
 "Vitamin K"

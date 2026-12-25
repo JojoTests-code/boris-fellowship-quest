@@ -12,7 +12,7 @@
 ],
 "q": "A patient on buprenorphine 16 mg daily for opioid use disorder has a closed tibial fracture and severe pain. What is the most appropriate approach?",
 "o": [
-"Stop buprenorphine; give full agonists",
+"Stop buprenorphine and give full-agonist opioids",
 "Continue buprenorphine; multimodal analgesia",
 "Withhold all opioids",
 "Give naloxone before analgesia"
@@ -46,7 +46,7 @@ null,
 ],
 "q": "During ketamine sedation for a child's forearm fracture, there is sudden stridor then silent chest with falling saturations. What is the sequence of management?",
 "o": [
-"More ketamine to deepen sedation",
+"Give more ketamine to deepen sedation",
 "Jaw thrust and CPAP; then propofol",
 "An immediate surgical airway",
 "Nebulised adrenaline"
@@ -146,7 +146,7 @@ null,
 ],
 "q": "What is the current recommendation regarding cuffed endotracheal tubes in young children?",
 "o": [
-"Uncuffed tubes are mandatory under 8",
+"Uncuffed tubes are mandatory in children under 8",
 "Cuffed tubes are acceptable and often preferred",
 "Cuffed tubes always cause stenosis",
 "Use one size larger than formula"
@@ -178,7 +178,7 @@ null,
 ],
 "q": "A term baby born through thick meconium is floppy and apnoeic. What is the current initial approach?",
 "o": [
-"Routine intubation and suction first",
+"Routine intubation and tracheal suction first",
 "Standard resuscitation: start ventilation",
 "Wait 2 minutes for breathing",
 "Immediate chest compressions"
@@ -670,7 +670,7 @@ null,
 "Flucloxacillin",
 "Amoxicillin–clavulanate",
 "Cephalexin alone",
-"Ciprofloxacin alone"
+"Oral ciprofloxacin alone"
 ],
 "a": 1,
 "w": [
@@ -767,7 +767,7 @@ null,
 ],
 "q": "Which feature indicates spread of an odontogenic infection beyond the local area?",
 "o": [
-"A tender tooth on percussion",
+"A tooth that is tender on percussion",
 "Trismus or floor-of-mouth swelling",
 "Pain on biting down",
 "Localised gingival swelling"
@@ -831,7 +831,7 @@ null,
 ],
 "q": "A patient woke with unilateral hearing loss. The ear canal and drum are normal; Weber lateralises to the good ear. What is the management?",
 "o": [
-"Reassure: it's impacted ear wax",
+"Reassure: it's impacted ear wax, use drops",
 "Sudden SNHL: urgent ENT, steroids",
 "Antibiotic–steroid ear drops",
 "Ear syringing with warm water"
@@ -900,7 +900,7 @@ null,
 "The size of the effusion alone",
 "RA systolic and RV diastolic collapse",
 "Concentric LV hypertrophy",
-"Normal respiratory IVC collapse"
+"Normal respiratory collapse of the IVC"
 ],
 "a": 1,
 "w": [

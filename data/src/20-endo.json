@@ -42,7 +42,7 @@ null,
 ],
 "q": "Why can urine ketone dipsticks underestimate how severe DKA is?",
 "o": [
-"They over-read acetone in dehydrated patients",
+"They over-read acetone in severely dehydrated patients",
 "They detect acetoacetate, not β-hydroxybutyrate",
 "They cross-react with glucose in the urine",
 "They are more sensitive than blood ketones"
@@ -107,7 +107,7 @@ null,
 "o": [
 "Stop the insulin infusion now",
 "Add 5–10% dextrose; continue insulin",
-"Switch to subcutaneous insulin",
+"Switch to subcutaneous insulin and stop the infusion",
 "Give IV sodium bicarbonate"
 ],
 "a": 1,
@@ -169,7 +169,7 @@ null,
 ],
 "q": "When is IV bicarbonate considered in adult DKA?",
 "o": [
-"For all patients, to speed ketone clearance",
+"For all patients, to speed ketone clearance and recovery",
 "Only in severe acidaemia (pH under about 6.9–7.0)",
 "Whenever the glucose is above 30 mmol/L",
 "Routinely, whenever the pH is below 7.2"
@@ -234,7 +234,7 @@ null,
 "Profound ketoacidosis with a very high anion gap",
 "Severe hyperglycaemia and hyperosmolality, no ketoacidosis",
 "A younger age at presentation, usually under 30",
-"A rapid onset over a few hours rather than over days"
+"A rapid onset over just a few hours rather than over several days"
 ],
 "a": 1,
 "w": [
@@ -263,7 +263,7 @@ null,
 ],
 "q": "How should HHS treatment differ from DKA treatment?",
 "o": [
-"Start high-dose insulin immediately with the fluids",
+"Start high-dose insulin immediately, together with the IV fluids",
 "Saline first; low-dose insulin once glucose plateaus",
 "Use hypotonic fluids first to lower the osmolality",
 "Insulin at 0.1 units/kg/h before any IV fluids"
@@ -295,7 +295,7 @@ null,
 ],
 "q": "In which patient is IM glucagon least likely to correct hypoglycaemia?",
 "o": [
-"A type 1 diabetic after an insulin dose",
+"A type 1 diabetic shortly after a usual insulin dose",
 "A malnourished patient with depleted glycogen",
 "An insulin-treated type 2 diabetic",
 "A child with type 1 diabetes"
@@ -391,7 +391,7 @@ null,
 ],
 "q": "A non-diabetic patient has fasting hypoglycaemia. Which cause should be considered?",
 "o": [
-"Dietary causes only; reassure and advise",
+"Dietary causes only; reassure and give dietary advice",
 "Insulinoma, adrenal insufficiency or drugs",
 "Hyperthyroidism from a toxic nodule",
 "Essential hypertension on beta-blockers"
@@ -459,7 +459,7 @@ null,
 "Double the dose while unwell to control glucose",
 "Stop it during illness or before surgery; check ketones",
 "Continue it as usual throughout the illness",
-"Stop metformin only and keep the SGLT2 inhibitor"
+"Stop metformin only and keep taking the SGLT2 inhibitor as usual"
 ],
 "a": 1,
 "w": [
@@ -586,7 +586,7 @@ null,
 "Hydrocortisone raises the serum T4 level",
 "Thyroid hormone can precipitate an adrenal crisis",
 "It acts as an antipyretic in myxoedema",
-"It is the main treatment for hypoglycaemia"
+"It is the main treatment for the associated hypoglycaemia"
 ],
 "a": 1,
 "w": [
@@ -648,7 +648,7 @@ null,
 "Hypoglycaemia on fasting",
 "Hyperkalaemia and hyperpigmentation",
 "Hyponatraemia with euvolaemia",
-"Marked fatigue and weight loss"
+"Marked fatigue, anorexia and weight loss"
 ],
 "a": 1,
 "w": [
@@ -677,7 +677,7 @@ null,
 ],
 "q": "What adrenal effect does etomidate have?",
 "o": [
-"No adrenal effect at induction doses",
+"No adrenal effect at all at standard induction doses",
 "Transient adrenal suppression after one dose",
 "It increases cortisol production",
 "It causes hyperkalaemia"
@@ -711,7 +711,7 @@ null,
 "Stop the prednisolone before surgery",
 "Stress-dose IV hydrocortisone until recovered",
 "Halve the prednisolone dose",
-"Continue the usual 10 mg oral dose only"
+"Continue the usual 10 mg oral dose only, unchanged"
 ],
 "a": 1,
 "w": [
@@ -743,7 +743,7 @@ null,
 "Subcutaneous sumatriptan and observe",
 "IV hydrocortisone, urgent MRI and neurosurgery",
 "Lumbar puncture to exclude SAH",
-"IV ceftriaxone for presumed meningitis"
+"IV ceftriaxone and dexamethasone for presumed meningitis"
 ],
 "a": 1,
 "w": [
@@ -869,7 +869,7 @@ null,
 ],
 "q": "A young man of East Asian background wakes with flaccid paralysis after a carbohydrate-rich meal. Potassium is 1.8. What should be considered?",
 "o": [
-"Guillain–Barré syndrome",
+"Guillain–Barré syndrome (AIDP)",
 "Thyrotoxic periodic paralysis",
 "Brainstem stroke",
 "Myasthenia gravis"
@@ -1345,7 +1345,7 @@ null,
 ],
 "q": "In DKA, sodium is 128 and glucose 40 mmol/L. What is the approximate corrected sodium?",
 "o": [
-"128",
+"128 (unchanged)",
 "About 138",
 "118",
 "150"
@@ -1379,7 +1379,7 @@ null,
 "It is common in adults with DKA",
 "It is mainly a paediatric complication",
 "Bicarbonate therapy prevents it",
-"IV fluids are proven to cause it"
+"IV fluids are proven to cause it in adults"
 ],
 "a": 1,
 "w": [

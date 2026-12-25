@@ -136,7 +136,7 @@ null,
 ],
 "q": "Which of these is the strongest risk factor for ectopic pregnancy?",
 "o": [
-"Combined oral contraceptive use",
+"Current combined oral contraceptive use",
 "Previous ectopic or tubal surgery",
 "Previous caesarean section",
 "Maternal age of 20 years"
@@ -422,7 +422,7 @@ null,
 "PE",
 "Amniotic fluid embolism",
 "Eclampsia",
-"Anaphylaxis"
+"Anaphylaxis to an oxytocin infusion"
 ],
 "a": 1,
 "w": [
@@ -611,7 +611,7 @@ null,
 "Pull on the legs to speed delivery of the body",
 "Hands off: let it deliver to the umbilicus, then assist gently",
 "Push the breech back up and await the obstetric team",
-"Grasp the baby's abdomen to guide delivery of the trunk"
+"Grasp the baby's abdomen firmly to guide delivery of the trunk and arms"
 ],
 "a": 1,
 "w": [
@@ -803,7 +803,7 @@ null,
 "o": [
 "Acute hepatitis A",
 "Fitz-Hugh–Curtis syndrome",
-"Acute pancreatitis",
+"Acute pancreatitis from gallstones",
 "Right renal colic"
 ],
 "a": 1,
@@ -899,7 +899,7 @@ null,
 "Ruptured ectopic pregnancy",
 "Ovarian hyperstimulation syndrome",
 "Perforated appendicitis",
-"Pelvic inflammatory disease"
+"Pelvic inflammatory disease after the procedure"
 ],
 "a": 1,
 "w": [
@@ -928,7 +928,7 @@ null,
 ],
 "q": "A woman with an incomplete miscarriage has fever, uterine tenderness and offensive discharge. What is the treatment?",
 "o": [
-"Oral antibiotics and discharge with follow-up",
+"Oral antibiotics and discharge with early gynaecology follow-up",
 "IV antibiotics, resuscitation and urgent evacuation",
 "Await spontaneous passage of the products",
 "Vaginal misoprostol alone, then review"

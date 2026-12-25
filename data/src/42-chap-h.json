@@ -109,7 +109,7 @@ null,
 ],
 "q": "A traveller who completed pre-exposure rabies vaccination before travel is bitten by a dog in Bali. What PEP is required?",
 "o": [
-"HRIG plus 4 doses of vaccine",
+"HRIG into the wound plus 4 doses of vaccine",
 "Wound care plus 2 booster doses",
 "No further vaccine needed",
 "HRIG alone"
@@ -338,7 +338,7 @@ null,
 "o": [
 "Oral amoxicillin",
 "Empirical doxycycline",
-"Supportive care only",
+"Supportive care only, with review",
 "Oral ciprofloxacin"
 ],
 "a": 1,
@@ -466,7 +466,7 @@ null,
 ],
 "q": "A patient from a TB-endemic country has 2 weeks of headache, fever, cranial nerve palsy and confusion. CSF shows lymphocytes, very high protein and low glucose. What is the treatment?",
 "o": [
-"Viral meningitis: supportive care",
+"Viral meningitis: supportive care and review",
 "Empirical TB therapy plus dexamethasone",
 "Ceftriaxone alone",
 "Aciclovir for HSV encephalitis"
@@ -533,7 +533,7 @@ null,
 "Rub the hands vigorously with snow",
 "In 37–39 °C water, once refreezing won't occur",
 "With dry heat from a fire or heater",
-"Rewarm, even if refreezing may follow"
+"Rewarm straight away, even if refreezing may follow"
 ],
 "a": 1,
 "w": [
@@ -597,7 +597,7 @@ null,
 "Plain X-ray",
 "Technetium bone scan or MRA",
 "Non-contrast CT",
-"None: wait for demarcation"
+"None: wait for tissue demarcation"
 ],
 "a": 1,
 "w": [
@@ -660,7 +660,7 @@ null,
 "o": [
 "Nifedipine for everyone",
 "Gradual ascent plus acetazolamide",
-"Alcohol at night to aid sleep",
+"Alcohol at night to help with sleep",
 "No prophylaxis is effective"
 ],
 "a": 1,
@@ -726,7 +726,7 @@ null,
 "Pronounce death now",
 "Continue CPR with active rewarming",
 "Stop CPR after 10 minutes",
-"Give surfactant via the ETT"
+"Give exogenous surfactant via the ETT"
 ],
 "a": 1,
 "w": [
@@ -788,7 +788,7 @@ null,
 ],
 "q": "A contaminated, injured patient arrives from a radiation incident. What is the priority?",
 "o": [
-"Decontaminate before any treatment",
+"Decontaminate fully before any treatment starts",
 "Treat life threats first, then decontaminate",
 "Leave the patient outside",
 "Give potassium iodide to all"

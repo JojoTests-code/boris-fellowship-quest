@@ -109,7 +109,7 @@ null,
 ],
 "q": "An 8-year-old pedestrian has transient bilateral arm paraesthesia after being struck by a car. Plain films and CT of the cervical spine are normal. What is the next step?",
 "o": [
-"Discharge, as the plain films and CT are both normal",
+"Discharge, as the plain films and CT of the neck are both normal",
 "Keep immobilised and arrange MRI of the cervical spine",
 "Flexion–extension cervical spine films in the ED",
 "Remove the collar and observe him walking"
@@ -143,7 +143,7 @@ null,
 "Paradoxical movement of the flail segment itself",
 "Underlying pulmonary contusion and pain-limited breathing",
 "An associated left diaphragmatic rupture",
-"A tension pneumothorax, present in all such cases"
+"A tension pneumothorax, which is present in all such cases"
 ],
 "a": 1,
 "w": [
@@ -269,7 +269,7 @@ null,
 "o": [
 "Formal echocardiography for every patient",
 "ECG and troponin; if both normal, injury is excluded",
-"CT coronary angiography to exclude dissection",
+"CT coronary angiography to exclude coronary artery dissection",
 "No investigation is needed if he is stable"
 ],
 "a": 1,
@@ -331,7 +331,7 @@ null,
 ],
 "q": "A restrained back-seat passenger has a lap-belt abrasion across the lower abdomen and back pain. What injuries should be suspected?",
 "o": [
-"An isolated splenic injury from the lap belt",
+"An isolated splenic laceration from the lap belt",
 "Small bowel injury and a lumbar Chance fracture",
 "A pelvic ring fracture with bladder injury",
 "An isolated abdominal wall contusion only"
@@ -675,7 +675,7 @@ null,
 ],
 "q": "An 82-year-old on apixaban falls and hits her head. GCS 15, no LOC, normal examination. What is the most appropriate management?",
 "o": [
-"Discharge home with written head injury advice",
+"Discharge home with written head injury advice and a carer",
 "CT brain, because anticoagulation is an indication",
 "Repeat GCS in 4 hours without a CT scan",
 "Reverse the apixaban empirically, then observe"
@@ -708,7 +708,7 @@ null,
 ],
 "q": "A 79-year-old has three right rib fractures after a fall. She's comfortable at rest but can't cough effectively. What is the main risk and response?",
 "o": [
-"Low risk; discharge with regular paracetamol and review",
+"Low risk; discharge with regular paracetamol and GP review in a week",
 "High risk of pneumonia; admit, regional block and physiotherapy",
 "Surgical rib fixation for all three fractures",
 "Strap the chest firmly to splint the fractures"
@@ -740,7 +740,7 @@ null,
 ],
 "q": "A woman at 30 weeks' gestation is hypotensive after a car crash, lying supine on a spinal board. What simple manoeuvre may improve her BP?",
 "o": [
-"Head-down (Trendelenburg) tilt",
+"Head-down (Trendelenburg) tilt of the board",
 "Manual left uterine displacement",
 "Lie her completely flat",
 "Raise both legs to 45°"
@@ -1362,7 +1362,7 @@ null,
 ],
 "q": "Why are children more likely than adults to have significant internal injuries without rib fractures?",
 "o": [
-"Their ribs are more brittle and fracture into the lung",
+"Their ribs are more brittle and fracture inwards into the lung",
 "The compliant chest wall transmits energy without fracturing",
 "They have more subcutaneous fat over the chest wall",
 "Their solid organs are proportionally smaller"
@@ -1428,7 +1428,7 @@ null,
 "o": [
 "Return to play today if he feels fine, as the CT was normal",
 "Graded return after 24–48 hours of relative rest; no same-day return",
-"Strict bed rest in a dark room for 2 weeks, then full training",
+"Strict bed rest in a dark room for 2 weeks, then return to full training",
 "No restrictions are needed once he is discharged from the ED"
 ],
 "a": 1,
@@ -1461,7 +1461,7 @@ null,
 "Rigid collars and long boards for all trauma patients for hours",
 "Use long boards for extrication only, with selective immobilisation",
 "Rigid collars clearly improve neurological outcome after injury",
-"Rigid collars reduce the risk of aspiration in obtunded patients"
+"Rigid collars reduce the risk of aspiration in obtunded trauma patients"
 ],
 "a": 1,
 "w": [

@@ -47,7 +47,7 @@ null,
 "o": [
 "Discharge if well-appearing",
 "Full sepsis work-up including LP; IV antibiotics",
-"Oral amoxicillin and GP review in 24 hours",
+"Oral amoxicillin and GP review within 24 hours if well",
 "Observe overnight without tests"
 ],
 "a": 1,
@@ -146,7 +146,7 @@ null,
 "Oral azithromycin",
 "High-dose oral amoxicillin",
 "IM ceftriaxone",
-"Oral ciprofloxacin"
+"Oral ciprofloxacin for 5 days"
 ],
 "a": 1,
 "w": [
@@ -274,7 +274,7 @@ null,
 "o": [
 "Give loperamide to shorten the illness",
 "Avoid antimotility agents in young children",
-"Loperamide is safe if the stool is bloody",
+"Loperamide is safe even if the stool is bloody",
 "Give loperamide plus an antibiotic"
 ],
 "a": 1,
@@ -304,7 +304,7 @@ null,
 ],
 "q": "An infant has gastroenteritis and doughy skin. Na⁺ 162 mmol/L. What is the rehydration approach?",
 "o": [
-"Rapid hypotonic fluid",
+"Rapid hypotonic fluid replacement",
 "Slow correction over 48 hours",
 "Fluid restriction",
 "Hypertonic saline"
@@ -338,7 +338,7 @@ null,
 "o": [
 "A sunken fontanelle alone",
 "Cap refill, skin turgor, breathing",
-"Absent tears on crying alone",
+"Absent tears on crying as a single sign",
 "A dry mouth and tongue alone"
 ],
 "a": 1,
@@ -371,7 +371,7 @@ null,
 "o": [
 "None in children",
 "Infection and thrombosis",
-"Hypertension only",
+"Hypertension and nothing else",
 "Anaphylaxis"
 ],
 "a": 1,
@@ -501,7 +501,7 @@ null,
 "Avoid systemic steroids",
 "Treat as for non-pregnant patients",
 "Avoid salbutamol",
-"Wait for the obstetrician"
+"Wait for the obstetrician to review first"
 ],
 "a": 1,
 "w": [
@@ -564,7 +564,7 @@ null,
 "o": [
 "Labetalol",
 "ACE inhibitors and ARBs",
-"Nifedipine",
+"Nifedipine and labetalol",
 "Methyldopa"
 ],
 "a": 1,
@@ -594,7 +594,7 @@ null,
 ],
 "q": "A breastfeeding mother needs analgesia. Which opioid is preferred to avoid infant toxicity?",
 "o": [
-"Codeine–paracetamol",
+"Regular codeine–paracetamol tablets",
 "Short courses of oxycodone",
 "Long-term tramadol",
 "IM pethidine"

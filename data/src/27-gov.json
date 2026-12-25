@@ -73,7 +73,7 @@ null,
 ],
 "q": "A drug reduces mortality from 10% to 6%. Which is correct?",
 "o": [
-"ARR 40%, RRR 4%",
+"ARR 40%, RRR 4%, NNT 2.5",
 "ARR 4%, RRR 40%, NNT 25",
 "ARR 6%, NNT 17",
 "RRR 60%"
@@ -108,7 +108,7 @@ null,
 "To increase the apparent treatment effect",
 "To preserve randomisation by analysing as assigned",
 "To exclude dropouts from the analysis",
-"To make the results statistically significant"
+"To make the trial results more likely to be statistically significant"
 ],
 "a": 1,
 "w": [
@@ -266,7 +266,7 @@ null,
 "o": [
 "A p-value under 0.05 for superiority",
 "Whether the CI stays within a pre-set margin",
-"Using intention-to-treat analysis only",
+"Using an intention-to-treat analysis only, never per-protocol",
 "Large effect sizes in both arms"
 ],
 "a": 1,
@@ -391,7 +391,7 @@ null,
 ],
 "q": "During a resuscitation, the leader says 'Give 1 mg adrenaline.' What is closed-loop communication?",
 "o": [
-"The nurse gives it without saying anything",
+"The nurse gives the drug without saying anything back",
 "A named person repeats it back and confirms",
 "Shouting the order to the whole room",
 "Writing the order down on the chart only"
@@ -424,7 +424,7 @@ null,
 "o": [
 "They have no effect on safety",
 "They're frequent and linked to errors",
-"They improve overall efficiency",
+"They improve overall efficiency and multitasking",
 "Only nurses are interrupted"
 ],
 "a": 1,
@@ -488,7 +488,7 @@ null,
 "o": [
 "Identify which staff to discipline",
 "Find system factors and prevent recurrence",
-"Prepare the hospital's legal defence",
+"Prepare the hospital's legal defence against a claim",
 "Manage the media response"
 ],
 "a": 1,
@@ -584,7 +584,7 @@ null,
 "o": [
 "The right to any test requested",
 "Access, safety, respect and information",
-"The right to choose any ED doctor",
+"The right to choose any ED doctor on arrival",
 "The right to free parking"
 ],
 "a": 1,
@@ -680,7 +680,7 @@ null,
 ],
 "q": "An adult Jehovah's Witness with capacity refuses blood after major haemorrhage and has a valid advance directive. What is appropriate?",
 "o": [
-"Transfuse once she becomes unconscious",
+"Transfuse her once she becomes unconscious from blood loss",
 "Respect the refusal and maximise alternatives",
 "Seek a court order to override her",
 "Transfuse if her family agree"
@@ -745,7 +745,7 @@ null,
 ],
 "q": "When can a doctor disclose confidential information without consent?",
 "o": [
-"Whenever the police ask for the records",
+"Whenever the police ask for the records, verbally or in writing",
 "When the law requires it, or to avert serious harm",
 "Whenever a family member asks for it",
 "Only once a court order is issued"
@@ -939,7 +939,7 @@ null,
 "o": [
 "A normal finding in infants",
 "A sentinel injury suggesting abuse",
-"An underlying coagulopathy only",
+"An underlying coagulopathy as the only concern",
 "A congenital birthmark"
 ],
 "a": 1,
@@ -1032,7 +1032,7 @@ null,
 ],
 "q": "A patient with a gunshot wound needs resuscitation. What should be done regarding forensic evidence?",
 "o": [
-"Cut through the bullet holes to save time",
+"Cut straight through the bullet holes to save time",
 "Cut around bullet holes and bag clothes in paper",
 "Wash all wounds before documenting them",
 "Throw away the clothing"
@@ -1065,7 +1065,7 @@ null,
 "o": [
 "Immediate (red)",
 "Dead/expectant (black)",
-"Delayed (yellow)",
+"Delayed priority (yellow)",
 "Minor (green)"
 ],
 "a": 1,
@@ -1097,7 +1097,7 @@ null,
 "o": [
 "Bring them straight into resus",
 "Decontaminate outside the ED with staff in PPE",
-"Resuscitate inside, decontaminate later",
+"Resuscitate them inside the ED and decontaminate later",
 "Wash them with full-strength bleach"
 ],
 "a": 1,

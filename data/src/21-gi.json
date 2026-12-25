@@ -174,7 +174,7 @@ null,
 ],
 "q": "A patient with sudden severe epigastric pain and a rigid abdomen has an erect chest X-ray without free air. What is next?",
 "o": [
-"Reassure, as perforation has been excluded",
+"Reassure the patient, as perforation has been excluded",
 "CT abdomen, as an erect CXR misses perforations",
 "Discharge on a PPI with GP follow-up",
 "Barium swallow and meal to look for a leak"
@@ -206,7 +206,7 @@ null,
 ],
 "q": "A patient with acute pancreatitis has lipase 40 times the upper limit of normal. What does the magnitude of lipase indicate?",
 "o": [
-"The disease is severe and needs ICU admission",
+"The disease is severe and needs ICU admission for monitoring",
 "It confirms the diagnosis but doesn't reflect severity",
 "Pancreatic necrosis must already be present",
 "A gallstone cause is certain at this level"
@@ -333,7 +333,7 @@ null,
 "o": [
 "Strict dietary protein restriction",
 "Lactulose to 2–3 stools a day, plus rifaximin",
-"Benzodiazepines to settle the agitation",
+"Benzodiazepines to settle the agitation and confusion",
 "High-dose IV PPI infusion"
 ],
 "a": 1,
@@ -555,7 +555,7 @@ null,
 "Oral laxatives and enemas",
 "IV neostigmine with cardiac monitoring",
 "Morphine for the pain",
-"Observation alone for 72 hours"
+"Observation alone for 72 hours with nil by mouth"
 ],
 "a": 1,
 "w": [
@@ -618,7 +618,7 @@ null,
 "o": [
 "Oral mesalazine and discharge",
 "Admit for IV hydrocortisone and stool tests",
-"Loperamide to reduce stool frequency",
+"Loperamide to reduce the stool frequency at home",
 "Oral ciprofloxacin and metronidazole"
 ],
 "a": 1,
@@ -650,7 +650,7 @@ null,
 "o": [
 "A typical idiopathic fissure",
 "An atypical site: consider Crohn's, STI or malignancy",
-"A sentinel tag of a chronic posterior fissure",
+"A sentinel skin tag of a chronic posterior midline fissure",
 "A typical fissure; topical GTN only"
 ],
 "a": 1,
@@ -778,7 +778,7 @@ null,
 "o": [
 "Wait for gastroenterology next week",
 "Insert a replacement tube or Foley promptly",
-"Start antibiotics and cover the stoma",
+"Start antibiotics and cover the stoma with a dressing",
 "Leave it out and let the stoma heal"
 ],
 "a": 1,
@@ -809,7 +809,7 @@ null,
 "o": [
 "Ondansetron alone is very effective",
 "Stop cannabis; haloperidol or capsaicin acutely",
-"Using more cannabis to settle the nausea",
+"Using more cannabis to settle the nausea and vomiting",
 "A high-dose PPI for 8 weeks, then review"
 ],
 "a": 1,
@@ -841,7 +841,7 @@ null,
 "o": [
 "Urgent endoscopic removal",
 "Discharge, as most gastric coins pass",
-"Oral laxatives to speed passage",
+"Oral laxatives to speed passage through the bowel",
 "Surgical removal"
 ],
 "a": 1,

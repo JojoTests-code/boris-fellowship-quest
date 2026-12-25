@@ -11,7 +11,7 @@
 ],
 "q": "Which finding distinguishes a peripheral (Bell) facial palsy from a central (upper motor neurone) lesion?",
 "o": [
-"Drooping of the corner of the mouth",
+"Drooping of the corner of the mouth on one side",
 "Forehead involvement in peripheral palsy",
 "Drooling from the affected side",
 "Loss of taste on the tongue alone"
@@ -175,7 +175,7 @@ null,
 "o": [
 "An L5 radiculopathy",
 "Common peroneal nerve palsy",
-"A sciatic nerve injury",
+"A sciatic nerve compression injury",
 "A lacunar stroke"
 ],
 "a": 1,
@@ -240,7 +240,7 @@ null,
 "Numbness of the little finger",
 "Night tingling in the lateral three fingers",
 "Wrist drop with weak extension",
-"Shoulder pain radiating to the elbow"
+"Shoulder pain radiating down to the elbow at night"
 ],
 "a": 1,
 "w": [
@@ -367,7 +367,7 @@ null,
 ],
 "q": "A 45-year-old with no psychiatric history presents with acute visual hallucinations, fluctuating attention and disorientation. What is the most appropriate interpretation?",
 "o": [
-"Primary schizophrenia",
+"New-onset primary schizophrenia",
 "An organic cause (delirium)",
 "Malingering for gain",
 "A manic episode"
@@ -499,7 +499,7 @@ null,
 "o": [
 "Diagnose panic and discharge",
 "Exclude medical mimics, such as SVT, first",
-"Prescribe regular benzodiazepines",
+"Prescribe regular daily benzodiazepines long term",
 "Arrange a CT brain"
 ],
 "a": 1,
@@ -659,7 +659,7 @@ null,
 ],
 "q": "A child has recurrent unexplained hypoglycaemia only when with one parent; insulin level is high and C-peptide is low. What is suspected?",
 "o": [
-"An insulinoma in the pancreas",
+"An insulinoma in the pancreatic tail",
 "Exogenous insulin: child protection",
 "Sulfonylurea ingestion",
 "Congenital hyperinsulinism"
@@ -724,7 +724,7 @@ null,
 "o": [
 "An undiagnosed immunodeficiency only",
 "Factitious disorder: plan with psychiatry",
-"Discharge with antibiotics and no review",
+"Discharge with oral antibiotics and no review",
 "Accuse the patient directly"
 ],
 "a": 1,
@@ -788,7 +788,7 @@ null,
 "o": [
 "Scaphoid fracture",
 "De Quervain tenosynovitis",
-"Carpal tunnel syndrome",
+"Carpal tunnel syndrome (median nerve)",
 "Gout of the wrist"
 ],
 "a": 1,
@@ -1013,7 +1013,7 @@ null,
 "o": [
 "Discharge as soon as symptoms resolve",
 "Tryptase at 1–2 hours; observe ≥ 4 hours",
-"A normal tryptase excludes anaphylaxis",
+"A normal tryptase level excludes anaphylaxis",
 "Observe every patient for 24 hours"
 ],
 "a": 1,

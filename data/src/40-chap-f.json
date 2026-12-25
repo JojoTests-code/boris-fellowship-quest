@@ -12,7 +12,7 @@
 ],
 "q": "A patient with an ICD is receiving repeated shocks for sinus tachycardia (inappropriate shocks) while awake and distressed. What is the effect of placing a magnet over the device?",
 "o": [
-"It converts the ICD to asynchronous pacing",
+"It converts the ICD to asynchronous (VOO) pacing",
 "It suspends shocks but not bradycardia pacing",
 "It permanently disables the device",
 "It has no effect on a modern ICD"
@@ -76,7 +76,7 @@ null,
 ],
 "q": "A 74-year-old with acute cardiogenic pulmonary oedema remains hypoxic (SpO2 86%) and tachypnoeic on high-flow mask oxygen, but is alert with BP 170/95. What respiratory support is most appropriate next?",
 "o": [
-"Immediate rapid sequence intubation",
+"Immediate rapid sequence intubation in the ED",
 "Non-invasive ventilation and nitrates",
 "Nasal prongs at 2 L/min",
 "Nebulised salbutamol"
@@ -112,7 +112,7 @@ null,
 "o": [
 "Furosemide and GTN",
 "Urgent PCI plus noradrenaline",
-"2 L of IV fluid boluses",
+"2 L of rapid IV crystalloid boluses",
 "An IV beta-blocker"
 ],
 "a": 1,
@@ -208,7 +208,7 @@ null,
 ],
 "q": "An asymptomatic patient has BP 190/110 on repeated measurement, with normal examination and urinalysis. What is appropriate?",
 "o": [
-"IV labetalol to normalise BP",
+"IV labetalol to normalise the BP in the ED",
 "Oral therapy and GP review within days",
 "Admit to ICU for monitoring",
 "An urgent CT brain"
@@ -241,7 +241,7 @@ null,
 ],
 "q": "A patient with cocaine toxicity has BP 220/120, HR 140 and chest pain. What is first-line treatment?",
 "o": [
-"Metoprolol 5 mg IV, repeated",
+"Metoprolol 5 mg IV, repeated every 5 minutes",
 "Benzodiazepines, then vasodilators",
 "Haloperidol 5 mg IM",
 "Physical restraint alone"
@@ -338,7 +338,7 @@ null,
 ],
 "q": "An unstable patient with suspected dissection cannot leave the resuscitation bay. Which bedside imaging is most useful?",
 "o": [
-"Chest X-ray",
+"A portable chest X-ray first",
 "Bedside echo, then TOE",
 "MRI aorta",
 "D-dimer"
@@ -404,7 +404,7 @@ null,
 ],
 "q": "A patient with ruptured AAA has BP 85/50, is alert. What is the appropriate resuscitation strategy?",
 "o": [
-"Aggressive crystalloid to SBP 120",
+"Aggressive crystalloid resuscitation to SBP 120",
 "Permissive hypotension with blood products",
 "Wait for a CT before theatre",
 "Start vasopressors first"
@@ -438,7 +438,7 @@ null,
 "o": [
 "No free fluid excludes rupture",
 "Rupture isn't excluded: urgent vascular surgery",
-"Repeat ultrasound in 6 hours, then refer",
+"Repeat the ultrasound in 6 hours, then refer if larger",
 "Diagnose renal colic and give analgesia"
 ],
 "a": 1,
@@ -468,7 +468,7 @@ null,
 ],
 "q": "Which feature most suggests an embolic (rather than in situ thrombotic) cause of acute limb ischaemia?",
 "o": [
-"Long history of claudication with absent contralateral pulses",
+"A long history of calf claudication with absent pulses in the other leg",
 "Sudden onset in a patient with AF, with normal pulses in the other leg",
 "Gradual worsening over several weeks",
 "Extensive collateral vessels on angiography"
@@ -534,7 +534,7 @@ null,
 "o": [
 "Cellulitis of the forearm",
 "Effort thrombosis (Paget–Schroetter)",
-"Raynaud phenomenon of the hand",
+"Raynaud phenomenon of the hand and forearm",
 "Acute ascending lymphangitis"
 ],
 "a": 1,
@@ -664,7 +664,7 @@ null,
 "o": [
 "It is rare in older people",
 "Atypical presentation delays diagnosis",
-"It never perforates in older people",
+"It almost never perforates in older people",
 "It responds to antibiotics only"
 ],
 "a": 1,
@@ -827,7 +827,7 @@ null,
 "Haemorrhoids: topical cream",
 "Deep perianal abscess: drain in theatre",
 "Anal fissure: GTN ointment",
-"Oral antibiotics and outpatient review"
+"Oral antibiotics and outpatient surgical review"
 ],
 "a": 1,
 "w": [
@@ -856,7 +856,7 @@ null,
 ],
 "q": "A few hours after benzathine penicillin for secondary syphilis, a patient develops fever, rigors, myalgia and a flare of the rash. What is this, and how is it managed?",
 "o": [
-"Penicillin anaphylaxis: adrenaline",
+"Penicillin anaphylaxis: IM adrenaline 0.5 mg now",
 "Jarisch–Herxheimer reaction: symptomatic care",
 "Treatment failure: double the dose",
 "Neurosyphilis: urgent LP"
@@ -958,7 +958,7 @@ null,
 "Placental abruption",
 "Red degeneration of a fibroid",
 "Acute appendicitis",
-"Ovarian cyst torsion"
+"Torsion of an adnexal ovarian cyst"
 ],
 "a": 1,
 "w": [

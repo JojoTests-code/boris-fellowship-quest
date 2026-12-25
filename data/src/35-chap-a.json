@@ -82,7 +82,7 @@ null,
 "ETCO2 has no prognostic value in arrest",
 "Persistently < 10 mmHg predicts a poor chance of ROSC",
 "It means the tube is in the oesophagus",
-"It shows hyperventilation, so slow the rate"
+"It shows hyperventilation, so slow the ventilation rate down"
 ],
 "a": 1,
 "w": [
@@ -212,7 +212,7 @@ null,
 "o": [
 "It alone justifies immediate withdrawal of care",
 "It's linked to poor outcome but not reliable alone; get EEG",
-"It's always non-epileptic and needs no evaluation",
+"It's always non-epileptic and needs no further evaluation or EEG",
 "Give neuromuscular blockade and ignore it"
 ],
 "a": 1,
@@ -313,7 +313,7 @@ null,
 "They're essential, as 39 °C damages neurons",
 "They're reasonable for comfort but don't improve outcomes",
 "Withhold them, as fever is always protective",
-"Response to them distinguishes bacterial infection"
+"The response to them distinguishes bacterial from viral infection"
 ],
 "a": 1,
 "w": [
@@ -408,7 +408,7 @@ null,
 ],
 "q": "An 84-year-old presents with 'generalised weakness' and no focal neurological signs. Which is the most appropriate approach?",
 "o": [
-"Discharge with a physiotherapy referral",
+"Discharge home with a community physiotherapy referral",
 "Screen for infection, ACS and electrolyte disorders",
 "A CT head as the only investigation",
 "A psychiatric review first"
@@ -515,7 +515,7 @@ null,
 "Anaemia increases oxygen saturation",
 "Cyanosis needs about 50 g/L of deoxyhaemoglobin",
 "Cyanosis is only due to methaemoglobin",
-"Anaemia causes vasodilation that hides it"
+"Anaemia causes peripheral vasodilation that hides it"
 ],
 "a": 1,
 "w": [
@@ -577,7 +577,7 @@ null,
 ],
 "q": "A 3-day-old is centrally cyanotic with SpO2 75% and minimal respiratory distress. After 100% oxygen for 10 minutes, the right radial PaO2 remains 45 mmHg. What does this suggest, and what is the next step?",
 "o": [
-"Lung disease: continue high-flow oxygen",
+"Lung disease: continue high-flow oxygen and get a CXR",
 "Duct-dependent heart lesion: prostaglandin E1",
 "Methaemoglobinaemia: methylene blue",
 "Sepsis only: IV antibiotics"
@@ -612,7 +612,7 @@ null,
 "o": [
 "Age, sex, body mass index and smoking",
 "Vasovagal features, SBP, troponin and ECG findings",
-"The components of the Wells and PERC scores",
+"The combined components of the Wells and PERC scores",
 "Orthostatic vital signs and age alone"
 ],
 "a": 1,
@@ -644,7 +644,7 @@ null,
 ],
 "q": "A 17-year-old footballer collapsed mid-sprint and recovered in a minute. His uncle died suddenly at 35. ECG shows LVH voltages with deep T-wave inversion laterally. What is the most appropriate disposition?",
 "o": [
-"Discharge with hydration advice",
+"Discharge with hydration and electrolyte advice",
 "High-risk cardiac syncope: urgent echo",
 "An exercise stress test in ED",
 "An outpatient tilt-table test"
@@ -678,7 +678,7 @@ null,
 "o": [
 "A few myoclonic jerks lasting seconds",
 "Lateral tongue biting and prolonged confusion",
-"Brief pallor and sweating before collapse",
+"Brief pallor and sweating just before the collapse",
 "A rapid return to normal orientation"
 ],
 "a": 1,
@@ -774,7 +774,7 @@ null,
 "o": [
 "Brain death",
 "Intact brainstem, depressed cortex",
-"Psychogenic unresponsiveness",
+"Psychogenic (non-organic) unresponsiveness",
 "A right sixth nerve palsy"
 ],
 "a": 1,
@@ -841,7 +841,7 @@ null,
 "Diagnose UTI and stop looking",
 "Don't attribute it to the dipstick alone",
 "Start IV meropenem",
-"Insert a catheter for monitoring"
+"Insert an indwelling catheter for monitoring"
 ],
 "a": 1,
 "w": [
@@ -906,7 +906,7 @@ null,
 "CT brain",
 "Point-of-care glucose",
 "EEG",
-"Urine drug screen"
+"A urine drug screen for all"
 ],
 "a": 1,
 "w": [
@@ -1109,7 +1109,7 @@ null,
 ],
 "q": "A 35-year-old has a first unprovoked generalised seizure and has returned to baseline with a normal neurological exam. Which ED workup is appropriate?",
 "o": [
-"No tests if he's back to baseline",
+"No tests are needed if he's back to baseline",
 "Glucose, electrolytes, ECG and neuroimaging",
 "A lumbar puncture for everyone",
 "Start valproate routinely"
@@ -1387,7 +1387,7 @@ null,
 "A cranial nerve palsy",
 "Monocular diplopia (eye cause)",
 "A brainstem stroke",
-"Ocular myasthenia gravis"
+"Ocular myasthenia gravis (fatigable)"
 ],
 "a": 1,
 "w": [

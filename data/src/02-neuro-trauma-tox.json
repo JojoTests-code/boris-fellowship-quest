@@ -13,7 +13,7 @@
 "o": [
 "Age over 80 years is an absolute contraindication to thrombolysis",
 "BP must be under 185/110 before lysis and under 180/105 for 24 hours",
-"A dose of apixaban 6 hours ago doesn't affect eligibility for lysis",
+"A dose of apixaban 6 hours ago doesn't affect her eligibility for thrombolysis",
 "CT perfusion is mandatory before lysis even within 4.5 hours",
 "A glucose of 2.4 mmol/L can be ignored if the deficit is typical"
 ],
@@ -523,8 +523,8 @@ null,
 ],
 "q": "A 22-year-old with blunt chest trauma loses output in the resus bay (PEA). Ultrasound shows no pericardial effusion. Which approach best reflects traumatic cardiac arrest management?",
 "o": [
-"Standard ALS with adrenaline every 3–5 minutes and chest compressions as the main priority",
-"Treat reversible causes together: oxygenation, finger thoracostomies, blood, haemorrhage control",
+"Standard ALS with adrenaline every 3–5 minutes and chest compressions as the main priority now",
+"Treat reversible causes together: oxygen, finger thoracostomies, blood, haemorrhage control",
 "Cease resuscitation immediately, because blunt traumatic cardiac arrest is always futile",
 "Resuscitative thoracotomy as the first-line intervention in all blunt traumatic arrests",
 "Needle decompression of one side only, then reassess the rhythm after 10 minutes of CPR"
@@ -790,7 +790,7 @@ null,
 "Amiodarone 300 mg IV over 20 minutes, then an infusion",
 "Sodium bicarbonate 1–2 mmol/kg IV bolus, repeated, with hyperventilation",
 "Phenytoin 20 mg/kg IV to stabilise the cardiac membrane",
-"Flecainide 2 mg/kg IV to terminate the broad-complex tachycardia",
+"Flecainide 2 mg/kg IV over 10 minutes to terminate the broad-complex tachycardia",
 "Physostigmine 1 mg IV slowly for the anticholinergic toxidrome"
 ],
 "a": 1,
@@ -1015,7 +1015,7 @@ null,
 ],
 "q": "A 40-year-old with visual blurring 18 hours after drinking homemade spirits has pH 7.05, HCO3 6 mmol/L, anion gap 32, measured osmolality 330 mOsm/kg and calculated osmolality 290 mOsm/kg. Lactate 2.1. What is the most appropriate treatment?",
 "o": [
-"Sodium bicarbonate infusion alone to correct the acidaemia",
+"Sodium bicarbonate infusion alone to correct the severe acidaemia",
 "Fomepizole (or ethanol) plus urgent haemodialysis and folate",
 "Activated charcoal 50 g via nasogastric tube, then observe",
 "IV N-acetylcysteine using the standard two-bag regimen",

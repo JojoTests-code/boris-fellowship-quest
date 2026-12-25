@@ -173,7 +173,7 @@ null,
 ],
 "q": "A patient 10 days post-chemotherapy has temperature 38.4 °C and neutrophils 0.3 ×10⁹/L. What is the key management?",
 "o": [
-"Await the blood culture results",
+"Await the blood culture results before antibiotics",
 "IV piperacillin–tazobactam within 1 h",
 "Oral amoxicillin and review",
 "Paracetamol only"
@@ -305,7 +305,7 @@ null,
 "It doesn't: treat all as neutropenic",
 "Each defect predisposes to different organisms",
 "Only the CD4 count matters",
-"Only the duration of immunosuppression"
+"Only the duration of immunosuppression really matters"
 ],
 "a": 1,
 "w": [
@@ -337,7 +337,7 @@ null,
 "No interaction; it's preferred",
 "It raises tacrolimus levels (CYP3A4)",
 "It lowers tacrolimus levels",
-"It directly causes graft rejection"
+"It directly causes acute graft rejection"
 ],
 "a": 1,
 "w": [
@@ -401,7 +401,7 @@ null,
 "In the first week",
 "1–6 months after transplant",
 "After more than 5 years",
-"Only in seronegative pairs"
+"Only in seronegative donor–recipient pairs"
 ],
 "a": 1,
 "w": [
@@ -495,7 +495,7 @@ null,
 ],
 "q": "A patient with T4 complete spinal cord injury has a pounding headache, BP 210/110, flushing above the injury and bradycardia. What is the first action?",
 "o": [
-"IV labetalol immediately",
+"IV labetalol immediately, lying flat",
 "Sit up; find the noxious stimulus",
 "Lie the patient flat",
 "IV morphine and observe"
@@ -784,7 +784,7 @@ null,
 ],
 "q": "A critically ill patient needs transfer from a rural ED. Which is essential?",
 "o": [
-"Transfer immediately without preparation",
+"Transfer immediately, without stabilisation or preparation",
 "Stabilise, secure the airway, clinician handover",
 "Send with a junior nurse",
 "The fastest vehicle, regardless of crew"
@@ -819,7 +819,7 @@ null,
 "Mainly to reduce call volume",
 "Prioritise calls and give pre-arrival instructions",
 "Only to log calls for audit",
-"To hold ambulances until a doctor reviews"
+"To hold ambulances until a doctor has reviewed each call"
 ],
 "a": 1,
 "w": [
@@ -848,7 +848,7 @@ null,
 ],
 "q": "Why is a pneumothorax a concern in unpressurised air transport?",
 "o": [
-"It isn't a concern in modern aircraft",
+"It isn't a concern at all in modern aircraft",
 "Gas expands as pressure falls (Boyle's law)",
 "Gas volume shrinks at altitude",
 "It is only relevant for divers"
@@ -880,7 +880,7 @@ null,
 ],
 "q": "When is fixed-wing preferred over rotary-wing retrieval?",
 "o": [
-"Short distances",
+"Shorter distances",
 "Longer distances",
 "Scene responses",
 "Always"
@@ -914,7 +914,7 @@ null,
 "o": [
 "A full primary survey",
 "Take cover, then stop haemorrhage",
-"Endotracheal intubation",
+"Endotracheal intubation under fire",
 "IV access and fluids"
 ],
 "a": 1,
@@ -1173,7 +1173,7 @@ null,
 "o": [
 "Influenza",
 "Inhalational anthrax",
-"Aortic dissection",
+"Acute aortic dissection",
 "Pneumonia"
 ],
 "a": 1,
@@ -1269,7 +1269,7 @@ null,
 "o": [
 "Increased adverse events",
 "Fewer admissions with similar safety",
-"No difference in any outcome",
+"No difference in any measured outcome",
 "Higher mortality"
 ],
 "a": 1,
@@ -1302,7 +1302,7 @@ null,
 "Flexible admission without criteria",
 "Clear criteria and protocols with endpoints",
 "Allowing stays of several days",
-"Admitting anyone awaiting a ward bed"
+"Admitting anyone who is waiting for a ward bed"
 ],
 "a": 1,
 "w": [
@@ -1334,7 +1334,7 @@ null,
 "Young healthy patients",
 "Older patients with comorbidities",
 "Patients with asthma",
-"Patients with renal colic"
+"Young patients with uncomplicated renal colic"
 ],
 "a": 1,
 "w": [

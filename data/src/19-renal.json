@@ -106,7 +106,7 @@ null,
 "o": [
 "Lowers the serum potassium within minutes",
 "Briefly stabilises the myocardium; K+ is unchanged",
-"Increases renal and gut potassium excretion",
+"Increases renal and gut potassium excretion over hours",
 "Shifts potassium into cells like insulin"
 ],
 "a": 1,
@@ -202,7 +202,7 @@ null,
 "o": [
 "True hypotonic hyponatraemia",
 "Translocational shift from the glucose",
-"Pseudohyponatraemia from lipaemia",
+"Pseudohyponatraemia from lipaemia in the sample",
 "SIADH from the osmotic stress"
 ],
 "a": 1,
@@ -452,7 +452,7 @@ null,
 "Methanol poisoning",
 "Large-volume 0.9% saline",
 "Diabetic ketoacidosis",
-"Septic lactic acidosis"
+"Septic lactic acidosis in shock"
 ],
 "a": 1,
 "w": [
@@ -513,7 +513,7 @@ null,
 ],
 "q": "A 75-year-old man has new AKI. What early test identifies a reversible cause?",
 "o": [
-"Percutaneous renal biopsy",
+"Percutaneous renal biopsy in the first 24 hours",
 "Bladder scan or renal ultrasound",
 "CT abdomen with contrast",
 "Nuclear renography"
@@ -611,7 +611,7 @@ null,
 "o": [
 "Furosemide 250 mg IV infusion and observe",
 "NIV, high-dose GTN, treat the K+ and urgent dialysis",
-"A cautious 250 mL fluid bolus for renal perfusion",
+"A cautious 250 mL fluid bolus to improve renal perfusion",
 "IV morphine alone for dyspnoea and anxiety"
 ],
 "a": 1,
@@ -771,7 +771,7 @@ null,
 "Under 10%",
 "About 90% within 4 weeks",
 "Zero",
-"50% in 24 hours"
+"About 50% within the first 24 hours"
 ],
 "a": 1,
 "w": [
@@ -835,7 +835,7 @@ null,
 "Gastritis from NSAID use",
 "Leaking abdominal aortic aneurysm",
 "Acute alcoholic pancreatitis",
-"Biliary colic from gallstones"
+"Biliary colic from gallstones radiating to the back"
 ],
 "a": 1,
 "w": [
@@ -894,7 +894,7 @@ null,
 ],
 "q": "A catheterised elderly man has a swollen glans with the foreskin retracted behind it. What is the first step?",
 "o": [
-"Emergency circumcision under general anaesthetic",
+"Emergency circumcision under general anaesthetic tonight",
 "Reduce the oedema, then reduce the foreskin manually",
 "Wait for urology review the next day",
 "Oral antibiotics and outpatient urology review"
@@ -960,7 +960,7 @@ null,
 "o": [
 "Urgent scrotal exploration in theatre",
 "Ceftriaxone IM once plus doxycycline for 14 days",
-"Oral amoxicillin 500 mg three times daily",
+"Oral amoxicillin 500 mg three times daily for 10 days",
 "Analgesia, scrotal support and review"
 ],
 "a": 1,
@@ -993,7 +993,7 @@ null,
 "o": [
 "Regular paracetamol 1 g",
 "Full-dose treatment enoxaparin",
-"IV fentanyl for analgesia",
+"IV fentanyl in small doses for analgesia",
 "IV ondansetron 4 mg"
 ],
 "a": 1,

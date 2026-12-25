@@ -76,7 +76,7 @@ null,
 ],
 "q": "A 78-year-old on warfarin (INR 3.2) has a CT-confirmed intracerebral haemorrhage with GCS 13. What is the best immediate reversal?",
 "o": [
-"Oral vitamin K 10 mg and FFP 2 units",
+"Oral vitamin K 10 mg and FFP 2 units, then repeat INR",
 "Prothrombinex-VF plus IV vitamin K 5–10 mg",
 "Platelet transfusion, 1 adult dose",
 "Idarucizumab 5 g IV in two doses"
@@ -209,7 +209,7 @@ null,
 "Start lifelong sodium valproate before he goes home",
 "Discharge with first-seizure clinic review and driving advice",
 "Admit for 1 week of observation and telemetry",
-"Lumbar puncture to exclude encephalitis, then discharge"
+"Lumbar puncture to exclude encephalitis, then discharge home with review"
 ],
 "a": 1,
 "w": [
@@ -305,7 +305,7 @@ null,
 "It must be a stroke, so thrombolyse without delay",
 "Todd's paresis is usually transient, but exclude stroke if atypical",
 "Post-seizure weakness is usually permanent once present",
-"A witnessed seizure at onset excludes a stroke as the cause"
+"A witnessed seizure at onset reliably excludes a stroke as the cause"
 ],
 "a": 1,
 "w": [
@@ -337,7 +337,7 @@ null,
 "A normal CT excludes SAH whatever the time since onset",
 "A normal CT within 6 hours is very sensitive; LP can be omitted",
 "LP is never needed in a neurologically normal patient",
-"MRI brain is mandatory before SAH can be safely excluded"
+"MRI brain is mandatory before subarachnoid haemorrhage can be excluded"
 ],
 "a": 1,
 "w": [
@@ -367,7 +367,7 @@ null,
 ],
 "q": "A 28-year-old with known migraine presents with a typical attack not relieved by oral triptan. Which is an effective first-line parenteral treatment?",
 "o": [
-"IV morphine 5–10 mg, repeated as needed for pain",
+"IV morphine 5–10 mg, repeated every 10 minutes as needed for pain",
 "IV prochlorperazine or chlorpromazine with IV fluids",
 "IM pethidine 50–100 mg with an antiemetic",
 "Oral codeine 60 mg with paracetamol 1 g"
@@ -434,7 +434,7 @@ null,
 "o": [
 "Aspirin 300 mg, then 100 mg daily",
 "Anticoagulation, even if there is venous haemorrhage",
-"High-dose IV methylprednisolone for the oedema",
+"High-dose IV methylprednisolone to reduce the cerebral oedema",
 "Systemic thrombolysis for all patients"
 ],
 "a": 1,
@@ -468,7 +468,7 @@ null,
 "Stroke",
 "Permanent visual loss",
 "Meningitis",
-"Hydrocephalus"
+"Obstructive hydrocephalus"
 ],
 "a": 1,
 "w": [
@@ -787,7 +787,7 @@ null,
 ],
 "q": "A patient opens eyes to pain, makes incomprehensible sounds, and withdraws from pain. What is the GCS?",
 "o": [
-"7",
+"7 (E2 V2 M3)",
 "8 (E2 V2 M4)",
 "9",
 "6"
@@ -886,7 +886,7 @@ null,
 "Guillain–Barré syndrome: start IVIG",
 "Foodborne botulism: notify and give antitoxin early",
 "Myasthenia gravis: start pyridostigmine",
-"Tick paralysis: search for an attached tick"
+"Tick paralysis: search carefully for an attached tick in each person"
 ],
 "a": 1,
 "w": [
@@ -1306,7 +1306,7 @@ null,
 "o": [
 "Only hyperglycaemia matters, because it increases infarct size",
 "Hypoglycaemia mimics stroke; marked hyperglycaemia adds bleeding risk",
-"Glucose doesn't affect stroke assessment or the decision to lyse",
+"Glucose doesn't affect stroke assessment or the decision to thrombolyse",
 "It is needed to decide whether CT contrast can be given safely"
 ],
 "a": 1,
@@ -1337,7 +1337,7 @@ null,
 ],
 "q": "A 28-year-old woman has 3 days of painful visual loss in one eye, worse with eye movement, reduced colour vision and a relative afferent pupillary defect. Fundus is normal. What is the likely diagnosis?",
 "o": [
-"Retinal artery occlusion",
+"Central retinal artery occlusion",
 "Optic neuritis (demyelination)",
 "Acute angle closure",
 "Retinal detachment"

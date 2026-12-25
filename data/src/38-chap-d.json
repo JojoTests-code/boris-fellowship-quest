@@ -13,7 +13,7 @@
 "o": [
 "Observe until stridor becomes severe",
 "Secure the airway early, surgical airway ready",
-"Insert a nasopharyngeal airway and wait",
+"Insert a nasopharyngeal airway and wait for theatre",
 "Probe the wound to see if it's deep"
 ],
 "a": 1,
@@ -47,7 +47,7 @@ null,
 "Discharge with analgesia",
 "High risk: assess airway, CTA neck, safety plan",
 "A soft-tissue neck X-ray only",
-"No imaging if GCS 15 and voice normal"
+"No imaging is needed if GCS is 15 and voice normal"
 ],
 "a": 1,
 "w": [
@@ -79,7 +79,7 @@ null,
 "o": [
 "Blind nasal intubation",
 "Awake fibreoptic intubation in theatre",
-"Cricothyroidotomy in all cases",
+"Immediate cricothyroidotomy in all cases",
 "A laryngeal mask airway"
 ],
 "a": 1,
@@ -239,7 +239,7 @@ null,
 ],
 "q": "A knee dislocation reduced spontaneously before arrival. Pedal pulses are present. What is required?",
 "o": [
-"Nothing, as pulses are present",
+"Nothing further, as distal pulses are present",
 "Assess the popliteal artery (ABI ± CTA)",
 "An MRI of the knee only",
 "Discharge in a splint"
@@ -275,7 +275,7 @@ null,
 "o": [
 "Tourniquets are contraindicated",
 "Apply a tourniquet proximal to the wound",
-"Apply it loosely for venous return",
+"Apply it loosely enough to allow venous return",
 "Only after 30 minutes of pressure"
 ],
 "a": 1,
@@ -308,7 +308,7 @@ null,
 "Deep vein thrombosis only",
 "Reperfusion compartment syndrome",
 "Early graft infection",
-"Expected post-operative pain"
+"Expected post-operative pain after surgery"
 ],
 "a": 1,
 "w": [
@@ -337,7 +337,7 @@ null,
 ],
 "q": "A 45-year-old felt a pop in the antecubital fossa while lifting, with weakness of supination and a positive hook test. What is appropriate?",
 "o": [
-"Conservative management only",
+"Conservative management only, with a sling",
 "Distal biceps rupture: early referral",
 "Steroid injection",
 "Sling and review in 6 weeks"
@@ -402,7 +402,7 @@ null,
 ],
 "q": "A 50-year-old injecting drug user has severe thoracic back pain and fever. Neurological exam is normal, CRP 180. What is the next step?",
 "o": [
-"Plain X-ray and oral analgesia",
+"A plain thoracic X-ray and oral analgesia only",
 "Urgent whole-spine MRI and blood cultures",
 "Discharge with GP follow-up",
 "A diagnostic lumbar puncture"

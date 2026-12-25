@@ -47,7 +47,7 @@ null,
 ],
 "q": "A 3-year-old with septic shock in an Australian tertiary ED has received 40 mL/kg of crystalloid with persistent tachycardia, prolonged capillary refill and new hepatomegaly. What is the next step?",
 "o": [
-"Another 20 mL/kg crystalloid bolus",
+"Another 20 mL/kg crystalloid bolus over 10 minutes",
 "Stop boluses; start peripheral adrenaline",
 "Wait 1 hour and reassess",
 "Albumin 4% 40 mL/kg"
@@ -154,7 +154,7 @@ null,
 "Fast fluids doubled cerebral oedema",
 "Neither rate nor sodium content affected outcomes",
 "Hypotonic fluids are preferred",
-"Fluid boluses should be avoided entirely"
+"Fluid boluses should be avoided entirely in paediatric DKA"
 ],
 "a": 1,
 "w": [
@@ -347,7 +347,7 @@ null,
 ],
 "q": "A woman has ongoing PPH (1,800 mL) 90 minutes after vaginal birth despite uterotonics. Fibrinogen is 1.6 g/L. Which adjunct management is most evidence-based?",
 "o": [
-"TXA is only useful within 15 minutes",
+"TXA is only useful within 15 minutes of birth",
 "TXA 1 g IV now and replace fibrinogen",
 "FFP 4 units as the only product",
 "Wait for TEG before any product"
@@ -451,7 +451,7 @@ null,
 "o": [
 "Oral amoxicillin and discharge",
 "Invasive GAS: IV penicillin plus clindamycin",
-"No public health action is needed",
+"No public health action is needed for contacts",
 "Antibiotics only after imaging"
 ],
 "a": 1,
@@ -670,7 +670,7 @@ null,
 ],
 "q": "A 65-year-old wakes with right hemiparesis and aphasia; last known well 9 hours ago at bedtime. CT shows no haemorrhage. Which pathway may still allow thrombolysis?",
 "o": [
-"No: unknown onset always excludes it",
+"No: unknown onset time always excludes thrombolysis",
 "Select with DWI–FLAIR or perfusion mismatch",
 "Thrombolyse without further imaging",
 "Aspirin only"
@@ -955,7 +955,7 @@ null,
 ],
 "q": "A septic patient with hypotension has had 2 L of crystalloid. Which statement reflects recent large RCT evidence?",
 "o": [
-"A mandatory 30 mL/kg, then 6 L more",
+"A mandatory 30 mL/kg bolus, then 6 L more in 24 hours",
 "Restrictive fluids gave similar mortality",
 "Peripheral vasopressors are harmful",
 "Albumin is the first-line fluid"
@@ -1205,7 +1205,7 @@ null,
 "o": [
 "98–100% for every patient",
 "92–96%, or 88–92% if hypercapnia risk",
-"94–98% for patients with COPD",
+"94–98% for all patients, including those with COPD",
 "No target; titrate to comfort"
 ],
 "a": 1,
@@ -1446,7 +1446,7 @@ null,
 ],
 "q": "A patient with a continuous-flow LVAD presents confused. No pulse is palpable and the automated BP cuff reads 'error'. What is the correct initial assessment?",
 "o": [
-"Start CPR immediately, as there is no pulse",
+"Start CPR immediately, as there is no palpable radial pulse",
 "Assess perfusion, listen for the pump and check alarms",
 "Defibrillate at 200 J",
 "Disconnect the controller and restart it"

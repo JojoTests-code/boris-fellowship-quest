@@ -232,7 +232,7 @@ null,
 ],
 "q": "Is lignocaine with adrenaline safe for a digital block in a healthy patient?",
 "o": [
-"No: it causes digital necrosis",
+"No: it reliably causes digital necrosis",
 "Yes: it is safe and reduces bleeding",
 "Only in children under 12",
 "Only with a digital tourniquet"
@@ -267,7 +267,7 @@ null,
 "A wound over the knee joint",
 "A low-tension linear forehead laceration",
 "A contaminated dog bite",
-"A laceration of the buccal mucosa"
+"A full-thickness laceration of the buccal mucosa"
 ],
 "a": 1,
 "w": [
@@ -328,7 +328,7 @@ null,
 "o": [
 "Amputation of the finger tip",
 "Elevate, lubricate, then the string technique",
-"Wait 24 hours for swelling to settle",
+"Wait 24 hours for the swelling to settle with elevation",
 "Apply heat to soften the tissues"
 ],
 "a": 1,
@@ -357,7 +357,7 @@ null,
 ],
 "q": "What is the most reliable method of confirming endotracheal tube placement?",
 "o": [
-"Auscultation of both axillae",
+"Auscultation over both axillae and the stomach",
 "Sustained waveform capnography",
 "Misting inside the tube",
 "Symmetrical chest rise"
@@ -423,7 +423,7 @@ null,
 "They protect fully against aspiration",
 "A gastric drain channel and higher seal pressures",
 "They are designed only for children",
-"They need a laryngoscope for insertion"
+"They need a laryngoscope for correct insertion every time"
 ],
 "a": 1,
 "w": [
@@ -609,7 +609,7 @@ null,
 ],
 "q": "Why is synchronisation important when cardioverting AF or VT with a pulse?",
 "o": [
-"It uses less energy for each shock",
+"It uses less energy for each shock delivered",
 "It avoids shocking on the T wave (R-on-T)",
 "It delivers the shock more quickly",
 "It allows a lower energy setting"
@@ -798,7 +798,7 @@ null,
 ],
 "q": "How can ultrasound-guided peripheral IV cannulas last longer?",
 "o": [
-"Use a short cannula in a deep vein",
+"Use a short cannula in a deep vein under ultrasound",
 "Choose shallower veins and a longer cannula",
 "Always use the dominant arm",
 "Use the smallest gauge available"
@@ -832,7 +832,7 @@ null,
 "Bed rest after the LP",
 "An atraumatic (pencil-point) needle",
 "Drinking extra fluids",
-"Removing a large CSF volume"
+"Removing a large volume of CSF during the LP"
 ],
 "a": 1,
 "w": [
@@ -925,7 +925,7 @@ null,
 "o": [
 "Auscultation of injected air",
 "Aspirate pH ≤ 5.5, or X-ray if unclear",
-"Bubbling of the tube under water",
+"Bubbling from the end of the tube when held under water",
 "The patient feels comfortable"
 ],
 "a": 1,
@@ -1111,7 +1111,7 @@ null,
 ],
 "q": "What is the rationale for ketamine–propofol (ketofol) sedation?",
 "o": [
-"It gives a longer recovery for comfort",
+"It gives a longer, smoother recovery for patient comfort",
 "Each drug may offset the other's adverse effects",
 "It is cheaper than either drug alone",
 "It is licensed only for children"

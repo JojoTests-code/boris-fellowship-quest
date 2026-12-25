@@ -46,7 +46,7 @@ null,
 "o": [
 "IV antibiotics",
 "Oral rehydration ± loperamide",
-"Ciprofloxacin for 14 days",
+"Ciprofloxacin twice daily for 14 days",
 "Oral metronidazole"
 ],
 "a": 1,
@@ -242,7 +242,7 @@ null,
 ],
 "q": "A 3-week-old has chronic constipation, abdominal distension and passed meconium only on day 3. He now has fever, explosive foul diarrhoea and lethargy. What must be suspected?",
 "o": [
-"Functional constipation: oral laxatives",
+"Functional constipation: oral laxatives and review",
 "Hirschsprung enterocolitis: antibiotics, washouts",
 "Gastroenteritis: oral rehydration",
 "Lactose intolerance: change the formula"
@@ -339,7 +339,7 @@ null,
 ],
 "q": "A 24-year-old has sudden unilateral pelvic pain with vomiting. Ultrasound shows a 6 cm ovarian cyst with preserved arterial Doppler flow. What is the correct interpretation?",
 "o": [
-"Torsion is excluded by normal flow",
+"Torsion is excluded by the normal Doppler flow",
 "Doppler flow doesn't exclude torsion: refer",
 "Discharge with analgesia",
 "Repeat ultrasound in a week"
@@ -477,7 +477,7 @@ null,
 "o": [
 "Observation only",
 "Tranexamic acid ± a progestogen",
-"An immediate hysterectomy",
+"An immediate hysterectomy in theatre today",
 "Aspirin for the pain"
 ],
 "a": 1,
@@ -575,7 +575,7 @@ null,
 "Normal menarche",
 "Foreign body, trauma or abuse",
 "Ovulation bleeding",
-"Early menarche: reassure"
+"Early menarche: reassure the family"
 ],
 "a": 1,
 "w": [
@@ -608,7 +608,7 @@ null,
 "Oral iron supplements",
 "Blood products, TXA and tamponade",
 "Ice packs to the abdomen",
-"Analgesia only and observe"
+"Analgesia only, then observe for 4 hours"
 ],
 "a": 1,
 "w": [
@@ -670,7 +670,7 @@ null,
 ],
 "q": "What did the Australian OPAL trial show about opioids (oxycodone–naloxone) for acute low back or neck pain?",
 "o": [
-"Opioids were superior to placebo",
+"Opioids were clearly superior to placebo for pain",
 "No better than placebo, with more misuse",
 "Opioids reduced time to recovery",
 "Opioids should be first-line"
@@ -737,7 +737,7 @@ null,
 ],
 "q": "During massive transfusion for trauma, ionised calcium is 0.82 mmol/L. Why does this matter?",
 "o": [
-"It only matters if the QT is long",
+"It only matters if the QT interval is prolonged",
 "It worsens coagulopathy and contractility",
 "Give bicarbonate instead",
 "Stop the transfusion"
@@ -963,7 +963,7 @@ null,
 ],
 "q": "A 22-year-old presents with an alcohol-related assault injury. Which ED intervention has evidence for reducing subsequent alcohol use and injury?",
 "o": [
-"No intervention; refer to the GP only",
+"No intervention in the ED; refer to the GP only for follow-up",
 "Screening and a brief motivational intervention",
 "Mandatory police notification",
 "Naltrexone for every patient"

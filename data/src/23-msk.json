@@ -168,7 +168,7 @@ null,
 ],
 "q": "A man has a 4 mm laceration over the 4th MCP joint after a fight. What is the management?",
 "o": [
-"Irrigate, suture and discharge with GP review",
+"Irrigate, suture and discharge with GP review in a week's time",
 "Explore, X-ray, irrigate, leave open and give antibiotics",
 "Steri-strips and a dry dressing",
 "Topical antibiotic ointment only"
@@ -231,7 +231,7 @@ null,
 ],
 "q": "A skier fell with a pole in hand and has pain on the ulnar side of the thumb MCP joint. What is the concern with a complete tear?",
 "o": [
-"A simple sprain; buddy strap and early mobilisation",
+"A simple sprain; buddy strap and early mobilisation of the thumb",
 "A Stener lesion stops healing; needs surgical repair",
 "Median nerve injury at the thenar eminence",
 "An avulsion fracture is always present"
@@ -295,7 +295,7 @@ null,
 "o": [
 "The 30° of volar angulation",
 "The rotational deformity, which needs correction",
-"Nothing; buddy strap, as 30° is acceptable",
+"Nothing; buddy strap, as 30° of angulation is acceptable here",
 "Skin integrity over the knuckle only"
 ],
 "a": 1,
@@ -388,7 +388,7 @@ null,
 ],
 "q": "A 12-year-old has a posterior elbow dislocation. After reduction, X-ray shows the medial epicondyle fragment lying within the joint. What is the key concern?",
 "o": [
-"None; the fragment will reattach in a sling",
+"None; the fragment will reattach on its own in a sling",
 "An incarcerated fragment needing urgent reduction",
 "Radial nerve injury is the main risk",
 "It is a normal ossification centre"
@@ -453,7 +453,7 @@ null,
 "o": [
 "A normal finding",
 "Occult radial head fracture",
-"Olecranon bursitis",
+"Traumatic olecranon bursitis",
 "Elbow dislocation"
 ],
 "a": 1,
@@ -577,7 +577,7 @@ null,
 "o": [
 "An undisplaced midshaft fracture",
 "Skin tenting or neurovascular compromise",
-"Any fracture in a child with pain",
+"Any fracture in a child with significant pain",
 "A fracture with minor angulation"
 ],
 "a": 1,
@@ -607,7 +607,7 @@ null,
 ],
 "q": "An 85-year-old with a neck of femur fracture is in severe pain. What is recommended analgesia in ED?",
 "o": [
-"IM morphine 10 mg, repeated as needed",
+"IM morphine 10 mg, repeated 4-hourly as needed",
 "Fascia iliaca block plus multimodal analgesia",
 "No analgesia until surgery",
 "Regular NSAIDs as first-line"
@@ -640,7 +640,7 @@ null,
 ],
 "q": "Which combination of features most strongly suggests septic arthritis rather than transient synovitis of the hip in a child?",
 "o": [
-"A recent URTI with no fever and a mild limp",
+"A recent URTI with no fever and only a mild limp today",
 "Fever, refusal to bear weight, raised ESR and WBC",
 "Age 5 years with an intermittent limp",
 "A normal CRP with pain on hip rotation"
@@ -707,7 +707,7 @@ null,
 "Discharge in a hinged knee brace",
 "Ankle–brachial index, CT angiography if under 0.9",
 "Outpatient MRI of the knee ligaments",
-"Splint and discharge, as pulses are present"
+"Splint and discharge, as distal pulses are present"
 ],
 "a": 1,
 "w": [
@@ -772,7 +772,7 @@ null,
 "More analgesia and review in the morning",
 "Remove dressings and casts; urgent fasciotomy review",
 "Elevate the leg high above the heart",
-"Apply ice packs and a compression bandage"
+"Apply ice packs and a compression bandage, then elevate"
 ],
 "a": 1,
 "w": [
@@ -831,7 +831,7 @@ null,
 ],
 "q": "A teenage girl twisted her knee. The patella is displaced laterally and the knee is flexed. How do you reduce it?",
 "o": [
-"Push the patella laterally with the knee flexed",
+"Push the patella further laterally with the knee kept flexed",
 "Extend the knee while pushing the patella medially",
 "Arrange surgical reduction in theatre",
 "Apply longitudinal traction to the leg"
@@ -893,7 +893,7 @@ null,
 ],
 "q": "A patient has midfoot pain and plantar bruising after a fall. What X-ray finding suggests a Lisfranc injury?",
 "o": [
-"A transverse fifth metatarsal base avulsion",
+"A transverse fracture across the fifth metatarsal base",
 "Second metatarsal base malalignment or a fleck sign",
 "A comminuted calcaneal fracture",
 "Nothing; a normal X-ray excludes it"
@@ -990,7 +990,7 @@ null,
 "An ipsilateral ankle sprain only",
 "Thoracolumbar spine and contralateral calcaneus",
 "A distal radius fracture from bracing",
-"A head injury, as the only associated injury"
+"A head injury, as the only commonly associated injury"
 ],
 "a": 1,
 "w": [
@@ -1050,7 +1050,7 @@ null,
 ],
 "q": "A patient has acute gout of the first MTP and CKD stage 3. What is a reasonable treatment?",
 "o": [
-"High-dose colchicine hourly until diarrhoea occurs",
+"High-dose colchicine hourly until diarrhoea occurs, then stop",
 "Oral prednisolone for 5 days, or low-dose colchicine",
 "Start allopurinol now and stop other treatment",
 "Full-dose naproxen 500 mg twice daily"
@@ -1145,7 +1145,7 @@ null,
 ],
 "q": "A patient 4 months after total knee replacement has a warm, painful, swollen knee and low-grade fever. They're haemodynamically stable. What is the most appropriate ED action?",
 "o": [
-"Aspirate the prosthetic joint in ED, then antibiotics",
+"Aspirate the prosthetic joint in ED, then start IV antibiotics",
 "Early orthopaedic referral for sterile aspiration by the team",
 "Oral antibiotics and review by the GP in 1 week",
 "Discharge with NSAIDs and physiotherapy"
@@ -1178,7 +1178,7 @@ null,
 ],
 "q": "A plumber has a swollen, warm, tender olecranon bursa with surrounding cellulitis and a small abrasion. Elbow range of motion is full and painless. What is the likely diagnosis and management?",
 "o": [
-"Septic arthritis: urgent arthroscopic washout",
+"Septic arthritis of the elbow: urgent arthroscopic washout",
 "Septic bursitis: aspirate the bursa and give antibiotics",
 "Gout: oral colchicine only, no aspiration",
 "Inject the bursa with corticosteroid"
@@ -1209,7 +1209,7 @@ null,
 ],
 "q": "A 35-year-old has acute low back pain after lifting, with no red flags. What is appropriate?",
 "o": [
-"Lumbar X-ray and MRI to exclude a disc prolapse",
+"Lumbar X-ray and MRI to exclude a disc prolapse before discharge",
 "Reassure, stay active, simple analgesia, no imaging",
 "Bed rest for 1 week with regular paracetamol",
 "Regular oxycodone for 4 weeks"

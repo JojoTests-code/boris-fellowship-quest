@@ -107,7 +107,7 @@ null,
 ],
 "q": "A patient has a very painful thrombosed external haemorrhoid for 36 hours. What is the best management?",
 "o": [
-"Topical steroid cream only",
+"Topical steroid cream only, then review",
 "Excision under local anaesthetic",
 "Rubber band ligation in ED",
 "Incision and drainage only"
@@ -141,7 +141,7 @@ null,
 "o": [
 "Normal; discharge",
 "Post-obstructive diuresis",
-"Clamp the catheter",
+"Clamp the catheter intermittently",
 "Give IV furosemide"
 ],
 "a": 1,
@@ -207,7 +207,7 @@ null,
 "Phenytoin is clearly superior",
 "The three agents have similar efficacy",
 "Valproate is harmful in all",
-"Propofol should be second-line"
+"Propofol should be the second-line agent"
 ],
 "a": 1,
 "w": [
@@ -400,7 +400,7 @@ null,
 "o": [
 "By the size of the swelling",
 "Bursal aspirate Gram stain and culture",
-"By a plain X-ray of the elbow",
+"By a plain X-ray of the elbow joint and bursa",
 "By the CRP level alone"
 ],
 "a": 1,
@@ -432,7 +432,7 @@ null,
 "o": [
 "A long-term cure in most",
 "Short-term relief, worse long-term",
-"No effect at any time point",
+"No measurable effect at any time point at all",
 "Better results than surgery"
 ],
 "a": 1,
@@ -661,7 +661,7 @@ null,
 "Mild headache with COHb 8%",
 "Loss of consciousness or pregnancy",
 "Every exposed patient",
-"None; it is never indicated"
+"None; hyperbaric oxygen is never indicated"
 ],
 "a": 1,
 "w": [
@@ -856,7 +856,7 @@ null,
 "o": [
 "Valproate is safe at low doses",
 "Valproate has the highest teratogenic risk",
-"Stop all antiepileptics in pregnancy",
+"Stop all antiepileptics as soon as pregnant",
 "Folic acid is unnecessary if stable"
 ],
 "a": 1,
@@ -889,7 +889,7 @@ null,
 "o": [
 "Insulin infusion",
 "Alcoholic ketoacidosis",
-"Bicarbonate infusion",
+"A sodium bicarbonate infusion",
 "Fomepizole for all"
 ],
 "a": 1,
@@ -954,7 +954,7 @@ null,
 "Admit to cardiology",
 "Discharge with early outpatient testing",
 "Repeat troponin in 24 hours",
-"Dual antiplatelets for 12 months"
+"Dual antiplatelet therapy for the next 12 months"
 ],
 "a": 1,
 "w": [
@@ -983,7 +983,7 @@ null,
 ],
 "q": "In a supine trauma patient, which ultrasound finding confirms pneumothorax?",
 "o": [
-"Presence of lung sliding",
+"The presence of normal lung sliding",
 "No lung sliding and a lung point",
 "Comet-tail artefacts",
 "A pleural effusion"

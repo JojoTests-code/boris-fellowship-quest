@@ -239,7 +239,7 @@ null,
 "o": [
 "Amiodarone 300 mg IV over 20 minutes",
 "Magnesium sulfate 2 g IV over 2–5 minutes",
-"Procainamide 15 mg/kg IV over 30 minutes",
+"Procainamide 15 mg/kg IV over 30 minutes, then infusion",
 "Sotalol 1.5 mg/kg IV over 5 minutes"
 ],
 "a": 1,
@@ -270,7 +270,7 @@ null,
 "o": [
 "Repeat atropine 0.6 mg every 3–5 minutes up to 10 mg",
 "Transcutaneous pacing, or an adrenaline infusion as a bridge",
-"Oral salbutamol 4 mg and observe the rate over 1 hour",
+"Oral salbutamol 4 mg and observe the heart rate response over 1 hour",
 "Amiodarone 150 mg IV to stabilise the escape rhythm"
 ],
 "a": 1,
@@ -336,7 +336,7 @@ null,
 "SVT with aberrancy: give verapamil 5 mg IV slowly",
 "VT until proven otherwise: amiodarone or synchronised cardioversion",
 "Sinus tachycardia from dehydration: give IV fluid boluses",
-"Atrial flutter with 1:1 conduction: give IV digoxin loading"
+"Atrial flutter with 1:1 conduction: give IV digoxin loading and rate control"
 ],
 "a": 1,
 "w": [
@@ -470,7 +470,7 @@ null,
 ],
 "q": "A patient's baseline QTc is 510 ms. Which antiemetic is safest?",
 "o": [
-"Ondansetron 8 mg IV",
+"Ondansetron 8 mg IV, repeated once",
 "Droperidol",
 "Metoclopramide 10 mg IV",
 "Haloperidol"
@@ -536,7 +536,7 @@ null,
 "o": [
 "Place a magnet over the device to stop all therapies, then observe",
 "Treat electrical storm: sedation, electrolytes, amiodarone, beta-blockade",
-"Discharge after device interrogation, as the ICD is working correctly",
+"Discharge after device interrogation, as the ICD is working correctly as programmed",
 "Give IV adrenaline 1 mg to stabilise the rhythm between shocks"
 ],
 "a": 1,
@@ -599,7 +599,7 @@ null,
 "Normalise the BP to 120/80 mmHg within the first hour",
 "Lower MAP by no more than 20–25% in the first hour with an IV agent",
 "No antihypertensive treatment; treat the symptoms only",
-"Oral amlodipine 10 mg and discharge with GP review tomorrow"
+"Oral amlodipine 10 mg and discharge with GP review of the BP tomorrow"
 ],
 "a": 1,
 "w": [
@@ -627,7 +627,7 @@ null,
 ],
 "q": "A 62-year-old has CT-confirmed Stanford type A dissection, HR 105, BP 180/100. What is the correct order of drug therapy?",
 "o": [
-"GTN infusion first to lower BP quickly, then add a beta-blocker",
+"GTN infusion first to lower the BP quickly, then add a beta-blocker later",
 "Beta-blocker first to HR under 60, then a vasodilator; urgent surgery",
 "IV hydralazine first, then a beta-blocker once BP is controlled",
 "IV fluids to maintain a MAP above 90 mmHg until theatre"
@@ -659,7 +659,7 @@ null,
 ],
 "q": "A 74-year-old smoker has sudden back pain, BP 85/50 and a pulsatile abdominal mass. Bedside ultrasound shows a 7-cm infrarenal aorta. What is the best management?",
 "o": [
-"CT angiography first to confirm rupture, then call the surgeon",
+"CT angiography first to confirm rupture, then call the vascular surgeon",
 "Immediate vascular surgery, permissive hypotension and MTP blood",
 "Crystalloid boluses to a SBP of 120 mmHg, then arrange CT",
 "Admit to the surgical ward for observation and analgesia"
@@ -884,7 +884,7 @@ null,
 ],
 "q": "A 28-year-old who injects drugs has fever, cough and multiple cavitating lung nodules on CT. Which valve and organism are most likely?",
 "o": [
-"Mitral valve, viridans streptococci",
+"Mitral valve, with viridans group streptococci",
 "Tricuspid valve, Staphylococcus aureus",
 "Aortic valve, enterococcus",
 "Pulmonary valve, HACEK organisms"
@@ -1353,7 +1353,7 @@ null,
 "IV labetalol to bring the BP under 140/90 before discharge",
 "Recheck after analgesia; if persistent, GP follow-up within days",
 "Admit for investigation of secondary causes of hypertension",
-"Sublingual nifedipine 10 mg, then discharge once the BP falls"
+"Sublingual nifedipine 10 mg, then discharge once the BP falls below 160"
 ],
 "a": 1,
 "w": [

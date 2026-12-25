@@ -14,7 +14,7 @@
 "Nebulised adrenaline 1:1000, repeated every 2 hours if needed",
 "Supportive care: no oxygen at this SpO2, NG or IV hydration, and monitoring",
 "Oral prednisolone 1 mg/kg daily for 3 days with supportive care",
-"Chest X-ray and oral amoxicillin to cover secondary bacterial pneumonia"
+"Chest X-ray and oral amoxicillin to cover a secondary bacterial pneumonia, then review"
 ],
 "a": 2,
 "w": [
@@ -47,7 +47,7 @@ null,
 ],
 "q": "A 9-year-old (30 kg) being treated for DKA develops headache, bradycardia, hypertension and a falling GCS 4 hours into treatment. What is the most appropriate immediate therapy?",
 "o": [
-"Increase the IV fluid rate to improve cerebral perfusion pressure",
+"Increase the IV fluid rate to improve cerebral perfusion pressure and recheck glucose",
 "Mannitol 0.5–1 g/kg IV (or 3% saline), reduce fluids, head up, call PICU",
 "Give an insulin bolus of 0.1 U/kg to speed resolution of ketosis",
 "Give sodium bicarbonate 1 mmol/kg to correct the acidosis faster",

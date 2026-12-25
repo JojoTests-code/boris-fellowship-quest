@@ -43,7 +43,7 @@ null,
 ],
 "q": "A road worker has hot bitumen adherent to his forearm. It has been cooled with water and has hardened. What is the best way to remove it?",
 "o": [
-"Peel it off, taking the skin with it",
+"Peel it off promptly, taking the skin with it",
 "Apply a lipophilic ointment to dissolve it",
 "Dissolve it with acetone or petrol",
 "Leave it as a biological dressing"
@@ -110,7 +110,7 @@ null,
 "Allow the wounds to dry",
 "Keep wounds wet and remove particles",
 "Apply an oil-based ointment",
-"Irrigate briefly, then air-dry"
+"Irrigate briefly, then let the wounds air-dry"
 ],
 "a": 1,
 "w": [
@@ -173,7 +173,7 @@ null,
 "o": [
 "Label wounds as 'entry' or 'exit'",
 "Describe wounds objectively and photograph",
-"Cut through bullet holes in clothing",
+"Cut through the bullet holes in the clothing",
 "Wash wounds before photographing"
 ],
 "a": 1,
@@ -203,7 +203,7 @@ null,
 ],
 "q": "A bullet is removed in the ED. How should it be handled?",
 "o": [
-"In a metal kidney dish, then discarded",
+"Place it in a metal kidney dish, then discard it",
 "Gloved fingers into a labelled container",
 "Given to the patient to keep",
 "Washed and stored in formalin"
@@ -236,7 +236,7 @@ null,
 ],
 "q": "Which feature of an injury most suggests inflicted rather than accidental trauma?",
 "o": [
-"Bruises over bony prominences in a toddler",
+"Bruises over the shins and other bony prominences in a toddler",
 "Patterned injuries or bruises on protected areas",
 "A forehead bruise after a fall",
 "Bruises on both shins"
@@ -303,7 +303,7 @@ null,
 "o": [
 "PEP is only effective within 6 hours",
 "Start PEP as soon as possible, within 72 hours",
-"PEP is never indicated after sexual assault",
+"PEP is never indicated after a sexual assault by a stranger",
 "Wait for the assailant's HIV status"
 ],
 "a": 1,
@@ -337,7 +337,7 @@ null,
 "o": [
 "Notify police without her consent",
 "Medical care first; offer forensic samples to store",
-"Refuse forensic exam unless she reports now",
+"Refuse a forensic exam unless she reports to police now",
 "Discharge with a pamphlet to return later"
 ],
 "a": 1,
@@ -370,7 +370,7 @@ null,
 "Ask why she didn't fight back",
 "Believe her, explain each step, give control",
 "Delay care until the police arrive",
-"Comment on her level of intoxication"
+"Comment on her level of intoxication at the time"
 ],
 "a": 1,
 "w": [
@@ -401,7 +401,7 @@ null,
 "o": [
 "Ask in front of the partner",
 "Ask privately, without family interpreters",
-"Only ask if injuries are visible",
+"Only ask about IPV if injuries are clearly visible",
 "Avoid asking, as it may offend"
 ],
 "a": 1,
@@ -433,7 +433,7 @@ null,
 "o": [
 "An isolated verbal argument",
 "Prior strangulation or threats to kill",
-"The partner's unemployment alone",
+"The partner's recent unemployment on its own",
 "Disagreements about money"
 ],
 "a": 1,
@@ -498,7 +498,7 @@ null,
 "o": [
 "Pregnancy is protective against IPV",
 "IPV often begins or escalates in pregnancy",
-"IPV only affects disadvantaged women",
+"IPV only affects socioeconomically disadvantaged women",
 "Injuries are mostly to the limbs"
 ],
 "a": 1,
@@ -530,7 +530,7 @@ null,
 "o": [
 "A bruise on the shin after a fall",
 "Pressure injuries, malnutrition and delayed care",
-"A single fracture with a clear mechanism",
+"A single wrist fracture with a clear, consistent mechanism",
 "A urinary tract infection"
 ],
 "a": 1,
@@ -627,7 +627,7 @@ null,
 ],
 "q": "A patient with a COPD exacerbation is on high-flow oxygen with SpO2 99% and becomes drowsy. What explains this and what is the management?",
 "o": [
-"Sepsis: blood cultures and antibiotics",
+"Sepsis: take blood cultures and give antibiotics",
 "Oxygen-induced hypercapnia: target 88–92%",
 "Stroke: urgent CT brain",
 "Opioid toxicity: give naloxone"

@@ -11,7 +11,7 @@
 ],
 "q": "Which feature most suggests an organic (medical) cause of new psychosis?",
 "o": [
-"Auditory hallucinations in a 20-year-old",
+"Auditory hallucinations in a 20-year-old student",
 "Onset after 40 with visual hallucinations",
 "A family history of schizophrenia",
 "Fixed paranoid persecutory delusions"
@@ -74,7 +74,7 @@ null,
 ],
 "q": "Which feature is characteristic of acute mania?",
 "o": [
-"Psychomotor retardation and slowed speech",
+"Psychomotor retardation with slowed thinking and speech",
 "Reduced need for sleep and pressured speech",
 "Anhedonia with early morning waking",
 "Visual hallucinations as the only feature"
@@ -108,7 +108,7 @@ null,
 "o": [
 "Routine review at 3 months is sufficient",
 "Early increase in suicidal thoughts: close follow-up",
-"They work within 24 hours, so review tomorrow",
+"They work within 24 hours, so review the patient tomorrow",
 "Always co-prescribe a benzodiazepine at first"
 ],
 "a": 1,
@@ -200,7 +200,7 @@ null,
 ],
 "q": "A 25-year-old with recurrent panic attacks (medical causes excluded) asks for ongoing treatment. What is first-line?",
 "o": [
-"Long-term regular alprazolam",
+"Long-term regular alprazolam three times daily",
 "CBT and/or an SSRI, with GP follow-up",
 "A beta-blocker alone",
 "A low-dose antipsychotic"
@@ -264,7 +264,7 @@ null,
 ],
 "q": "What distinguishes malingering from factitious disorder?",
 "o": [
-"Malingering is unconscious, whereas factitious disorder is intentional",
+"Malingering is unconscious, whereas factitious disorder is always fully deliberate",
 "Malingering is for external gain; factitious disorder is to adopt the sick role",
 "They are the same condition under different names",
 "Factitious disorder is always motivated by financial gain"
@@ -461,7 +461,7 @@ null,
 "o": [
 "First-line for all patients with agitation",
 "Extreme agitation needing rapid control, with airway monitoring",
-"Only after benzodiazepines and droperidol both fail",
+"Only after benzodiazepines and droperidol have both failed completely",
 "Orally, for moderate agitation"
 ],
 "a": 1,
@@ -554,7 +554,7 @@ null,
 ],
 "q": "A methamphetamine user is paranoid, agitated, tachycardic and hyperthermic (39.5 °C). What is the first-line sedation?",
 "o": [
-"Haloperidol alone, repeated as needed",
+"Haloperidol alone, repeated every 15 minutes as needed",
 "Titrated benzodiazepines, with active cooling",
 "Physical restraint only",
 "IV metoprolol for the tachycardia"
@@ -681,7 +681,7 @@ null,
 "IM haloperidol",
 "A lorazepam challenge",
 "IV naloxone",
-"IV physostigmine"
+"IV physostigmine 1 mg slowly"
 ],
 "a": 1,
 "w": [
@@ -743,7 +743,7 @@ null,
 "o": [
 "Start a regular antipsychotic",
 "Look for delirium and treatable causes",
-"Give a benzodiazepine at night",
+"Give a short-acting benzodiazepine at night",
 "Use physical restraint"
 ],
 "a": 1,
@@ -867,7 +867,7 @@ null,
 ],
 "q": "Which electrolyte pattern suggests recurrent self-induced vomiting?",
 "o": [
-"Hyperkalaemic metabolic acidosis",
+"Hyperkalaemic, hyperchloraemic metabolic acidosis",
 "Hypokalaemic, hypochloraemic alkalosis",
 "Isolated hypercalcaemia",
 "Hypernatraemia with acidosis"
@@ -899,7 +899,7 @@ null,
 ],
 "q": "What is a major risk of prone physical restraint?",
 "o": [
-"Hypoglycaemia from exertion",
+"Hypoglycaemia from prolonged physical exertion",
 "Positional asphyxia and sudden death",
 "Pressure injuries only",
 "None, if under 10 minutes"
@@ -931,7 +931,7 @@ null,
 ],
 "q": "Why should haloperidol be avoided in a patient with Lewy body dementia?",
 "o": [
-"It is ineffective for agitation",
+"It is ineffective for agitation in this group",
 "Severe neuroleptic sensitivity reactions",
 "It causes severe hypoglycaemia",
 "It is too expensive to use"
@@ -996,7 +996,7 @@ null,
 "o": [
 "Diazepam",
 "Oxazepam or lorazepam",
-"Clonazepam",
+"Clonazepam or diazepam",
 "Alprazolam"
 ],
 "a": 1,
@@ -1268,7 +1268,7 @@ null,
 "o": [
 "It is mild and resolves within hours",
 "It resembles severe alcohol withdrawal",
-"No withdrawal syndrome exists for GHB",
+"No withdrawal syndrome has been described for GHB",
 "It should be treated with naloxone"
 ],
 "a": 1,
@@ -1333,7 +1333,7 @@ null,
 "o": [
 "Discharge with no further intervention",
 "Take-home naloxone, education and treatment referral",
-"A prescription for codeine for withdrawal",
+"A short prescription for codeine to ease the withdrawal",
 "A benzodiazepine for withdrawal symptoms"
 ],
 "a": 1,

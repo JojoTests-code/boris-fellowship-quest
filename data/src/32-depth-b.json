@@ -14,7 +14,7 @@
 "Adopt the drug for women under 50",
 "It's hypothesis-generating and likely due to chance",
 "The neutral overall result must be wrong",
-"Subgroup results override the main result"
+"Subgroup results override the neutral main trial result"
 ],
 "a": 1,
 "w": [
@@ -47,7 +47,7 @@ null,
 "No concern: composites only add power",
 "The effect is driven by the least important component",
 "Composite outcomes are always invalid",
-"The trial was too small to detect revisits"
+"The trial was too small to detect a change in revisits"
 ],
 "a": 1,
 "w": [
@@ -110,7 +110,7 @@ null,
 "o": [
 "Any apology is an admission of liability",
 "State laws protect an apology from being an admission",
-"Only the hospital lawyer may speak to the family",
+"Only the hospital lawyer may speak to the family about it",
 "Disclosure should wait until the RCA is complete"
 ],
 "a": 1,
@@ -402,7 +402,7 @@ null,
 "Plasma exchange immediately",
 "Supportive care, with dialysis if needed",
 "Further doses of antivenom",
-"High-dose methylprednisolone"
+"High-dose IV methylprednisolone daily for 3 days"
 ],
 "a": 1,
 "w": [
@@ -435,7 +435,7 @@ null,
 "o": [
 "Paracetamol and dantrolene",
 "Evaporative cooling, aiming for < 39 °C",
-"Cold IV fluids as the only method",
+"Cold IV fluids as the only cooling method used",
 "Wait for ICU before cooling"
 ],
 "a": 1,
@@ -502,7 +502,7 @@ null,
 "o": [
 "Box jellyfish antivenom IV",
 "Irukandji syndrome: opioids and BP control",
-"Vinegar to the sting and discharge",
+"Vinegar to the sting site and discharge home",
 "An IV beta-blocker bolus"
 ],
 "a": 1,
@@ -987,7 +987,7 @@ null,
 ],
 "q": "Which statement about fluid choice in adult DKA reflects current evidence?",
 "o": [
-"Normal saline is clearly superior",
+"Normal saline is clearly superior to all other fluids",
 "Balanced crystalloids may resolve DKA faster",
 "Colloids are the first-line fluid",
 "Hypotonic saline is first-line"
@@ -1159,7 +1159,7 @@ null,
 ],
 "q": "A septic patient has pH 7.12, HCO3 11 mmol/L, PaCO2 34 mmHg (not ketoacidosis), with AKI (KDIGO stage 2). Which statement reflects the BICAR-ICU trial?",
 "o": [
-"Bicarbonate improves survival in all acidosis",
+"Bicarbonate improves survival in all severe metabolic acidosis",
 "No overall benefit, but benefit in the AKI subgroup",
 "Bicarbonate is harmful in all cases",
 "Bicarbonate is only for DKA"
@@ -1193,7 +1193,7 @@ null,
 ],
 "q": "A patient with a single functioning kidney has renal colic and creatinine 3× baseline; CT shows a 6 mm obstructing ureteric stone. No fever. What is required?",
 "o": [
-"Analgesia, tamsulosin and discharge",
+"Analgesia, tamsulosin and discharge with GP review",
 "Urgent decompression (stent or nephrostomy)",
 "Repeat CT in 1 week",
 "Oral fluids to flush the stone"

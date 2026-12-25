@@ -11,10 +11,10 @@
 ],
 "q": "How should the extent of a scattered burn be estimated in the ED?",
 "o": [
-"Include areas of simple erythema in the TBSA",
-"Use the patient's palm including the fingers as about 1% TBSA, excluding erythema; use the rule of nines or a Lund–Browder chart for larger burns",
+"Include areas of simple erythema",
+"Patient's palm and fingers ≈ 1%",
 "Use the doctor's palm as 5% TBSA",
-"Use the rule of nines unadjusted for infants"
+"Rule of nines unadjusted for infants"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "The patient's own palm and fingers equal about 1%, not 5%.",
 "Infants have relatively larger heads and smaller legs; use a Lund–Browder chart."
 ],
-"e": "Rosen's states that the patient's palm and fingers are about 1% TBSA for smaller or scattered burns. The rule of nines is used for larger adult burns, and the Lund–Browder chart accounts for children's body proportions. Count only partial- and full-thickness burns. Overestimation (common in referrals) leads to excessive fluid and complications.",
+"e": "Rosen's states that the patient's palm and fingers are about 1% TBSA for smaller or scattered burns. The rule of nines is used for larger adult burns, and the Lund–Browder chart accounts for children's body proportions. Count only partial- and full-thickness burns. Overestimation (common in referrals) leads to excessive fluid and complications. Key point: Use the patient's palm including the fingers as about 1% TBSA, excluding erythema; use the rule of nines or a Lund–Browder chart for larger burns.",
 "p": [
 "Patient's palm + fingers ≈ 1%. Don't count erythema."
 ],
@@ -43,10 +43,10 @@ null,
 ],
 "q": "A road worker has hot bitumen adherent to his forearm. It has been cooled with water and has hardened. What is the best way to remove it?",
 "o": [
-"Peel it off immediately, taking the skin with it",
-"Apply a lipophilic agent (e.g. petroleum-based or antibiotic ointment, or a polysorbate emulsifier) under dressings to dissolve it over hours",
-"Use acetone or petrol to dissolve it",
-"Leave it permanently as a biological dressing"
+"Peel it off, taking the skin with it",
+"Apply a lipophilic ointment to dissolve it",
+"Dissolve it with acetone or petrol",
+"Leave it as a biological dressing"
 ],
 "a": 1,
 "w": [
@@ -55,7 +55,7 @@ null,
 "Solvents like petrol or acetone are toxic and irritant to the burn.",
 "Tar must be removed to assess burn depth and prevent infection."
 ],
-"e": "Rosen's notes that tar should first be cooled with water to limit tissue damage, and adherent tar shouldn't be removed at the scene. In the ED, use agents with structural affinity to tar: petroleum-based ointments, antibiotic ointments or surfactants such as polysorbate. Apply under a dressing and reapply until the tar has dissolved, typically over 12–48 hours. Then assess and manage the underlying thermal burn.",
+"e": "Rosen's notes that tar should first be cooled with water to limit tissue damage, and adherent tar shouldn't be removed at the scene. In the ED, use agents with structural affinity to tar: petroleum-based ointments, antibiotic ointments or surfactants such as polysorbate. Apply under a dressing and reapply until the tar has dissolved, typically over 12–48 hours. Then assess and manage the underlying thermal burn. Key point: Apply a lipophilic agent (e.g. petroleum-based or antibiotic ointment, or a polysorbate emulsifier) under dressings to dissolve it over hours.",
 "p": [
 "Hot tar: cool it, then dissolve it with ointment, not force."
 ],
@@ -75,8 +75,8 @@ null,
 ],
 "q": "A labourer knelt in wet concrete for hours and now has painful deep burns over both knees. What is the mechanism?",
 "o": [
-"Thermal burn",
-"Alkali burn (calcium hydroxide, pH ~12–13) with delayed pain and full-thickness injury; plus abrasion and hyperosmolar effects; irrigate thoroughly and refer to burns",
+"Thermal burn from curing heat",
+"Alkali burn from wet cement",
 "Contact dermatitis only",
 "Pressure injury"
 ],
@@ -87,7 +87,7 @@ null,
 "Underestimates the injury.",
 "Not the main mechanism."
 ],
-"e": "Rosen's describes cement burns as alkali injuries with insidious onset. Burns are often deeper than they look.",
+"e": "Rosen's describes cement burns as alkali injuries with insidious onset. Burns are often deeper than they look. Key point: Alkali burn (calcium hydroxide, pH ~12–13) with delayed pain and full-thickness injury; plus abrasion and hyperosmolar effects; irrigate thoroughly and refer to burns.",
 "p": [
 "Kneeling in wet cement = an alkali burn."
 ],
@@ -107,10 +107,10 @@ null,
 ],
 "q": "A soldier has burns with embedded white phosphorus particles that smoulder. Which measure is correct?",
 "o": [
-"Allow to dry",
-"Keep wounds wet (saline-soaked dressings or submersion), remove particles mechanically; avoid oily dressings; monitor calcium/phosphate and ECG",
-"Apply oil-based ointment",
-"Irrigate briefly, then allow to air-dry"
+"Allow the wounds to dry",
+"Keep wounds wet and remove particles",
+"Apply an oil-based ointment",
+"Irrigate briefly, then air-dry"
 ],
 "a": 1,
 "w": [
@@ -119,7 +119,7 @@ null,
 "Increases absorption.",
 "Drying lets the particles reignite."
 ],
-"e": "Rosen's describes white phosphorus and elemental metals (sodium, potassium, lithium). For the metals, water causes violent reactions: cover them with mineral oil and remove the fragments.",
+"e": "Rosen's describes white phosphorus and elemental metals (sodium, potassium, lithium). For the metals, water causes violent reactions: cover them with mineral oil and remove the fragments. Key point: Keep wounds wet (saline-soaked dressings or submersion), remove particles mechanically; avoid oily dressings; monitor calcium/phosphate and ECG.",
 "p": [
 "Phosphorus: keep it wet. Sodium metal: keep it dry and use oil."
 ],
@@ -140,7 +140,7 @@ null,
 "q": "Which principle applies to most cutaneous chemical exposures?",
 "o": [
 "Neutralise with an opposite-pH agent",
-"Remove contaminated clothing and irrigate with large volumes of water for prolonged periods (alkalis longer than acids); protect staff with PPE",
+"Remove clothing and irrigate copiously",
 "Apply occlusive dressings first",
 "Irrigate for 1 minute only"
 ],
@@ -151,7 +151,7 @@ null,
 "Delays decontamination.",
 "One minute is insufficient. Irrigate copiously."
 ],
-"e": "Rosen's chemical injury chapter emphasises early, prolonged water irrigation, with a few exceptions such as elemental metals.",
+"e": "Rosen's chemical injury chapter emphasises early, prolonged water irrigation, with a few exceptions such as elemental metals. Key point: Remove contaminated clothing and irrigate with large volumes of water for prolonged periods (alkalis longer than acids); protect staff with PPE.",
 "p": [
 "Dilute, dilute, dilute."
 ],
@@ -171,8 +171,8 @@ null,
 ],
 "q": "When documenting a gunshot wound in the ED, which practice is recommended?",
 "o": [
-"Label wounds definitively as 'entry' or 'exit'",
-"Describe wounds objectively (location, size, shape, abrasion collar, soot/stippling) and photograph with a scale, rather than labelling entry/exit, which is often inaccurate clinically",
+"Label wounds as 'entry' or 'exit'",
+"Describe wounds objectively and photograph",
 "Cut through bullet holes in clothing",
 "Wash wounds before photographing"
 ],
@@ -183,7 +183,7 @@ null,
 "Destroys evidence. Cut around the holes.",
 "Washing first destroys forensic evidence."
 ],
-"e": "Rosen's forensic chapter recommends objective description, and preserving clothing and projectiles (handled by hand or rubber-tipped instruments, placed in paper bags) with a chain of custody.",
+"e": "Rosen's forensic chapter recommends objective description, and preserving clothing and projectiles (handled by hand or rubber-tipped instruments, placed in paper bags) with a chain of custody. Key point: Describe wounds objectively (location, size, shape, abrasion collar, soot/stippling) and photograph with a scale, rather than labelling entry/exit, which is often inaccurate clinically.",
 "p": [
 "Describe wounds, don't diagnose them. Bag the clothes in paper."
 ],
@@ -203,10 +203,10 @@ null,
 ],
 "q": "A bullet is removed in the ED. How should it be handled?",
 "o": [
-"Placed in a metal kidney dish and discarded",
-"Handled with gloved fingers or rubber-tipped forceps (to avoid marking), placed in a labelled container, with documented chain of custody (each person who handles it, times) until handed to police",
-"Given to the patient",
-"Washed with saline and stored in formalin"
+"In a metal kidney dish, then discarded",
+"Gloved fingers into a labelled container",
+"Given to the patient to keep",
+"Washed and stored in formalin"
 ],
 "a": 1,
 "w": [
@@ -215,7 +215,7 @@ null,
 "The bullet is evidence and goes to police with chain of custody.",
 "Can damage the evidence."
 ],
-"e": "Rosen's describes the evidence handling practices important for criminal proceedings.",
+"e": "Rosen's describes the evidence handling practices important for criminal proceedings. Key point: Handled with gloved fingers or rubber-tipped forceps (to avoid marking), placed in a labelled container, with documented chain of custody (each person who handles it, times) until handed to police.",
 "p": [
 "Bullets: use rubber-tipped forceps, label them, and document who handled them."
 ],
@@ -236,10 +236,10 @@ null,
 ],
 "q": "Which feature of an injury most suggests inflicted rather than accidental trauma?",
 "o": [
-"Bruises over bony prominences in a mobile toddler",
-"Patterned injuries (loop marks, hand slap marks, bites, ligature marks), bruises on protected areas (ears, neck, buttocks, genitals), or injuries inconsistent with the history or developmental stage",
-"Forehead bruise after a fall",
-"Shin bruises"
+"Bruises over bony prominences in a toddler",
+"Patterned injuries or bruises on protected areas",
+"A forehead bruise after a fall",
+"Bruises on both shins"
 ],
 "a": 1,
 "w": [
@@ -248,7 +248,7 @@ null,
 "Typical of accidents.",
 "Typical of accidents."
 ],
-"e": "Rosen's forensic chapter describes patterned injuries. Bite marks with an intercanine distance over 3 cm suggest an adult. Photograph with a scale.",
+"e": "Rosen's forensic chapter describes patterned injuries. Bite marks with an intercanine distance over 3 cm suggest an adult. Photograph with a scale. Key point: Patterned injuries (loop marks, hand slap marks, bites, ligature marks), bruises on protected areas (ears, neck, buttocks, genitals), or injuries inconsistent with the history or developmental stage.",
 "p": [
 "Pattern + protected site + doesn't fit the story = think inflicted."
 ],
@@ -269,9 +269,9 @@ null,
 "q": "A 20-year-old woman woke in an unfamiliar place with amnesia for the night and believes she was sexually assaulted. She is now alert. Which step is most important to arrange early, with her consent?",
 "o": [
 "No testing, because she is now alert",
-"Collect blood and urine for toxicology as early as possible (urine ideally from the first void), as many sedative drugs are cleared quickly",
-"A standard hospital urine drug screen alone is enough to exclude drug facilitation",
-"Wait 72 hours and then collect samples"
+"Collect blood and urine for toxicology early",
+"A standard urine drug screen alone is enough",
+"Wait 72 hours, then collect samples"
 ],
 "a": 1,
 "w": [
@@ -280,7 +280,7 @@ null,
 "Routine immunoassay screens miss many relevant drugs (GHB, some benzodiazepines, ketamine); forensic toxicology is needed.",
 "Delay lets drugs clear; samples should be taken as soon as possible."
 ],
-"e": "Rosen's recommends drug screening when the person reports loss of consciousness or forced ingestion, is confused or amnesic, or has suspicious physical signs. It also recommends routine surveillance because self-report is inaccurate and drug-facilitated assault appears to be increasing. Screening should include blood and urine, and hair with newer techniques. Alcohol, cannabis and benzodiazepines are the most common. Collect early (first-void urine), with informed consent, through the local sexual assault service and with chain of custody.",
+"e": "Rosen's recommends drug screening when the person reports loss of consciousness or forced ingestion, is confused or amnesic, or has suspicious physical signs. It also recommends routine surveillance because self-report is inaccurate and drug-facilitated assault appears to be increasing. Screening should include blood and urine, and hair with newer techniques. Alcohol, cannabis and benzodiazepines are the most common. Collect early (first-void urine), with informed consent, through the local sexual assault service and with chain of custody. Key point: Collect blood and urine for toxicology as early as possible (urine ideally from the first void), as many sedative drugs are cleared quickly.",
 "p": [
 "Amnesia after a night out + suspected assault: early blood and urine for forensic toxicology."
 ],
@@ -302,7 +302,7 @@ null,
 "q": "A patient presents 30 hours after receptive anal sexual assault by an unknown assailant. What regarding HIV PEP is correct?",
 "o": [
 "PEP is only effective within 6 hours",
-"Assess risk; PEP should be started as soon as possible and within 72 hours (a 28-day course of a recommended regimen, e.g. tenofovir/emtricitabine ± dolutegravir per ASHM risk); baseline HIV, hepatitis B/C, syphilis, and follow-up",
+"Start PEP as soon as possible, within 72 hours",
 "PEP is never indicated after sexual assault",
 "Wait for the assailant's HIV status"
 ],
@@ -313,7 +313,7 @@ null,
 "It may be indicated depending on risk.",
 "PEP should start as soon as possible. Waiting delays it."
 ],
-"e": "Rosen's describes STI and HIV prophylaxis after sexual assault. ASHM national PEP guidelines direct decisions by exposure type and source risk. Also give hepatitis B vaccination or immunoglobulin, and STI prophylaxis or testing.",
+"e": "Rosen's describes STI and HIV prophylaxis after sexual assault. ASHM national PEP guidelines direct decisions by exposure type and source risk. Also give hepatitis B vaccination or immunoglobulin, and STI prophylaxis or testing. Key point: Assess risk; PEP should be started as soon as possible and within 72 hours (a 28-day course of a recommended regimen, e.g. tenofovir/emtricitabine ± dolutegravir per ASHM risk); baseline HIV, hepatitis B/C, syphilis, and follow-up.",
 "p": [
 "PEP: as soon as possible, within 72 hours, for 28 days."
 ],
@@ -335,10 +335,10 @@ null,
 ],
 "q": "An adult reports sexual assault but is unsure whether she wants police involvement. What is the best approach?",
 "o": [
-"Notify police without consent",
-"Prioritise medical care and safety; offer a forensic examination by trained staff with informed consent for each component; in many Australian jurisdictions, evidence can be collected and stored while the patient decides about reporting",
-"Refuse forensic examination unless she reports now",
-"Discharge with a pamphlet and advice to return if she decides to report"
+"Notify police without her consent",
+"Medical care first; offer forensic samples to store",
+"Refuse forensic exam unless she reports now",
+"Discharge with a pamphlet to return later"
 ],
 "a": 1,
 "w": [
@@ -347,7 +347,7 @@ null,
 "Forensic samples can be stored while she decides about police involvement.",
 "Misses medical care (PEP, emergency contraception, injuries) and the time-sensitive collection of evidence."
 ],
-"e": "Rosen's notes that informed consent and patient autonomy are central. Get specialist sexual assault services involved early.",
+"e": "Rosen's notes that informed consent and patient autonomy are central. Get specialist sexual assault services involved early. Key point: Prioritise medical care and safety; offer a forensic examination by trained staff with informed consent for each component; in many Australian jurisdictions, evidence can be collected and stored while the patient decides about reporting.",
 "p": [
 "She controls the process. Care first, evidence if she wants it."
 ],
@@ -368,9 +368,9 @@ null,
 "q": "Which communication approach is most appropriate after a sexual assault disclosure?",
 "o": [
 "Ask why she didn't fight back",
-"Trauma-informed care: believe and validate, explain each step, give control (including stopping the exam), minimise repeated retelling, offer support person and counselling referral",
+"Believe her, explain each step, give control",
 "Delay care until the police arrive",
-"Make judgements about intoxication"
+"Comment on her level of intoxication"
 ],
 "a": 1,
 "w": [
@@ -379,7 +379,7 @@ null,
 "Medical care shouldn't wait for police.",
 "Judging intoxication is victim-blaming."
 ],
-"e": "Rosen's discusses the psychological response to sexual assault and the clinician's role in reducing re-traumatisation.",
+"e": "Rosen's discusses the psychological response to sexual assault and the clinician's role in reducing re-traumatisation. Key point: Trauma-informed care: believe and validate, explain each step, give control (including stopping the exam), minimise repeated retelling, offer support person and counselling referral.",
 "p": [
 "Believe her, explain everything, and give her control."
 ],
@@ -400,7 +400,7 @@ null,
 "q": "Which approach to IPV screening in the ED is recommended?",
 "o": [
 "Ask in front of the partner",
-"Ask privately (separating from partner, using professional interpreters not family), in a non-judgemental way, with a plan for positive disclosures (safety assessment, social work, referral)",
+"Ask privately, without family interpreters",
 "Only ask if injuries are visible",
 "Avoid asking, as it may offend"
 ],
@@ -411,7 +411,7 @@ null,
 "Many victims have no visible injuries.",
 "Patients generally find screening acceptable, and many disclose only when asked."
 ],
-"e": "Rosen's discusses screening and the safety of asking. Pregnancy is a high-risk period. In many Australian states, routine antenatal screening is standard.",
+"e": "Rosen's discusses screening and the safety of asking. Pregnancy is a high-risk period. In many Australian states, routine antenatal screening is standard. Key point: Ask privately (separating from partner, using professional interpreters not family), in a non-judgemental way, with a plan for positive disclosures (safety assessment, social work, referral).",
 "p": [
 "Ask alone, never through family, and have a plan."
 ],
@@ -431,9 +431,9 @@ null,
 ],
 "q": "A woman discloses IPV. Which factors indicate high risk of lethality?",
 "o": [
-"Isolated verbal argument",
-"Previous non-fatal strangulation, escalating frequency/severity, threats to kill, access to firearms, recent separation, pregnancy, partner's controlling jealousy, stalking, and threats to children",
-"Partner unemployment alone",
+"An isolated verbal argument",
+"Prior strangulation or threats to kill",
+"The partner's unemployment alone",
 "Disagreements about money"
 ],
 "a": 1,
@@ -443,7 +443,7 @@ null,
 "Not high-risk alone.",
 "Not high-risk alone."
 ],
-"e": "Rosen's discusses lethality assessment and safety planning. Strangulation increases the risk of homicide many times over. Refer to specialist family violence services. Recent separation is a dangerous time.",
+"e": "Rosen's discusses lethality assessment and safety planning. Strangulation increases the risk of homicide many times over. Refer to specialist family violence services. Recent separation is a dangerous time. Key point: Previous non-fatal strangulation, escalating frequency/severity, threats to kill, access to firearms, recent separation, pregnancy, partner's controlling jealousy, stalking, and threats to children.",
 "p": [
 "Strangulation, threats, guns or separation = high lethality risk."
 ],
@@ -465,9 +465,9 @@ null,
 "q": "How should IPV-related injuries be documented?",
 "o": [
 "Write 'domestic assault' only",
-"Use the patient's own words in quotes for the history, describe injuries objectively with body maps and photographs (with consent), record the date and time, and avoid opinions on credibility",
+"Her own words and objective body maps",
 "Omit details to protect her",
-"Write 'alleged' throughout"
+"Write 'alleged' throughout the notes"
 ],
 "a": 1,
 "w": [
@@ -476,7 +476,7 @@ null,
 "Undermines her future legal options.",
 "'Alleged' can imply doubt. Use the patient's own words."
 ],
-"e": "Rosen's describes documentation that supports protection orders and prosecution.",
+"e": "Rosen's describes documentation that supports protection orders and prosecution. Key point: Use the patient's own words in quotes for the history, describe injuries objectively with body maps and photographs (with consent), record the date and time, and avoid opinions on credibility.",
 "p": [
 "Quote her, draw the injuries, take photos."
 ],
@@ -496,9 +496,9 @@ null,
 ],
 "q": "Which statement about IPV during pregnancy is correct?",
 "o": [
-"Pregnancy is protective",
-"IPV often begins or escalates during pregnancy; abdominal blows are associated with placental abruption, preterm labour and fetal loss; screen at every antenatal and ED contact",
-"IPV only affects socially disadvantaged women",
+"Pregnancy is protective against IPV",
+"IPV often begins or escalates in pregnancy",
+"IPV only affects disadvantaged women",
 "Injuries are mostly to the limbs"
 ],
 "a": 1,
@@ -508,7 +508,7 @@ null,
 "False. IPV crosses all demographics.",
 "The abdomen, breasts and genitals are often targeted."
 ],
-"e": "Rosen's notes that IPV is common in pregnancy, as are its fetal consequences.",
+"e": "Rosen's notes that IPV is common in pregnancy, as are its fetal consequences. Key point: IPV often begins or escalates during pregnancy; abdominal blows are associated with placental abruption, preterm labour and fetal loss; screen at every antenatal and ED contact.",
 "p": [
 "Pregnancy is a high-risk time for IPV. Ask."
 ],
@@ -528,8 +528,8 @@ null,
 ],
 "q": "Which presentation most suggests elder neglect?",
 "o": [
-"Bruise on the shin after a fall",
-"Severe pressure injuries, dehydration, malnutrition, poor hygiene, missed medications, and delay in seeking care in a dependent older person",
+"A bruise on the shin after a fall",
+"Pressure injuries, malnutrition and delayed care",
 "A single fracture with a clear mechanism",
 "A urinary tract infection"
 ],
@@ -540,7 +540,7 @@ null,
 "A fracture with a consistent mechanism doesn't suggest neglect.",
 "UTIs are common and don't indicate neglect alone."
 ],
-"e": "Rosen's describes physical, psychological, sexual and financial abuse, neglect and self-neglect. Neglect is the most common form.",
+"e": "Rosen's describes physical, psychological, sexual and financial abuse, neglect and self-neglect. Neglect is the most common form. Key point: Severe pressure injuries, dehydration, malnutrition, poor hygiene, missed medications, and delay in seeking care in a dependent older person.",
 "p": [
 "Bed sores + dehydration + a delay in coming in = think neglect."
 ],
@@ -560,10 +560,10 @@ null,
 ],
 "q": "An older patient with mild cognitive impairment says her son controls her bank account, she has no money for food, and he pressures her to sign documents. What is the appropriate ED action?",
 "o": [
-"It is a family matter outside the medical role",
-"Recognise likely financial abuse; assess capacity and safety, involve social work, and refer to elder abuse services (e.g. the state elder abuse helpline/Office of the Public Advocate); consider guardianship/administration applications",
+"It's a family matter outside medicine",
+"Likely financial abuse: assess and refer",
 "Ask the son for his view in front of her",
-"Discharge with the son"
+"Discharge her home with the son"
 ],
 "a": 1,
 "w": [
@@ -572,7 +572,7 @@ null,
 "Questioning the son in front of her is unsafe.",
 "Discharging her with the possible abuser is unsafe."
 ],
-"e": "Rosen's notes that financial abuse is common and often accompanies other forms. Australian jurisdictions vary in reporting requirements. Aged care has compulsory reporting under the Serious Incident Response Scheme.",
+"e": "Rosen's notes that financial abuse is common and often accompanies other forms. Australian jurisdictions vary in reporting requirements. Aged care has compulsory reporting under the Serious Incident Response Scheme. Key point: Recognise likely financial abuse; assess capacity and safety, involve social work, and refer to elder abuse services (e.g. the state elder abuse helpline/Office of the Public Advocate); consider guardianship/administration applications.",
 "p": [
 "No money for food + controlling son = financial abuse."
 ],
@@ -594,9 +594,9 @@ null,
 ],
 "q": "An aged care resident has unexplained bruising and a disclosure of rough handling by staff. What reporting applies in Australia?",
 "o": [
-"No reporting obligation if the resident has dementia",
-"The approved provider must report under the Serious Incident Response Scheme (SIRS) to the Aged Care Quality and Safety Commission (and police for unlawful/assault); ED clinicians should document, ensure safety, and inform the appropriate authorities per local policy",
-"Only family members can make a report",
+"No obligation if the resident has dementia",
+"The provider must report it under SIRS",
+"Only family members can report it",
 "Report only if there is a fracture"
 ],
 "a": 1,
@@ -606,7 +606,7 @@ null,
 "Providers and clinicians have obligations.",
 "Any reportable incident applies, not just a fracture."
 ],
-"e": "Rosen's elder abuse chapter discusses reporting requirements, which differ by jurisdiction. In Australia, SIRS has applied since 2021.",
+"e": "Rosen's elder abuse chapter discusses reporting requirements, which differ by jurisdiction. In Australia, SIRS has applied since 2021. Key point: The approved provider must report under the Serious Incident Response Scheme (SIRS) to the Aged Care Quality and Safety Commission (and police for unlawful/assault); ED clinicians should document, ensure safety, and inform the appropriate authorities per local policy.",
 "p": [
 "Abuse in aged care has to be reported (SIRS)."
 ],
@@ -627,10 +627,10 @@ null,
 ],
 "q": "A patient with a COPD exacerbation is on high-flow oxygen with SpO2 99% and becomes drowsy. What explains this and what is the management?",
 "o": [
-"Sepsis",
-"Oxygen-induced hypercapnia (V/Q mismatch, Haldane effect, reduced drive): titrate oxygen to SpO2 88–92%, check a blood gas, and start NIV if pH <7.35 with PaCO2 >45",
-"Stroke",
-"Give naloxone"
+"Sepsis: blood cultures and antibiotics",
+"Oxygen-induced hypercapnia: target 88–92%",
+"Stroke: urgent CT brain",
+"Opioid toxicity: give naloxone"
 ],
 "a": 1,
 "w": [
@@ -639,7 +639,7 @@ null,
 "Drowsiness on high-flow oxygen in COPD is hypercapnia until proven otherwise.",
 "Naloxone isn't indicated without opioid exposure."
 ],
-"e": "Rosen's discusses oxygen-induced hypercapnia in COPD. Titrated oxygen reduces mortality (Austin et al., BMJ 2010, a Tasmanian prehospital RCT).",
+"e": "Rosen's discusses oxygen-induced hypercapnia in COPD. Titrated oxygen reduces mortality (Austin et al., BMJ 2010, a Tasmanian prehospital RCT). Key point: Oxygen-induced hypercapnia (V/Q mismatch, Haldane effect, reduced drive): titrate oxygen to SpO2 88–92%, check a blood gas, and start NIV if pH <7.35 with PaCO2 >45.",
 "p": [
 "COPD: aim for 88–92%. High oxygen can make them narcotised."
 ],

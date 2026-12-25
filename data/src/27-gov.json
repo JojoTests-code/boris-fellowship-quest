@@ -105,10 +105,10 @@ null,
 ],
 "q": "Why is intention-to-treat analysis used in RCTs?",
 "o": [
-"To increase the treatment effect",
-"To preserve randomisation by analysing patients in the groups they were assigned, regardless of adherence or crossover",
-"To exclude dropouts",
-"To make results significant"
+"To increase the apparent treatment effect",
+"To preserve randomisation by analysing as assigned",
+"To exclude dropouts from the analysis",
+"To make the results statistically significant"
 ],
 "a": 1,
 "w": [
@@ -117,7 +117,7 @@ null,
 "Excluding them introduces bias.",
 "ITT is conservative and protects randomisation. It doesn't inflate significance."
 ],
-"e": "Per-protocol analysis may overestimate benefit. For non-inferiority trials, both ITT and per-protocol results are examined.",
+"e": "Per-protocol analysis may overestimate benefit. For non-inferiority trials, both ITT and per-protocol results are examined. Key point: To preserve randomisation by analysing patients in the groups they were assigned, regardless of adherence or crossover.",
 "p": [
 "Analyse as randomised."
 ],
@@ -137,8 +137,8 @@ null,
 ],
 "q": "An observational study finds coffee drinkers have more lung cancer. What is the likely explanation?",
 "o": [
-"Coffee causes cancer",
-"Confounding by smoking (associated with both coffee drinking and lung cancer)",
+"Coffee causes lung cancer",
+"Confounding by smoking",
 "Random error only",
 "Selection bias only"
 ],
@@ -149,7 +149,7 @@ null,
 "Possible but confounding is likely.",
 "Possible but not the main issue."
 ],
-"e": "Confounders are associated with both exposure and outcome. Randomisation balances known and unknown confounders; observational studies use adjustment, matching or stratification.",
+"e": "Confounders are associated with both exposure and outcome. Randomisation balances known and unknown confounders; observational studies use adjustment, matching or stratification. Key point: Confounding by smoking (associated with both coffee drinking and lung cancer).",
 "p": [
 "Randomisation is the cure for confounding."
 ],
@@ -169,7 +169,7 @@ null,
 "q": "A new test for appendicitis was validated in patients with obvious appendicitis vs healthy volunteers. What bias is likely?",
 "o": [
 "Recall bias",
-"Spectrum bias: sensitivity and specificity overestimated compared with real ED patients with undifferentiated pain",
+"Spectrum bias",
 "Lead-time bias",
 "Publication bias"
 ],
@@ -180,7 +180,7 @@ null,
 "Lead-time bias affects screening survival estimates.",
 "Publication bias affects which studies get reported, not test accuracy within a study."
 ],
-"e": "Diagnostic studies should use a consecutive sample of the target population with the same diagnostic uncertainty. Also consider verification (work-up) bias and incorporation bias.",
+"e": "Diagnostic studies should use a consecutive sample of the target population with the same diagnostic uncertainty. Also consider verification (work-up) bias and incorporation bias. Key point: Spectrum bias: sensitivity and specificity overestimated compared with real ED patients with undifferentiated pain.",
 "p": [
 "Test it on the patients you'd actually use it on."
 ],
@@ -200,10 +200,10 @@ null,
 ],
 "q": "A trial reports a relative risk of 0.85 (95% CI 0.70–1.03). What is the correct interpretation?",
 "o": [
-"Significant benefit",
-"Not statistically significant: the CI crosses 1; results are compatible with benefit or slight harm",
-"Proves no effect",
-"Significant harm"
+"A significant 15% benefit",
+"Not significant: the CI crosses 1",
+"It proves there is no effect",
+"A significant harm"
 ],
 "a": 1,
 "w": [
@@ -212,7 +212,7 @@ null,
 "Absence of evidence isn't evidence of absence.",
 "The point estimate favours benefit, and the CI includes 1, so no harm is shown."
 ],
-"e": "For ratios, the null value is 1; for differences, 0. CIs show the precision and range of plausible effects. Consider clinical significance too.",
+"e": "For ratios, the null value is 1; for differences, 0. CIs show the precision and range of plausible effects. Consider clinical significance too. Key point: Not statistically significant: the CI crosses 1; results are compatible with benefit or slight harm.",
 "p": [
 "Look at the whole interval, not just the p-value."
 ],
@@ -232,9 +232,9 @@ null,
 ],
 "q": "A small trial finds no difference between two treatments. What is a concern?",
 "o": [
-"Type I error",
-"Type II error (false negative) from inadequate power",
-"Confounding",
+"Type I error (false positive)",
+"Type II error from low power",
+"Confounding by indication",
 "Publication bias only"
 ],
 "a": 1,
@@ -244,7 +244,7 @@ null,
 "Randomisation should address.",
 "Publication bias affects the literature as a whole. The issue within this trial is power."
 ],
-"e": "Power = 1 − β (usually 80–90%). Power depends on sample size, effect size, variability and α. Underpowered trials may miss real effects.",
+"e": "Power = 1 − β (usually 80–90%). Power depends on sample size, effect size, variability and α. Underpowered trials may miss real effects. Key point: Type II error (false negative) from inadequate power.",
 "p": [
 "Small negative trials are often inconclusive."
 ],
@@ -264,10 +264,10 @@ null,
 ],
 "q": "What is key to interpreting a non-inferiority trial?",
 "o": [
-"P-value under 0.05 for superiority",
-"Whether the confidence interval for the difference stays within a pre-specified, clinically justified margin",
-"Using only ITT",
-"Large effect sizes"
+"A p-value under 0.05 for superiority",
+"Whether the CI stays within a pre-set margin",
+"Using intention-to-treat analysis only",
+"Large effect sizes in both arms"
 ],
 "a": 1,
 "w": [
@@ -276,7 +276,7 @@ null,
 "Per-protocol is also examined.",
 "They often show small or no differences. Large effects aren't required."
 ],
-"e": "Non-inferiority trials test whether a new treatment (often cheaper or safer) isn't unacceptably worse. A generous margin can mislead.",
+"e": "Non-inferiority trials test whether a new treatment (often cheaper or safer) isn't unacceptably worse. A generous margin can mislead. Key point: Whether the confidence interval for the difference stays within a pre-specified, clinically justified margin.",
 "p": [
 "Who chose the margin, and why?"
 ],
@@ -295,10 +295,10 @@ null,
 ],
 "q": "What is required before widely implementing a clinical decision rule?",
 "o": [
-"Derivation only",
-"Derivation, validation in a separate population, and ideally an impact analysis showing it changes practice and outcomes",
-"Expert opinion",
-"A single-centre audit"
+"Derivation in one large dataset only",
+"External validation and impact analysis",
+"Endorsement by expert consensus",
+"A single-centre audit of its use"
 ],
 "a": 1,
 "w": [
@@ -307,7 +307,7 @@ null,
 "Expert opinion is the lowest level of evidence. Rules need external validation and an impact analysis.",
 "A single-centre audit doesn't validate a rule's accuracy or impact in other settings."
 ],
-"e": "Levels of evidence for decision rules (McGinn): derivation, narrow validation, broad validation, impact analysis. Examples: Canadian CT Head Rule, PECARN.",
+"e": "Levels of evidence for decision rules (McGinn): derivation, narrow validation, broad validation, impact analysis. Examples: Canadian CT Head Rule, PECARN. Key point: Derivation, validation in a separate population, and ideally an impact analysis showing it changes practice and outcomes.",
 "p": [
 "Rules support, not replace, judgement."
 ],
@@ -326,10 +326,10 @@ null,
 ],
 "q": "What does Reason's Swiss cheese model describe?",
 "o": [
-"Individual blame",
-"Adverse events result when weaknesses in multiple layers of defence line up; latent system failures combine with active errors",
-"Random chance only",
-"Equipment failure only"
+"Errors are best explained by individual blame",
+"Errors occur when weaknesses in many defences line up",
+"Adverse events are due to random chance only",
+"Adverse events are due to equipment failure only"
 ],
 "a": 1,
 "w": [
@@ -338,7 +338,7 @@ null,
 "The model stresses that holes line up because of latent system conditions, not chance.",
 "It covers organisational, human and equipment layers, not only equipment."
 ],
-"e": "Rosen's discusses Reason's model in patient safety. Focus on strengthening system defences rather than blaming individuals.",
+"e": "Rosen's discusses Reason's model in patient safety. Focus on strengthening system defences rather than blaming individuals. Key point: Adverse events result when weaknesses in multiple layers of defence line up; latent system failures combine with active errors.",
 "p": [
 "Fix the system, support the person."
 ],
@@ -359,10 +359,10 @@ null,
 ],
 "q": "A patient was triaged as 'intoxicated' and their confusion was attributed to alcohol. Later, a subdural haematoma is found. What cognitive bias is this?",
 "o": [
-"Availability",
-"Anchoring and premature closure: locking onto an initial impression and stopping the search",
-"Hindsight bias",
-"Overconfidence only"
+"Availability heuristic only",
+"Anchoring and premature closure",
+"Hindsight bias by reviewers",
+"Overconfidence bias alone"
 ],
 "a": 1,
 "w": [
@@ -371,7 +371,7 @@ null,
 "Judging after the fact.",
 "Related but less specific."
 ],
-"e": "Rosen's discusses cognitive errors and heuristics. Strategies:\n- Diagnostic time-outs ('what else could this be?')\n- Considering the worst case\n- Being aware of triage labels ('diagnosis momentum')",
+"e": "Rosen's discusses cognitive errors and heuristics. Strategies:\n- Diagnostic time-outs ('what else could this be?')\n- Considering the worst case\n- Being aware of triage labels ('diagnosis momentum') Key point: Anchoring and premature closure: locking onto an initial impression and stopping the search.",
 "p": [
 "The drunk patient with a head injury is the classic trap."
 ],
@@ -391,10 +391,10 @@ null,
 ],
 "q": "During a resuscitation, the leader says 'Give 1 mg adrenaline.' What is closed-loop communication?",
 "o": [
-"Nurse gives it silently",
-"Directed instruction to a named person, who repeats it back, performs it, and confirms completion",
-"Shouting to the room",
-"Writing it down only"
+"The nurse gives it without saying anything",
+"A named person repeats it back and confirms",
+"Shouting the order to the whole room",
+"Writing the order down on the chart only"
 ],
 "a": 1,
 "w": [
@@ -403,7 +403,7 @@ null,
 "Undirected instructions get missed.",
 "Documentation doesn't close the loop between the leader and the person giving the drug."
 ],
-"e": "Closed-loop communication reduces errors in high-stakes settings. It's part of crisis resource management with leadership, situational awareness and resource use. Rosen's discusses teamwork.",
+"e": "Closed-loop communication reduces errors in high-stakes settings. It's part of crisis resource management with leadership, situational awareness and resource use. Rosen's discusses teamwork. Key point: Directed instruction to a named person, who repeats it back, performs it, and confirms completion.",
 "p": [
 "Name, task, read-back, done."
 ],
@@ -422,9 +422,9 @@ null,
 ],
 "q": "Which is true about interruptions in the ED?",
 "o": [
-"They have no effect",
-"They're frequent and associated with errors (e.g. medication errors); strategies include protected time and 'do not interrupt' zones",
-"They improve efficiency",
+"They have no effect on safety",
+"They're frequent and linked to errors",
+"They improve overall efficiency",
 "Only nurses are interrupted"
 ],
 "a": 1,
@@ -434,7 +434,7 @@ null,
 "Task-switching reduces efficiency and increases errors.",
 "Doctors are interrupted frequently too."
 ],
-"e": "Rosen's notes ED physicians are frequently interrupted, which contributes to error. Westbrook et al. (2010) linked interruptions to medication administration errors.",
+"e": "Rosen's notes ED physicians are frequently interrupted, which contributes to error. Westbrook et al. (2010) linked interruptions to medication administration errors. Key point: They're frequent and associated with errors (e.g. medication errors); strategies include protected time and 'do not interrupt' zones.",
 "p": [
 "Protect medication preparation time."
 ],
@@ -454,10 +454,10 @@ null,
 ],
 "q": "Your ED wants to improve time-to-antibiotics in sepsis. What is a PDSA approach?",
 "o": [
-"A single large change across the hospital",
-"Small, rapid cycles of change: plan, implement, measure (e.g. run charts), and adapt",
-"A randomised trial first",
-"Wait for a policy"
+"A single large hospital-wide change",
+"Small rapid cycles: plan, do, study, act",
+"A randomised trial before any change",
+"Wait for a state policy to be issued"
 ],
 "a": 1,
 "w": [
@@ -466,7 +466,7 @@ null,
 "Not required for QI.",
 "PDSA relies on small, rapid local tests of change, not waiting for top-down policy."
 ],
-"e": "The Model for Improvement asks: What are we trying to accomplish? How will we know a change is an improvement? What changes can we make? Use run charts to show change over time.",
+"e": "The Model for Improvement asks: What are we trying to accomplish? How will we know a change is an improvement? What changes can we make? Use run charts to show change over time. Key point: Small, rapid cycles of change: plan, implement, measure (e.g. run charts), and adapt.",
 "p": [
 "Small tests of change."
 ],
@@ -486,10 +486,10 @@ null,
 ],
 "q": "What is the main purpose of a root cause analysis after a serious adverse event?",
 "o": [
-"Identify who to discipline",
-"Identify system and process factors that contributed, and recommend changes to prevent recurrence",
-"Legal defence",
-"Media response"
+"Identify which staff to discipline",
+"Find system factors and prevent recurrence",
+"Prepare the hospital's legal defence",
+"Manage the media response"
 ],
 "a": 1,
 "w": [
@@ -498,7 +498,7 @@ null,
 "RCA is a systems-learning tool, not legal defence. Its findings are often privileged to encourage openness.",
 "Media management isn't its purpose."
 ],
-"e": "In Australia, RCAs for serious incidents are often statutorily privileged (e.g. NSW Health Administration Act). Focus on systems, with strong actions (e.g. forcing functions) rather than weak ones (e.g. education).",
+"e": "In Australia, RCAs for serious incidents are often statutorily privileged (e.g. NSW Health Administration Act). Focus on systems, with strong actions (e.g. forcing functions) rather than weak ones (e.g. education). Key point: Identify system and process factors that contributed, and recommend changes to prevent recurrence.",
 "p": [
 "Strong actions change systems; weak actions ask people to try harder."
 ],
@@ -518,10 +518,10 @@ null,
 ],
 "q": "In a just culture, how is an error due to a system-induced slip (e.g. look-alike drug ampoules) handled?",
 "o": [
-"Disciplinary action",
-"Console the person and fix the system; accountability is reserved for reckless behaviour",
-"Formal disciplinary review of the nurse",
-"Report to police"
+"Disciplinary action against the nurse",
+"Console the person and fix the system",
+"A formal performance review",
+"Report the nurse to police"
 ],
 "a": 1,
 "w": [
@@ -530,7 +530,7 @@ null,
 "System-induced slips aren't culpable. Discipline discourages reporting and leaves the hazard in place.",
 "A system-induced slip isn't reckless or criminal conduct."
 ],
-"e": "Just culture distinguishes human error (console), at-risk behaviour (coach) and reckless behaviour (sanction). Encourage incident reporting.",
+"e": "Just culture distinguishes human error (console), at-risk behaviour (coach) and reckless behaviour (sanction). Encourage incident reporting. Key point: Console the person and fix the system; accountability is reserved for reckless behaviour.",
 "p": [
 "Report the near misses: they're free lessons."
 ],
@@ -551,10 +551,10 @@ null,
 ],
 "q": "What distinguishes clinical audit from research?",
 "o": [
-"Audit needs full ethics approval always",
-"Audit measures practice against an established standard to improve care; research generates new knowledge. Low-risk QI often needs only local governance approval per NHMRC guidance",
-"They're identical",
-"Research doesn't need ethics"
+"Audit always needs full ethics approval",
+"Audit measures care against a standard",
+"They are identical activities",
+"Research doesn't need ethics review"
 ],
 "a": 1,
 "w": [
@@ -563,7 +563,7 @@ null,
 "Audit measures against a standard. Research generates new knowledge.",
 "Research needs ethics review."
 ],
-"e": "The NHMRC guide 'Ethical considerations in quality assurance and evaluation activities' (2014) helps decide when HREC review is needed.",
+"e": "The NHMRC guide 'Ethical considerations in quality assurance and evaluation activities' (2014) helps decide when HREC review is needed. Key point: Audit measures practice against an established standard to improve care; research generates new knowledge. Low-risk QI often needs only local governance approval per NHMRC guidance.",
 "p": [
 "Audit: are we doing what we should? Research: what should we do?"
 ],
@@ -582,10 +582,10 @@ null,
 ],
 "q": "Which is a right under the Australian Charter of Healthcare Rights?",
 "o": [
-"Right to any requested test",
-"Access, safety, respect, partnership, information, privacy, and the right to give feedback",
-"Right to choose any doctor in ED",
-"Right to free parking"
+"The right to any test requested",
+"Access, safety, respect and information",
+"The right to choose any ED doctor",
+"The right to free parking"
 ],
 "a": 1,
 "w": [
@@ -594,7 +594,7 @@ null,
 "ED care is allocated by clinical need, not patient choice of clinician.",
 "Not part of the Charter."
 ],
-"e": "The Charter (2nd ed, 2019) applies across Australian healthcare settings and supports NSQHS standards on partnering with consumers.",
+"e": "The Charter (2nd ed, 2019) applies across Australian healthcare settings and supports NSQHS standards on partnering with consumers. Key point: Access, safety, respect, partnership, information, privacy, and the right to give feedback.",
 "p": [
 "Patients can give feedback or complain."
 ],
@@ -614,10 +614,10 @@ null,
 ],
 "q": "Under Rogers v Whitaker (1992), what must a doctor disclose when obtaining consent?",
 "o": [
-"Only common risks",
-"Material risks: those a reasonable person in the patient's position would consider significant, or that this particular patient would consider significant",
+"Only the common risks of the procedure",
+"Material risks a reasonable patient would want to know",
 "Whatever other doctors usually disclose",
-"Only risks that a responsible body of doctors would disclose (the Bolam test)"
+"Only risks a responsible body of doctors would disclose"
 ],
 "a": 1,
 "w": [
@@ -626,7 +626,7 @@ null,
 "The Bolam principle was rejected for disclosure in Australia.",
 "Rogers v Whitaker rejected the Bolam standard for disclosure in Australia. The test is materiality to the patient."
 ],
-"e": "Rogers v Whitaker: a 1 in 14,000 risk of sympathetic ophthalmia was material to that patient. Consent must be voluntary, informed, specific, and given by someone with capacity.",
+"e": "Rogers v Whitaker: a 1 in 14,000 risk of sympathetic ophthalmia was material to that patient. Consent must be voluntary, informed, specific, and given by someone with capacity. Key point: Material risks: those a reasonable person in the patient's position would consider significant, or that this particular patient would consider significant.",
 "p": [
 "What would this patient want to know?"
 ],
@@ -648,9 +648,9 @@ null,
 "q": "A 15-year-old requests contraception without her parents' knowledge. What principle applies?",
 "o": [
 "Parental consent is always required under 18",
-"A minor can consent if they have sufficient understanding and maturity (Gillick competence); assess and document",
-"Refuse",
-"Inform parents automatically"
+"Gillick (mature minor) competence",
+"Refuse until she is 16",
+"Inform her parents automatically"
 ],
 "a": 1,
 "w": [
@@ -659,7 +659,7 @@ null,
 "Refusal ignores the mature-minor principle (Gillick competence) and may push the patient away from care.",
 "Breaches confidentiality unless safety concerns."
 ],
-"e": "Gillick v West Norfolk (1986) was adopted in Australia (Marion's case, 1992). Consider safeguarding: sexual abuse, age of partner, mandatory reporting obligations.",
+"e": "Gillick v West Norfolk (1986) was adopted in Australia (Marion's case, 1992). Consider safeguarding: sexual abuse, age of partner, mandatory reporting obligations. Key point: A minor can consent if they have sufficient understanding and maturity (Gillick competence); assess and document.",
 "p": [
 "Assess competence and safety."
 ],
@@ -680,10 +680,10 @@ null,
 ],
 "q": "An adult Jehovah's Witness with capacity refuses blood after major haemorrhage and has a valid advance directive. What is appropriate?",
 "o": [
-"Transfuse anyway when unconscious",
-"Respect the refusal; maximise alternatives (TXA, cell salvage, iron, erythropoiesis-stimulating agents, early surgery); clarify which fractions are acceptable",
-"Seek a court order",
-"Seek an urgent court order to transfuse"
+"Transfuse once she becomes unconscious",
+"Respect the refusal and maximise alternatives",
+"Seek a court order to override her",
+"Transfuse if her family agree"
 ],
 "a": 1,
 "w": [
@@ -692,7 +692,7 @@ null,
 "Not for a competent adult.",
 "Courts don't override a competent adult's valid refusal."
 ],
-"e": "Hunter and New England Area Health Service v A (2009): a valid advance refusal of treatment is binding. For children, emergency treatment can be lawfully given under child protection legislation.",
+"e": "Hunter and New England Area Health Service v A (2009): a valid advance refusal of treatment is binding. For children, emergency treatment can be lawfully given under child protection legislation. Key point: Respect the refusal; maximise alternatives (TXA, cell salvage, iron, erythropoiesis-stimulating agents, early surgery); clarify which fractions are acceptable.",
 "p": [
 "Ask specifically about albumin, cell salvage and other fractions."
 ],
@@ -712,10 +712,10 @@ null,
 ],
 "q": "An unconscious adult needs non-urgent treatment. There's no advance directive. Who can consent?",
 "o": [
-"The treating doctor alone",
-"The 'person responsible' under state guardianship law (e.g. guardian, spouse/partner, carer, close relative or friend), in order of priority",
-"Any hospital staff member",
-"Police"
+"The treating doctor alone, in all cases",
+"The 'person responsible' under guardianship law",
+"Any hospital staff member present",
+"The police, if the patient is unidentified"
 ],
 "a": 1,
 "w": [
@@ -724,7 +724,7 @@ null,
 "Hospital staff aren't substitute decision-makers.",
 "Police have no role in consent for medical treatment."
 ],
-"e": "Each state has a hierarchy (e.g. NSW Guardianship Act 1987, s 33A). Emergency treatment can proceed without consent under the doctrine of necessity.",
+"e": "Each state has a hierarchy (e.g. NSW Guardianship Act 1987, s 33A). Emergency treatment can proceed without consent under the doctrine of necessity. Key point: The 'person responsible' under state guardianship law (e.g. guardian, spouse/partner, carer, close relative or friend), in order of priority.",
 "p": [
 "Emergency treatment doesn't need consent; non-urgent treatment does."
 ],
@@ -745,10 +745,10 @@ null,
 ],
 "q": "When can a doctor disclose confidential information without consent?",
 "o": [
-"Whenever police ask",
-"When required by law (e.g. notifiable diseases, child protection), or to prevent a serious threat to life, health or safety",
-"Whenever family asks",
-"Only with a court order"
+"Whenever the police ask for the records",
+"When the law requires it, or to avert serious harm",
+"Whenever a family member asks for it",
+"Only once a court order is issued"
 ],
 "a": 1,
 "w": [
@@ -757,7 +757,7 @@ null,
 "Family requests don't override confidentiality without patient consent.",
 "Mandatory reporting and serious-threat exceptions allow disclosure without a court order."
 ],
-"e": "Australian Privacy Principles and state laws set exceptions. Disclose the minimum necessary and document.",
+"e": "Australian Privacy Principles and state laws set exceptions. Disclose the minimum necessary and document. Key point: When required by law (e.g. notifiable diseases, child protection), or to prevent a serious threat to life, health or safety.",
 "p": [
 "Minimum necessary, documented."
 ],
@@ -777,10 +777,10 @@ null,
 ],
 "q": "Which death in ED must be reported to the coroner?",
 "o": [
-"Expected death from known terminal cancer with a death certificate",
-"Unexpected death, violent or unnatural death, death from injury, or where the cause is unknown",
-"All deaths",
-"Deaths in patients over 90"
+"An expected death from known terminal cancer",
+"An unexpected, violent or unexplained death",
+"Every death in the ED",
+"Any death in a patient over 90"
 ],
 "a": 1,
 "w": [
@@ -789,7 +789,7 @@ null,
 "Expected deaths from natural causes under a doctor's care aren't reportable.",
 "Age itself isn't a reporting criterion."
 ],
-"e": "Each state's Coroners Act defines reportable deaths. Also: deaths after medical procedures that were unexpected, deaths in custody, and deaths of children in care. Don't remove lines or tubes if reportable.",
+"e": "Each state's Coroners Act defines reportable deaths. Also: deaths after medical procedures that were unexpected, deaths in custody, and deaths of children in care. Don't remove lines or tubes if reportable. Key point: Unexpected death, violent or unnatural death, death from injury, or where the cause is unknown.",
 "p": [
 "Leave tubes in."
 ],
@@ -809,10 +809,10 @@ null,
 ],
 "q": "A ventilated patient has catastrophic brain injury. What is best practice regarding organ donation?",
 "o": [
-"Don't raise it",
-"Early referral to the DonateLife team, with separation of the donation conversation from treating clinicians where possible",
-"Ask the family immediately in ED",
-"Only if the patient carries a card"
+"Don't raise donation at all",
+"Early referral to the DonateLife team",
+"Ask the family immediately in the ED",
+"Only if the patient carries a donor card"
 ],
 "a": 1,
 "w": [
@@ -821,7 +821,7 @@ null,
 "Specialist conversations improve consent rates.",
 "Check the Australian Organ Donor Register."
 ],
-"e": "DonateLife coordinates donation. Early referral supports the family. Brain death and circulatory death pathways exist.",
+"e": "DonateLife coordinates donation. Early referral supports the family. Brain death and circulatory death pathways exist. Key point: Early referral to the DonateLife team, with separation of the donation conversation from treating clinicians where possible.",
 "p": [
 "Refer early; don't ask yourself."
 ],
@@ -841,9 +841,9 @@ null,
 ],
 "q": "A non-English speaking patient needs consent for a procedure. Their 12-year-old son offers to interpret. What should you do?",
 "o": [
-"Use the son",
-"Use a professional interpreter (on-site or via TIS National phone/video)",
-"Use gestures",
+"Use the son to interpret",
+"Use a professional interpreter",
+"Use gestures and diagrams",
 "Proceed without consent"
 ],
 "a": 1,
@@ -853,7 +853,7 @@ null,
 "Gestures can't convey material risks, so consent wouldn't be valid.",
 "Proceeding without valid consent, outside an emergency, is unlawful."
 ],
-"e": "Professional interpreters reduce errors and improve outcomes. TIS National is free for medical practitioners in Australia. Document interpreter use.",
+"e": "Professional interpreters reduce errors and improve outcomes. TIS National is free for medical practitioners in Australia. Document interpreter use. Key point: Use a professional interpreter (on-site or via TIS National phone/video).",
 "p": [
 "Family isn't a substitute for an interpreter."
 ],
@@ -874,10 +874,10 @@ null,
 ],
 "q": "What is cultural safety in Australian healthcare?",
 "o": [
-"Learning facts about cultures",
-"Clinicians critically reflecting on their own biases and power, with safety defined by the patient's experience; involving Aboriginal Liaison Officers and Aboriginal health workers",
-"Treating everyone the same",
-"A one-off training"
+"Learning the beliefs and customs of each culture group",
+"Reflecting on your own bias; the patient judges safety",
+"Treating every patient in exactly the same way",
+"Completing a one-off cultural training module"
 ],
 "a": 1,
 "w": [
@@ -886,7 +886,7 @@ null,
 "Equality isn't equity.",
 "Cultural safety is ongoing reflective practice defined by the patient's experience, not a one-off course."
 ],
-"e": "AHPRA's definition of cultural safety (2019) and the Medical Board's code of conduct. Aboriginal and Torres Strait Islander people take their own discharge against medical advice at higher rates, often due to culturally unsafe care.",
+"e": "AHPRA's definition of cultural safety (2019) and the Medical Board's code of conduct. Aboriginal and Torres Strait Islander people take their own discharge against medical advice at higher rates, often due to culturally unsafe care. Key point: Clinicians critically reflecting on their own biases and power, with safety defined by the patient's experience; involving Aboriginal Liaison Officers and Aboriginal health workers.",
 "p": [
 "Offer Aboriginal Liaison Officer involvement."
 ],
@@ -906,9 +906,9 @@ null,
 ],
 "q": "A woman with facial injuries says she 'walked into a door' and her partner answers questions for her. What is appropriate?",
 "o": [
-"Accept the explanation",
-"Speak to her alone, ask directly and non-judgementally about violence, ask about strangulation, assess safety, document carefully, and offer support services (e.g. 1800RESPECT)",
-"Confront the partner",
+"Accept the explanation and treat the injuries",
+"Speak to her alone and ask directly about violence",
+"Confront the partner about the injuries",
 "Call police against her wishes in all cases"
 ],
 "a": 1,
@@ -918,7 +918,7 @@ null,
 "Confronting the partner can increase the danger to her.",
 "Adults with capacity decide (mandatory reporting varies; children at risk must be reported)."
 ],
-"e": "Rosen's describes IPV screening. Non-fatal strangulation is a strong predictor of future homicide. Ask about children in the home.",
+"e": "Rosen's describes IPV screening. Non-fatal strangulation is a strong predictor of future homicide. Ask about children in the home. Key point: Speak to her alone, ask directly and non-judgementally about violence, ask about strangulation, assess safety, document carefully, and offer support services (e.g. 1800RESPECT).",
 "p": [
 "Ask about strangulation: it predicts homicide."
 ],
@@ -937,10 +937,10 @@ null,
 ],
 "q": "A 4-month-old has a bruise on the ear. Parents give no explanation. What is the concern?",
 "o": [
-"Normal",
-"Sentinel injury: bruising in non-mobile infants or on the TEN-4 sites (torso, ears, neck) suggests abuse; skeletal survey, child protection and paediatric review",
-"Coagulopathy only",
-"Birthmark"
+"A normal finding in infants",
+"A sentinel injury suggesting abuse",
+"An underlying coagulopathy only",
+"A congenital birthmark"
 ],
 "a": 1,
 "w": [
@@ -949,7 +949,7 @@ null,
 "Consider, but don't miss abuse.",
 "Birthmarks are present from birth and don't explain a new bruise on the ear."
 ],
-"e": "Rosen's describes bruising patterns. 'Those who don't cruise rarely bruise.' TEN-4-FACESp rule. Classic metaphyseal lesions and posterior rib fractures are highly specific. Mandatory reporting applies.",
+"e": "Rosen's describes bruising patterns. 'Those who don't cruise rarely bruise.' TEN-4-FACESp rule. Classic metaphyseal lesions and posterior rib fractures are highly specific. Mandatory reporting applies. Key point: Sentinel injury: bruising in non-mobile infants or on the TEN-4 sites (torso, ears, neck) suggests abuse; skeletal survey, child protection and paediatric review.",
 "p": [
 "A bruise on a baby is never 'just a bruise'."
 ],
@@ -970,10 +970,10 @@ null,
 ],
 "q": "A 3-month-old with suspected physical abuse has a normal initial skeletal survey, but concern remains high. What further imaging step can reveal occult fractures?",
 "o": [
-"No further imaging; a normal survey excludes fractures",
-"Repeat the skeletal survey about 2 weeks later (healing callus makes subtle fractures visible), or a radionuclide bone scan",
+"None; a normal survey excludes fractures",
+"Repeat the skeletal survey in about 2 weeks",
 "A single chest X-ray only",
-"Ultrasound of every long bone in the ED"
+"Ultrasound of every long bone"
 ],
 "a": 1,
 "w": [
@@ -982,7 +982,7 @@ null,
 "A chest X-ray alone misses many abusive fractures, including metaphyseal lesions.",
 "Ultrasound isn't a validated substitute for a skeletal survey in suspected abuse."
 ],
-"e": "Rosen's notes that some injuries, such as rib fractures, may not be visible initially. When concern for skeletal injury remains high, a repeat skeletal survey about 2 weeks later may show callus formation. Alternatively, do a radionuclide bone scan if the survey is negative. Screen for occult abdominal injury with urinalysis, LFTs, amylase and lipase. Notify child protection services whatever the imaging shows if the concern is reasonable.",
+"e": "Rosen's notes that some injuries, such as rib fractures, may not be visible initially. When concern for skeletal injury remains high, a repeat skeletal survey about 2 weeks later may show callus formation. Alternatively, do a radionuclide bone scan if the survey is negative. Screen for occult abdominal injury with urinalysis, LFTs, amylase and lipase. Notify child protection services whatever the imaging shows if the concern is reasonable. Key point: Repeat the skeletal survey about 2 weeks later (healing callus makes subtle fractures visible), or a radionuclide bone scan.",
 "p": [
 "Normal first skeletal survey + high concern: repeat it at 2 weeks."
 ],
@@ -1001,10 +1001,10 @@ null,
 ],
 "q": "Which is a form of elder abuse?",
 "o": [
-"Falls only",
-"Physical, psychological, sexual, financial abuse, and neglect",
-"Dementia",
-"Ageing"
+"Falls at home",
+"Financial abuse or neglect",
+"A diagnosis of dementia",
+"Ageing itself"
 ],
 "a": 1,
 "w": [
@@ -1013,7 +1013,7 @@ null,
 "Dementia is a risk factor for abuse, not a form of it.",
 "Ageing is a risk factor for abuse, not a form of it."
 ],
-"e": "Rosen's describes elder abuse types and warning signs: unexplained injuries, delays in seeking care, poor hygiene, pressure sores, dehydration, inconsistent stories. Most abusers are family members. In Australia, aged care providers have mandatory reporting (Serious Incident Response Scheme).",
+"e": "Rosen's describes elder abuse types and warning signs: unexplained injuries, delays in seeking care, poor hygiene, pressure sores, dehydration, inconsistent stories. Most abusers are family members. In Australia, aged care providers have mandatory reporting (Serious Incident Response Scheme). Key point: Physical, psychological, sexual, financial abuse, and neglect.",
 "p": [
 "Financial abuse is common."
 ],
@@ -1032,10 +1032,10 @@ null,
 ],
 "q": "A patient with a gunshot wound needs resuscitation. What should be done regarding forensic evidence?",
 "o": [
-"Cut through the bullet holes to remove clothing quickly",
-"Prioritise care, but cut clothing around (not through) bullet holes, bag clothes separately in paper, describe wounds rather than labelling entry/exit, and maintain chain of custody",
-"Wash all wounds",
-"Throw away clothing"
+"Cut through the bullet holes to save time",
+"Cut around bullet holes and bag clothes in paper",
+"Wash all wounds before documenting them",
+"Throw away the clothing"
 ],
 "a": 1,
 "w": [
@@ -1044,7 +1044,7 @@ null,
 "Scrubbing wounds before documentation destroys gunshot residue and wound characteristics.",
 "Clothing should be bagged separately in paper bags for police."
 ],
-"e": "Rosen's describes forensic evidence preservation. Wound descriptions are often wrong about entry vs exit; describe and photograph them.",
+"e": "Rosen's describes forensic evidence preservation. Wound descriptions are often wrong about entry vs exit; describe and photograph them. Key point: Prioritise care, but cut clothing around (not through) bullet holes, bag clothes separately in paper, describe wounds rather than labelling entry/exit, and maintain chain of custody.",
 "p": [
 "Paper bags, not plastic."
 ],
@@ -1096,9 +1096,9 @@ null,
 "q": "Contaminated patients from a chemical incident are arriving. What is the priority?",
 "o": [
 "Bring them straight into resus",
-"Decontaminate outside the ED (remove clothing: most decontamination), staff in appropriate PPE, and life-saving interventions as needed",
-"Bring them straight into resus and decontaminate later",
-"Wash with bleach full strength"
+"Decontaminate outside the ED with staff in PPE",
+"Resuscitate inside, decontaminate later",
+"Wash them with full-strength bleach"
 ],
 "a": 1,
 "w": [
@@ -1107,7 +1107,7 @@ null,
 "Bringing contaminated patients in exposes staff and can close the ED.",
 "Full-strength bleach injures skin. Use water with or without mild soap."
 ],
-"e": "Rosen's describes decontamination. Disrobing removes most contamination. Nerve agents need atropine and pralidoxime (may be given before full decontamination).",
+"e": "Rosen's describes decontamination. Disrobing removes most contamination. Nerve agents need atropine and pralidoxime (may be given before full decontamination). Key point: Decontaminate outside the ED (remove clothing: most decontamination), staff in appropriate PPE, and life-saving interventions as needed.",
 "p": [
 "Disrobe = decontaminate."
 ],
@@ -1127,10 +1127,10 @@ null,
 ],
 "q": "After a chlorine gas release, several people have eye irritation, cough and wheeze. What is the mainstay of management?",
 "o": [
-"A specific antidote given to all exposed",
-"Removal from the source, decontamination, airway support, bronchodilators and eye irrigation; observe for delayed pulmonary oedema",
-"Atropine and pralidoxime",
-"Hydroxocobalamin"
+"A specific antidote given to everyone exposed",
+"Remove from source and support the airway",
+"Atropine and pralidoxime for all",
+"Hydroxocobalamin 5 g IV"
 ],
 "a": 1,
 "w": [
@@ -1139,7 +1139,7 @@ null,
 "Atropine and oximes are for nerve agents, which cause a cholinergic syndrome.",
 "Hydroxocobalamin is for cyanide."
 ],
-"e": "Rosen's describes pulmonary or choking agents (phosgene and chlorine) causing inflammation of the eyes, airway and lungs. Chlorine is more water-soluble and irritates the upper airway early. Phosgene is less soluble and can cause delayed pulmonary oedema hours later. Treatment is supportive: remove from the source, decontaminate, maintain the airway, give bronchodilators and oxygen, and irrigate the eyes.",
+"e": "Rosen's describes pulmonary or choking agents (phosgene and chlorine) causing inflammation of the eyes, airway and lungs. Chlorine is more water-soluble and irritates the upper airway early. Phosgene is less soluble and can cause delayed pulmonary oedema hours later. Treatment is supportive: remove from the source, decontaminate, maintain the airway, give bronchodilators and oxygen, and irrigate the eyes. Key point: Removal from the source, decontamination, airway support, bronchodilators and eye irrigation; observe for delayed pulmonary oedema.",
 "p": [
 "Chlorine/phosgene: no antidote; supportive care and watch for late pulmonary oedema."
 ],
@@ -1158,10 +1158,10 @@ null,
 ],
 "q": "A hospital activates its disaster plan. What is a key early step?",
 "o": [
-"Business as usual",
-"Establish incident command (clear roles), create surge capacity (discharge, cancel elective activity), and communicate with ambulance and health services",
-"Every doctor to the ambulance bay",
-"Close the ED"
+"Continue business as usual until patients arrive",
+"Establish incident command and surge capacity",
+"Send every doctor to the ambulance bay",
+"Close the ED to all new patients"
 ],
 "a": 1,
 "w": [
@@ -1170,7 +1170,7 @@ null,
 "Undirected response is chaotic.",
 "The ED is central to the response. Closing it isn't appropriate."
 ],
-"e": "Rosen's describes incident command systems and surge capacity. In Australia, AIIMS-based structures and state health emergency plans apply.",
+"e": "Rosen's describes incident command systems and surge capacity. In Australia, AIIMS-based structures and state health emergency plans apply. Key point: Establish incident command (clear roles), create surge capacity (discharge, cancel elective activity), and communicate with ambulance and health services.",
 "p": [
 "Know your role card."
 ],
@@ -1190,9 +1190,9 @@ null,
 ],
 "q": "An ED registrar is exhausted, irritable and making minor errors. What is the best response?",
 "o": [
-"Take no action unless an error causes harm",
-"Supportive conversation; encourage leave, GP, and confidential services (e.g. Doctors' Health Advisory Service, employee assistance); address rostering and workload",
-"Report to AHPRA immediately",
+"No action unless an error causes harm",
+"A private, supportive conversation",
+"Report them to AHPRA immediately",
 "Tell them to toughen up"
 ],
 "a": 1,
@@ -1202,7 +1202,7 @@ null,
 "Not appropriate unless substantial risk to the public.",
 "Dismissive responses worsen burnout and discourage help-seeking."
 ],
-"e": "Burnout is common in emergency medicine. ACEM has wellbeing resources. Mandatory notification thresholds are high when the practitioner is seeking treatment.",
+"e": "Burnout is common in emergency medicine. ACEM has wellbeing resources. Mandatory notification thresholds are high when the practitioner is seeking treatment. Key point: Supportive conversation; encourage leave, GP, and confidential services (e.g. Doctors' Health Advisory Service, employee assistance); address rostering and workload.",
 "p": [
 "Look after each other."
 ],
@@ -1221,9 +1221,9 @@ null,
 ],
 "q": "A colleague posts a de-identified photo of an unusual ED case on social media with a joke. What is the issue?",
 "o": [
-"Fine if no name",
-"Risk of identification and breach of privacy; unprofessional conduct; obtain consent and use institutional channels",
-"Fine if funny",
+"It's fine if no name is shown",
+"Risk of identification and a privacy breach",
+"It's fine if the joke is kind",
 "Only a problem if the patient complains"
 ],
 "a": 1,
@@ -1233,7 +1233,7 @@ null,
 "Humour doesn't excuse a privacy breach. Rare cases can be identifiable despite de-identification.",
 "Professional and privacy obligations apply whether or not anyone complains."
 ],
-"e": "AHPRA's social media guidance (2019 and updates) and the Medical Board's code of conduct apply.",
+"e": "AHPRA's social media guidance (2019 and updates) and the Medical Board's code of conduct apply. Key point: Risk of identification and breach of privacy; unprofessional conduct; obtain consent and use institutional channels.",
 "p": [
 "If you wouldn't say it to the patient, don't post it."
 ],

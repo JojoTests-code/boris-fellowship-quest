@@ -12,9 +12,9 @@
 "q": "A patient with a penetrating neck wound has an enlarging haematoma, voice change and early stridor. What is the most appropriate airway strategy?",
 "o": [
 "Observe until stridor becomes severe",
-"Secure the airway early in a controlled setting by the most experienced operator, with a surgical airway set up",
+"Secure the airway early, surgical airway ready",
 "Insert a nasopharyngeal airway and wait",
-"Probe the wound in ED to see whether it is deep"
+"Probe the wound to see if it's deep"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "An NPA doesn't bypass laryngeal distortion and may provoke bleeding.",
 "Probing can dislodge clot and cause uncontrolled haemorrhage; don't probe neck wounds in ED."
 ],
-"e": "An expanding haematoma is a hard sign of vascular injury. Rosen's notes that it may distort and compromise the airway, and warns that releasing a tamponaded cervical haematoma during intubation can be devastating. Early airway control by an experienced operator is preferred, with double set-up for surgical airway and the surgeon present. Don't probe or explore wounds in ED.",
+"e": "An expanding haematoma is a hard sign of vascular injury. Rosen's notes that it may distort and compromise the airway, and warns that releasing a tamponaded cervical haematoma during intubation can be devastating. Early airway control by an experienced operator is preferred, with double set-up for surgical airway and the surgeon present. Don't probe or explore wounds in ED. Key point: Secure the airway early in a controlled setting by the most experienced operator, with a surgical airway set up.",
 "p": [
 "Expanding neck haematoma: intubate early, with the neck prepped for surgery."
 ],
@@ -45,9 +45,9 @@ null,
 "q": "A patient who survived non-fatal strangulation by a partner has neck pain, petechiae above the ligature mark and hoarseness, but is now well. What is important?",
 "o": [
 "Discharge with analgesia",
-"Recognise high risk: assess airway (laryngeal injury, delayed oedema), consider CT angiography of the neck for carotid/vertebral dissection, observe, and address IPV (non-fatal strangulation strongly predicts future homicide); document carefully",
-"Only a soft-tissue X-ray",
-"No imaging needed if GCS is 15 and the voice is normal"
+"High risk: assess airway, CTA neck, safety plan",
+"A soft-tissue neck X-ray only",
+"No imaging if GCS 15 and voice normal"
 ],
 "a": 1,
 "w": [
@@ -56,7 +56,7 @@ null,
 "Soft-tissue films are insensitive. CTA is needed for vascular injury.",
 "Vascular injury can present late with stroke."
 ],
-"e": "Rosen's discusses strangulation and hanging injuries: laryngotracheal injury, vascular injury, hypoxic brain injury. Non-fatal strangulation is a criminal offence in all Australian states.",
+"e": "Rosen's discusses strangulation and hanging injuries: laryngotracheal injury, vascular injury, hypoxic brain injury. Non-fatal strangulation is a criminal offence in all Australian states. Key point: Recognise high risk: assess airway (laryngeal injury, delayed oedema), consider CT angiography of the neck for carotid/vertebral dissection, observe, and address IPV (non-fatal strangulation strongly predicts future homicide); document carefully.",
 "p": [
 "Strangulation: image the vessels, watch the airway, ask about safety."
 ],
@@ -78,9 +78,9 @@ null,
 "q": "After a direct blow to the anterior neck, a patient has hoarseness, subcutaneous emphysema and pain on phonation. What is the safest airway plan if intervention is needed?",
 "o": [
 "Blind nasal intubation",
-"Awake fibreoptic (or careful video) intubation in theatre with surgical airway set-up and ENT/anaesthesia; avoid blind passage that may create a false passage or complete transection; tracheostomy below the injury may be required",
+"Awake fibreoptic intubation in theatre",
 "Cricothyroidotomy in all cases",
-"Laryngeal mask airway"
+"A laryngeal mask airway"
 ],
 "a": 1,
 "w": [
@@ -89,7 +89,7 @@ null,
 "Not when the injury involves the larynx itself.",
 "Inadequate and risky."
 ],
-"e": "Rosen's notes that laryngotracheal injury may have subtle signs and that the airway can deteriorate rapidly. Get CT once the airway is secure.",
+"e": "Rosen's notes that laryngotracheal injury may have subtle signs and that the airway can deteriorate rapidly. Get CT once the airway is secure. Key point: Awake fibreoptic (or careful video) intubation in theatre with surgical airway set-up and ENT/anaesthesia; avoid blind passage that may create a false passage or complete transection; tracheostomy below the injury may be required.",
 "p": [
 "Hoarse with surgical emphysema after a neck blow: plan the airway with the experts."
 ],
@@ -110,9 +110,9 @@ null,
 "q": "A patient with a pelvic fracture and gross haematuria needs evaluation of the bladder. What is the investigation of choice and how is management determined?",
 "o": [
 "Non-contrast CT",
-"CT cystography (retrograde filling with ≥300 mL dilute contrast; passive filling from IV contrast is inadequate); extraperitoneal rupture is usually managed with catheter drainage, while intraperitoneal rupture requires surgical repair",
-"Ultrasound only",
-"IVP"
+"CT cystography",
+"Bladder ultrasound",
+"IV pyelogram"
 ],
 "a": 1,
 "w": [
@@ -121,7 +121,7 @@ null,
 "Ultrasound can't exclude bladder rupture.",
 "IVP is outdated and insensitive for bladder injury."
 ],
-"e": "Rosen's describes cystography for bladder injury and the distinction between intraperitoneal and extraperitoneal rupture. Intraperitoneal rupture can cause urinary ascites and pseudo-renal failure.",
+"e": "Rosen's describes cystography for bladder injury and the distinction between intraperitoneal and extraperitoneal rupture. Intraperitoneal rupture can cause urinary ascites and pseudo-renal failure. Key point: CT cystography (retrograde filling with ≥300 mL dilute contrast; passive filling from IV contrast is inadequate); extraperitoneal rupture is usually managed with catheter drainage, while intraperitoneal rupture requires surgical repair.",
 "p": [
 "Pelvic fracture + gross haematuria = CT cystogram."
 ],
@@ -142,10 +142,10 @@ null,
 ],
 "q": "A haemodynamically stable patient has a grade IV renal laceration with contrast extravasation on CT. What is the most likely management?",
 "o": [
-"Nephrectomy",
-"Non-operative management in a trauma centre with angioembolisation if active bleeding, serial Hb, and urology input; surgery for haemodynamic instability",
-"Discharge with urology follow-up, as the patient is stable",
-"Retrograde pyelogram only"
+"An emergency nephrectomy",
+"Non-operative care ± embolisation",
+"Discharge with urology follow-up",
+"A retrograde pyelogram only"
 ],
 "a": 1,
 "w": [
@@ -154,7 +154,7 @@ null,
 "Active extravasation needs admission and IR.",
 "Not the definitive approach."
 ],
-"e": "Rosen's discusses renal trauma imaging and management. The trend is strongly towards non-operative and IR-based management of most injuries in stable patients.",
+"e": "Rosen's discusses renal trauma imaging and management. The trend is strongly towards non-operative and IR-based management of most injuries in stable patients. Key point: Non-operative management in a trauma centre with angioembolisation if active bleeding, serial Hb, and urology input; surgery for haemodynamic instability.",
 "p": [
 "Stable renal laceration: angioembolise rather than operate."
 ],
@@ -175,7 +175,7 @@ null,
 "q": "During intercourse a man felt a 'snap', followed by rapid detumescence and an 'aubergine' deformity of the penis. What is the management?",
 "o": [
 "Ice and discharge",
-"Urgent urological surgical repair of the tunica albuginea (and assessment for urethral injury, e.g. blood at meatus or inability to void)",
+"Urgent surgical repair",
 "Oral NSAIDs",
 "Ultrasound in 2 weeks"
 ],
@@ -186,7 +186,7 @@ null,
 "Penile fracture needs urgent surgery.",
 "Delay worsens erectile outcome."
 ],
-"e": "Rosen's describes penile fracture as a surgical emergency. Concomitant urethral injury occurs in a minority.",
+"e": "Rosen's describes penile fracture as a surgical emergency. Concomitant urethral injury occurs in a minority. Key point: Urgent urological surgical repair of the tunica albuginea (and assessment for urethral injury, e.g. blood at meatus or inability to void).",
 "p": [
 "Snap + aubergine = surgery today."
 ],
@@ -206,9 +206,9 @@ null,
 ],
 "q": "After a gunshot wound to the thigh, the patient has palpable pedal pulses and no hard signs. What screening test is recommended?",
 "o": [
-"No further testing; palpable pulses exclude injury",
-"Arterial pressure index (injured limb systolic/brachial systolic); API <0.9 warrants CT angiography",
-"MRI",
+"None: pulses exclude injury",
+"Arterial pressure index",
+"MRI of the thigh",
 "Venography"
 ],
 "a": 1,
@@ -218,7 +218,7 @@ null,
 "MRI isn't the screening test.",
 "Venography doesn't assess arterial injury."
 ],
-"e": "Rosen's describes the API, and its sensitivity and specificity, in screening for arterial injury after penetrating limb trauma. An API of 0.9 or more has a high negative predictive value.",
+"e": "Rosen's describes the API, and its sensitivity and specificity, in screening for arterial injury after penetrating limb trauma. An API of 0.9 or more has a high negative predictive value. Key point: Arterial pressure index (injured limb systolic/brachial systolic); API <0.9 warrants CT angiography.",
 "p": [
 "Palpable pulses aren't enough. Measure the API."
 ],
@@ -239,9 +239,9 @@ null,
 ],
 "q": "A knee dislocation reduced spontaneously before arrival. Pedal pulses are present. What is required?",
 "o": [
-"No vascular assessment needed as pulses are present",
-"Assessment for popliteal artery injury regardless of pulses: serial examination plus API (ABI); CT angiography if API <0.9 or any abnormal finding; vascular surgery if ischaemic (revascularisation within 6–8 hours)",
-"MRI only",
+"Nothing, as pulses are present",
+"Assess the popliteal artery (ABI ± CTA)",
+"An MRI of the knee only",
 "Discharge in a splint"
 ],
 "a": 1,
@@ -251,7 +251,7 @@ null,
 "Does not address the vascular risk.",
 "Popliteal artery injury can occur despite pulses."
 ],
-"e": "Rosen's notes the high rate of popliteal artery injury with knee dislocations, including those that reduce spontaneously. Amputation rates rise sharply after 8 hours of ischaemia.",
+"e": "Rosen's notes the high rate of popliteal artery injury with knee dislocations, including those that reduce spontaneously. Amputation rates rise sharply after 8 hours of ischaemia. Key point: Assessment for popliteal artery injury regardless of pulses: serial examination plus API (ABI); CT angiography if API <0.9 or any abnormal finding; vascular surgery if ischaemic (revascularisation within 6–8 hours).",
 "p": [
 "Any knee dislocation, even if reduced: check the ABI."
 ],
@@ -273,10 +273,10 @@ null,
 ],
 "q": "A patient has life-threatening arterial bleeding from a forearm amputation that is not controlled by direct pressure. What is correct about tourniquet use?",
 "o": [
-"Tourniquets are contraindicated in civilian trauma",
-"Apply a commercial tourniquet proximal to the wound, tightened until bleeding stops and distal pulse is absent; note the time; risks of ischaemia are low if under 2 hours; do not loosen intermittently",
-"Apply loosely to allow venous return",
-"Use only after 30 minutes of pressure"
+"Tourniquets are contraindicated",
+"Apply a tourniquet proximal to the wound",
+"Apply it loosely for venous return",
+"Only after 30 minutes of pressure"
 ],
 "a": 1,
 "w": [
@@ -285,7 +285,7 @@ null,
 "Venous tourniquets worsen bleeding.",
 "Delays haemorrhage control."
 ],
-"e": "Rosen's discusses tourniquets in vascular extremity injury. Haemorrhage is the leading cause of preventable trauma death.",
+"e": "Rosen's discusses tourniquets in vascular extremity injury. Haemorrhage is the leading cause of preventable trauma death. Key point: Apply a commercial tourniquet proximal to the wound, tightened until bleeding stops and distal pulse is absent; note the time; risks of ischaemia are low if under 2 hours; do not loosen intermittently.",
 "p": [
 "Bleeding limb: tourniquet early, tight, and timed."
 ],
@@ -306,9 +306,9 @@ null,
 "q": "Six hours after repair of a popliteal artery injury, a patient has increasing calf pain and tense swelling. What is the most likely complication?",
 "o": [
 "Deep vein thrombosis only",
-"Reperfusion compartment syndrome, which needs urgent fasciotomy",
-"Graft infection",
-"Expected post-operative pain; give more opioid"
+"Reperfusion compartment syndrome",
+"Early graft infection",
+"Expected post-operative pain"
 ],
 "a": 1,
 "w": [
@@ -317,7 +317,7 @@ null,
 "Graft infection occurs days later with fever and wound signs.",
 "Escalating analgesia needs after revascularisation is a warning sign, not expected pain."
 ],
-"e": "Rosen's describes reperfusion injury after restoration of arterial flow to an ischaemic limb: oxygen free radicals and capillary leak cause oedema within closed fascial compartments. Monitor compartment pressures after repair and reperfusion, and the need for fasciotomy is high. Watch also for hyperkalaemia, acidosis and myoglobinuria. Many surgeons do prophylactic fasciotomy after prolonged ischaemia.",
+"e": "Rosen's describes reperfusion injury after restoration of arterial flow to an ischaemic limb: oxygen free radicals and capillary leak cause oedema within closed fascial compartments. Monitor compartment pressures after repair and reperfusion, and the need for fasciotomy is high. Watch also for hyperkalaemia, acidosis and myoglobinuria. Many surgeons do prophylactic fasciotomy after prolonged ischaemia. Key point: Reperfusion compartment syndrome, which needs urgent fasciotomy.",
 "p": [
 "After revascularisation, think compartment syndrome."
 ],
@@ -338,7 +338,7 @@ null,
 "q": "A 45-year-old felt a pop in the antecubital fossa while lifting, with weakness of supination and a positive hook test. What is appropriate?",
 "o": [
 "Conservative management only",
-"Likely distal biceps tendon rupture: early orthopaedic referral (ideally repair within 2–3 weeks for active patients), as delayed repair is harder and supination strength is lost",
+"Distal biceps rupture: early referral",
 "Steroid injection",
 "Sling and review in 6 weeks"
 ],
@@ -349,7 +349,7 @@ null,
 "Steroid injection is inappropriate for an acute tendon rupture.",
 "By 6 weeks, retraction makes repair difficult."
 ],
-"e": "Rosen's describes distal biceps rupture and the need for early referral. The hook test is sensitive. MRI or ultrasound confirms the diagnosis.",
+"e": "Rosen's describes distal biceps rupture and the need for early referral. The hook test is sensitive. MRI or ultrasound confirms the diagnosis. Key point: Likely distal biceps tendon rupture: early orthopaedic referral (ideally repair within 2–3 weeks for active patients), as delayed repair is harder and supination strength is lost.",
 "p": [
 "Pop in the elbow crease + weak supination = distal biceps. Refer early."
 ],
@@ -370,7 +370,7 @@ null,
 "q": "After a heavy blow to the shoulder, a rugby player has medial clavicle pain, dysphagia and a hollow at the sternoclavicular joint. What is the concern and management?",
 "o": [
 "Anterior SC dislocation; sling only",
-"Posterior sternoclavicular dislocation threatening mediastinal structures (great vessels, trachea, oesophagus): CT with contrast, and reduction in theatre with cardiothoracic surgery available",
+"Posterior SC dislocation",
 "AC joint sprain",
 "Rib fracture"
 ],
@@ -381,7 +381,7 @@ null,
 "The site is different.",
 "A rib fracture doesn't cause dysphagia with a hollow at the sternoclavicular joint."
 ],
-"e": "Rosen's describes posterior SC dislocation as rare but potentially life-threatening. Look for dyspnoea, dysphagia, venous congestion or pulse deficit.",
+"e": "Rosen's describes posterior SC dislocation as rare but potentially life-threatening. Look for dyspnoea, dysphagia, venous congestion or pulse deficit. Key point: Posterior sternoclavicular dislocation threatening mediastinal structures (great vessels, trachea, oesophagus): CT with contrast, and reduction in theatre with cardiothoracic surgery available.",
 "p": [
 "Hollow at the SC joint + dysphagia = posterior dislocation. CT and theatre."
 ],
@@ -402,10 +402,10 @@ null,
 ],
 "q": "A 50-year-old injecting drug user has severe thoracic back pain and fever. Neurological exam is normal, CRP 180. What is the next step?",
 "o": [
-"Plain X-ray and analgesia",
-"Urgent MRI of the whole spine with gadolinium, blood cultures, and early neurosurgical/spinal input; empirical anti-staphylococcal antibiotics after cultures (do not delay if neurological deficit or sepsis)",
-"Discharge with follow-up",
-"LP"
+"Plain X-ray and oral analgesia",
+"Urgent whole-spine MRI and blood cultures",
+"Discharge with GP follow-up",
+"A diagnostic lumbar puncture"
 ],
 "a": 1,
 "w": [
@@ -414,7 +414,7 @@ null,
 "Discharging suspected spinal epidural abscess is dangerous.",
 "Contraindicated, and of little use."
 ],
-"e": "Rosen's notes that the classic triad (back pain, fever, neurological deficit) is often incomplete. Diagnosis before deficit develops determines outcome. Risk factors include IVDU, diabetes and recent procedures.",
+"e": "Rosen's notes that the classic triad (back pain, fever, neurological deficit) is often incomplete. Diagnosis before deficit develops determines outcome. Risk factors include IVDU, diabetes and recent procedures. Key point: Urgent MRI of the whole spine with gadolinium, blood cultures, and early neurosurgical/spinal input; empirical anti-staphylococcal antibiotics after cultures (do not delay if neurological deficit or sepsis).",
 "p": [
 "Back pain + fever + risk factor = MRI the whole spine."
 ],
@@ -435,8 +435,8 @@ null,
 ],
 "q": "A 40-year-old with sciatica develops new perineal numbness and urinary hesitancy. What is the most appropriate investigation?",
 "o": [
-"Bladder scan and discharge if residual is normal",
-"Urgent MRI lumbosacral spine (with bladder scan for post-void residual); urgent spinal surgical referral for decompression",
+"Bladder scan; discharge if residual normal",
+"Urgent MRI of the lumbosacral spine",
 "Plain X-ray",
 "Outpatient MRI in 6 weeks"
 ],
@@ -447,7 +447,7 @@ null,
 "Plain films can't show cauda equina compression.",
 "Cauda equina needs emergency MRI."
 ],
-"e": "Rosen's describes cauda equina red flags. Incomplete cauda equina (before painless retention) has a better outcome, so act on early symptoms.",
+"e": "Rosen's describes cauda equina red flags. Incomplete cauda equina (before painless retention) has a better outcome, so act on early symptoms. Key point: Urgent MRI lumbosacral spine (with bladder scan for post-void residual); urgent spinal surgical referral for decompression.",
 "p": [
 "Saddle numbness = MRI tonight."
 ],
@@ -468,9 +468,9 @@ null,
 "q": "A man with prostate cancer has 2 weeks of worsening thoracic back pain, now with leg weakness. What is the immediate management?",
 "o": [
 "Analgesia and outpatient review",
-"High-dose dexamethasone (e.g. 16 mg), urgent whole-spine MRI, and urgent oncology/spinal surgery/radiation oncology referral",
-"Bisphosphonates only",
-"Bed rest"
+"Dexamethasone and urgent MRI",
+"IV bisphosphonates only",
+"Bed rest and analgesia"
 ],
 "a": 1,
 "w": [
@@ -479,7 +479,7 @@ null,
 "Bisphosphonates aren't acute therapy for cord compression.",
 "Bed rest doesn't treat compression."
 ],
-"e": "Rosen's lists malignancy as a red flag in back pain. Ambulatory status at diagnosis predicts outcome. Pain that is worse lying down, or thoracic pain, suggests metastases.",
+"e": "Rosen's lists malignancy as a red flag in back pain. Ambulatory status at diagnosis predicts outcome. Pain that is worse lying down, or thoracic pain, suggests metastases. Key point: High-dose dexamethasone (e.g. 16 mg), urgent whole-spine MRI, and urgent oncology/spinal surgery/radiation oncology referral.",
 "p": [
 "Cancer + back pain + weakness = steroids and MRI now."
 ],
@@ -532,10 +532,10 @@ null,
 ],
 "q": "A motorcyclist with a pelvic ring fracture has blood on rectal examination and a perineal laceration. What does this suggest, and what is needed?",
 "o": [
-"A minor perineal laceration that can be sutured in ED",
-"An open pelvic fracture: high mortality, needs IV antibiotics, haemorrhage control and early surgery (often with faecal diversion)",
-"Haemorrhoidal bleeding unrelated to the fracture",
-"No change to management; treat as a closed fracture"
+"A minor laceration to suture in ED",
+"An open pelvic fracture",
+"Unrelated haemorrhoidal bleeding",
+"Treat as a closed fracture"
 ],
 "a": 1,
 "w": [
@@ -544,7 +544,7 @@ null,
 "Rectal blood with a pelvic fracture should be presumed to be rectal injury or an open fracture.",
 "Open pelvic fractures carry far higher infection and mortality rates than closed ones."
 ],
-"e": "Rosen's defines an open pelvic fracture as direct communication between the fracture and the skin, rectum or vagina. Perform rectal and vaginal examination in all significant pelvic fractures. Blood at the introitus or rectum may mean an open fracture or a urethral or rectal injury. Management includes resuscitation and haemorrhage control, broad-spectrum IV antibiotics, tetanus cover, and early surgery, often with diverting colostomy to reduce sepsis.",
+"e": "Rosen's defines an open pelvic fracture as direct communication between the fracture and the skin, rectum or vagina. Perform rectal and vaginal examination in all significant pelvic fractures. Blood at the introitus or rectum may mean an open fracture or a urethral or rectal injury. Management includes resuscitation and haemorrhage control, broad-spectrum IV antibiotics, tetanus cover, and early surgery, often with diverting colostomy to reduce sepsis. Key point: An open pelvic fracture: high mortality, needs IV antibiotics, haemorrhage control and early surgery (often with faecal diversion).",
 "p": [
 "Blood PR or PV with a pelvic fracture = open fracture until proven otherwise."
 ],

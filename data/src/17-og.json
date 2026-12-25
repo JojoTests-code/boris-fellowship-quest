@@ -42,10 +42,10 @@ null,
 ],
 "q": "A stable woman with early-pregnancy pain has an hCG of 2500 IU/L and an empty uterus on transvaginal ultrasound. How should this be interpreted?",
 "o": [
-"Normal very early pregnancy, so reassure",
-"Concerning for ectopic pregnancy, because hCG is above the discriminatory zone. Urgent gynaecology review",
-"Complete miscarriage, so discharge",
-"Molar pregnancy"
+"A normal very early pregnancy, so reassure her",
+"Possible ectopic, as hCG exceeds the discriminatory zone",
+"A complete miscarriage, so discharge with follow-up",
+"A molar pregnancy, so arrange uterine evacuation"
 ],
 "a": 1,
 "w": [
@@ -54,7 +54,7 @@ null,
 "Possible, but ectopic must be excluded first.",
 "A molar pregnancy shows a 'snowstorm' appearance, not an empty uterus."
 ],
-"e": "Above the discriminatory zone, an intrauterine gestational sac should usually be visible on transvaginal ultrasound. Rosen's quotes 1000–2000 mIU/mL; more conservative figures (up to about 3500) are now sometimes used. An empty uterus above this level suggests ectopic pregnancy (or recent miscarriage). Below the zone, the pregnancy is of unknown location: repeat hCG at 48 hours.\n- A normal intrauterine pregnancy usually rises by at least about 35–50% in 48 h.\n- A falling level suggests a failing pregnancy.\n- A plateau suggests ectopic.\nEctopic pregnancy can rupture at any hCG level.",
+"e": "Above the discriminatory zone, an intrauterine gestational sac should usually be visible on transvaginal ultrasound. Rosen's quotes 1000–2000 mIU/mL; more conservative figures (up to about 3500) are now sometimes used. An empty uterus above this level suggests ectopic pregnancy (or recent miscarriage). Below the zone, the pregnancy is of unknown location: repeat hCG at 48 hours.\n- A normal intrauterine pregnancy usually rises by at least about 35–50% in 48 h.\n- A falling level suggests a failing pregnancy.\n- A plateau suggests ectopic.\nEctopic pregnancy can rupture at any hCG level. Key point: Concerning for ectopic pregnancy, because hCG is above the discriminatory zone. Urgent gynaecology review.",
 "p": [
 "A 'pseudosac' (decidual reaction) can mimic a gestational sac."
 ],
@@ -73,10 +73,10 @@ null,
 ],
 "q": "Which patient with ectopic pregnancy is the best candidate for methotrexate?",
 "o": [
-"Haemodynamically unstable with haemoperitoneum",
-"Stable, unruptured, hCG under about 5000 IU/L, no fetal cardiac activity, mass under 3.5–4 cm, able to attend follow-up",
-"Live ectopic with cardiac activity and hCG 15 000",
-"Heterotopic pregnancy wanting to keep the IUP"
+"Haemodynamically unstable with a haemoperitoneum",
+"Stable, unruptured, hCG under 5000, no cardiac activity",
+"A live ectopic with cardiac activity and hCG 15 000",
+"Heterotopic pregnancy, wanting to keep the IUP"
 ],
 "a": 1,
 "w": [
@@ -85,7 +85,7 @@ null,
 "Fetal cardiac activity and a high hCG predict methotrexate failure.",
 "Methotrexate would harm the intrauterine pregnancy."
 ],
-"e": "Rosen's notes methotrexate is the drug most commonly used for early ectopic pregnancy. Selection criteria are stability, low hCG, a small mass, no cardiac activity and reliable follow-up. Monitor hCG on days 4 and 7: a fall of at least 15% between them indicates success. Pain on days 3–7 is common but needs careful assessment for rupture.",
+"e": "Rosen's notes methotrexate is the drug most commonly used for early ectopic pregnancy. Selection criteria are stability, low hCG, a small mass, no cardiac activity and reliable follow-up. Monitor hCG on days 4 and 7: a fall of at least 15% between them indicates success. Pain on days 3–7 is common but needs careful assessment for rupture. Key point: Stable, unruptured, hCG under about 5000 IU/L, no fetal cardiac activity, mass under 3.5–4 cm, able to attend follow-up.",
 "p": [
 "Avoid NSAIDs, folate and alcohol with methotrexate."
 ],
@@ -105,10 +105,10 @@ null,
 ],
 "q": "A woman who conceived by IVF has an intrauterine pregnancy on ultrasound but severe right iliac fossa pain and free fluid. What must be considered?",
 "o": [
-"IUP excludes ectopic",
-"Heterotopic pregnancy: concurrent intrauterine and ectopic pregnancy, much more common after assisted reproduction",
-"Corpus luteum cyst only",
-"Appendicitis only"
+"An IUP excludes ectopic pregnancy",
+"Heterotopic pregnancy",
+"Corpus luteum cyst rupture only",
+"Acute appendicitis only"
 ],
 "a": 1,
 "w": [
@@ -117,7 +117,7 @@ null,
 "Possible, but heterotopic must be excluded.",
 "Possible, but heterotopic must be excluded."
 ],
-"e": "Rosen's says heterotopic pregnancy occurs in about 1 in 4000 natural pregnancies. After assisted reproduction the risk that one of the pregnancies is ectopic is 4% or greater. Seeing an intrauterine pregnancy doesn't exclude an ectopic in IVF patients.",
+"e": "Rosen's says heterotopic pregnancy occurs in about 1 in 4000 natural pregnancies. After assisted reproduction the risk that one of the pregnancies is ectopic is 4% or greater. Seeing an intrauterine pregnancy doesn't exclude an ectopic in IVF patients. Key point: Heterotopic pregnancy: concurrent intrauterine and ectopic pregnancy, much more common after assisted reproduction.",
 "p": [
 "Also consider ovarian hyperstimulation syndrome and torsion after IVF."
 ],
@@ -137,9 +137,9 @@ null,
 "q": "Which of these is the strongest risk factor for ectopic pregnancy?",
 "o": [
 "Combined oral contraceptive use",
-"Previous ectopic pregnancy or tubal surgery",
-"Previous caesarean",
-"Age 20"
+"Previous ectopic or tubal surgery",
+"Previous caesarean section",
+"Maternal age of 20 years"
 ],
 "a": 1,
 "w": [
@@ -168,8 +168,8 @@ null,
 "q": "A woman at 11 weeks has heavy bleeding, severe vomiting, a uterus large for dates and an hCG over 200 000 IU/L. What is likely?",
 "o": [
 "Twin pregnancy",
-"Molar pregnancy (gestational trophoblastic disease)",
-"Ectopic",
+"Molar pregnancy",
+"Ectopic pregnancy",
 "Normal pregnancy"
 ],
 "a": 1,
@@ -198,8 +198,8 @@ null,
 ],
 "q": "A woman at 10 weeks has had persistent vomiting for 2 weeks with ketonuria and weight loss. Before giving dextrose-containing fluids, what should be given?",
 "o": [
-"Potassium only",
-"Thiamine, to prevent Wernicke's encephalopathy",
+"Potassium",
+"Thiamine",
 "Insulin",
 "Metoclopramide"
 ],
@@ -230,10 +230,10 @@ null,
 ],
 "q": "A woman at 32 weeks has painless bright red vaginal bleeding. What must be avoided until placental position is known?",
 "o": [
-"Ultrasound",
+"Transabdominal ultrasound",
 "Digital vaginal examination",
-"CTG",
-"IV access"
+"Cardiotocography",
+"Large-bore IV access"
 ],
 "a": 1,
 "w": [
@@ -261,10 +261,10 @@ null,
 ],
 "q": "A woman at 35 weeks with hypertension has severe constant abdominal pain, a tender, rigid uterus and modest bleeding. What complication should be anticipated?",
 "o": [
-"Hyperglycaemia",
-"DIC and haemorrhage greater than the visible bleeding",
-"Hypothyroidism",
-"Pulmonary oedema only"
+"Severe hyperglycaemia from the stress response",
+"DIC, with blood loss exceeding the visible bleeding",
+"Thyroid storm precipitated by placental injury",
+"Isolated pulmonary oedema without bleeding"
 ],
 "a": 1,
 "w": [
@@ -292,10 +292,10 @@ null,
 ],
 "q": "A woman at 34 weeks has BP 170/115 and headache. What is the appropriate antihypertensive approach?",
 "o": [
-"IV GTN",
-"Oral nifedipine (immediate release), IV labetalol or IV hydralazine; aim for BP around 140–150/90–100, plus magnesium",
-"Enalapril",
-"Furosemide"
+"IV GTN infusion titrated to a BP of 120/80",
+"Oral nifedipine or IV labetalol, plus magnesium sulfate",
+"Oral enalapril 5 mg, then repeat after 1 hour",
+"IV furosemide 40 mg to reduce intravascular volume"
 ],
 "a": 1,
 "w": [
@@ -304,7 +304,7 @@ null,
 "ACE inhibitors are contraindicated in pregnancy.",
 "Diuretics reduce placental perfusion."
 ],
-"e": "Severe hypertension in pregnancy (160/110 or higher) needs urgent treatment to prevent stroke. Rosen's gives:\n- Hydralazine 5 mg IV, repeated as needed.\n- Labetalol and nifedipine as other options.\nSOMANZ recommends oral nifedipine, IV labetalol or IV hydralazine. Avoid sudden large drops, which compromise placental flow. Give magnesium sulfate for seizure prophylaxis.",
+"e": "Severe hypertension in pregnancy (160/110 or higher) needs urgent treatment to prevent stroke. Rosen's gives:\n- Hydralazine 5 mg IV, repeated as needed.\n- Labetalol and nifedipine as other options.\nSOMANZ recommends oral nifedipine, IV labetalol or IV hydralazine. Avoid sudden large drops, which compromise placental flow. Give magnesium sulfate for seizure prophylaxis. Key point: Oral nifedipine (immediate release), IV labetalol or IV hydralazine; aim for BP around 140–150/90–100, plus magnesium.",
 "p": [
 "Stroke is a leading cause of death in pre-eclampsia: treat systolic BP of 160 or more promptly."
 ],
@@ -325,10 +325,10 @@ null,
 ],
 "q": "A woman on a magnesium sulfate infusion for pre-eclampsia has lost her patellar reflexes and has RR 9. What should be done?",
 "o": [
-"Increase the infusion",
-"Stop the magnesium and give calcium gluconate 10% 10 mL IV; support ventilation",
-"Give furosemide",
-"Give more fluids"
+"Increase the magnesium infusion rate",
+"Stop magnesium; give calcium gluconate 10% IV",
+"Give IV furosemide to speed magnesium excretion",
+"Give a 1 L crystalloid bolus"
 ],
 "a": 1,
 "w": [
@@ -337,7 +337,7 @@ null,
 "Furosemide doesn't reverse the neuromuscular effects quickly. Calcium does.",
 "Fluids don't reverse toxicity and risk pulmonary oedema in pre-eclampsia."
 ],
-"e": "Magnesium regimen: 4 g IV over 15–20 minutes, then 1 g/h. Toxicity progresses as follows:\n- Loss of reflexes first, around 3.5–5 mmol/L.\n- Respiratory depression next.\n- Cardiac arrest at very high levels.\nMonitor reflexes, respiratory rate and urine output. Reduce the dose in renal impairment.",
+"e": "Magnesium regimen: 4 g IV over 15–20 minutes, then 1 g/h. Toxicity progresses as follows:\n- Loss of reflexes first, around 3.5–5 mmol/L.\n- Respiratory depression next.\n- Cardiac arrest at very high levels.\nMonitor reflexes, respiratory rate and urine output. Reduce the dose in renal impairment. Key point: Stop the magnesium and give calcium gluconate 10% 10 mL IV; support ventilation.",
 "p": [
 "Check reflexes hourly on a magnesium infusion."
 ],
@@ -357,10 +357,10 @@ null,
 ],
 "q": "A woman 10 days after an uncomplicated delivery presents with severe headache, BP 165/105 and a seizure. What is correct?",
 "o": [
-"Eclampsia can't occur after delivery",
-"Postpartum eclampsia can occur up to about 4 weeks after delivery, often without prior pre-eclampsia. Give magnesium and consider imaging for other causes",
-"It's only a migraine",
-"Discharge with analgesia"
+"Eclampsia can't occur after delivery, so look for epilepsy",
+"Eclampsia can occur weeks after delivery; give magnesium",
+"It is most likely migraine, so give analgesia and observe",
+"Discharge with analgesia and GP blood pressure review"
 ],
 "a": 1,
 "w": [
@@ -369,7 +369,7 @@ null,
 "Hypertension with a seizure postpartum is eclampsia until proven otherwise.",
 "She needs magnesium, BP control and admission."
 ],
-"e": "Rosen's notes that more than half of postpartum eclampsia cases had no prior diagnosis of pre-eclampsia, and that seizures can occur up to 4 weeks after delivery. After 48 hours postpartum, consider other causes such as intracranial haemorrhage, cerebral venous thrombosis, PRES and RCVS. Treat with magnesium and BP control, and arrange CT/MRI.",
+"e": "Rosen's notes that more than half of postpartum eclampsia cases had no prior diagnosis of pre-eclampsia, and that seizures can occur up to 4 weeks after delivery. After 48 hours postpartum, consider other causes such as intracranial haemorrhage, cerebral venous thrombosis, PRES and RCVS. Treat with magnesium and BP control, and arrange CT/MRI. Key point: Postpartum eclampsia can occur up to about 4 weeks after delivery, often without prior pre-eclampsia. Give magnesium and consider imaging for other causes.",
 "p": [
 "Postpartum headache with high BP: think pre-eclampsia."
 ],
@@ -450,10 +450,10 @@ null,
 ],
 "q": "During an ED delivery the head delivers and then retracts against the perineum (the 'turtle sign'). What is the first manoeuvre?",
 "o": [
-"Pull firmly on the head",
-"McRoberts manoeuvre (hyperflexing the maternal hips) with suprapubic pressure",
-"Fundal pressure",
-"Episiotomy only"
+"Firm downward traction on the head",
+"McRoberts manoeuvre with suprapubic pressure",
+"Fundal pressure during the next contraction",
+"Episiotomy as the only manoeuvre"
 ],
 "a": 1,
 "w": [
@@ -481,10 +481,10 @@ null,
 ],
 "q": "In labour, the umbilical cord is felt at the introitus and is pulsating. What is the immediate action?",
 "o": [
-"Push the cord back in",
-"Elevate the presenting part off the cord (manually or by filling the bladder), place the mother knee-chest or head-down, and arrange emergency caesarean",
-"Pull gently on the cord",
-"Allow labour to progress"
+"Push the cord back into the vagina and continue labour",
+"Lift the presenting part off the cord; emergency caesarean",
+"Pull gently on the cord to assess its length and pulsation",
+"Allow labour to progress while monitoring the fetal heart"
 ],
 "a": 1,
 "w": [
@@ -493,7 +493,7 @@ null,
 "Handling the cord causes vasospasm and worsens fetal hypoxia.",
 "A prolapsed cord is an emergency. Cord compression causes fetal hypoxia within minutes."
 ],
-"e": "Rosen's says to place the mother knee-chest with the bed head-down. Keep a gloved hand elevating the presenting part until caesarean section. Minimise handling of the cord, which causes vasospasm; keep it warm and moist.",
+"e": "Rosen's says to place the mother knee-chest with the bed head-down. Keep a gloved hand elevating the presenting part until caesarean section. Minimise handling of the cord, which causes vasospasm; keep it warm and moist. Key point: Elevate the presenting part off the cord (manually or by filling the bladder), place the mother knee-chest or head-down, and arrange emergency caesarean.",
 "p": [
 "Don't remove your hand until the baby is delivered."
 ],
@@ -577,10 +577,10 @@ null,
 ],
 "q": "After delivery, a mass appears at the introitus, the fundus can't be felt abdominally and the woman is shocked. The placenta is still attached. What should be done?",
 "o": [
-"Remove the placenta first",
-"Immediately try to replace the uterus manually (push the fundus back through the cervix) before removing the placenta; stop oxytocin until replaced",
-"Give oxytocin",
-"Pull on the cord"
+"Remove the placenta first, then replace the uterus",
+"Replace the uterus manually now, leaving the placenta",
+"Give oxytocin 10 IU IV to contract the uterus",
+"Apply firm traction on the cord to deliver the placenta"
 ],
 "a": 1,
 "w": [
@@ -589,7 +589,7 @@ null,
 "Oxytocin makes replacement harder.",
 "Traction probably caused it."
 ],
-"e": "Rosen's describes uterine inversion as uncommon. It is often caused by traction on the cord with a fundal placenta. Shock can be out of proportion to blood loss (vagal). Replace the uterus immediately, as the cervix may constrict. Tocolytics such as terbutaline or GTN can help. Once it is replaced, give uterotonics.",
+"e": "Rosen's describes uterine inversion as uncommon. It is often caused by traction on the cord with a fundal placenta. Shock can be out of proportion to blood loss (vagal). Replace the uterus immediately, as the cervix may constrict. Tocolytics such as terbutaline or GTN can help. Once it is replaced, give uterotonics. Key point: Immediately try to replace the uterus manually (push the fundus back through the cervix) before removing the placenta; stop oxytocin until replaced.",
 "p": [
 "Avoid strong cord traction without counter-pressure."
 ],
@@ -608,10 +608,10 @@ null,
 ],
 "q": "An unexpected breech delivery is progressing rapidly in the ED. What is the key principle?",
 "o": [
-"Pull on the legs to speed it up",
-"'Hands off the breech': let it deliver spontaneously to the umbilicus, then assist with gentle manoeuvres (e.g. Mauriceau for the head)",
-"Push the baby back up",
-"Grasp the abdomen"
+"Pull on the legs to speed delivery of the body",
+"Hands off: let it deliver to the umbilicus, then assist gently",
+"Push the breech back up and await the obstetric team",
+"Grasp the baby's abdomen to guide delivery of the trunk"
 ],
 "a": 1,
 "w": [
@@ -620,7 +620,7 @@ null,
 "Attempting to push the baby back is dangerous and not practised.",
 "Risks organ injury: hold by the bony pelvis."
 ],
-"e": "Rosen's describes the Mauriceau manoeuvre for the head and lists actions to avoid: inappropriate traction. Keep the back anterior. Support the baby by the bony pelvis, wrapped in a towel. Call obstetrics and paediatrics.",
+"e": "Rosen's describes the Mauriceau manoeuvre for the head and lists actions to avoid: inappropriate traction. Keep the back anterior. Support the baby by the bony pelvis, wrapped in a towel. Call obstetrics and paediatrics. Key point: 'Hands off the breech': let it deliver spontaneously to the umbilicus, then assist with gentle manoeuvres (e.g. Mauriceau for the head).",
 "p": [
 "Most breech deliveries go well if left alone."
 ],
@@ -640,10 +640,10 @@ null,
 ],
 "q": "After an ED birth, what reduces the risk of postpartum haemorrhage?",
 "o": [
-"Pulling hard on the cord immediately",
-"Active management: oxytocin 10 IU IM after delivery of the baby, controlled cord traction and uterine massage",
-"Immediate breastfeeding only",
-"Waiting 2 hours"
+"Pulling hard on the cord immediately after the birth",
+"Oxytocin 10 IU IM, controlled cord traction and massage",
+"Immediate breastfeeding as the only measure",
+"Waiting 2 hours before giving any uterotonic"
 ],
 "a": 1,
 "w": [
@@ -673,10 +673,10 @@ null,
 ],
 "q": "A pregnant woman at 14 weeks is diagnosed with DVT. What is the appropriate anticoagulant?",
 "o": [
-"Warfarin",
-"Weight-adjusted low-molecular-weight heparin (e.g. enoxaparin 1 mg/kg bd)",
-"Rivaroxaban",
-"Dabigatran"
+"Warfarin to an INR of 2–3",
+"Weight-adjusted LMWH (enoxaparin)",
+"Rivaroxaban 15 mg twice daily",
+"Dabigatran 150 mg twice daily"
 ],
 "a": 1,
 "w": [
@@ -769,10 +769,10 @@ null,
 ],
 "q": "A woman has lower abdominal pain, cervical motion tenderness and a negative pregnancy test, and is well enough for outpatient care. Which regimen matches Australian Therapeutic Guidelines for PID?",
 "o": [
-"Amoxicillin for 5 days",
-"Ceftriaxone 500 mg IM/IV once, plus doxycycline 100 mg bd and metronidazole 400 mg bd for 14 days",
-"Ciprofloxacin alone",
-"Azithromycin alone"
+"Oral amoxicillin 500 mg three times daily for 5 days",
+"Ceftriaxone once, plus doxycycline and metronidazole",
+"Oral ciprofloxacin 500 mg twice daily alone",
+"A single dose of azithromycin 1 g alone"
 ],
 "a": 1,
 "w": [
@@ -801,10 +801,10 @@ null,
 ],
 "q": "A young woman with PID has right upper quadrant pain and normal gallbladder imaging. What is the likely cause?",
 "o": [
-"Hepatitis A",
-"Fitz-Hugh–Curtis syndrome (perihepatitis)",
-"Pancreatitis",
-"Renal colic"
+"Acute hepatitis A",
+"Fitz-Hugh–Curtis syndrome",
+"Acute pancreatitis",
+"Right renal colic"
 ],
 "a": 1,
 "w": [
@@ -832,10 +832,10 @@ null,
 ],
 "q": "A woman with PID has fever and a complex adnexal mass on ultrasound. What is the management?",
 "o": [
-"Outpatient oral antibiotics",
-"Admission for IV antibiotics, with drainage if no response or the abscess is large",
-"Laparotomy for all",
-"Observation"
+"Outpatient oral antibiotics and review in 72 hours",
+"Admit for IV antibiotics, draining if no response",
+"Laparotomy for all tubo-ovarian abscesses",
+"Observation without antibiotics"
 ],
 "a": 1,
 "w": [
@@ -844,7 +844,7 @@ null,
 "Many respond to antibiotics.",
 "TOA can rupture and cause sepsis."
 ],
-"e": "A tubo-ovarian abscess needs IV antibiotics, for example ceftriaxone, doxycycline and metronidazole (per Therapeutic Guidelines). Large abscesses (over 7–8 cm) or no response warrant drainage. Rupture causes peritonitis and sepsis and is a surgical emergency.",
+"e": "A tubo-ovarian abscess needs IV antibiotics, for example ceftriaxone, doxycycline and metronidazole (per Therapeutic Guidelines). Large abscesses (over 7–8 cm) or no response warrant drainage. Rupture causes peritonitis and sepsis and is a surgical emergency. Key point: Admission for IV antibiotics, with drainage if no response or the abscess is large.",
 "p": [
 "Consider TOA in PID that isn't improving."
 ],
@@ -864,10 +864,10 @@ null,
 ],
 "q": "A woman had unprotected intercourse 4 days (96 hours) ago. What is the most effective emergency contraceptive?",
 "o": [
-"Levonorgestrel 1.5 mg",
-"Copper IUD (effective up to 5 days), or ulipristal acetate 30 mg up to 120 hours",
-"Levonorgestrel 1.5 mg, which is equally effective at 96 hours",
-"COC pills"
+"Levonorgestrel 1.5 mg orally",
+"Copper IUD (or ulipristal 30 mg)",
+"Levonorgestrel 3 mg orally",
+"Combined pills (Yuzpe method)"
 ],
 "a": 1,
 "w": [
@@ -876,7 +876,7 @@ null,
 "Levonorgestrel loses efficacy after 72 hours. Ulipristal or a copper IUD is more effective at 96 hours.",
 "Yuzpe method, less effective."
 ],
-"e": "Rosen's covers emergency contraception. The copper IUD is the most effective (over 99%). Ulipristal is more effective than levonorgestrel and licensed to 120 hours. Levonorgestrel is effective up to 72 hours (some to 96 hours) and is less effective in women with a high BMI. Offer STI testing.",
+"e": "Rosen's covers emergency contraception. The copper IUD is the most effective (over 99%). Ulipristal is more effective than levonorgestrel and licensed to 120 hours. Levonorgestrel is effective up to 72 hours (some to 96 hours) and is less effective in women with a high BMI. Offer STI testing. Key point: Copper IUD (effective up to 5 days), or ulipristal acetate 30 mg up to 120 hours.",
 "p": [
 "Ulipristal effectiveness falls if hormonal contraception is started within 5 days."
 ],
@@ -896,10 +896,10 @@ null,
 ],
 "q": "After IVF egg retrieval, a woman has abdominal distension, ascites, dyspnoea and haematocrit 0.50. What is the likely diagnosis?",
 "o": [
-"Ectopic",
+"Ruptured ectopic pregnancy",
 "Ovarian hyperstimulation syndrome",
-"Appendicitis",
-"PID"
+"Perforated appendicitis",
+"Pelvic inflammatory disease"
 ],
 "a": 1,
 "w": [
@@ -928,10 +928,10 @@ null,
 ],
 "q": "A woman with an incomplete miscarriage has fever, uterine tenderness and offensive discharge. What is the treatment?",
 "o": [
-"Oral antibiotics and discharge",
-"IV broad-spectrum antibiotics, resuscitation, and urgent evacuation of retained products",
-"Await spontaneous passage of products",
-"Misoprostol only"
+"Oral antibiotics and discharge with follow-up",
+"IV antibiotics, resuscitation and urgent evacuation",
+"Await spontaneous passage of the products",
+"Vaginal misoprostol alone, then review"
 ],
 "a": 1,
 "w": [
@@ -940,7 +940,7 @@ null,
 "Retained infected products are the source. They must be evacuated.",
 "Source control is needed."
 ],
-"e": "Septic abortion (Rosen's) needs early source control. Retained products must be removed. Cover anaerobes, gram-negative organisms and Clostridium. Watch for septic shock and DIC.",
+"e": "Septic abortion (Rosen's) needs early source control. Retained products must be removed. Cover anaerobes, gram-negative organisms and Clostridium. Watch for septic shock and DIC. Key point: IV broad-spectrum antibiotics, resuscitation, and urgent evacuation of retained products.",
 "p": [
 "Ask about unsafe termination attempts."
 ],
@@ -959,10 +959,10 @@ null,
 ],
 "q": "Which ABG is normal in a woman at 30 weeks?",
 "o": [
-"pH 7.40, PaCO2 40 mmHg",
+"pH 7.40, PaCO2 40 mmHg, HCO3 24",
 "pH 7.44, PaCO2 30 mmHg, HCO3 20",
-"pH 7.30, PaCO2 50",
-"pH 7.50, PaCO2 45"
+"pH 7.30, PaCO2 50 mmHg, HCO3 24",
+"pH 7.50, PaCO2 45 mmHg, HCO3 34"
 ],
 "a": 1,
 "w": [
@@ -990,10 +990,10 @@ null,
 ],
 "q": "A woman presents 24 hours after sexual assault. Which is the most important set of priorities?",
 "o": [
-"Police statement before any medical care",
-"Medical needs and safety first; offer a forensic exam (with consent) by a sexual assault service; emergency contraception; STI prophylaxis and HIV PEP risk assessment; psychological support",
-"Shower and discharge",
-"Only STI testing"
+"A police statement before any medical care is given",
+"Medical care and safety first, then a forensic exam",
+"Let her shower and change, then discharge with follow-up",
+"STI testing alone, with results sent to her GP"
 ],
 "a": 1,
 "w": [
@@ -1002,7 +1002,7 @@ null,
 "Loses evidence and care.",
 "Neglects medical needs, safety, emergency contraception, HIV PEP and forensic options."
 ],
-"e": "Trauma-informed care puts the patient in control. Offer:\n- Contact with the specialist sexual assault service.\n- Emergency contraception.\n- HIV PEP within 72 hours if the risk is significant.\n- Hepatitis B vaccination.\n- STI prophylaxis or testing.\n- Mental health follow-up.\nForensic evidence collection is best within 72 hours (some up to 7 days).",
+"e": "Trauma-informed care puts the patient in control. Offer:\n- Contact with the specialist sexual assault service.\n- Emergency contraception.\n- HIV PEP within 72 hours if the risk is significant.\n- Hepatitis B vaccination.\n- STI prophylaxis or testing.\n- Mental health follow-up.\nForensic evidence collection is best within 72 hours (some up to 7 days). Key point: Medical needs and safety first; offer a forensic exam (with consent) by a sexual assault service; emergency contraception; STI prophylaxis and HIV PEP risk assessment; psychological support.",
 "p": [
 "Document in the patient's own words."
 ],
@@ -1023,10 +1023,10 @@ null,
 ],
 "q": "Five days after caesarean section, a woman has fever, uterine tenderness and offensive lochia. What is the treatment?",
 "o": [
-"Oral amoxicillin",
-"IV broad-spectrum antibiotics covering polymicrobial flora (e.g. amoxicillin–clavulanate or ceftriaxone plus metronidazole) and ultrasound for retained products",
-"Oral amoxicillin and review in a week",
-"Antifungals"
+"Oral amoxicillin 500 mg three times daily for 5 days",
+"IV broad-spectrum antibiotics and a pelvic ultrasound",
+"Oral amoxicillin and review in the clinic in a week",
+"Oral fluconazole for presumed candidal infection"
 ],
 "a": 1,
 "w": [
@@ -1035,7 +1035,7 @@ null,
 "Post-caesarean endometritis with fever needs IV antibiotics.",
 "The infection is bacterial and polymicrobial."
 ],
-"e": "Rosen's notes caesarean increases the incidence of endometritis. Endometritis is polymicrobial. Also consider group A strep (rapidly fatal), wound infection, mastitis, VTE, UTI and pelvic thrombophlebitis.",
+"e": "Rosen's notes caesarean increases the incidence of endometritis. Endometritis is polymicrobial. Also consider group A strep (rapidly fatal), wound infection, mastitis, VTE, UTI and pelvic thrombophlebitis. Key point: IV broad-spectrum antibiotics covering polymicrobial flora (e.g. amoxicillin–clavulanate or ceftriaxone plus metronidazole) and ultrasound for retained products.",
 "p": [
 "Group A strep sepsis can present with severe pain and shock."
 ],
@@ -1054,10 +1054,10 @@ null,
 ],
 "q": "Which modification is specific to CPR in a woman at 30 weeks?",
 "o": [
-"Compressions lower on the sternum",
-"Manual left uterine displacement, early airway management, IV access above the diaphragm, and resuscitative hysterotomy if no ROSC by 4 minutes",
-"Lower defibrillation energy",
-"No adrenaline"
+"Compressions lower on the sternum than usual",
+"Manual left uterine displacement and early hysterotomy",
+"Defibrillation energy halved to protect the fetus",
+"Adrenaline is withheld to preserve uterine flow"
 ],
 "a": 1,
 "w": [
@@ -1066,7 +1066,7 @@ null,
 "Standard defibrillation energies are used in pregnancy.",
 "Standard ALS drugs and doses are used."
 ],
-"e": "ANZCOR: manual uterine displacement relieves aortocaval compression. Consider reversible causes:\n- Haemorrhage\n- Embolism (PE, amniotic fluid embolism)\n- Magnesium toxicity\n- Eclampsia\n- Cardiomyopathy\n- Anaesthetic complications\nRemove fetal monitors before defibrillation.",
+"e": "ANZCOR: manual uterine displacement relieves aortocaval compression. Consider reversible causes:\n- Haemorrhage\n- Embolism (PE, amniotic fluid embolism)\n- Magnesium toxicity\n- Eclampsia\n- Cardiomyopathy\n- Anaesthetic complications\nRemove fetal monitors before defibrillation. Key point: Manual left uterine displacement, early airway management, IV access above the diaphragm, and resuscitative hysterotomy if no ROSC by 4 minutes.",
 "p": [
 "Perimortem caesarean primarily benefits the mother."
 ],
@@ -1309,9 +1309,9 @@ null,
 "q": "A woman at 14 weeks, RhD negative, presents with vaginal bleeding. What should she receive?",
 "o": [
 "No anti-D before 20 weeks' gestation",
-"Anti-D immunoglobulin 625 IU IM within 72 hours",
-"Anti-D 250 IU only",
-"Kleihauer test only"
+"Anti-D 625 IU IM within 72 hours",
+"Anti-D 250 IU IM within 72 hours",
+"A Kleihauer test only, no anti-D"
 ],
 "a": 1,
 "w": [
@@ -1341,10 +1341,10 @@ null,
 ],
 "q": "Three weeks postpartum, a woman has increasing dyspnoea, orthopnoea and leg swelling. Echo shows an LVEF of 30%. What is the diagnosis and a specific risk?",
 "o": [
-"Normal postpartum change",
-"Peripartum cardiomyopathy; risk of thromboembolism and arrhythmia, and recurrence in future pregnancies",
-"Pneumonia",
-"PE only"
+"Normal postpartum fluid shift; reassure",
+"Peripartum cardiomyopathy; thromboembolic risk",
+"Community-acquired pneumonia; antibiotics",
+"Pulmonary embolism alone; anticoagulate"
 ],
 "a": 1,
 "w": [
@@ -1353,7 +1353,7 @@ null,
 "Doesn't explain the reduced EF.",
 "Should be excluded, but the EF points to cardiomyopathy."
 ],
-"e": "Peripartum cardiomyopathy: heart failure in the last month of pregnancy or within 5 months postpartum. Management is standard heart failure therapy (pregnancy-safe agents if antepartum), anticoagulation if the EF is very low, and bromocriptine in some centres. Future pregnancies carry significant risk.",
+"e": "Peripartum cardiomyopathy: heart failure in the last month of pregnancy or within 5 months postpartum. Management is standard heart failure therapy (pregnancy-safe agents if antepartum), anticoagulation if the EF is very low, and bromocriptine in some centres. Future pregnancies carry significant risk. Key point: Peripartum cardiomyopathy; risk of thromboembolism and arrhythmia, and recurrence in future pregnancies.",
 "p": [
 "Postpartum 'asthma' or 'chest infection' can be heart failure."
 ],
@@ -1373,10 +1373,10 @@ null,
 ],
 "q": "A woman with an incomplete miscarriage has HR 45 and BP 80/40, with minimal visible bleeding. Speculum examination shows tissue in the cervical os. What is the most effective treatment?",
 "o": [
-"Large-volume fluids only",
-"Remove the products from the os with sponge forceps",
-"Atropine and observe",
-"Wait for gynaecology"
+"Large-volume crystalloid infusion as the only step",
+"Remove the products from the os with forceps",
+"Atropine 0.6 mg IV and observe",
+"Wait for the gynaecology registrar to attend"
 ],
 "a": 1,
 "w": [
@@ -1404,10 +1404,10 @@ null,
 ],
 "q": "A pregnant woman at 28 weeks has a swollen left leg. Compression ultrasound is negative. What is true?",
 "o": [
-"DVT is excluded",
-"Pregnancy DVT is often iliofemoral and left-sided; if suspicion remains, repeat ultrasound or image the iliac veins (Doppler or MRV)",
-"D-dimer is reliable to exclude it",
-"CT venography is first-line"
+"DVT is excluded by the negative ultrasound",
+"Iliac DVT can be missed; repeat or image the iliac veins",
+"A normal D-dimer reliably excludes DVT in pregnancy",
+"CT venography is the first-line investigation"
 ],
 "a": 1,
 "w": [
@@ -1416,7 +1416,7 @@ null,
 "D-dimer rises in pregnancy; the LEFt criteria help.",
 "MRV or CT venography is reserved for suspected iliac DVT. Ultrasound with serial or iliac imaging comes first."
 ],
-"e": "In pregnancy, DVT is more often left-sided and proximal because the right common iliac artery compresses the left iliac vein. The LEFt rule (Left leg, Edema [calf circumference difference of 2 cm or more], First trimester) helps. Repeat ultrasound or image the iliac veins if suspicion persists.",
+"e": "In pregnancy, DVT is more often left-sided and proximal because the right common iliac artery compresses the left iliac vein. The LEFt rule (Left leg, Edema [calf circumference difference of 2 cm or more], First trimester) helps. Repeat ultrasound or image the iliac veins if suspicion persists. Key point: Pregnancy DVT is often iliofemoral and left-sided; if suspicion remains, repeat ultrasound or image the iliac veins (Doppler or MRV).",
 "p": [
 "Consider pelvic vein thrombosis in pregnant women with back or buttock pain and leg swelling."
 ],

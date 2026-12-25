@@ -11,10 +11,10 @@
 ],
 "q": "Which finding distinguishes a peripheral (Bell) facial palsy from a central (upper motor neurone) lesion?",
 "o": [
-"Drooping of the mouth",
-"Forehead involvement (inability to wrinkle the forehead on the affected side) in peripheral palsy; central lesions spare the forehead due to bilateral cortical innervation",
-"Drooling",
-"Taste loss alone"
+"Drooping of the corner of the mouth",
+"Forehead involvement in peripheral palsy",
+"Drooling from the affected side",
+"Loss of taste on the tongue alone"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Drooling occurs in both.",
 "Can occur in both, depending on the site."
 ],
-"e": "Rosen's describes how to distinguish facial nerve lesions. Treat Bell palsy with prednisolone within 72 hours (± antivirals for severe palsy) and protect the eye. Look for Ramsay Hunt vesicles in the ear and for other cranial neuropathies.",
+"e": "Rosen's describes how to distinguish facial nerve lesions. Treat Bell palsy with prednisolone within 72 hours (± antivirals for severe palsy) and protect the eye. Look for Ramsay Hunt vesicles in the ear and for other cranial neuropathies. Key point: Forehead involvement (inability to wrinkle the forehead on the affected side) in peripheral palsy; central lesions spare the forehead due to bilateral cortical innervation.",
 "p": [
 "Forehead spared = central. Think stroke."
 ],
@@ -44,10 +44,10 @@ null,
 ],
 "q": "A patient has facial palsy with ear pain, vesicles in the external auditory canal and hearing loss. What is the diagnosis and treatment?",
 "o": [
-"Bell palsy; steroid alone",
-"Ramsay Hunt syndrome (herpes zoster oticus): oral antiviral (valaciclovir/famciclovir) plus prednisolone, eye protection, ENT follow-up; worse prognosis than Bell palsy",
-"Otitis externa",
-"Cholesteatoma"
+"Bell palsy: prednisolone alone",
+"Ramsay Hunt: antiviral plus prednisolone",
+"Otitis externa: topical antibiotic drops",
+"Cholesteatoma: outpatient ENT review"
 ],
 "a": 1,
 "w": [
@@ -56,7 +56,7 @@ null,
 "Does not explain the palsy.",
 "Cholesteatoma causes chronic discharge and conductive hearing loss, not acute vesicles."
 ],
-"e": "Rosen's describes Ramsay Hunt syndrome.",
+"e": "Rosen's describes Ramsay Hunt syndrome. Key point: Ramsay Hunt syndrome (herpes zoster oticus): oral antiviral (valaciclovir/famciclovir) plus prednisolone, eye protection, ENT follow-up; worse prognosis than Bell palsy.",
 "p": [
 "Ear vesicles + facial palsy = Ramsay Hunt. Give antivirals."
 ],
@@ -76,10 +76,10 @@ null,
 ],
 "q": "A 60-year-old has paroxysms of electric-shock facial pain triggered by chewing and touching the cheek, lasting seconds. Neurological examination is normal. What is the first-line treatment?",
 "o": [
-"Opioids",
-"Carbamazepine (check for HLA-B*1502 in at-risk Asian ancestry); MRI to exclude secondary causes (MS, tumour), especially if under 40 or abnormal examination",
-"Amoxicillin for dental infection",
-"Triptans"
+"Regular oral opioid analgesia",
+"Carbamazepine, with MRI later",
+"Amoxicillin for a dental infection",
+"An oral triptan at onset"
 ],
 "a": 1,
 "w": [
@@ -88,7 +88,7 @@ null,
 "Normal dental and neurological findings with brief electric-shock pain point to neuralgia.",
 "Triptans don't treat trigeminal neuralgia."
 ],
-"e": "Rosen's describes trigeminal neuralgia and carbamazepine. Bilateral symptoms or sensory loss suggest a secondary cause.",
+"e": "Rosen's describes trigeminal neuralgia and carbamazepine. Bilateral symptoms or sensory loss suggest a secondary cause. Key point: Carbamazepine (check for HLA-B*1502 in at-risk Asian ancestry); MRI to exclude secondary causes (MS, tumour), especially if under 40 or abnormal examination.",
 "p": [
 "Electric face pain on chewing: carbamazepine."
 ],
@@ -109,10 +109,10 @@ null,
 ],
 "q": "A postpartum woman has progressive headache, seizure and papilloedema. CT shows a haemorrhagic infarct not in an arterial territory. What is the diagnosis and treatment?",
 "o": [
-"Haemorrhagic stroke; no anticoagulation",
-"Cerebral venous sinus thrombosis: CT/MR venography; anticoagulation with heparin even with haemorrhagic infarction; manage seizures and ICP; neurology/neurosurgery",
-"Eclampsia only",
-"Migraine"
+"Haemorrhagic stroke: no anticoagulation",
+"Venous sinus thrombosis: anticoagulate",
+"Eclampsia: magnesium only",
+"Migraine with aura"
 ],
 "a": 1,
 "w": [
@@ -121,7 +121,7 @@ null,
 "Exclude it, but the imaging fits CVST.",
 "Migraine does not cause haemorrhagic infarction or papilloedema."
 ],
-"e": "Rosen's describes CVST. Risk factors include the puerperium, the oral contraceptive pill, thrombophilia and dehydration. Venous haemorrhage is not a contraindication to heparin.",
+"e": "Rosen's describes CVST. Risk factors include the puerperium, the oral contraceptive pill, thrombophilia and dehydration. Venous haemorrhage is not a contraindication to heparin. Key point: Cerebral venous sinus thrombosis: CT/MR venography; anticoagulation with heparin even with haemorrhagic infarction; manage seizures and ICP; neurology/neurosurgery.",
 "p": [
 "Haemorrhage outside an arterial territory: think venous sinus thrombosis. Heparin anyway."
 ],
@@ -142,7 +142,7 @@ null,
 "q": "A patient has ophthalmoplegia, ataxia and areflexia after a diarrhoeal illness. Limb strength is normal. What is the diagnosis?",
 "o": [
 "Brainstem stroke",
-"Miller Fisher syndrome (GBS variant, anti-GQ1b antibodies): monitor for progression to bulbar/respiratory weakness; IVIG or plasma exchange",
+"Miller Fisher syndrome",
 "Wernicke encephalopathy",
 "Botulism"
 ],
@@ -153,7 +153,7 @@ null,
 "A differential, but areflexia and the preceding infection fit Miller Fisher.",
 "Descending paralysis with pupillary involvement."
 ],
-"e": "Rosen's describes GBS and its variants. Campylobacter is a common trigger. Check for autonomic instability.",
+"e": "Rosen's describes GBS and its variants. Campylobacter is a common trigger. Check for autonomic instability. Key point: Miller Fisher syndrome (GBS variant, anti-GQ1b antibodies): monitor for progression to bulbar/respiratory weakness; IVIG or plasma exchange.",
 "p": [
 "Ophthalmoplegia + ataxia + areflexia = Miller Fisher."
 ],
@@ -173,10 +173,10 @@ null,
 ],
 "q": "A patient who sat cross-legged for a long time has foot drop with weak ankle dorsiflexion and eversion but normal inversion, and numbness over the dorsum of the foot. What is the lesion?",
 "o": [
-"L5 radiculopathy",
-"Common peroneal (fibular) nerve compression at the fibular head",
-"Sciatic nerve injury",
-"Stroke"
+"An L5 radiculopathy",
+"Common peroneal nerve palsy",
+"A sciatic nerve injury",
+"A lacunar stroke"
 ],
 "a": 1,
 "w": [
@@ -185,7 +185,7 @@ null,
 "Would also affect plantar flexion.",
 "Upper motor neurone signs would be present."
 ],
-"e": "Rosen's describes compressive neuropathies. Preserved inversion distinguishes peroneal palsy from L5 radiculopathy. Most recover after the pressure is removed.",
+"e": "Rosen's describes compressive neuropathies. Preserved inversion distinguishes peroneal palsy from L5 radiculopathy. Most recover after the pressure is removed. Key point: Common peroneal (fibular) nerve compression at the fibular head.",
 "p": [
 "Foot drop with normal inversion = peroneal nerve."
 ],
@@ -205,10 +205,10 @@ null,
 ],
 "q": "After falling asleep drunk with his arm over a chair, a man has wrist drop with numbness over the first dorsal web space. Triceps is spared. Where is the lesion?",
 "o": [
-"Brachial plexus",
-"Radial nerve at the spiral groove of the humerus ('Saturday night palsy')",
-"Median nerve at the elbow",
-"C7 radiculopathy"
+"The brachial plexus",
+"Radial nerve at the spiral groove",
+"The median nerve at the elbow",
+"A C7 radiculopathy"
 ],
 "a": 1,
 "w": [
@@ -217,7 +217,7 @@ null,
 "Median lesions cause thenar weakness and lateral palm numbness, not wrist drop.",
 "Would affect triceps."
 ],
-"e": "Rosen's describes radial neuropathy at the spiral groove. Splint the wrist in extension. Most recover.",
+"e": "Rosen's describes radial neuropathy at the spiral groove. Splint the wrist in extension. Most recover. Key point: Radial nerve at the spiral groove of the humerus ('Saturday night palsy').",
 "p": [
 "Saturday night palsy: spiral groove, triceps spared."
 ],
@@ -238,9 +238,9 @@ null,
 "q": "Which feature suggests carpal tunnel syndrome?",
 "o": [
 "Numbness of the little finger",
-"Nocturnal paraesthesia in the thumb, index and middle fingers, relieved by shaking the hand, with thenar weakness in advanced cases; associated with pregnancy, hypothyroidism, diabetes and RA",
-"Wrist drop",
-"Shoulder pain"
+"Night tingling in the lateral three fingers",
+"Wrist drop with weak extension",
+"Shoulder pain radiating to the elbow"
 ],
 "a": 1,
 "w": [
@@ -249,7 +249,7 @@ null,
 "Wrist drop suggests radial neuropathy.",
 "Shoulder pain isn't typical of carpal tunnel."
 ],
-"e": "Rosen's describes median nerve entrapment.",
+"e": "Rosen's describes median nerve entrapment. Key point: Nocturnal paraesthesia in the thumb, index and middle fingers, relieved by shaking the hand, with thenar weakness in advanced cases; associated with pregnancy, hypothyroidism, diabetes and RA.",
 "p": [
 "Shakes the hand at night = carpal tunnel."
 ],
@@ -269,9 +269,9 @@ null,
 ],
 "q": "A patient has sequential painful mononeuropathies (left foot drop, then right wrist drop) over weeks, with weight loss and raised ESR. What is the likely diagnosis?",
 "o": [
-"Diabetic neuropathy",
-"Mononeuritis multiplex, often from vasculitis (e.g. polyarteritis nodosa, ANCA vasculitis) or other causes (diabetes, HIV, leprosy, Lyme); urgent rheumatology and nerve conduction; may need steroids",
-"Carpal tunnel",
+"Diabetic polyneuropathy",
+"Mononeuritis multiplex",
+"Carpal tunnel syndrome",
 "Malingering"
 ],
 "a": 1,
@@ -281,7 +281,7 @@ null,
 "A single compressive neuropathy, not sequential multifocal deficits.",
 "Systemic inflammation and objective deficits argue against it."
 ],
-"e": "Rosen's discusses neuropathies associated with systemic disease.",
+"e": "Rosen's discusses neuropathies associated with systemic disease. Key point: Mononeuritis multiplex, often from vasculitis (e.g. polyarteritis nodosa, ANCA vasculitis) or other causes (diabetes, HIV, leprosy, Lyme); urgent rheumatology and nerve conduction; may need steroids.",
 "p": [
 "Sequential mononeuropathies = mononeuritis multiplex. Think vasculitis."
 ],
@@ -302,10 +302,10 @@ null,
 ],
 "q": "A patient with myasthenia on high-dose pyridostigmine has worsening weakness, bradycardia, miosis, sweating and salivation. What is the most likely diagnosis and management?",
 "o": [
-"Myasthenic crisis; give more pyridostigmine",
-"Possible cholinergic crisis: withhold anticholinesterases, support the airway (intubate if FVC falls), atropine for muscarinic effects; distinguish from myasthenic crisis, which is more common",
-"Botulism",
-"Hypoglycaemia"
+"Myasthenic crisis: more pyridostigmine",
+"Cholinergic crisis: withhold pyridostigmine",
+"Botulism: antitoxin",
+"Hypoglycaemia: IV dextrose"
 ],
 "a": 1,
 "w": [
@@ -314,7 +314,7 @@ null,
 "Botulism causes dilated pupils and dry secretions.",
 "Doesn't explain the muscarinic signs."
 ],
-"e": "Rosen's describes both crises. Muscarinic signs suggest cholinergic excess. In any crisis, secure the airway first, and avoid drugs that worsen myasthenia.",
+"e": "Rosen's describes both crises. Muscarinic signs suggest cholinergic excess. In any crisis, secure the airway first, and avoid drugs that worsen myasthenia. Key point: Possible cholinergic crisis: withhold anticholinesterases, support the airway (intubate if FVC falls), atropine for muscarinic effects; distinguish from myasthenic crisis, which is more common.",
 "p": [
 "Weak + wet + small pupils on pyridostigmine = cholinergic crisis."
 ],
@@ -335,9 +335,9 @@ null,
 ],
 "q": "An injecting drug user has descending symmetric weakness starting with diplopia, dysphagia and dilated pupils, with an abscess at the injection site. What is the management?",
 "o": [
-"IVIG",
-"Wound botulism: botulinum antitoxin (via public health) without waiting for confirmation, airway/respiratory monitoring (FVC), wound debridement and penicillin/metronidazole; notify",
-"Pyridostigmine",
+"Guillain–Barré: IVIG",
+"Wound botulism: give antitoxin now",
+"Myasthenia: pyridostigmine",
 "High-dose IV methylprednisolone"
 ],
 "a": 1,
@@ -347,7 +347,7 @@ null,
 "Pyridostigmine doesn't reverse botulism.",
 "Steroids do not neutralise botulinum toxin."
 ],
-"e": "Rosen's describes botulism: descending paralysis, normal sensation and mental state, dilated pupils. In infants, honey is the classic source.",
+"e": "Rosen's describes botulism: descending paralysis, normal sensation and mental state, dilated pupils. In infants, honey is the classic source. Key point: Wound botulism: botulinum antitoxin (via public health) without waiting for confirmation, airway/respiratory monitoring (FVC), wound debridement and penicillin/metronidazole; notify.",
 "p": [
 "Descending paralysis + fixed pupils = botulism. Get antitoxin."
 ],
@@ -368,9 +368,9 @@ null,
 "q": "A 45-year-old with no psychiatric history presents with acute visual hallucinations, fluctuating attention and disorientation. What is the most appropriate interpretation?",
 "o": [
 "Primary schizophrenia",
-"Features suggest an organic cause (late onset, visual hallucinations, fluctuating cognition, abnormal vital signs): delirium, encephalitis (including autoimmune anti-NMDA receptor), drugs/withdrawal, metabolic, endocrine (thyroid), CNS lesion; investigate medically",
-"Malingering",
-"Mania"
+"An organic cause (delirium)",
+"Malingering for gain",
+"A manic episode"
 ],
 "a": 1,
 "w": [
@@ -379,7 +379,7 @@ null,
 "Objective fluctuating attention and disorientation are not features of malingering.",
 "Possible, but does not fit."
 ],
-"e": "Rosen's lists the features favouring organic psychosis: age over 40 at first onset, visual or tactile hallucinations, disorientation, abnormal vital signs, and no psychiatric history.",
+"e": "Rosen's lists the features favouring organic psychosis: age over 40 at first onset, visual or tactile hallucinations, disorientation, abnormal vital signs, and no psychiatric history. Key point: Features suggest an organic cause (late onset, visual hallucinations, fluctuating cognition, abnormal vital signs): delirium, encephalitis (including autoimmune anti-NMDA receptor), drugs/withdrawal, metabolic, endocrine (thyroid), CNS lesion; investigate medically.",
 "p": [
 "New psychosis after 40 with visual hallucinations: look for a medical cause."
 ],
@@ -399,8 +399,8 @@ null,
 ],
 "q": "Which consideration is most important when giving droperidol or haloperidol to an agitated patient?",
 "o": [
-"No monitoring is required with IM dosing",
-"Check for risks of QT prolongation and torsades (ECG when feasible), extrapyramidal reactions (dystonia, akathisia), NMS, and Parkinson disease/Lewy body dementia where antipsychotics should be avoided",
+"No monitoring is needed with IM dosing",
+"QT risk, dystonia and airway monitoring",
 "They are contraindicated in all psychosis",
 "IV is always preferred over IM"
 ],
@@ -411,7 +411,7 @@ null,
 "They are first-line in many agitated psychotic presentations.",
 "IM is often used for safety in agitated patients."
 ],
-"e": "Rosen's describes antipsychotic use in thought disorders. DORM II (Australia) supports droperidol IM for agitation, with a low incidence of QT problems.",
+"e": "Rosen's describes antipsychotic use in thought disorders. DORM II (Australia) supports droperidol IM for agitation, with a low incidence of QT problems. Key point: Check for risks of QT prolongation and torsades (ECG when feasible), extrapyramidal reactions (dystonia, akathisia), NMS, and Parkinson disease/Lewy body dementia where antipsychotics should be avoided.",
 "p": [
 "Antipsychotics: think about the QT, dystonia and Parkinson's."
 ],
@@ -432,8 +432,8 @@ null,
 ],
 "q": "A 78-year-old is brought in by family with 2 months of poor memory, withdrawal, poor self-care and early morning waking. What diagnosis must be considered?",
 "o": [
-"Rapidly progressive dementia, for which nothing can be done",
-"Depression presenting as pseudodementia, which is treatable and must be distinguished from dementia",
+"Rapidly progressive dementia",
+"Depression (pseudodementia)",
 "Normal ageing",
 "Malingering"
 ],
@@ -444,7 +444,7 @@ null,
 "Functional withdrawal and sleep changes over weeks aren't normal ageing.",
 "There is no external incentive, and the pattern fits depression."
 ],
-"e": "Rosen's notes that older adults with depression often report somatic complaints. They can present with memory loss, inattention, withdrawal, confusion and poor self-care that suggest dementia; this is pseudodementia. Melancholic features such as early morning waking and diurnal mood variation are clues. Serious depression in older people is highly treatable, so distinguishing it from dementia matters. Assess suicide risk, which is high in older men.",
+"e": "Rosen's notes that older adults with depression often report somatic complaints. They can present with memory loss, inattention, withdrawal, confusion and poor self-care that suggest dementia; this is pseudodementia. Melancholic features such as early morning waking and diurnal mood variation are clues. Serious depression in older people is highly treatable, so distinguishing it from dementia matters. Assess suicide risk, which is high in older men. Key point: Depression presenting as pseudodementia, which is treatable and must be distinguished from dementia.",
 "p": [
 "Elderly 'dementia' with early waking and withdrawal: think depression."
 ],
@@ -464,10 +464,10 @@ null,
 ],
 "q": "What is the current view of suicide risk stratification tools (e.g. SAD PERSONS) in the ED?",
 "o": [
-"They accurately predict suicide and guide disposition",
-"They have poor predictive value and should not determine disposition alone; use a comprehensive psychosocial assessment, formulation and safety planning with collateral history",
+"They accurately predict suicide",
+"Poor predictive value; don't base disposition on them",
 "They replace clinical judgement",
-"They should be used in all patients only for medicolegal reasons"
+"Use them in all patients for medicolegal reasons"
 ],
 "a": 1,
 "w": [
@@ -476,7 +476,7 @@ null,
 "No tool should replace clinical assessment.",
 "Their use is discouraged, not mandated."
 ],
-"e": "Rosen's discusses suicide risk factors. Current Australian guidance (NICE, RANZCP) discourages relying on risk scales. Focus on needs, means restriction and follow-up.",
+"e": "Rosen's discusses suicide risk factors. Current Australian guidance (NICE, RANZCP) discourages relying on risk scales. Focus on needs, means restriction and follow-up. Key point: They have poor predictive value and should not determine disposition alone; use a comprehensive psychosocial assessment, formulation and safety planning with collateral history.",
 "p": [
 "Risk scales don't predict suicide. Assess the person."
 ],
@@ -498,9 +498,9 @@ null,
 "q": "A 35-year-old has recurrent episodes of palpitations, dyspnoea and fear of dying. Which approach is best?",
 "o": [
 "Diagnose panic and discharge",
-"Exclude medical mimics appropriate to the presentation (ECG for arrhythmias such as SVT/WPW, thyroid, hypoglycaemia, PE, asthma, phaeochromocytoma, substance use/withdrawal), then diagnose panic disorder and arrange treatment (CBT, SSRI)",
+"Exclude medical mimics, such as SVT, first",
 "Prescribe regular benzodiazepines",
-"CT brain"
+"Arrange a CT brain"
 ],
 "a": 1,
 "w": [
@@ -509,7 +509,7 @@ null,
 "Regular benzodiazepines risk dependence.",
 "No neurological indication."
 ],
-"e": "Rosen's notes that panic is a diagnosis of exclusion in the ED, particularly for first presentations and older patients.",
+"e": "Rosen's notes that panic is a diagnosis of exclusion in the ED, particularly for first presentations and older patients. Key point: Exclude medical mimics appropriate to the presentation (ECG for arrhythmias such as SVT/WPW, thyroid, hypoglycaemia, PE, asthma, phaeochromocytoma, substance use/withdrawal), then diagnose panic disorder and arrange treatment (CBT, SSRI).",
 "p": [
 "Panic attack? Check the ECG first."
 ],
@@ -530,10 +530,10 @@ null,
 ],
 "q": "A patient with a recent assault has nightmares, hypervigilance and avoidance. What is appropriate ED management?",
 "o": [
-"Psychological debriefing for all trauma survivors",
-"Avoid routine single-session debriefing (may worsen outcomes); provide information, screen for risk, and refer for trauma-focused psychological therapy if symptoms persist beyond a month",
-"Benzodiazepines long-term",
-"No ED action, as symptoms always settle"
+"Psychological debriefing for all survivors",
+"Information, risk screening and follow-up",
+"Long-term benzodiazepines",
+"No ED action, as it always settles"
 ],
 "a": 1,
 "w": [
@@ -542,7 +542,7 @@ null,
 "May worsen outcomes.",
 "Many people develop PTSD. Early information and referral help."
 ],
-"e": "Rosen's discusses PTSD. Phoenix Australia guidelines recommend against routine debriefing.",
+"e": "Rosen's discusses PTSD. Phoenix Australia guidelines recommend against routine debriefing. Key point: Avoid routine single-session debriefing (may worsen outcomes); provide information, screen for risk, and refer for trauma-focused psychological therapy if symptoms persist beyond a month.",
 "p": [
 "No routine debriefing. Refer if symptoms persist."
 ],
@@ -564,9 +564,9 @@ null,
 "q": "A patient has sudden leg paralysis. Hoover's sign is positive and MRI is normal. How should this be explained to the patient?",
 "o": [
 "Tell them nothing is wrong",
-"Explain that this is a real and common condition (functional neurological disorder) with positive signs; it is not 'made up'; refer to neurology/physiotherapy; prognosis improves with early explanation",
-"Accuse them of faking",
-"Discharge without follow-up"
+"Explain it's real and common (FND)",
+"Accuse them of faking it",
+"Discharge without any follow-up"
 ],
 "a": 1,
 "w": [
@@ -575,7 +575,7 @@ null,
 "Harmful and incorrect.",
 "Follow-up improves outcomes."
 ],
-"e": "Rosen's discusses conversion disorder. Modern practice uses positive signs (Hoover's sign, hip abductor sign) and transparent explanation.",
+"e": "Rosen's discusses conversion disorder. Modern practice uses positive signs (Hoover's sign, hip abductor sign) and transparent explanation. Key point: Explain that this is a real and common condition (functional neurological disorder) with positive signs; it is not 'made up'; refer to neurology/physiotherapy; prognosis improves with early explanation.",
 "p": [
 "Functional is real. Explain it and refer."
 ],
@@ -595,8 +595,8 @@ null,
 ],
 "q": "A 30-year-old repeatedly presents convinced she has a brain tumour despite normal examinations and imaging, with minimal actual symptoms. Which condition best fits?",
 "o": [
-"Conversion (functional neurological) disorder",
-"Illness anxiety disorder (previously hypochondriasis): preoccupation with having a serious disease",
+"Conversion disorder",
+"Illness anxiety disorder",
 "Factitious disorder",
 "Body dysmorphic disorder"
 ],
@@ -607,7 +607,7 @@ null,
 "There is no intentional production of symptoms.",
 "Body dysmorphic disorder involves preoccupation with a perceived flaw in appearance."
 ],
-"e": "Rosen's classifies somatoform disorders: somatisation (many symptoms across systems), conversion (neurological complaints), hypochondriasis (belief or fear of having a specific serious disease) and body dysmorphic disorder. In DSM-5, hypochondriasis maps to illness anxiety disorder when symptoms are minimal, and to somatic symptom disorder when distressing symptoms dominate. Approach with validation, regular follow-up with one GP and avoiding repeated investigation.",
+"e": "Rosen's classifies somatoform disorders: somatisation (many symptoms across systems), conversion (neurological complaints), hypochondriasis (belief or fear of having a specific serious disease) and body dysmorphic disorder. In DSM-5, hypochondriasis maps to illness anxiety disorder when symptoms are minimal, and to somatic symptom disorder when distressing symptoms dominate. Approach with validation, regular follow-up with one GP and avoiding repeated investigation. Key point: Illness anxiety disorder (previously hypochondriasis): preoccupation with having a serious disease.",
 "p": [
 "Fear of disease with few symptoms = illness anxiety disorder."
 ],
@@ -627,10 +627,10 @@ null,
 ],
 "q": "What is the main pitfall in diagnosing functional (conversion) symptoms in the ED?",
 "o": [
-"Over-investigation",
-"Premature closure: organic disease (e.g. stroke, MS, myasthenia, GBS, spinal cord lesions) may present atypically or coexist with functional symptoms; diagnosis should rely on positive features and appropriate exclusion",
-"Over-investigating patients with prior functional diagnoses",
-"Functional symptoms always resolve"
+"Over-investigation of new patients",
+"Premature closure, missing organic disease",
+"Over-investigating prior functional diagnoses",
+"Assuming functional symptoms always resolve"
 ],
 "a": 1,
 "w": [
@@ -639,7 +639,7 @@ null,
 "Over-investigation has costs, but the main documented pitfall is missing organic disease.",
 "Many persist without treatment."
 ],
-"e": "Rosen's highlights the risk of misdiagnosis in conversion disorder.",
+"e": "Rosen's highlights the risk of misdiagnosis in conversion disorder. Key point: Premature closure: organic disease (e.g. stroke, MS, myasthenia, GBS, spinal cord lesions) may present atypically or coexist with functional symptoms; diagnosis should rely on positive features and appropriate exclusion.",
 "p": [
 "Functional symptoms can coexist with organic disease."
 ],
@@ -659,9 +659,9 @@ null,
 ],
 "q": "A child has recurrent unexplained hypoglycaemia only when with one parent; insulin level is high and C-peptide is low. What is suspected?",
 "o": [
-"Insulinoma",
-"Exogenous insulin administration (factitious disorder imposed on another / medical child abuse): child protection referral, ensure safety, documentation",
-"Sulfonylurea use",
+"An insulinoma in the pancreas",
+"Exogenous insulin: child protection",
+"Sulfonylurea ingestion",
 "Congenital hyperinsulinism"
 ],
 "a": 1,
@@ -671,7 +671,7 @@ null,
 "C-peptide would be high.",
 "C-peptide would be high."
 ],
-"e": "Rosen's describes Munchausen syndrome by proxy. Symptoms that occur only in the presence of one carer are a red flag.",
+"e": "Rosen's describes Munchausen syndrome by proxy. Symptoms that occur only in the presence of one carer are a red flag. Key point: Exogenous insulin administration (factitious disorder imposed on another / medical child abuse): child protection referral, ensure safety, documentation.",
 "p": [
 "High insulin + low C-peptide = insulin given from outside."
 ],
@@ -691,10 +691,10 @@ null,
 ],
 "q": "Investigations show that a patient's recurrent 'haematuria' is due to blood added to the urine sample. What is the most appropriate ED approach?",
 "o": [
-"Angrily confront and discharge the patient, banning future visits",
-"A supportive, non-accusatory discussion that offers ongoing care and psychiatric review, while avoiding unnecessary invasive tests",
-"Continue extensive invasive investigation to be thorough",
-"Call police for fraud"
+"Confront and discharge, banning future visits",
+"A supportive, non-accusatory talk; offer care",
+"Continue invasive investigation to be thorough",
+"Call police to report fraud"
 ],
 "a": 1,
 "w": [
@@ -703,7 +703,7 @@ null,
 "Further invasive tests cause iatrogenic harm and reinforce the behaviour.",
 "Factitious disorder is a psychiatric condition; external gain (fraud) defines malingering."
 ],
-"e": "Rosen's describes the typical response to confrontation in factitious disorder: rage against the physician and leaving. Direct non-accusatory confrontation, with assurance of an ongoing relationship with a doctor, has been advocated as the basis of management and can lead to acceptance of therapy. Others find confrontation ineffective. Either way, avoid iatrogenic harm, document carefully and involve psychiatry. Remember that genuine disease can coexist.",
+"e": "Rosen's describes the typical response to confrontation in factitious disorder: rage against the physician and leaving. Direct non-accusatory confrontation, with assurance of an ongoing relationship with a doctor, has been advocated as the basis of management and can lead to acceptance of therapy. Others find confrontation ineffective. Either way, avoid iatrogenic harm, document carefully and involve psychiatry. Remember that genuine disease can coexist. Key point: A supportive, non-accusatory discussion that offers ongoing care and psychiatric review, while avoiding unnecessary invasive tests.",
 "p": [
 "Factitious disorder: don't accuse; offer care, limit harm, involve psychiatry."
 ],
@@ -722,10 +722,10 @@ null,
 ],
 "q": "A healthcare worker has recurrent polymicrobial skin abscesses and unexplained hypoglycaemia. What should be considered?",
 "o": [
-"Immunodeficiency only",
-"Factitious disorder: careful documentation, involve psychiatry, avoid confrontation without team planning, minimise iatrogenic harm while excluding organic disease",
-"Discharge with antibiotics and no further assessment",
-"Accuse the patient"
+"An undiagnosed immunodeficiency only",
+"Factitious disorder: plan with psychiatry",
+"Discharge with antibiotics and no review",
+"Accuse the patient directly"
 ],
 "a": 1,
 "w": [
@@ -734,7 +734,7 @@ null,
 "Misses the diagnosis and its risks.",
 "Direct accusation damages engagement and rarely helps."
 ],
-"e": "Rosen's notes that factitious disorder is more common among healthcare workers. Self-injection causes polymicrobial abscesses.",
+"e": "Rosen's notes that factitious disorder is more common among healthcare workers. Self-injection causes polymicrobial abscesses. Key point: Factitious disorder: careful documentation, involve psychiatry, avoid confrontation without team planning, minimise iatrogenic harm while excluding organic disease.",
 "p": [
 "Polymicrobial abscesses in a healthcare worker = consider factitious disorder."
 ],
@@ -754,10 +754,10 @@ null,
 ],
 "q": "A 75-year-old on prednisolone was started on ciprofloxacin and now has bilateral heel pain. What is the concern?",
 "o": [
-"Gout",
-"Fluoroquinolone-associated tendinopathy/rupture (risk increased by age, corticosteroids, renal failure): stop the fluoroquinolone, offload, and assess for rupture",
-"Plantar fasciitis",
-"DVT"
+"Acute gout of both heels",
+"Fluoroquinolone tendinopathy",
+"Bilateral plantar fasciitis",
+"Bilateral DVT"
 ],
 "a": 1,
 "w": [
@@ -766,7 +766,7 @@ null,
 "Plantar fasciitis is usually unilateral and not drug-related.",
 "DVT does not cause bilateral heel pain."
 ],
-"e": "Rosen's notes the association between fluoroquinolones and tendon rupture.",
+"e": "Rosen's notes the association between fluoroquinolones and tendon rupture. Key point: Fluoroquinolone-associated tendinopathy/rupture (risk increased by age, corticosteroids, renal failure): stop the fluoroquinolone, offload, and assess for rupture.",
 "p": [
 "Old + steroids + cipro + heel pain = tendon at risk."
 ],
@@ -787,9 +787,9 @@ null,
 "q": "A new mother has radial wrist pain worse with lifting her baby. Finkelstein's test is positive. What is the diagnosis?",
 "o": [
 "Scaphoid fracture",
-"De Quervain tenosynovitis (APL/EPB in the first dorsal compartment): splint (thumb spica), NSAIDs, and consider steroid injection",
-"Carpal tunnel",
-"Gout"
+"De Quervain tenosynovitis",
+"Carpal tunnel syndrome",
+"Gout of the wrist"
 ],
 "a": 1,
 "w": [
@@ -798,7 +798,7 @@ null,
 "Causes median nerve paraesthesia, not radial-side tenosynovitis.",
 "Gout is unlikely in a new mother with a positive Finkelstein test."
 ],
-"e": "Rosen's describes de Quervain tenosynovitis.",
+"e": "Rosen's describes de Quervain tenosynovitis. Key point: De Quervain tenosynovitis (APL/EPB in the first dorsal compartment): splint (thumb spica), NSAIDs, and consider steroid injection.",
 "p": [
 "New mum + radial wrist pain = de Quervain."
 ],
@@ -819,9 +819,9 @@ null,
 "q": "A 72-year-old has new headache, jaw claudication and transient visual loss. ESR is 90. What is the immediate management?",
 "o": [
 "Await temporal artery biopsy",
-"Start high-dose glucocorticoids immediately (IV methylprednisolone if visual symptoms), then arrange biopsy or ultrasound within 1–2 weeks and rheumatology/ophthalmology review",
-"NSAIDs",
-"CT brain only"
+"Start high-dose steroids now",
+"Regular NSAIDs",
+"A CT brain only"
 ],
 "a": 1,
 "w": [
@@ -830,7 +830,7 @@ null,
 "NSAIDs don't treat GCA.",
 "CT doesn't diagnose GCA."
 ],
-"e": "Rosen's describes GCA. Biopsy remains positive for weeks after starting steroids. Visual loss is often irreversible.",
+"e": "Rosen's describes GCA. Biopsy remains positive for weeks after starting steroids. Visual loss is often irreversible. Key point: Start high-dose glucocorticoids immediately (IV methylprednisolone if visual symptoms), then arrange biopsy or ultrasound within 1–2 weeks and rheumatology/ophthalmology review.",
 "p": [
 "GCA: steroids first, biopsy later."
 ],
@@ -851,7 +851,7 @@ null,
 "q": "A patient with SLE on prednisolone and mycophenolate has fever, pleuritic chest pain and confusion. What is the most important principle?",
 "o": [
 "Assume a lupus flare and increase steroids",
-"Infection is a leading cause of death in SLE and can mimic a flare: culture and start empirical antibiotics; consider PE, pericarditis, CNS lupus, and antiphospholipid syndrome; low complement and rising dsDNA suggest flare, while high CRP suggests infection",
+"Treat as infection until proven otherwise",
 "Stop all immunosuppression permanently",
 "Discharge with increased prednisolone"
 ],
@@ -862,7 +862,7 @@ null,
 "Abrupt cessation risks a flare and adrenal crisis.",
 "Unsafe with fever and confusion."
 ],
-"e": "Rosen's discusses the complications of SLE. CRP is often normal in flares but raised in infection.",
+"e": "Rosen's discusses the complications of SLE. CRP is often normal in flares but raised in infection. Key point: Infection is a leading cause of death in SLE and can mimic a flare: culture and start empirical antibiotics; consider PE, pericarditis, CNS lupus, and antiphospholipid syndrome; low complement and rising dsDNA suggest flare, while high CRP suggests infection.",
 "p": [
 "Febrile lupus patient: treat as infection first."
 ],
@@ -883,10 +883,10 @@ null,
 ],
 "q": "A patient has haemoptysis, sinusitis, haematuria and rising creatinine. What is the diagnosis and urgent management?",
 "o": [
-"Pneumonia; antibiotics",
-"Pulmonary–renal syndrome (granulomatosis with polyangiitis or anti-GBM disease): ANCA, anti-GBM, urinalysis; urgent rheumatology/renal; high-dose steroids, cyclophosphamide/rituximab, plasma exchange in selected patients",
-"PE",
-"TB"
+"Pneumonia: IV antibiotics",
+"Pulmonary–renal syndrome",
+"Pulmonary embolism: CTPA",
+"Tuberculosis: sputum AFB"
 ],
 "a": 1,
 "w": [
@@ -895,7 +895,7 @@ null,
 "PE does not cause sinusitis or haematuria.",
 "Possible, but does not explain the renal findings."
 ],
-"e": "Rosen's describes GPA (Wegener's). Diffuse alveolar haemorrhage can be fatal.",
+"e": "Rosen's describes GPA (Wegener's). Diffuse alveolar haemorrhage can be fatal. Key point: Pulmonary–renal syndrome (granulomatosis with polyangiitis or anti-GBM disease): ANCA, anti-GBM, urinalysis; urgent rheumatology/renal; high-dose steroids, cyclophosphamide/rituximab, plasma exchange in selected patients.",
 "p": [
 "Haemoptysis + haematuria = pulmonary–renal syndrome."
 ],
@@ -915,10 +915,10 @@ null,
 ],
 "q": "A 6-year-old has palpable purpura on the buttocks and legs, arthralgia and colicky abdominal pain. Platelets are normal. What complications must be monitored?",
 "o": [
-"No monitoring; HSP is benign",
-"Intussusception (ileoileal), renal involvement (haematuria, proteinuria, hypertension, nephritis), and testicular involvement; serial urinalysis and BP for months",
-"ITP",
-"Leukaemia"
+"Nothing: HSP is always benign",
+"Intussusception and nephritis",
+"Immune thrombocytopenia",
+"Acute leukaemia"
 ],
 "a": 1,
 "w": [
@@ -927,7 +927,7 @@ null,
 "Platelets would be low.",
 "Unlikely with a normal FBC."
 ],
-"e": "Rosen's describes Henoch–Schönlein purpura (IgA vasculitis). Most cases resolve, but renal follow-up is essential.",
+"e": "Rosen's describes Henoch–Schönlein purpura (IgA vasculitis). Most cases resolve, but renal follow-up is essential. Key point: Intussusception (ileoileal), renal involvement (haematuria, proteinuria, hypertension, nephritis), and testicular involvement; serial urinalysis and BP for months.",
 "p": [
 "HSP: check the urine for months, and watch for intussusception."
 ],
@@ -947,8 +947,8 @@ null,
 ],
 "q": "A patient on ramipril has tongue and lip swelling without urticaria or itch. Adrenaline has no effect. What is correct?",
 "o": [
-"Give more adrenaline and antihistamine; discharge",
-"Bradykinin-mediated angioedema: early airway assessment (nasendoscopy), prepare for difficult airway (awake fibreoptic), stop ACE inhibitor permanently; icatibant or C1 esterase inhibitor/FFP are options, with limited evidence for ACE-I angioedema",
+"More adrenaline, antihistamine; discharge",
+"Bradykinin angioedema: early airway assessment",
 "Steroids alone will reverse it",
 "It is anaphylaxis"
 ],
@@ -959,7 +959,7 @@ null,
 "Steroids don't reverse bradykinin-mediated angioedema.",
 "No urticaria or hypotension."
 ],
-"e": "Rosen's discusses bradykinin-mediated angioedema, which can occur after years of ACE inhibitor treatment.",
+"e": "Rosen's discusses bradykinin-mediated angioedema, which can occur after years of ACE inhibitor treatment. Key point: Bradykinin-mediated angioedema: early airway assessment (nasendoscopy), prepare for difficult airway (awake fibreoptic), stop ACE inhibitor permanently; icatibant or C1 esterase inhibitor/FFP are options, with limited evidence for ACE-I angioedema.",
 "p": [
 "Angioedema without urticaria on an ACE inhibitor: bradykinin. Watch the airway."
 ],
@@ -979,8 +979,8 @@ null,
 ],
 "q": "A patient on metoprolol has anaphylaxis with refractory hypotension despite multiple IM adrenaline doses and an adrenaline infusion. What is the additional treatment?",
 "o": [
-"Atropine only",
-"Glucagon IV (bypasses beta-receptors, 1–5 mg over 5 minutes then infusion), plus fluids and vasopressors",
+"IV atropine",
+"IV glucagon",
 "More antihistamine",
 "Steroids alone"
 ],
@@ -991,7 +991,7 @@ null,
 "Antihistamines don't treat refractory shock.",
 "Steroids act too slowly."
 ],
-"e": "Rosen's notes that beta-blocked patients may be resistant to adrenaline and that glucagon helps. Glucagon causes vomiting, so protect the airway.",
+"e": "Rosen's notes that beta-blocked patients may be resistant to adrenaline and that glucagon helps. Glucagon causes vomiting, so protect the airway. Key point: Glucagon IV (bypasses beta-receptors, 1–5 mg over 5 minutes then infusion), plus fluids and vasopressors.",
 "p": [
 "Anaphylaxis on a beta-blocker: try glucagon."
 ],
@@ -1011,10 +1011,10 @@ null,
 ],
 "q": "Which is correct regarding observation and testing after anaphylaxis?",
 "o": [
-"Discharge immediately after symptom resolution",
-"Measure serum tryptase (ideally 1–2 hours after onset) to support the diagnosis; observe for at least 4 hours (longer if severe, multiple adrenaline doses, or risk factors); provide an adrenaline autoinjector, action plan and allergy referral",
-"Tryptase excludes anaphylaxis if normal",
-"Observation for 24 hours for all"
+"Discharge as soon as symptoms resolve",
+"Tryptase at 1–2 hours; observe ≥ 4 hours",
+"A normal tryptase excludes anaphylaxis",
+"Observe every patient for 24 hours"
 ],
 "a": 1,
 "w": [
@@ -1023,7 +1023,7 @@ null,
 "Normal tryptase does not exclude it, especially with food triggers.",
 "Observation length is individualised. Most patients don't need 24 hours."
 ],
-"e": "Rosen's discusses biphasic reactions and tryptase. ASCIA guidelines give observation durations.",
+"e": "Rosen's discusses biphasic reactions and tryptase. ASCIA guidelines give observation durations. Key point: Measure serum tryptase (ideally 1–2 hours after onset) to support the diagnosis; observe for at least 4 hours (longer if severe, multiple adrenaline doses, or risk factors); provide an adrenaline autoinjector, action plan and allergy referral.",
 "p": [
 "After anaphylaxis: tryptase, observation, an autoinjector and a plan."
 ],
@@ -1044,10 +1044,10 @@ null,
 ],
 "q": "A patient found down for 24 hours has CK 85,000 U/L, K⁺ 6.8, creatinine rising. What is the most important management?",
 "o": [
-"Bicarbonate infusion to alkalinise urine as the main therapy",
-"Treat hyperkalaemia urgently (calcium, insulin–glucose), aggressive IV crystalloid to urine output ~200–300 mL/h, monitor for compartment syndrome; bicarbonate/mannitol have no proven benefit; dialysis for refractory hyperkalaemia, acidosis or fluid overload",
+"Bicarbonate infusion as the main therapy",
+"Treat hyperkalaemia; aggressive IV fluids",
 "Fluid restriction",
-"Calcium supplementation for asymptomatic hypocalcaemia"
+"Calcium for asymptomatic hypocalcaemia"
 ],
 "a": 1,
 "w": [
@@ -1056,7 +1056,7 @@ null,
 "Fluid restriction worsens AKI.",
 "Calcium can deposit in muscle. Treat only symptomatic hypocalcaemia or hyperkalaemia."
 ],
-"e": "Rosen's describes the complications of rhabdomyolysis: hyperkalaemia, hypocalcaemia, AKI, compartment syndrome and DIC.",
+"e": "Rosen's describes the complications of rhabdomyolysis: hyperkalaemia, hypocalcaemia, AKI, compartment syndrome and DIC. Key point: Treat hyperkalaemia urgently (calcium, insulin–glucose), aggressive IV crystalloid to urine output ~200–300 mL/h, monitor for compartment syndrome; bicarbonate/mannitol have no proven benefit; dialysis for refractory hyperkalaemia, acidosis or fluid overload.",
 "p": [
 "Rhabdo: fluids, potassium control, and check the compartments."
 ],
@@ -1077,8 +1077,8 @@ null,
 "q": "Which combination is a recognised cause of rhabdomyolysis?",
 "o": [
 "Paracetamol overdose",
-"Statins (especially with interacting drugs such as clarithromycin, fibrates, cyclosporin), exertion (especially in heat), crush/immobilisation, seizures, sympathomimetics, hyperthermia syndromes, and viral myositis",
-"Hypercalcaemia",
+"Statins with interacting drugs",
+"Hypercalcaemia from any cause",
 "Hyperthyroidism alone"
 ],
 "a": 1,
@@ -1088,7 +1088,7 @@ null,
 "Not a typical cause.",
 "Hyperthyroidism alone rarely causes rhabdomyolysis."
 ],
-"e": "Rosen's lists the causes of rhabdomyolysis. Consider an inherited myopathy in recurrent exertional cases.",
+"e": "Rosen's lists the causes of rhabdomyolysis. Consider an inherited myopathy in recurrent exertional cases. Key point: Statins (especially with interacting drugs such as clarithromycin, fibrates, cyclosporin), exertion (especially in heat), crush/immobilisation, seizures, sympathomimetics, hyperthermia syndromes, and viral myositis.",
 "p": [
 "Statins + macrolide = muscle breakdown."
 ],
@@ -1108,8 +1108,8 @@ null,
 ],
 "q": "In suspected rhabdomyolysis, a urine dipstick is strongly positive for blood but microscopy shows no red cells. What does this indicate?",
 "o": [
-"Laboratory error; repeat the dipstick",
-"Myoglobinuria (dipstick detects haem pigment); confirm with CK",
+"Laboratory error",
+"Myoglobinuria",
 "Glomerulonephritis",
 "Urinary tract infection"
 ],
@@ -1120,7 +1120,7 @@ null,
 "Red cells and casts would be seen.",
 "UTI causes pyuria, often with red cells on microscopy."
 ],
-"e": "Rosen's describes this classic finding.",
+"e": "Rosen's describes this classic finding. Key point: Myoglobinuria (dipstick detects haem pigment); confirm with CK.",
 "p": [
 "Dipstick blood with no red cells = myoglobin."
 ],

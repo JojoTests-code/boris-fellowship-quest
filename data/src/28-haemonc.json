@@ -11,10 +11,10 @@
 ],
 "q": "A man with severe haemophilia A bumped his head 2 hours ago. He has a mild headache and GCS 15. What is the first priority?",
 "o": [
-"CT brain, then factor if a bleed is seen",
-"Give factor VIII replacement (to about 100% activity) immediately, before imaging, and contact the haemophilia centre",
-"Observe for 4 hours",
-"Give FFP"
+"CT brain first, then factor if a bleed is seen",
+"Give factor VIII immediately, before imaging",
+"Observe for 4 hours with neuro obs",
+"Give FFP 15 mL/kg"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Unsafe without factor cover.",
 "Large volume and much less effective than specific factor concentrate."
 ],
-"e": "Rosen's emphasises early factor replacement in haemophilia for significant head trauma, guided by the patient's haemophilia plan. Treat first, image second. Many patients carry a letter or card with their usual dose. Avoid IM injections, arterial punctures and NSAIDs.",
+"e": "Rosen's emphasises early factor replacement in haemophilia for significant head trauma, guided by the patient's haemophilia plan. Treat first, image second. Many patients carry a letter or card with their usual dose. Avoid IM injections, arterial punctures and NSAIDs. Key point: Give factor VIII replacement (to about 100% activity) immediately, before imaging, and contact the haemophilia centre.",
 "p": [
 "Haemophilia + head injury = factor before CT."
 ],
@@ -43,10 +43,10 @@ null,
 ],
 "q": "A patient with haemophilia A and a known high-titre factor VIII inhibitor has a large muscle bleed. Factor VIII is ineffective. What treatment is used?",
 "o": [
-"Higher-dose factor VIII",
-"A bypassing agent (recombinant factor VIIa or activated prothrombin complex concentrate), guided by the haemophilia centre",
-"High-dose factor VIII concentrate",
-"Platelets"
+"A higher dose of factor VIII",
+"A bypassing agent (rFVIIa or aPCC)",
+"Factor VIII by continuous infusion",
+"A platelet transfusion"
 ],
 "a": 1,
 "w": [
@@ -55,7 +55,7 @@ null,
 "A high-titre inhibitor neutralises infused factor VIII. Bypassing agents are needed.",
 "Platelet count is normal."
 ],
-"e": "Rosen's notes inhibitors complicate replacement therapy. Many patients now take emicizumab prophylaxis, which affects aPTT-based tests and interacts with aPCC (thrombotic microangiopathy risk): always ask the haemophilia centre before giving bypassing agents.",
+"e": "Rosen's notes inhibitors complicate replacement therapy. Many patients now take emicizumab prophylaxis, which affects aPTT-based tests and interacts with aPCC (thrombotic microangiopathy risk): always ask the haemophilia centre before giving bypassing agents. Key point: A bypassing agent (recombinant factor VIIa or activated prothrombin complex concentrate), guided by the haemophilia centre.",
 "p": [
 "On emicizumab? Ask before giving aPCC."
 ],
@@ -75,9 +75,9 @@ null,
 ],
 "q": "A woman with known type 1 von Willebrand disease has prolonged epistaxis. What treatment is commonly used?",
 "o": [
-"Factor IX",
-"Desmopressin (DDAVP) and tranexamic acid, with local measures",
-"Vitamin K",
+"Factor IX concentrate",
+"Desmopressin and tranexamic acid",
+"Vitamin K 10 mg IV",
 "Platelet transfusion first"
 ],
 "a": 1,
@@ -87,7 +87,7 @@ null,
 "VWD isn't a vitamin K-dependent factor deficiency.",
 "Platelets aren't first-line. DDAVP releases stored VWF in type 1."
 ],
-"e": "Desmopressin releases vWF from endothelial stores in type 1 disease (Rosen's). Watch for hyponatraemia; fluid restriction is needed after desmopressin. Type 2B or 3 may need vWF-containing concentrate.",
+"e": "Desmopressin releases vWF from endothelial stores in type 1 disease (Rosen's). Watch for hyponatraemia; fluid restriction is needed after desmopressin. Type 2B or 3 may need vWF-containing concentrate. Key point: Desmopressin (DDAVP) and tranexamic acid, with local measures.",
 "p": [
 "Desmopressin → restrict fluids (hyponatraemia)."
 ],
@@ -107,10 +107,10 @@ null,
 ],
 "q": "Eight days after starting enoxaparin, a patient's platelets fall from 250 to 90 and a new DVT develops. What is the management?",
 "o": [
-"Continue enoxaparin; it's mild",
-"Stop all heparin (including flushes), start a non-heparin anticoagulant (e.g. argatroban, fondaparinux or a DOAC per haematology), send HIT antibody tests; avoid platelet transfusion",
-"Switch to unfractionated heparin",
-"Give platelets"
+"Continue enoxaparin, as the platelet fall is mild",
+"Stop all heparin; start a non-heparin anticoagulant",
+"Switch to an unfractionated heparin infusion",
+"Give a platelet transfusion and continue LMWH"
 ],
 "a": 1,
 "w": [
@@ -119,7 +119,7 @@ null,
 "UFH cross-reacts with HIT antibodies and worsens thrombosis.",
 "May worsen thrombosis."
 ],
-"e": "Use the 4Ts score (thrombocytopenia, timing, thrombosis, other causes). HIT usually occurs 5–10 days after heparin starts. Rosen's describes HIT as a prothrombotic disorder. Don't start warfarin until platelets recover (venous limb gangrene).",
+"e": "Use the 4Ts score (thrombocytopenia, timing, thrombosis, other causes). HIT usually occurs 5–10 days after heparin starts. Rosen's describes HIT as a prothrombotic disorder. Don't start warfarin until platelets recover (venous limb gangrene). Key point: Stop all heparin (including flushes), start a non-heparin anticoagulant (e.g. argatroban, fondaparinux or a DOAC per haematology), send HIT antibody tests; avoid platelet transfusion.",
 "p": [
 "Falling platelets + new clot on heparin = HIT."
 ],
@@ -141,8 +141,8 @@ null,
 "q": "A 35-year-old is confused with platelets 15, Hb 80, schistocytes on film, LDH high and creatinine mildly raised. What is the urgent treatment?",
 "o": [
 "Platelet transfusion",
-"Urgent plasma exchange (with steroids; caplacizumab per haematology); give FFP if exchange is delayed",
-"Platelet transfusion to keep platelets above 50",
+"Urgent plasma exchange",
+"Platelets to keep the count above 50",
 "IVIG alone"
 ],
 "a": 1,
@@ -152,7 +152,7 @@ null,
 "Platelet transfusion in TTP may fuel microthrombosis. Plasma exchange is the treatment.",
 "Not first-line in TTP."
 ],
-"e": "TTP is caused by severe ADAMTS13 deficiency. Untreated mortality is very high. Rosen's describes TTP features; the classic pentad is often incomplete. The PLASMIC score helps estimate probability. Draw ADAMTS13 before plasma.",
+"e": "TTP is caused by severe ADAMTS13 deficiency. Untreated mortality is very high. Rosen's describes TTP features; the classic pentad is often incomplete. The PLASMIC score helps estimate probability. Draw ADAMTS13 before plasma. Key point: Urgent plasma exchange (with steroids; caplacizumab per haematology); give FFP if exchange is delayed.",
 "p": [
 "Low platelets + schistocytes + unwell = TTP until proven otherwise."
 ],
@@ -172,9 +172,9 @@ null,
 ],
 "q": "A well 25-year-old has petechiae and platelets 8 with otherwise normal FBC and film. No active bleeding. What is appropriate?",
 "o": [
-"Platelet transfusion",
-"Haematology review; treatment with corticosteroids (± IVIG) is typical at this count; platelets reserved for life-threatening bleeding",
-"Platelet transfusion to above 50",
+"Platelet transfusion now",
+"Haematology review and corticosteroids",
+"Platelets to keep the count above 50",
 "Splenectomy today"
 ],
 "a": 1,
@@ -184,7 +184,7 @@ null,
 "Transfused platelets are rapidly destroyed in ITP. Reserve them for life-threatening bleeding.",
 "Splenectomy is a later option for chronic refractory ITP, not emergency first-line."
 ],
-"e": "ITP is a diagnosis of exclusion: check the film (exclude TTP, leukaemia), HIV and HCV, medications. Rosen's describes ITP. Avoid antiplatelets and NSAIDs.",
+"e": "ITP is a diagnosis of exclusion: check the film (exclude TTP, leukaemia), HIV and HCV, medications. Rosen's describes ITP. Avoid antiplatelets and NSAIDs. Key point: Haematology review; treatment with corticosteroids (± IVIG) is typical at this count; platelets reserved for life-threatening bleeding.",
 "p": [
 "Isolated thrombocytopenia with normal film → think ITP."
 ],
@@ -205,10 +205,10 @@ null,
 ],
 "q": "A 4-year-old had bloody diarrhoea a week ago and now has pallor, reduced urine output, platelets 40 and schistocytes. What is true?",
 "o": [
-"Antibiotics are indicated for STEC",
-"STEC-associated HUS: supportive care (fluids, dialysis if needed); avoid antibiotics and antimotility agents in suspected STEC diarrhoea",
-"Plasma exchange first-line",
-"Platelet transfusion"
+"Antibiotics for the STEC infection",
+"STEC-HUS: supportive care, no antibiotics",
+"Plasma exchange as first-line",
+"A platelet transfusion"
 ],
 "a": 1,
 "w": [
@@ -217,7 +217,7 @@ null,
 "Not first-line in STEC HUS.",
 "Avoid unless bleeding or procedures."
 ],
-"e": "HUS is the most common cause of AKI in young children. Notify public health. Careful fluid balance.",
+"e": "HUS is the most common cause of AKI in young children. Notify public health. Careful fluid balance. Key point: STEC-associated HUS: supportive care (fluids, dialysis if needed); avoid antibiotics and antimotility agents in suspected STEC diarrhoea.",
 "p": [
 "Bloody diarrhoea in a child: no antibiotics until STEC excluded."
 ],
@@ -237,9 +237,9 @@ null,
 ],
 "q": "A patient with sickle cell disease presents with severe limb pain typical of their crises. What is the priority?",
 "o": [
-"Wait for bloods before analgesia",
-"Rapid, adequate analgesia (parenteral opioid within 30–60 minutes), individualised care plan, assess for complications",
-"Paracetamol only",
+"Wait for blood results before analgesia",
+"Parenteral opioid within 30–60 minutes",
+"Regular oral paracetamol only",
 "Large-volume IV fluids for all"
 ],
 "a": 1,
@@ -249,7 +249,7 @@ null,
 "Vaso-occlusive pain usually needs parenteral opioids within 30–60 minutes.",
 "Over-hydration can cause acute chest syndrome."
 ],
-"e": "Rosen's describes vaso-occlusive crisis. Look for fever, chest symptoms, neurological signs, priapism and splenic enlargement. Avoid stigmatising language.",
+"e": "Rosen's describes vaso-occlusive crisis. Look for fever, chest symptoms, neurological signs, priapism and splenic enlargement. Avoid stigmatising language. Key point: Rapid, adequate analgesia (parenteral opioid within 30–60 minutes), individualised care plan, assess for complications.",
 "p": [
 "Treat pain fast; they know their disease."
 ],
@@ -269,10 +269,10 @@ null,
 ],
 "q": "A sickle cell patient admitted with pain develops fever, chest pain, hypoxia and a new infiltrate. What is the management?",
 "o": [
-"Treat as simple pneumonia with oral amoxicillin",
-"Acute chest syndrome: oxygen, antibiotics covering atypicals (e.g. ceftriaxone plus azithromycin), analgesia, incentive spirometry and early haematology input for transfusion or exchange",
-"Diuretics",
-"Diagnose a vaso-occlusive crisis and continue analgesia only"
+"Simple pneumonia: oral amoxicillin at home",
+"Acute chest syndrome: oxygen and antibiotics",
+"Fluid overload: IV furosemide",
+"Vaso-occlusive crisis: analgesia only"
 ],
 "a": 1,
 "w": [
@@ -281,7 +281,7 @@ null,
 "Diuretics don't treat ACS.",
 "A new infiltrate with fever and hypoxia is acute chest syndrome, the leading cause of death in sickle cell disease."
 ],
-"e": "Acute chest syndrome is a leading cause of death in sickle cell disease (Rosen's). Worsening hypoxia needs exchange transfusion.",
+"e": "Acute chest syndrome is a leading cause of death in sickle cell disease (Rosen's). Worsening hypoxia needs exchange transfusion. Key point: Acute chest syndrome: oxygen, antibiotics covering atypicals (e.g. ceftriaxone plus azithromycin), analgesia, incentive spirometry and early haematology input for transfusion or exchange.",
 "p": [
 "Sickle + new infiltrate = acute chest syndrome."
 ],
@@ -302,9 +302,9 @@ null,
 "q": "A 2-year-old with sickle cell disease is pale and lethargic with a rapidly enlarging spleen and Hb drop from 80 to 45. What is this?",
 "o": [
 "Aplastic crisis",
-"Acute splenic sequestration: urgent careful transfusion and resuscitation",
+"Acute splenic sequestration",
 "Vaso-occlusive crisis",
-"Hepatitis"
+"Acute hepatitis"
 ],
 "a": 1,
 "w": [
@@ -313,7 +313,7 @@ null,
 "Doesn't cause sudden Hb fall with splenomegaly.",
 "Hepatitis doesn't cause rapid splenomegaly with an Hb drop in a child with sickle cell disease."
 ],
-"e": "Splenic sequestration occurs mainly in young children before autosplenectomy (Rosen's). It can cause hypovolaemic shock. Teach parents to palpate the spleen.",
+"e": "Splenic sequestration occurs mainly in young children before autosplenectomy (Rosen's). It can cause hypovolaemic shock. Teach parents to palpate the spleen. Key point: Acute splenic sequestration: urgent careful transfusion and resuscitation.",
 "p": [
 "Big spleen + falling Hb in a sickle child = sequestration."
 ],
@@ -333,10 +333,10 @@ null,
 ],
 "q": "A child with hereditary spherocytosis has a sudden fall in Hb with a very low reticulocyte count after a viral illness. What is the likely cause?",
 "o": [
-"Haemolytic crisis",
+"Haemolytic crisis after infection",
 "Parvovirus B19 aplastic crisis",
-"Iron deficiency",
-"Splenic sequestration"
+"Acute iron deficiency",
+"Acute splenic sequestration"
 ],
 "a": 1,
 "w": [
@@ -366,9 +366,9 @@ null,
 "q": "Which drug should be avoided in a patient with known G6PD deficiency?",
 "o": [
 "Paracetamol at standard doses",
-"Rasburicase, primaquine, dapsone and methylene blue",
-"Amoxicillin",
-"Ondansetron"
+"Rasburicase or primaquine",
+"Oral amoxicillin",
+"IV ondansetron"
 ],
 "a": 1,
 "w": [
@@ -396,10 +396,10 @@ null,
 ],
 "q": "Which laboratory pattern suggests haemolysis?",
 "o": [
-"Low LDH, high haptoglobin",
-"Raised LDH, raised unconjugated bilirubin, low haptoglobin and raised reticulocytes",
-"Low reticulocytes and microcytosis",
-"High ferritin only"
+"Low LDH with a high haptoglobin",
+"High LDH and bilirubin, low haptoglobin",
+"Low reticulocytes with microcytosis",
+"An isolated high ferritin"
 ],
 "a": 1,
 "w": [
@@ -408,7 +408,7 @@ null,
 "Suggests marrow failure or iron deficiency.",
 "Ferritin is an acute-phase reactant and non-specific."
 ],
-"e": "Then look for the cause: film (spherocytes, schistocytes, bite cells), direct antiglobulin test (immune vs non-immune), drugs, infection. Rosen's describes the evaluation of anaemia.",
+"e": "Then look for the cause: film (spherocytes, schistocytes, bite cells), direct antiglobulin test (immune vs non-immune), drugs, infection. Rosen's describes the evaluation of anaemia. Key point: Raised LDH, raised unconjugated bilirubin, low haptoglobin and raised reticulocytes.",
 "p": [
 "Schistocytes = microangiopathy: think TTP, HUS, DIC, valves."
 ],
@@ -428,10 +428,10 @@ null,
 ],
 "q": "A stable 65-year-old man has Hb 82 with microcytosis and low ferritin. No active bleeding. What is appropriate?",
 "o": [
-"Transfuse 2 units",
-"Avoid transfusion if stable; iron replacement (IV iron if needed), and arrange endoscopic investigation for a GI source",
+"Transfuse 2 units of red cells",
+"Iron replacement and GI investigation",
 "Discharge with no follow-up",
-"Bone marrow biopsy"
+"Arrange a bone marrow biopsy"
 ],
 "a": 1,
 "w": [
@@ -440,7 +440,7 @@ null,
 "Iron deficiency in an older man needs GI investigation for malignancy.",
 "Marrow biopsy isn't needed for clear iron deficiency."
 ],
-"e": "Iron deficiency in men and postmenopausal women needs GI investigation. National Blood Authority patient blood management guidelines support restrictive transfusion. Rosen's describes iron deficiency.",
+"e": "Iron deficiency in men and postmenopausal women needs GI investigation. National Blood Authority patient blood management guidelines support restrictive transfusion. Rosen's describes iron deficiency. Key point: Avoid transfusion if stable; iron replacement (IV iron if needed), and arrange endoscopic investigation for a GI source.",
 "p": [
 "Iron deficiency in an older man = look for colon cancer."
 ],
@@ -461,9 +461,9 @@ null,
 "q": "A patient on warfarin has INR 9.5 and no bleeding. What is recommended?",
 "o": [
 "Prothrombinex and IV vitamin K",
-"Withhold warfarin and give vitamin K (orally, or low-dose IV, per local protocol); recheck INR within 24 h",
-"FFP",
-"Continue warfarin"
+"Withhold warfarin; give vitamin K",
+"FFP 15 mL/kg IV",
+"Continue warfarin at a lower dose"
 ],
 "a": 1,
 "w": [
@@ -472,7 +472,7 @@ null,
 "Not needed without bleeding.",
 "An INR of 9.5 carries significant bleeding risk."
 ],
-"e": "Australasian consensus guidance (Tran et al.): for INR above 9 without bleeding, cease warfarin and give vitamin K, with the route and dose set by bleeding risk and local protocol; Prothrombinex-VF is reserved for bleeding or very high bleeding risk. Major bleeding: Prothrombinex-VF 25–50 IU/kg plus IV vitamin K 5–10 mg. Rosen's notes vitamin K reverses warfarin.",
+"e": "Australasian consensus guidance (Tran et al.): for INR above 9 without bleeding, cease warfarin and give vitamin K, with the route and dose set by bleeding risk and local protocol; Prothrombinex-VF is reserved for bleeding or very high bleeding risk. Major bleeding: Prothrombinex-VF 25–50 IU/kg plus IV vitamin K 5–10 mg. Rosen's notes vitamin K reverses warfarin. Key point: Withhold warfarin and give vitamin K (orally, or low-dose IV, per local protocol); recheck INR within 24 h.",
 "p": [
 "Bleeding → Prothrombinex + IV vitamin K."
 ],
@@ -493,10 +493,10 @@ null,
 ],
 "q": "A 40-year-old has gum bleeding, bruising, pancytopenia with abnormal promyelocytes on film, low fibrinogen and raised INR. What is the key early step?",
 "o": [
-"Wait for bone marrow results",
-"Suspect acute promyelocytic leukaemia: urgent haematology, start all-trans retinoic acid (ATRA) immediately on suspicion, and aggressively correct coagulopathy (cryoprecipitate, platelets, FFP)",
-"Heparin",
-"Platelet transfusion and outpatient haematology"
+"Wait for the bone marrow result",
+"Suspect APML: start ATRA immediately",
+"Start therapeutic heparin",
+"Platelets and outpatient review"
 ],
 "a": 1,
 "w": [
@@ -505,7 +505,7 @@ null,
 "Heparin isn't routine in APML coagulopathy. Replace fibrinogen and platelets.",
 "APML is a haematological emergency. Early ATRA prevents fatal haemorrhage."
 ],
-"e": "APML is highly curable but early deaths from DIC-related haemorrhage are common. ATRA treatment is started on clinical suspicion. Avoid invasive procedures where possible.",
+"e": "APML is highly curable but early deaths from DIC-related haemorrhage are common. ATRA treatment is started on clinical suspicion. Avoid invasive procedures where possible. Key point: Suspect acute promyelocytic leukaemia: urgent haematology, start all-trans retinoic acid (ATRA) immediately on suspicion, and aggressively correct coagulopathy (cryoprecipitate, platelets, FFP).",
 "p": [
 "Leukaemia + DIC = think APML."
 ],
@@ -525,10 +525,10 @@ null,
 ],
 "q": "A patient with new AML has WBC 180 × 10⁹/L, confusion and hypoxia. ABG shows PaO2 50 mmHg but pulse oximetry is 96%. What is going on?",
 "o": [
-"Pulse oximeter fault only",
-"Leukostasis, with 'leukocyte larceny' (white cells consuming oxygen in the sample) falsely lowering PaO2; urgent haematology for cytoreduction (hydroxyurea, leukapheresis); avoid red cell transfusion",
-"Pulmonary embolism",
-"Methaemoglobinaemia"
+"A faulty pulse oximeter probe only",
+"Leukostasis with 'leukocyte larceny'",
+"Acute pulmonary embolism",
+"Methaemoglobinaemia from drugs"
 ],
 "a": 1,
 "w": [
@@ -537,7 +537,7 @@ null,
 "Possible but less likely.",
 "Methaemoglobinaemia lowers SpO2 (towards 85%). Here SpO2 is normal while PaO2 is falsely low."
 ],
-"e": "Rosen's describes leukostasis (hyperleukocytosis). Transfusion increases viscosity. Also anticipate tumour lysis. Put the ABG sample on ice and analyse promptly.",
+"e": "Rosen's describes leukostasis (hyperleukocytosis). Transfusion increases viscosity. Also anticipate tumour lysis. Put the ABG sample on ice and analyse promptly. Key point: Leukostasis, with 'leukocyte larceny' (white cells consuming oxygen in the sample) falsely lowering PaO2; urgent haematology for cytoreduction (hydroxyurea, leukapheresis); avoid red cell transfusion.",
 "p": [
 "Trust the SpO2 in hyperleukocytosis."
 ],
@@ -557,10 +557,10 @@ null,
 ],
 "q": "Two days after starting chemotherapy for Burkitt lymphoma, which laboratory pattern indicates tumour lysis syndrome?",
 "o": [
-"Low potassium, low phosphate",
-"High potassium, high phosphate, high uric acid and low calcium, with rising creatinine",
-"High calcium",
-"Normal labs"
+"Low potassium and low phosphate",
+"High K+, phosphate and urate, low calcium",
+"High calcium with low phosphate",
+"Normal electrolytes and urate"
 ],
 "a": 1,
 "w": [
@@ -569,7 +569,7 @@ null,
 "Calcium falls (phosphate binds it).",
 "TLS has characteristic derangements."
 ],
-"e": "Treatment (Rosen's):\n- Aggressive IV fluids.\n- Rasburicase (check G6PD).\n- Treat hyperkalaemia.\n- Dialysis for refractory cases.\nTreat hypocalcaemia only if symptomatic: giving calcium with high phosphate risks calcium phosphate deposition.",
+"e": "Treatment (Rosen's):\n- Aggressive IV fluids.\n- Rasburicase (check G6PD).\n- Treat hyperkalaemia.\n- Dialysis for refractory cases.\nTreat hypocalcaemia only if symptomatic: giving calcium with high phosphate risks calcium phosphate deposition. Key point: High potassium, high phosphate, high uric acid and low calcium, with rising creatinine.",
 "p": [
 "Symptomatic low calcium only: treat cautiously."
 ],
@@ -588,10 +588,10 @@ null,
 ],
 "q": "A smoker has facial swelling, distended neck veins and dilated chest wall veins. He's stable with no stridor. What is appropriate?",
 "o": [
-"High-dose steroids immediately",
-"Head up, CT chest with contrast, obtain a tissue diagnosis before steroids or radiotherapy if stable (steroids can obscure lymphoma), and consider stenting",
+"High-dose dexamethasone immediately",
+"CT chest and a tissue diagnosis before steroids",
 "Emergency radiotherapy before diagnosis",
-"Diuretics only"
+"IV furosemide as the only treatment"
 ],
 "a": 1,
 "w": [
@@ -600,7 +600,7 @@ null,
 "Not first in stable patients.",
 "Diuretics don't treat SVC obstruction, and they delay tissue diagnosis."
 ],
-"e": "Rosen's notes SVC syndrome is rarely an immediate emergency unless there is airway or cerebral compromise. Endovascular stenting gives rapid relief.",
+"e": "Rosen's notes SVC syndrome is rarely an immediate emergency unless there is airway or cerebral compromise. Endovascular stenting gives rapid relief. Key point: Head up, CT chest with contrast, obtain a tissue diagnosis before steroids or radiotherapy if stable (steroids can obscure lymphoma), and consider stenting.",
 "p": [
 "Stridor or confusion = emergency."
 ],
@@ -650,10 +650,10 @@ null,
 ],
 "q": "A melanoma patient on pembrolizumab has 8 watery stools a day and abdominal pain. What is the likely cause and management?",
 "o": [
-"Viral gastroenteritis; supportive",
-"Immune-related colitis: exclude infection, start high-dose corticosteroids (e.g. IV methylprednisolone 1–2 mg/kg for severe), oncology input; withhold the drug",
-"Chemotherapy neutropenia",
-"Antibiotics only"
+"Viral gastroenteritis: supportive care",
+"Immune-related colitis: high-dose steroids",
+"Chemotherapy neutropenia: antibiotics",
+"Bacterial colitis: antibiotics only"
 ],
 "a": 1,
 "w": [
@@ -662,7 +662,7 @@ null,
 "Immunotherapy isn't cytotoxic chemotherapy.",
 "Immune colitis needs steroids. Antibiotics alone don't treat it."
 ],
-"e": "Immune checkpoint inhibitors cause immune-related adverse events in any organ: colitis, pneumonitis, hepatitis, hypophysitis, adrenal insufficiency, type 1 diabetes, myocarditis. Ask every cancer patient what treatment they're on.",
+"e": "Immune checkpoint inhibitors cause immune-related adverse events in any organ: colitis, pneumonitis, hepatitis, hypophysitis, adrenal insufficiency, type 1 diabetes, myocarditis. Ask every cancer patient what treatment they're on. Key point: Immune-related colitis: exclude infection, start high-dose corticosteroids (e.g. IV methylprednisolone 1–2 mg/kg for severe), oncology input; withhold the drug.",
 "p": [
 "Immunotherapy patient + new symptom = think immune toxicity."
 ],
@@ -683,10 +683,10 @@ null,
 ],
 "q": "A patient with active (non-GI) cancer has a new proximal DVT. What anticoagulation is generally recommended?",
 "o": [
-"Compression stockings and repeat ultrasound in a week",
-"LMWH or a DOAC (apixaban, rivaroxaban, edoxaban), considering bleeding risk, drug interactions and GI or GU tumours",
-"Aspirin",
-"Warfarin preferred"
+"Stockings and repeat ultrasound",
+"LMWH or a DOAC",
+"Aspirin 100 mg daily",
+"Warfarin in preference"
 ],
 "a": 1,
 "w": [
@@ -695,7 +695,7 @@ null,
 "Aspirin is inadequate for treating VTE.",
 "Less effective than LMWH in cancer."
 ],
-"e": "Trials (Hokusai-VTE Cancer, SELECT-D, CARAVAGGIO) support DOACs. GI and GU cancers have higher bleeding risk with some DOACs.",
+"e": "Trials (Hokusai-VTE Cancer, SELECT-D, CARAVAGGIO) support DOACs. GI and GU cancers have higher bleeding risk with some DOACs. Key point: LMWH or a DOAC (apixaban, rivaroxaban, edoxaban), considering bleeding risk, drug interactions and GI or GU tumours.",
 "p": [
 "Check drug interactions with chemotherapy."
 ],
@@ -716,9 +716,9 @@ null,
 ],
 "q": "Within 2 hours of transfusion, an elderly patient becomes hypoxic with bilateral infiltrates, hypertension, raised JVP and raised BNP. What is most likely?",
 "o": [
-"TRALI",
-"Transfusion-associated circulatory overload (TACO): stop transfusion, sit up, diuretics",
-"Anaphylaxis",
+"TRALI: stop it and give steroids",
+"TACO: stop it, sit up, diuretics",
+"Anaphylaxis: IM adrenaline",
 "Febrile non-haemolytic reaction"
 ],
 "a": 1,
@@ -728,7 +728,7 @@ null,
 "Would cause urticaria, bronchospasm, hypotension.",
 "Fever without hypoxia."
 ],
-"e": "Rosen's describes both. TACO is more common; risk factors include age, heart failure and renal impairment. TRALI is non-cardiogenic and needs supportive ventilation. Report both to the blood bank and haemovigilance.",
+"e": "Rosen's describes both. TACO is more common; risk factors include age, heart failure and renal impairment. TRALI is non-cardiogenic and needs supportive ventilation. Report both to the blood bank and haemovigilance. Key point: Transfusion-associated circulatory overload (TACO): stop transfusion, sit up, diuretics.",
 "p": [
 "Hypertension + overload = TACO; hypotension + fever = TRALI."
 ],
@@ -749,9 +749,9 @@ null,
 "q": "During a red cell transfusion, the patient's temperature rises 1.2 °C. Vital signs are otherwise stable. What is the first step?",
 "o": [
 "Slow the transfusion and give paracetamol",
-"Stop the transfusion, check patient and product identification, assess, and notify the blood bank; exclude haemolytic reaction and bacterial contamination before considering restarting",
-"Continue at the same rate",
-"Give adrenaline"
+"Stop it, check ID and notify the blood bank",
+"Continue the transfusion at the same rate",
+"Give IM adrenaline 0.5 mg and continue"
 ],
 "a": 1,
 "w": [
@@ -760,7 +760,7 @@ null,
 "Fever may be the first sign of haemolytic or septic reactions. Stop and assess.",
 "Not indicated without anaphylaxis."
 ],
-"e": "Febrile non-haemolytic reactions are common but are a diagnosis of exclusion. Rosen's describes transfusion reactions. Identification errors are the leading preventable cause of acute haemolytic reactions.",
+"e": "Febrile non-haemolytic reactions are common but are a diagnosis of exclusion. Rosen's describes transfusion reactions. Identification errors are the leading preventable cause of acute haemolytic reactions. Key point: Stop the transfusion, check patient and product identification, assess, and notify the blood bank; exclude haemolytic reaction and bacterial contamination before considering restarting.",
 "p": [
 "Stop, check, call."
 ],
@@ -779,10 +779,10 @@ null,
 ],
 "q": "Which patient needs irradiated cellular blood products to prevent transfusion-associated graft-versus-host disease?",
 "o": [
-"Healthy trauma patient",
-"Patient with Hodgkin lymphoma, recent purine analogue (e.g. fludarabine) therapy, or stem cell transplant",
-"Iron deficiency",
-"Elderly patient"
+"A healthy young trauma patient",
+"Hodgkin lymphoma or recent fludarabine",
+"A patient with iron deficiency anaemia",
+"Any patient over the age of 80"
 ],
 "a": 1,
 "w": [
@@ -791,7 +791,7 @@ null,
 "Iron deficiency doesn't impair immunity enough to need irradiated products.",
 "Age alone isn't an indication."
 ],
-"e": "TA-GVHD is almost always fatal. Rosen's lists indications for irradiated blood. In Australia, Lifeblood supplies irradiated components on request.",
+"e": "TA-GVHD is almost always fatal. Rosen's lists indications for irradiated blood. In Australia, Lifeblood supplies irradiated components on request. Key point: Patient with Hodgkin lymphoma, recent purine analogue (e.g. fludarabine) therapy, or stem cell transplant.",
 "p": [
 "Ask the oncology patient: 'Do you need irradiated blood?'"
 ],
@@ -813,7 +813,7 @@ null,
 "q": "In massive haemorrhage, fibrinogen is 1.0 g/L. What product is given?",
 "o": [
 "Platelets",
-"Cryoprecipitate (or fibrinogen concentrate) to maintain fibrinogen above about 1.5 g/L (2 g/L in obstetric haemorrhage)",
+"Cryoprecipitate",
 "Albumin",
 "Vitamin K"
 ],
@@ -824,7 +824,7 @@ null,
 "Albumin contains no fibrinogen.",
 "Vitamin K doesn't replace fibrinogen."
 ],
-"e": "Fibrinogen falls early in major haemorrhage. Rosen's describes cryoprecipitate content (fibrinogen, factor VIII, vWF, factor XIII). Viscoelastic testing (ROTEM/TEG) guides targeted replacement.",
+"e": "Fibrinogen falls early in major haemorrhage. Rosen's describes cryoprecipitate content (fibrinogen, factor VIII, vWF, factor XIII). Viscoelastic testing (ROTEM/TEG) guides targeted replacement. Key point: Cryoprecipitate (or fibrinogen concentrate) to maintain fibrinogen above about 1.5 g/L (2 g/L in obstetric haemorrhage).",
 "p": [
 "Obstetric haemorrhage: fibrinogen drops early."
 ],

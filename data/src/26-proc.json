@@ -11,7 +11,7 @@
 "q": "What are the main adverse effects of propofol for procedural sedation?",
 "o": [
 "Laryngospasm and emergence reactions",
-"Dose-dependent hypotension and respiratory depression/apnoea",
+"Hypotension and respiratory depression",
 "Hypertension and tachycardia",
 "Hyperkalaemia"
 ],
@@ -22,7 +22,7 @@ null,
 "Propofol causes hypotension and bradycardia.",
 "Propofol doesn't cause hyperkalaemia."
 ],
-"e": "Propofol has rapid onset and offset and is antiemetic (Rosen's). Titrate in small boluses (e.g. 0.5–1 mg/kg then 0.25–0.5 mg/kg). Reduce doses in elderly or hypovolaemic patients. Ketofol may reduce hypotension.",
+"e": "Propofol has rapid onset and offset and is antiemetic (Rosen's). Titrate in small boluses (e.g. 0.5–1 mg/kg then 0.25–0.5 mg/kg). Reduce doses in elderly or hypovolaemic patients. Ketofol may reduce hypotension. Key point: Dose-dependent hypotension and respiratory depression/apnoea.",
 "p": [
 "Small boluses, wait, repeat."
 ],
@@ -41,8 +41,8 @@ null,
 ],
 "q": "Which is a recognised contraindication to ketamine procedural sedation?",
 "o": [
-"Asthma",
-"Age under 3 months (higher airway complication risk)",
+"A history of asthma",
+"Age under 3 months",
 "Hypotension",
 "Fracture reduction"
 ],
@@ -53,7 +53,7 @@ null,
 "Ketamine preserves BP.",
 "Fracture reduction is a common indication."
 ],
-"e": "ACEP's ketamine guideline lists age under 3 months as an absolute contraindication and known psychosis as relative. Rosen's describes the dissociative dose (1–1.5 mg/kg IV or 4–5 mg/kg IM), preserved airway reflexes, and side effects: emesis, emergence reactions, laryngospasm.",
+"e": "ACEP's ketamine guideline lists age under 3 months as an absolute contraindication and known psychosis as relative. Rosen's describes the dissociative dose (1–1.5 mg/kg IV or 4–5 mg/kg IM), preserved airway reflexes, and side effects: emesis, emergence reactions, laryngospasm. Key point: Age under 3 months (higher airway complication risk).",
 "p": [
 "Airway reflexes are preserved but not guaranteed."
 ],
@@ -74,9 +74,9 @@ null,
 ],
 "q": "How should procedural sedation be adjusted for an 85-year-old?",
 "o": [
-"Same dose as younger adults",
-"Lower initial doses and slower titration (longer circulation time, increased sensitivity)",
-"Higher doses",
+"The same doses as younger adults",
+"Lower doses with slower titration",
+"Higher doses, given faster",
 "Avoid all sedation"
 ],
 "a": 1,
@@ -86,7 +86,7 @@ null,
 "Older patients need lower doses.",
 "Sedation can be done safely with dose adjustment."
 ],
-"e": "Rosen's notes elderly patients need dose reduction. Consider regional anaesthesia as an alternative.",
+"e": "Rosen's notes elderly patients need dose reduction. Consider regional anaesthesia as an alternative. Key point: Lower initial doses and slower titration (longer circulation time, increased sensitivity).",
 "p": [
 "Start low, go slow."
 ],
@@ -105,10 +105,10 @@ null,
 ],
 "q": "Which is required before discharge after procedural sedation?",
 "o": [
-"Tolerating a full meal",
-"Return to baseline mental status and stable vital signs, with a responsible adult to accompany them and written instructions",
-"Overnight observation",
-"Normal blood glucose and electrolytes"
+"Tolerating a full meal and fluids",
+"Back to baseline with a responsible adult",
+"Overnight observation for all patients",
+"Normal glucose and electrolyte results"
 ],
 "a": 1,
 "w": [
@@ -117,7 +117,7 @@ null,
 "Overnight observation isn't routinely needed.",
 "Blood tests aren't needed."
 ],
-"e": "Rosen's discusses discharge after sedation. Advise no driving, alcohol or important decisions for at least 24 hours.",
+"e": "Rosen's discusses discharge after sedation. Advise no driving, alcohol or important decisions for at least 24 hours. Key point: Return to baseline mental status and stable vital signs, with a responsible adult to accompany them and written instructions.",
 "p": [
 "No driving for 24 hours."
 ],
@@ -136,10 +136,10 @@ null,
 ],
 "q": "In which patient is nitrous oxide contraindicated?",
 "o": [
-"Child with forearm fracture",
-"Patient with pneumothorax or bowel obstruction",
-"Laceration repair",
-"Labour"
+"A child with a forearm fracture",
+"Pneumothorax or bowel obstruction",
+"A laceration repair",
+"A woman in labour"
 ],
 "a": 1,
 "w": [
@@ -169,7 +169,7 @@ null,
 "q": "What is a typical intranasal fentanyl dose for a child with a fracture?",
 "o": [
 "0.1 microgram/kg",
-"1.5 micrograms/kg (max 100 micrograms), split between nostrils",
+"1.5 micrograms/kg",
 "15 micrograms/kg",
 "5 mg"
 ],
@@ -180,7 +180,7 @@ null,
 "Ten times the dose. Dangerous.",
 "Wrong units. Fentanyl is dosed in micrograms."
 ],
-"e": "Intranasal fentanyl gives fast analgesia without IV access. A further 0.5–1 microgram/kg can be given after 10 minutes. Rosen's describes intranasal fentanyl.",
+"e": "Intranasal fentanyl gives fast analgesia without IV access. A further 0.5–1 microgram/kg can be given after 10 minutes. Rosen's describes intranasal fentanyl. Key point: 1.5 micrograms/kg (max 100 micrograms), split between nostrils.",
 "p": [
 "Use an atomiser; under 1 mL per nostril."
 ],
@@ -232,10 +232,10 @@ null,
 ],
 "q": "Is lignocaine with adrenaline safe for a digital block in a healthy patient?",
 "o": [
-"No: causes digital necrosis",
-"Yes: evidence shows it's safe in healthy patients and reduces bleeding; phentolamine reverses vasoconstriction if needed",
-"Only in children",
-"Only with tourniquet"
+"No: it causes digital necrosis",
+"Yes: it is safe and reduces bleeding",
+"Only in children under 12",
+"Only with a digital tourniquet"
 ],
 "a": 1,
 "w": [
@@ -244,7 +244,7 @@ null,
 "Safe in healthy patients of any age.",
 "A tourniquet isn't required."
 ],
-"e": "Rosen's notes adrenaline-containing anaesthetics in digits are safe. Use caution in peripheral vascular disease.",
+"e": "Rosen's notes adrenaline-containing anaesthetics in digits are safe. Use caution in peripheral vascular disease. Key point: Yes: evidence shows it's safe in healthy patients and reduces bleeding; phentolamine reverses vasoconstriction if needed.",
 "p": [
 "The myth has been busted."
 ],
@@ -264,10 +264,10 @@ null,
 ],
 "q": "Which wound is best suited to tissue adhesive (cyanoacrylate)?",
 "o": [
-"Wound over the knee joint",
-"Low-tension, linear laceration on the forehead in a child",
-"Contaminated bite",
-"Mucosal laceration"
+"A wound over the knee joint",
+"A low-tension linear forehead laceration",
+"A contaminated dog bite",
+"A laceration of the buccal mucosa"
 ],
 "a": 1,
 "w": [
@@ -326,10 +326,10 @@ null,
 ],
 "q": "A patient has a ring stuck on a swollen finger with intact circulation. What is a first-line technique?",
 "o": [
-"Amputation",
-"Elevation, lubrication, then the string (wrap) technique; ring cutter if unsuccessful",
-"Wait 24 h",
-"Apply heat"
+"Amputation of the finger tip",
+"Elevate, lubricate, then the string technique",
+"Wait 24 hours for swelling to settle",
+"Apply heat to soften the tissues"
 ],
 "a": 1,
 "w": [
@@ -338,7 +338,7 @@ null,
 "Waiting risks ischaemia.",
 "Heat increases swelling."
 ],
-"e": "Rosen's describes ring removal techniques. Hardened rings (tungsten, titanium) may need special cutters or breaking tools.",
+"e": "Rosen's describes ring removal techniques. Hardened rings (tungsten, titanium) may need special cutters or breaking tools. Key point: Elevation, lubrication, then the string (wrap) technique; ring cutter if unsuccessful.",
 "p": [
 "Remove all rings with any hand injury, early."
 ],
@@ -357,10 +357,10 @@ null,
 ],
 "q": "What is the most reliable method of confirming endotracheal tube placement?",
 "o": [
-"Auscultation",
+"Auscultation of both axillae",
 "Sustained waveform capnography",
-"Misting of the tube",
-"Chest rise"
+"Misting inside the tube",
+"Symmetrical chest rise"
 ],
 "a": 1,
 "w": [
@@ -388,10 +388,10 @@ null,
 ],
 "q": "What is the advantage of a bougie in intubation?",
 "o": [
-"Ventilation",
-"Facilitates tube passage when only the epiglottis or posterior glottis is visible; tactile feedback (tracheal clicks, hold-up)",
-"Replaces laryngoscopy",
-"Sedation"
+"It allows ventilation during intubation",
+"It guides the tube when the view is poor",
+"It replaces the need for laryngoscopy",
+"It provides sedation for the procedure"
 ],
 "a": 1,
 "w": [
@@ -400,7 +400,7 @@ null,
 "It's used with laryngoscopy.",
 "A bougie is a mechanical introducer. It has no pharmacological effect."
 ],
-"e": "Rosen's describes bougie use. A first-pass bougie strategy improved first-attempt success in the BEAM trial (2018).",
+"e": "Rosen's describes bougie use. A first-pass bougie strategy improved first-attempt success in the BEAM trial (2018). Key point: Facilitates tube passage when only the epiglottis or posterior glottis is visible; tactile feedback (tracheal clicks, hold-up).",
 "p": [
 "Rotate the tube 90° anticlockwise if it catches at the arytenoids."
 ],
@@ -421,9 +421,9 @@ null,
 "q": "Why are second-generation supraglottic airways (e.g. i-gel, LMA ProSeal) preferred as rescue devices?",
 "o": [
 "They protect fully against aspiration",
-"They have a gastric drainage channel and higher seal pressures, and allow intubation through some devices",
-"They are only for children",
-"They need a laryngoscope"
+"A gastric drain channel and higher seal pressures",
+"They are designed only for children",
+"They need a laryngoscope for insertion"
 ],
 "a": 1,
 "w": [
@@ -432,7 +432,7 @@ null,
 "Used in adults and children.",
 "They are inserted blind."
 ],
-"e": "Rosen's describes supraglottic airways as rescue devices. They're part of the Vortex approach (face mask, SGA, ETT).",
+"e": "Rosen's describes supraglottic airways as rescue devices. They're part of the Vortex approach (face mask, SGA, ETT). Key point: They have a gastric drainage channel and higher seal pressures, and allow intubation through some devices.",
 "p": [
 "SGA = a rescue, not a failure."
 ],
@@ -452,10 +452,10 @@ null,
 ],
 "q": "What is generally recommended for front-of-neck access in a CICO situation in a young child (under about 8 years)?",
 "o": [
-"Scalpel-bougie cricothyroidotomy",
-"Needle (cannula) cricothyroidotomy with oxygenation; ENT for surgical tracheostomy",
-"Nasal intubation",
-"Scalpel–bougie–tube surgical cricothyroidotomy as in adults"
+"Scalpel–bougie cricothyroidotomy",
+"Needle (cannula) cricothyroidotomy",
+"Blind nasal intubation",
+"Scalpel–bougie–tube, as in adults"
 ],
 "a": 1,
 "w": [
@@ -464,7 +464,7 @@ null,
 "Nasal intubation isn't a rescue technique in CICO.",
 "A small child's cricothyroid membrane is tiny. Surgical cric is usually avoided under about 8–12 years."
 ],
-"e": "Rosen's describes percutaneous transtracheal ventilation. Paediatric CICO is rare; use institutional guidelines.",
+"e": "Rosen's describes percutaneous transtracheal ventilation. Paediatric CICO is rare; use institutional guidelines. Key point: Needle (cannula) cricothyroidotomy with oxygenation; ENT for surgical tracheostomy.",
 "p": [
 "Practice the rare emergency."
 ],
@@ -485,9 +485,9 @@ null,
 "q": "How can bag-valve-mask ventilation be optimised in a difficult patient?",
 "o": [
 "One-handed technique with high volumes",
-"Two-person, two-handed (thenar) mask grip, airway adjuncts (OPA/NPA), head positioning, and modest tidal volumes",
-"Cricoid pressure always",
-"Fast rate"
+"Two-person, two-handed grip with adjuncts",
+"Cricoid pressure in every patient",
+"A fast rate of 30 breaths/min"
 ],
 "a": 1,
 "w": [
@@ -496,7 +496,7 @@ null,
 "May impede ventilation.",
 "Hyperventilation and gas trapping."
 ],
-"e": "Rosen's describes BVM technique. Predictors of difficult BVM: beard, obesity, no teeth, age, snoring (BOOTS). Keep dentures in for BVM.",
+"e": "Rosen's describes BVM technique. Predictors of difficult BVM: beard, obesity, no teeth, age, snoring (BOOTS). Keep dentures in for BVM. Key point: Two-person, two-handed (thenar) mask grip, airway adjuncts (OPA/NPA), head positioning, and modest tidal volumes.",
 "p": [
 "Two hands on the mask."
 ],
@@ -515,10 +515,10 @@ null,
 ],
 "q": "A patient has cardiac tamponade with hypotension. What is the safest approach to pericardiocentesis?",
 "o": [
-"Blind subxiphoid needle",
-"Ultrasound-guided pericardiocentesis, choosing the window with the largest fluid collection closest to the skin (often parasternal or apical) and avoiding vital structures",
-"Wait for surgery in all",
-"Thoracotomy"
+"A blind subxiphoid needle approach",
+"Ultrasound-guided pericardiocentesis",
+"Wait for surgery in all cases",
+"An ED resuscitative thoracotomy"
 ],
 "a": 1,
 "w": [
@@ -527,7 +527,7 @@ null,
 "Unstable: drain now.",
 "For traumatic arrest."
 ],
-"e": "Rosen's describes pericardiocentesis. Give fluid as a temporising measure. Avoid positive pressure ventilation if possible. Traumatic tamponade needs surgery.",
+"e": "Rosen's describes pericardiocentesis. Give fluid as a temporising measure. Avoid positive pressure ventilation if possible. Traumatic tamponade needs surgery. Key point: Ultrasound-guided pericardiocentesis, choosing the window with the largest fluid collection closest to the skin (often parasternal or apical) and avoiding vital structures.",
 "p": [
 "Avoid intubation if possible in tamponade."
 ],
@@ -546,10 +546,10 @@ null,
 ],
 "q": "A patient with a large pneumothorax present for several days develops cough and hypoxia after chest drain insertion. What is this?",
 "o": [
-"Tension pneumothorax",
+"Tension pneumothorax on that side",
 "Re-expansion pulmonary oedema",
-"Drain misplacement",
-"Anxiety"
+"Drain misplaced into the fissure",
+"Anxiety with hyperventilation"
 ],
 "a": 1,
 "w": [
@@ -577,10 +577,10 @@ null,
 ],
 "q": "During therapeutic thoracentesis for a large effusion, what is a common safety recommendation?",
 "o": [
-"Drain everything",
-"Limit to about 1–1.5 L at one time, and stop if chest pain, cough or hypoxia develop",
-"Always under general anaesthesia",
-"Remove as much fluid as possible in one sitting"
+"Drain the effusion completely",
+"Limit drainage to about 1–1.5 L at a time",
+"Always perform it under general anaesthetic",
+"Remove as much fluid as possible at once"
 ],
 "a": 1,
 "w": [
@@ -589,7 +589,7 @@ null,
 "Thoracentesis is done under local anaesthetic, ideally with ultrasound guidance.",
 "Removing large volumes at once risks re-expansion pulmonary oedema."
 ],
-"e": "Rosen's describes thoracentesis. Ultrasound guidance reduces pneumothorax. Send fluid for Light's criteria.",
+"e": "Rosen's describes thoracentesis. Ultrasound guidance reduces pneumothorax. Send fluid for Light's criteria. Key point: Limit to about 1–1.5 L at one time, and stop if chest pain, cough or hypoxia develop.",
 "p": [
 "Chest tightness = stop draining."
 ],
@@ -609,9 +609,9 @@ null,
 ],
 "q": "Why is synchronisation important when cardioverting AF or VT with a pulse?",
 "o": [
-"It uses less energy",
-"Delivering the shock on the R wave avoids the T wave (R-on-T), which could induce VF",
-"It's faster",
+"It uses less energy for each shock",
+"It avoids shocking on the T wave (R-on-T)",
+"It delivers the shock more quickly",
 "It allows a lower energy setting"
 ],
 "a": 1,
@@ -621,7 +621,7 @@ null,
 "Synchronisation isn't faster.",
 "Synchronisation times the shock to avoid the T wave. It doesn't change the energy required."
 ],
-"e": "Rosen's describes synchronised cardioversion. Many defibrillators default to unsynchronised mode after each shock: re-select sync. Pulseless VT and VF need unsynchronised shocks.",
+"e": "Rosen's describes synchronised cardioversion. Many defibrillators default to unsynchronised mode after each shock: re-select sync. Pulseless VT and VF need unsynchronised shocks. Key point: Delivering the shock on the R wave avoids the T wave (R-on-T), which could induce VF.",
 "p": [
 "Re-sync after every shock."
 ],
@@ -640,9 +640,9 @@ null,
 ],
 "q": "During transcutaneous pacing, pacing spikes are followed by wide complexes on the monitor. How do you confirm capture?",
 "o": [
-"The monitor is sufficient",
-"Palpate a femoral pulse (or use ultrasound/arterial line) to confirm mechanical capture; set output above threshold",
-"Check SpO2",
+"The monitor alone is enough",
+"Palpate a femoral pulse",
+"Check the SpO2 trace",
 "Ask the patient"
 ],
 "a": 1,
@@ -652,7 +652,7 @@ null,
 "SpO2 is unreliable for confirming capture.",
 "Unreliable for confirming mechanical capture."
 ],
-"e": "Rosen's describes transcutaneous pacing. Carotid pulse palpation is confused by muscle twitching: use the femoral. Give analgesia and sedation.",
+"e": "Rosen's describes transcutaneous pacing. Carotid pulse palpation is confused by muscle twitching: use the femoral. Give analgesia and sedation. Key point: Palpate a femoral pulse (or use ultrasound/arterial line) to confirm mechanical capture; set output above threshold.",
 "p": [
 "Feel the femoral, not the carotid."
 ],
@@ -671,10 +671,10 @@ null,
 ],
 "q": "Which is a contraindication to intraosseous insertion at a given site?",
 "o": [
-"Cardiac arrest",
-"Fracture of that bone or previous IO attempt in the same bone",
-"Shock",
-"Age under 1 year"
+"Cardiac arrest in a child or adult",
+"A fracture or prior IO in that bone",
+"Hypovolaemic or septic shock",
+"Age under 1 year (infant)"
 ],
 "a": 1,
 "w": [
@@ -683,7 +683,7 @@ null,
 "Shock is an indication for IO access.",
 "IO is used in infants."
 ],
-"e": "Rosen's describes IO sites: proximal tibia, distal femur, proximal humerus (fast flow). Any drug can be given IO. Flush and use pressure for flow. Complications: extravasation, compartment syndrome, osteomyelitis.",
+"e": "Rosen's describes IO sites: proximal tibia, distal femur, proximal humerus (fast flow). Any drug can be given IO. Flush and use pressure for flow. Complications: extravasation, compartment syndrome, osteomyelitis. Key point: Fracture of that bone or previous IO attempt in the same bone.",
 "p": [
 "Humeral IO gives faster flow; secure the arm."
 ],
@@ -703,9 +703,9 @@ null,
 "q": "What reduces complications of internal jugular central line insertion?",
 "o": [
 "Landmark technique",
-"Real-time ultrasound guidance, full sterile precautions, confirming venous placement before dilation, and never losing control of the guidewire",
-"Landmark technique by an experienced operator",
-"Insertion without Trendelenburg"
+"Real-time ultrasound guidance",
+"Landmark by an expert",
+"Insertion without head-down tilt"
 ],
 "a": 1,
 "w": [
@@ -714,7 +714,7 @@ null,
 "Even experienced operators have more complications with landmarks than with real-time ultrasound.",
 "Trendelenburg reduces air embolism risk."
 ],
-"e": "Rosen's describes central venous access. Confirm with ultrasound or manometry before dilation, and with CXR (for IJ/subclavian) after.",
+"e": "Rosen's describes central venous access. Confirm with ultrasound or manometry before dilation, and with CXR (for IJ/subclavian) after. Key point: Real-time ultrasound guidance, full sterile precautions, confirming venous placement before dilation, and never losing control of the guidewire.",
 "p": [
 "Hold the wire."
 ],
@@ -735,7 +735,7 @@ null,
 "q": "A 4 cm uncomplicated skin abscess is incised and drained. What does evidence show?",
 "o": [
 "Packing is always needed",
-"Packing is usually unnecessary; adjunctive antibiotics (e.g. trimethoprim–sulfamethoxazole) modestly improve cure rates",
+"Packing is usually unnecessary",
 "Antibiotics alone are enough",
 "Needle aspiration is superior"
 ],
@@ -746,7 +746,7 @@ null,
 "Drainage is the key treatment.",
 "I&D is more effective."
 ],
-"e": "Talan et al. (NEJM 2016): TMP-SMX after I&D improved cure. Australian guidelines consider antibiotics for larger abscesses, systemic features or high-risk patients. Rosen's describes abscess management.",
+"e": "Talan et al. (NEJM 2016): TMP-SMX after I&D improved cure. Australian guidelines consider antibiotics for larger abscesses, systemic features or high-risk patients. Rosen's describes abscess management. Key point: Packing is usually unnecessary; adjunctive antibiotics (e.g. trimethoprim–sulfamethoxazole) modestly improve cure rates.",
 "p": [
 "Drainage is the treatment."
 ],
@@ -766,10 +766,10 @@ null,
 ],
 "q": "How should the abdominal aorta be measured on bedside ultrasound?",
 "o": [
-"Inner wall to inner wall in longitudinal view",
-"Outer wall to outer wall in the transverse plane; over 3 cm is aneurysmal",
-"Lumen only",
-"Only longitudinal"
+"Inner wall to inner wall, longitudinal",
+"Outer wall to outer wall, transverse",
+"The lumen diameter only",
+"Longitudinal view only"
 ],
 "a": 1,
 "w": [
@@ -778,7 +778,7 @@ null,
 "Measuring the lumen underestimates diameter.",
 "Tangential cuts underestimate."
 ],
-"e": "Rosen's describes emergency aortic ultrasound. Ultrasound can't reliably exclude rupture (retroperitoneal). Unstable patient + known AAA = surgery.",
+"e": "Rosen's describes emergency aortic ultrasound. Ultrasound can't reliably exclude rupture (retroperitoneal). Unstable patient + known AAA = surgery. Key point: Outer wall to outer wall in the transverse plane; over 3 cm is aneurysmal.",
 "p": [
 "Mural thrombus counts."
 ],
@@ -799,9 +799,9 @@ null,
 "q": "How can ultrasound-guided peripheral IV cannulas last longer?",
 "o": [
 "Use a short cannula in a deep vein",
-"Choose veins under about 1.5 cm deep, use a longer cannula so at least two-thirds sits in the vein, and secure well",
+"Choose shallower veins and a longer cannula",
 "Always use the dominant arm",
-"Use the smallest gauge"
+"Use the smallest gauge available"
 ],
 "a": 1,
 "w": [
@@ -810,7 +810,7 @@ null,
 "Arm dominance doesn't affect cannula longevity.",
 "Not the main factor."
 ],
-"e": "Rosen's describes ultrasound for vascular access. Ultrasound-guided PIVs reduce central line use.",
+"e": "Rosen's describes ultrasound for vascular access. Ultrasound-guided PIVs reduce central line use. Key point: Choose veins under about 1.5 cm deep, use a longer cannula so at least two-thirds sits in the vein, and secure well.",
 "p": [
 "Long catheter for deep veins."
 ],
@@ -829,8 +829,8 @@ null,
 ],
 "q": "What reduces post-dural puncture headache?",
 "o": [
-"Bed rest after LP",
-"Atraumatic (pencil-point) needle; bevel parallel to dural fibres with cutting needles; smaller gauge",
+"Bed rest after the LP",
+"An atraumatic (pencil-point) needle",
 "Drinking extra fluids",
 "Removing a large CSF volume"
 ],
@@ -841,7 +841,7 @@ null,
 "No evidence that extra fluids help.",
 "Removing more CSF doesn't reduce headache."
 ],
-"e": "Rosen's notes atraumatic needles (Whitaker or Sprotte) reduce PDPH. Treatment: analgesia, caffeine, epidural blood patch if persistent.",
+"e": "Rosen's notes atraumatic needles (Whitaker or Sprotte) reduce PDPH. Treatment: analgesia, caffeine, epidural blood patch if persistent. Key point: Atraumatic (pencil-point) needle; bevel parallel to dural fibres with cutting needles; smaller gauge.",
 "p": [
 "Pencil-point needles reduce headaches."
 ],
@@ -860,10 +860,10 @@ null,
 ],
 "q": "How should LP opening pressure be measured?",
 "o": [
-"Sitting upright",
-"Lateral decubitus with legs extended and patient relaxed",
-"Prone",
-"Any position"
+"Sitting upright and leaning forward",
+"Lateral decubitus with legs extended",
+"Prone on the bed",
+"Any position, as it doesn't matter"
 ],
 "a": 1,
 "w": [
@@ -872,7 +872,7 @@ null,
 "Prone isn't the standard position.",
 "Position affects the reading."
 ],
-"e": "Opening pressure needs lateral decubitus positioning (Rosen's). Measure in IIH, cryptococcal meningitis and suspected venous sinus thrombosis.",
+"e": "Opening pressure needs lateral decubitus positioning (Rosen's). Measure in IIH, cryptococcal meningitis and suspected venous sinus thrombosis. Key point: Lateral decubitus with legs extended and patient relaxed.",
 "p": [
 "Relax and extend the legs before reading."
 ],
@@ -892,9 +892,9 @@ null,
 "q": "A cirrhotic patient with INR 2.1 and platelets 60 needs a diagnostic tap. What is appropriate?",
 "o": [
 "Give FFP and platelets first",
-"Proceed without correcting coagulation (bleeding complications are rare), using ultrasound guidance and avoiding visible vessels",
-"Cancel the tap",
-"CT-guided only"
+"Proceed without correction",
+"Cancel the diagnostic tap",
+"Arrange a CT-guided tap only"
 ],
 "a": 1,
 "w": [
@@ -903,7 +903,7 @@ null,
 "Unsafe to omit in suspected SBP.",
 "CT guidance isn't needed."
 ],
-"e": "Rosen's describes diagnostic paracentesis. For large-volume paracentesis (over 5 L), give albumin (6–8 g per litre removed).",
+"e": "Rosen's describes diagnostic paracentesis. For large-volume paracentesis (over 5 L), give albumin (6–8 g per litre removed). Key point: Proceed without correcting coagulation (bleeding complications are rare), using ultrasound guidance and avoiding visible vessels.",
 "p": [
 "Avoid the inferior epigastric vessels."
 ],
@@ -924,9 +924,9 @@ null,
 "q": "How should nasogastric tube position be confirmed before feeding?",
 "o": [
 "Auscultation of injected air",
-"Aspirate pH (≤5.5) or chest X-ray if aspirate isn't obtained or pH is inconclusive",
-"Bubbling under water",
-"Patient comfort"
+"Aspirate pH ≤ 5.5, or X-ray if unclear",
+"Bubbling of the tube under water",
+"The patient feels comfortable"
 ],
 "a": 1,
 "w": [
@@ -935,7 +935,7 @@ null,
 "Bubbling under water is unreliable.",
 "Comfort doesn't confirm position."
 ],
-"e": "Patient safety alerts in the UK and Australia have highlighted deaths from misplaced feeding tubes. Rosen's notes NG tubes in bowel obstruction for decompression.",
+"e": "Patient safety alerts in the UK and Australia have highlighted deaths from misplaced feeding tubes. Rosen's notes NG tubes in bowel obstruction for decompression. Key point: Aspirate pH (≤5.5) or chest X-ray if aspirate isn't obtained or pH is inconclusive.",
 "p": [
 "No 'whoosh test'."
 ],
@@ -955,8 +955,8 @@ null,
 ],
 "q": "What is an important precaution for knee arthrocentesis?",
 "o": [
-"Always go through cellulitis to the joint",
-"Avoid passing the needle through overlying cellulitis (risk of seeding the joint); use a superolateral or superomedial approach with the knee extended",
+"Go through any cellulitis to reach the joint",
+"Avoid passing through overlying cellulitis",
 "Never use local anaesthetic",
 "Insert through the area of most swelling"
 ],
@@ -967,7 +967,7 @@ null,
 "Local anaesthetic should be used.",
 "The approach site is chosen by anatomy, avoiding cellulitis, not by where the swelling is greatest."
 ],
-"e": "Rosen's describes arthrocentesis and synovial fluid analysis. Send for cell count, Gram stain, culture and crystals.",
+"e": "Rosen's describes arthrocentesis and synovial fluid analysis. Send for cell count, Gram stain, culture and crystals. Key point: Avoid passing the needle through overlying cellulitis (risk of seeding the joint); use a superolateral or superomedial approach with the knee extended.",
 "p": [
 "Don't go through cellulitis."
 ],
@@ -1018,10 +1018,10 @@ null,
 ],
 "q": "A patient cut their hand on broken glass. Can X-ray detect glass?",
 "o": [
-"No, glass is radiolucent",
-"Yes: most glass fragments over about 2 mm are radiopaque on X-ray; ultrasound helps for radiolucent material (wood, plastic)",
-"Only CT",
-"Only MRI"
+"No: glass is always radiolucent",
+"Yes: most fragments over 2 mm",
+"Only on a CT scan of the hand",
+"Only on an MRI of the hand"
 ],
 "a": 1,
 "w": [
@@ -1030,7 +1030,7 @@ null,
 "CT isn't needed for most fragments.",
 "Avoid MRI for metal."
 ],
-"e": "Rosen's describes imaging for soft tissue foreign bodies. Missed foreign bodies cause infection and are a common source of litigation.",
+"e": "Rosen's describes imaging for soft tissue foreign bodies. Missed foreign bodies cause infection and are a common source of litigation. Key point: Yes: most glass fragments over about 2 mm are radiopaque on X-ray; ultrasound helps for radiolucent material (wood, plastic).",
 "p": [
 "Glass = X-ray."
 ],
@@ -1049,10 +1049,10 @@ null,
 ],
 "q": "When repairing a lip laceration crossing the vermilion border, what should be done first?",
 "o": [
-"Close the mucosa",
-"Place the first suture to align the vermilion border exactly",
+"Close the mucosa first",
+"Align the vermilion border first",
 "Close the deepest layer only",
-"Use tissue adhesive"
+"Use tissue adhesive instead"
 ],
 "a": 1,
 "w": [
@@ -1061,7 +1061,7 @@ null,
 "Aligning the vermilion first matters most. A 1 mm step is cosmetically obvious.",
 "Adhesive isn't suitable for the vermilion."
 ],
-"e": "A 1 mm misalignment of the vermilion border is visible. Mark the border before local anaesthetic distorts it (or use a nerve block). Rosen's describes facial and lip lacerations.",
+"e": "A 1 mm misalignment of the vermilion border is visible. Mark the border before local anaesthetic distorts it (or use a nerve block). Rosen's describes facial and lip lacerations. Key point: Place the first suture to align the vermilion border exactly.",
 "p": [
 "Mark before you inject."
 ],
@@ -1080,10 +1080,10 @@ null,
 ],
 "q": "A heavily contaminated laceration presents 18 hours after injury on the leg. What is a reasonable approach?",
 "o": [
-"Primary closure",
-"Irrigation and debridement, leave open with dressing, and consider delayed primary closure at 3–5 days",
-"Antibiotics alone",
-"Tissue adhesive"
+"Primary closure after irrigation",
+"Irrigate, debride and leave open",
+"Oral antibiotics alone",
+"Seal with tissue adhesive"
 ],
 "a": 1,
 "w": [
@@ -1092,7 +1092,7 @@ null,
 "Antibiotics alone don't clean the wound.",
 "Adhesive shouldn't seal a contaminated wound."
 ],
-"e": "Rosen's describes delayed primary closure for contaminated wounds. Facial wounds can often be closed later because of their excellent blood supply.",
+"e": "Rosen's describes delayed primary closure for contaminated wounds. Facial wounds can often be closed later because of their excellent blood supply. Key point: Irrigation and debridement, leave open with dressing, and consider delayed primary closure at 3–5 days.",
 "p": [
 "Contamination matters more than time."
 ],
@@ -1111,10 +1111,10 @@ null,
 ],
 "q": "What is the rationale for ketamine–propofol (ketofol) sedation?",
 "o": [
-"Longer recovery",
-"Ketamine may offset propofol's hypotension and respiratory depression, and propofol may reduce ketamine's emesis and emergence reactions",
-"Cheaper",
-"Only for children"
+"It gives a longer recovery for comfort",
+"Each drug may offset the other's adverse effects",
+"It is cheaper than either drug alone",
+"It is licensed only for children"
 ],
 "a": 1,
 "w": [
@@ -1123,7 +1123,7 @@ null,
 "Cost isn't the rationale.",
 "Used in adults and children."
 ],
-"e": "Rosen's describes ketofol. Trials show similar efficacy with possibly fewer adverse events.",
+"e": "Rosen's describes ketofol. Trials show similar efficacy with possibly fewer adverse events. Key point: Ketamine may offset propofol's hypotension and respiratory depression, and propofol may reduce ketamine's emesis and emergence reactions.",
 "p": [
 "Both drugs at lower doses."
 ],

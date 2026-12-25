@@ -10,10 +10,10 @@
 ],
 "q": "Under Sepsis-3, what defines sepsis?",
 "o": [
-"SIRS criteria plus infection",
-"Life-threatening organ dysfunction caused by a dysregulated host response to infection (SOFA score up 2 or more)",
-"Positive blood cultures",
-"Fever with tachycardia"
+"Two or more SIRS criteria in a patient with suspected infection",
+"Life-threatening organ dysfunction from a dysregulated host response",
+"Positive blood cultures in a patient with fever",
+"Fever with tachycardia above 90/min and a raised white cell count"
 ],
 "a": 1,
 "w": [
@@ -22,7 +22,7 @@ null,
 "Many patients with sepsis have negative cultures.",
 "SIRS-style criteria such as fever and tachycardia are non-specific. Sepsis-3 requires infection-related organ dysfunction (SOFA ≥2)."
 ],
-"e": "Sepsis-3 (2016) defines sepsis as infection with organ dysfunction (a SOFA increase of 2 or more). Septic shock means vasopressors are needed to keep MAP at 65 or above AND lactate is above 2 mmol/L despite adequate fluid. qSOFA (RR 22 or more, altered mentation, SBP 100 or less) is a prognostic prompt, not a screening tool. Rosen's notes that higher lactate goes with higher mortality.",
+"e": "Sepsis-3 (2016) defines sepsis as infection with organ dysfunction (a SOFA increase of 2 or more). Septic shock means vasopressors are needed to keep MAP at 65 or above AND lactate is above 2 mmol/L despite adequate fluid. qSOFA (RR 22 or more, altered mentation, SBP 100 or less) is a prognostic prompt, not a screening tool. Rosen's notes that higher lactate goes with higher mortality. Key point: Life-threatening organ dysfunction caused by a dysregulated host response to infection (SOFA score up 2 or more).",
 "p": [
 "A normal lactate doesn't exclude sepsis."
 ],
@@ -42,10 +42,10 @@ null,
 ],
 "q": "A healthy 25-year-old has a 3 cm fluctuant abscess on the thigh with minimal surrounding cellulitis. What is the main treatment?",
 "o": [
-"Oral antibiotics only",
-"Incision and drainage; antibiotics only if there's extensive cellulitis, systemic features or risk factors",
-"Needle aspiration",
-"IV vancomycin"
+"Oral antibiotics alone",
+"Incision and drainage alone",
+"Needle aspiration alone",
+"IV vancomycin and admission"
 ],
 "a": 1,
 "w": [
@@ -54,7 +54,7 @@ null,
 "Rosen's notes needle aspiration is less effective.",
 "Drainage is the treatment. IV vancomycin is unnecessary for a simple abscess in a well patient."
 ],
-"e": "Rosen's: incision and drainage without antibiotics for uncomplicated abscesses. Add antibiotics (covering community MRSA, which is common in Australia, e.g. trimethoprim–sulfamethoxazole or clindamycin) when there are:\n- Large or multiple abscesses\n- Surrounding cellulitis\n- Systemic signs\n- Immunosuppression\n- Facial or hand location\n- Poor response to drainage\nTrials (2016–2017) found antibiotics after I&D give modest extra cure.",
+"e": "Rosen's: incision and drainage without antibiotics for uncomplicated abscesses. Add antibiotics (covering community MRSA, which is common in Australia, e.g. trimethoprim–sulfamethoxazole or clindamycin) when there are:\n- Large or multiple abscesses\n- Surrounding cellulitis\n- Systemic signs\n- Immunosuppression\n- Facial or hand location\n- Poor response to drainage\nTrials (2016–2017) found antibiotics after I&D give modest extra cure. Key point: Incision and drainage; antibiotics only if there's extensive cellulitis, systemic features or risk factors.",
 "p": [
 "Recurrent abscesses: consider decolonisation."
 ],
@@ -75,9 +75,9 @@ null,
 ],
 "q": "A patient has severe pain out of proportion to findings on the thigh, with tachycardia. The LRINEC score is 4 (low). What is the next step?",
 "o": [
-"Reassure: LRINEC excludes it",
-"Urgent surgical review for exploration if clinical suspicion is high; LRINEC lacks sensitivity",
-"CT first in all cases",
+"Reassure, as a low LRINEC excludes it",
+"Urgent surgical review for exploration",
+"CT thigh first in all cases",
 "Discharge with oral antibiotics"
 ],
 "a": 1,
@@ -87,7 +87,7 @@ null,
 "Imaging mustn't delay surgery.",
 "A low LRINEC doesn't exclude necrotising fasciitis. Pain out of proportion with tachycardia needs surgical exploration."
 ],
-"e": "Rosen's describes the LRINEC score. Its sensitivity is too low to exclude disease. Necrotising fasciitis is a clinical and surgical diagnosis. Signs:\n- Pain out of proportion to the findings\n- Rapid spread\n- Bullae\n- Crepitus\n- Skin anaesthesia\n- Systemic toxicity\nTreatment is early debridement plus broad-spectrum antibiotics, with clindamycin added to suppress toxin.",
+"e": "Rosen's describes the LRINEC score. Its sensitivity is too low to exclude disease. Necrotising fasciitis is a clinical and surgical diagnosis. Signs:\n- Pain out of proportion to the findings\n- Rapid spread\n- Bullae\n- Crepitus\n- Skin anaesthesia\n- Systemic toxicity\nTreatment is early debridement plus broad-spectrum antibiotics, with clindamycin added to suppress toxin. Key point: Urgent surgical review for exploration if clinical suspicion is high; LRINEC lacks sensitivity.",
 "p": [
 "Mortality rises with delay to surgery."
 ],
@@ -107,10 +107,10 @@ null,
 ],
 "q": "A patient has fever, confusion, a temporal lobe seizure and behavioural change. What should be started immediately?",
 "o": [
-"Ceftriaxone only",
-"IV aciclovir 10 mg/kg 8-hourly (adjusted for renal function), with antibiotics if bacterial meningitis is possible",
-"Oral valaciclovir",
-"IV dexamethasone and await MRI"
+"IV ceftriaxone 2 g 12-hourly only",
+"IV aciclovir 10 mg/kg 8-hourly",
+"Oral valaciclovir 1 g 8-hourly",
+"IV dexamethasone, then await MRI"
 ],
 "a": 1,
 "w": [
@@ -119,7 +119,7 @@ null,
 "Oral therapy doesn't reliably reach CNS levels in encephalitis.",
 "Delaying aciclovir in suspected HSV encephalitis worsens outcome."
 ],
-"e": "Rosen's notes mortality from HSV encephalitis was 60–70% before aciclovir, and aciclovir has greatly reduced it. Start empirically, without waiting for MRI or PCR. CSF HSV PCR may be negative early; repeat it if suspicion persists. Keep the patient well hydrated, as aciclovir can cause crystal nephropathy.",
+"e": "Rosen's notes mortality from HSV encephalitis was 60–70% before aciclovir, and aciclovir has greatly reduced it. Start empirically, without waiting for MRI or PCR. CSF HSV PCR may be negative early; repeat it if suspicion persists. Keep the patient well hydrated, as aciclovir can cause crystal nephropathy. Key point: IV aciclovir 10 mg/kg 8-hourly (adjusted for renal function), with antibiotics if bacterial meningitis is possible.",
 "p": [
 "Temporal lobe changes on MRI suggest HSV."
 ],
@@ -139,10 +139,10 @@ null,
 ],
 "q": "A 70-year-old on apixaban develops sudden severe interscapular pain, followed over hours by leg weakness and urinary retention. What is the most appropriate management?",
 "o": [
-"Analgesia and outpatient MRI",
-"Emergency MRI of the spine, reversal of anticoagulation and urgent neurosurgical decompression",
-"CT pulmonary angiography",
-"High-dose methylprednisolone"
+"Analgesia and an outpatient MRI of the thoracic spine",
+"Emergency spine MRI, reverse the anticoagulant, decompress",
+"CT pulmonary angiography for suspected pulmonary embolism",
+"High-dose IV methylprednisolone for acute cord injury"
 ],
 "a": 1,
 "w": [
@@ -151,7 +151,7 @@ null,
 "The neurological signs point to the spinal cord, not a PE.",
 "Steroids don't treat compression from haematoma, which needs decompression."
 ],
-"e": "Rosen's lists spinal epidural haematoma among compressive cord lesions that must be sought in acute myelopathy. Anticoagulation is a major risk factor. Typical features are sudden severe back or neck pain followed by progressive weakness, sensory level and sphincter dysfunction. Outcome depends on the deficit before surgery and the time to decompression, so get emergency MRI, reverse anticoagulation and refer to neurosurgery.",
+"e": "Rosen's lists spinal epidural haematoma among compressive cord lesions that must be sought in acute myelopathy. Anticoagulation is a major risk factor. Typical features are sudden severe back or neck pain followed by progressive weakness, sensory level and sphincter dysfunction. Outcome depends on the deficit before surgery and the time to decompression, so get emergency MRI, reverse anticoagulation and refer to neurosurgery. Key point: Emergency MRI of the spine, reversal of anticoagulation and urgent neurosurgical decompression.",
 "p": [
 "Anticoagulated + sudden back pain + weak legs = epidural haematoma until proven otherwise."
 ],
@@ -171,10 +171,10 @@ null,
 ],
 "q": "In suspected infective endocarditis, what is the key investigation before starting antibiotics (if the patient is stable)?",
 "o": [
-"One blood culture",
-"At least three sets of blood cultures from separate venepunctures, ideally spaced, before antibiotics",
-"Echo only",
-"CRP"
+"A single set of blood cultures from the existing cannula",
+"Three sets of blood cultures from separate venepunctures",
+"A transthoracic echocardiogram, before any cultures",
+"A CRP and ESR to support the clinical diagnosis"
 ],
 "a": 1,
 "w": [
@@ -183,7 +183,7 @@ null,
 "Echo is essential but cultures come first.",
 "CRP is non-specific and doesn't identify the organism or guide therapy."
 ],
-"e": "Rosen's notes that typical organisms in multiple blood cultures are a major criterion in the modified Duke criteria. Injecting drug use classically gives right-sided (tricuspid) IE. If the patient is unstable, take cultures quickly and start empirical therapy. Therapeutic Guidelines empirical regimen: benzylpenicillin + flucloxacillin + gentamicin (or vancomycin).",
+"e": "Rosen's notes that typical organisms in multiple blood cultures are a major criterion in the modified Duke criteria. Injecting drug use classically gives right-sided (tricuspid) IE. If the patient is unstable, take cultures quickly and start empirical therapy. Therapeutic Guidelines empirical regimen: benzylpenicillin + flucloxacillin + gentamicin (or vancomycin). Key point: At least three sets of blood cultures from separate venepunctures, ideally spaced, before antibiotics.",
 "p": [
 "Fever plus a new murmur means blood cultures."
 ],
@@ -204,9 +204,9 @@ null,
 ],
 "q": "A man who had a splenectomy develops sepsis and purpura 3 days after a minor dog bite. What organism should be suspected?",
 "o": [
-"Pasteurella",
+"Pasteurella multocida",
 "Capnocytophaga canimorsus",
-"Staph aureus",
+"Staphylococcus aureus",
 "Clostridium tetani"
 ],
 "a": 1,
@@ -236,10 +236,10 @@ null,
 ],
 "q": "A man has a 5 mm laceration over the 4th MCP joint after punching someone. What is the management?",
 "o": [
-"Suture and discharge",
-"X-ray; explore the wound through full range of motion; surgical washout if joint or tendon involvement; amoxicillin–clavulanate; don't close",
-"Steri-strips only",
-"Oral flucloxacillin"
+"Irrigate, suture and discharge with GP review",
+"X-ray, explore, and give amoxicillin–clavulanate",
+"Steri-strips and a simple dressing only",
+"Oral flucloxacillin and a loose dressing"
 ],
 "a": 1,
 "w": [
@@ -248,7 +248,7 @@ null,
 "A fight bite can penetrate the joint and tendon. It needs exploration, washout and antibiotics. It must not be closed.",
 "Doesn't cover Eikenella."
 ],
-"e": "Clenched-fist injuries (Rosen's) are highly contaminated (Eikenella corrodens, anaerobes, Strep). The tendon wound moves when the hand is opened, hiding joint penetration. Infected injuries or joint involvement need hand surgery and IV antibiotics.",
+"e": "Clenched-fist injuries (Rosen's) are highly contaminated (Eikenella corrodens, anaerobes, Strep). The tendon wound moves when the hand is opened, hiding joint penetration. Infected injuries or joint involvement need hand surgery and IV antibiotics. Key point: X-ray; explore the wound through full range of motion; surgical washout if joint or tendon involvement; amoxicillin–clavulanate; don't close.",
 "p": [
 "Treat any wound over the knuckles as a fight bite until proven otherwise."
 ],
@@ -268,10 +268,10 @@ null,
 ],
 "q": "A wildlife carer in Queensland was scratched by a flying fox. She's never been vaccinated. What is the management?",
 "o": [
-"Wound care only",
-"Immediate wound washing (15 minutes, soap and water, then virucidal antiseptic), rabies immunoglobulin and rabies vaccine course (post-exposure prophylaxis); contact public health",
-"Tetanus only",
-"Observe the bat"
+"Wound care only, as Australian bats don't carry rabies",
+"Wash the wound, then rabies immunoglobulin and vaccine",
+"A tetanus booster only, with wound care",
+"Observe the bat for 10 days before deciding"
 ],
 "a": 1,
 "w": [
@@ -280,7 +280,7 @@ null,
 "Tetanus doesn't prevent lyssavirus, which is almost always fatal once symptomatic.",
 "Bats can't be observed like dogs; send the bat for testing if available."
 ],
-"e": "Australian bat lyssavirus (ABLV) causes a rabies-like fatal illness. Any bite or scratch from an Australian bat needs post-exposure prophylaxis per the Australian Immunisation Handbook. Rosen's notes bats are an important rabies source. Previously vaccinated people need booster doses only.",
+"e": "Australian bat lyssavirus (ABLV) causes a rabies-like fatal illness. Any bite or scratch from an Australian bat needs post-exposure prophylaxis per the Australian Immunisation Handbook. Rosen's notes bats are an important rabies source. Previously vaccinated people need booster doses only. Key point: Immediate wound washing (15 minutes, soap and water, then virucidal antiseptic), rabies immunoglobulin and rabies vaccine course (post-exposure prophylaxis); contact public health.",
 "p": [
 "Only vaccinated, trained people should handle bats."
 ],
@@ -334,9 +334,9 @@ null,
 "q": "A patient with newly diagnosed advanced HIV has PCP pneumonia with PaO2 60 mmHg on room air. In addition to trimethoprim–sulfamethoxazole, what should be given?",
 "o": [
 "No adjunct; co-trimoxazole alone",
-"Prednisolone (21-day taper), started within 72 hours",
-"Azithromycin",
-"Antiretrovirals immediately in ED"
+"Prednisolone, as a 21-day taper",
+"Azithromycin 500 mg daily",
+"Antiretroviral therapy started in ED"
 ],
 "a": 1,
 "w": [
@@ -345,7 +345,7 @@ null,
 "Azithromycin isn't an adjunct for PCP.",
 "ART is started later, with specialist input."
 ],
-"e": "Rosen's: an A–a gradient over 35 mmHg (or PaO2 under 70 mmHg) means adjunctive prednisolone (40 mg bd for 5 days, then taper over 21 days). It reduces mortality and respiratory failure. PCP features: subacute dyspnoea, dry cough, desaturation on exercise, raised LDH, and bilateral interstitial infiltrates or a normal X-ray.",
+"e": "Rosen's: an A–a gradient over 35 mmHg (or PaO2 under 70 mmHg) means adjunctive prednisolone (40 mg bd for 5 days, then taper over 21 days). It reduces mortality and respiratory failure. PCP features: subacute dyspnoea, dry cough, desaturation on exercise, raised LDH, and bilateral interstitial infiltrates or a normal X-ray. Key point: Prednisolone (21-day taper), started within 72 hours.",
 "p": [
 "Pneumothorax in an HIV patient suggests PCP."
 ],
@@ -364,10 +364,10 @@ null,
 ],
 "q": "A man presents with fever, sore throat, rash, mouth ulcers and lymphadenopathy, 3 weeks after condomless sex. The monospot is negative. What should be tested?",
 "o": [
-"EBV only",
-"HIV (4th generation antigen/antibody test; HIV RNA if early)",
-"Strep throat only",
-"Viral pharyngitis; supportive care without further testing"
+"Repeat EBV serology only",
+"HIV (4th-generation antigen/antibody test)",
+"A throat swab for group A streptococcus",
+"No testing; supportive care for viral pharyngitis"
 ],
 "a": 1,
 "w": [
@@ -396,10 +396,10 @@ null,
 ],
 "q": "A patient with diabetes starts isoniazid-containing TB therapy. What should be co-prescribed to prevent a common isoniazid toxicity?",
 "o": [
-"Folic acid",
-"Pyridoxine (vitamin B6), to prevent peripheral neuropathy",
-"Vitamin K",
-"Thiamine"
+"Folic acid, to prevent megaloblastic anaemia",
+"Pyridoxine, to prevent peripheral neuropathy",
+"Vitamin K, to prevent hepatic coagulopathy",
+"Thiamine, to prevent Wernicke's encephalopathy"
 ],
 "a": 1,
 "w": [
@@ -428,10 +428,10 @@ null,
 ],
 "q": "A diabetic patient has an ulcer through which bone can be probed. What does this suggest?",
 "o": [
-"Superficial infection only",
-"Osteomyelitis is likely; image (X-ray, MRI) and get a bone biopsy/culture",
-"Gout",
-"Cellulitis"
+"Superficial infection only; oral antibiotics",
+"Likely osteomyelitis; image and take a bone biopsy",
+"Gout with a tophaceous ulcer",
+"Cellulitis around a neuropathic ulcer"
 ],
 "a": 1,
 "w": [
@@ -493,10 +493,10 @@ null,
 ],
 "q": "An Aboriginal man from a remote community on high-dose steroids develops gram-negative sepsis and a pulmonary infiltrate. What should be considered?",
 "o": [
-"Simple pneumonia",
-"Strongyloides hyperinfection syndrome; give ivermectin and screen before immunosuppression",
-"Influenza",
-"TB only"
+"Simple community-acquired pneumonia",
+"Strongyloides hyperinfection; give ivermectin",
+"Seasonal influenza with secondary infection",
+"Reactivated pulmonary tuberculosis"
 ],
 "a": 1,
 "w": [
@@ -505,7 +505,7 @@ null,
 "Not the key consideration.",
 "Possible, but not the specific concern."
 ],
-"e": "Strongyloides stercoralis is endemic in remote Australia. Rosen's notes hyperinfection or dissemination occurs in immunocompromised patients, especially on corticosteroids. Larvae carry gut bacteria into the blood, causing gram-negative sepsis or meningitis. Treat with ivermectin. Screen (serology) before starting immunosuppressive therapy in at-risk people.",
+"e": "Strongyloides stercoralis is endemic in remote Australia. Rosen's notes hyperinfection or dissemination occurs in immunocompromised patients, especially on corticosteroids. Larvae carry gut bacteria into the blood, causing gram-negative sepsis or meningitis. Treat with ivermectin. Screen (serology) before starting immunosuppressive therapy in at-risk people. Key point: Strongyloides hyperinfection syndrome; give ivermectin and screen before immunosuppression.",
 "p": [
 "Eosinophilia may be absent in hyperinfection."
 ],
@@ -525,9 +525,9 @@ null,
 ],
 "q": "A young man had a sore throat a week ago and now has fever, neck swelling and multiple cavitating lung nodules. What is the likely diagnosis?",
 "o": [
-"TB",
-"Lemierre's syndrome (septic thrombophlebitis of the internal jugular vein, Fusobacterium necrophorum)",
-"Lung cancer",
+"Miliary tuberculosis",
+"Lemierre's syndrome",
+"Metastatic lung cancer",
 "Viral pneumonia"
 ],
 "a": 1,
@@ -537,7 +537,7 @@ null,
 "The acute history after pharyngitis with fever suggests septic emboli (Lemierre), not malignancy.",
 "Doesn't explain cavitating septic emboli."
 ],
-"e": "Rosen's describes Lemierre's syndrome as a complication of pharyngitis: septic thrombosis of the internal jugular vein with septic emboli. Imaging: CT neck with contrast. Treatment: prolonged antibiotics (e.g. piperacillin–tazobactam, or metronidazole plus ceftriaxone). The role of anticoagulation is debated.",
+"e": "Rosen's describes Lemierre's syndrome as a complication of pharyngitis: septic thrombosis of the internal jugular vein with septic emboli. Imaging: CT neck with contrast. Treatment: prolonged antibiotics (e.g. piperacillin–tazobactam, or metronidazole plus ceftriaxone). The role of anticoagulation is debated. Key point: Lemierre's syndrome (septic thrombophlebitis of the internal jugular vein, Fusobacterium necrophorum).",
 "p": [
 "'Forgotten disease': sore throat followed by septic emboli."
 ],
@@ -557,9 +557,9 @@ null,
 "q": "A nurse has a needlestick from a HBsAg-positive patient. She's a known non-responder to hepatitis B vaccine. What should be given?",
 "o": [
 "Repeat the hepatitis B vaccine course only",
-"Hepatitis B immunoglobulin (HBIG) as soon as possible (within 72 h), repeated at 1 month (or vaccine series), plus baseline serology",
-"Vaccine booster only",
-"Antivirals"
+"Hepatitis B immunoglobulin, now and at 1 month",
+"A single hepatitis B vaccine booster only",
+"Tenofovir for 28 days as antiviral PEP"
 ],
 "a": 1,
 "w": [
@@ -568,7 +568,7 @@ null,
 "Ineffective in a non-responder.",
 "Antiviral PEP isn't standard for hepatitis B exposure."
 ],
-"e": "Australian guidelines: known non-responders get HBIG (two doses, 1 month apart). Responders (anti-HBs of 10 or more) need nothing. Unvaccinated people get HBIG plus vaccination. Also assess the HIV and HCV risk, and offer PEP where indicated.",
+"e": "Australian guidelines: known non-responders get HBIG (two doses, 1 month apart). Responders (anti-HBs of 10 or more) need nothing. Unvaccinated people get HBIG plus vaccination. Also assess the HIV and HCV risk, and offer PEP where indicated. Key point: Hepatitis B immunoglobulin (HBIG) as soon as possible (within 72 h), repeated at 1 month (or vaccine series), plus baseline serology.",
 "p": [
 "Check the source patient's status (with consent)."
 ],
@@ -589,10 +589,10 @@ null,
 ],
 "q": "A banana farm worker in north Queensland has fever, severe myalgia (calf tenderness), conjunctival suffusion and jaundice with AKI. What is the likely diagnosis?",
 "o": [
-"Dengue",
+"Severe dengue with hepatitis",
 "Leptospirosis (Weil's disease)",
-"Hepatitis A",
-"Malaria"
+"Acute hepatitis A infection",
+"Falciparum malaria with AKI"
 ],
 "a": 1,
 "w": [
@@ -622,10 +622,10 @@ null,
 ],
 "q": "A traveller back from Bali has dengue. Which feature is a warning sign of severe dengue?",
 "o": [
-"Fever",
-"Persistent vomiting, abdominal pain, mucosal bleeding, lethargy, liver enlargement, rising haematocrit with rapidly falling platelets",
-"Rash",
-"Headache"
+"A fever above 39 °C on the second day",
+"Persistent vomiting and a rising haematocrit",
+"A generalised blanching rash",
+"Severe headache with retro-orbital pain"
 ],
 "a": 1,
 "w": [
@@ -634,7 +634,7 @@ null,
 "Rash is common in dengue and isn't a warning sign.",
 "Headache and retro-orbital pain are typical and not predictive of severe disease."
 ],
-"e": "WHO dengue warning signs (usually during defervescence, days 3–7) predict plasma leakage and shock. Avoid NSAIDs and aspirin. Give careful fluids. Notifiable in Australia. Rosen's lists dengue as a flavivirus.",
+"e": "WHO dengue warning signs (usually during defervescence, days 3–7) predict plasma leakage and shock. Avoid NSAIDs and aspirin. Give careful fluids. Notifiable in Australia. Rosen's lists dengue as a flavivirus. Key point: Persistent vomiting, abdominal pain, mucosal bleeding, lethargy, liver enlargement, rising haematocrit with rapidly falling platelets.",
 "p": [
 "The critical phase begins when the fever settles."
 ],
@@ -654,10 +654,10 @@ null,
 ],
 "q": "A traveller back from South Asia has 10 days of stepwise fever, abdominal pain, constipation and relative bradycardia. What should be treated empirically while awaiting cultures?",
 "o": [
-"Ciprofloxacin (widely resistant)",
-"Typhoid fever: IV ceftriaxone, or azithromycin if mild; consider carbapenem if from areas with XDR typhoid (Pakistan)",
-"No antibiotics",
-"Doxycycline"
+"Typhoid: oral ciprofloxacin for 7 days",
+"Typhoid: IV ceftriaxone (carbapenem if XDR risk)",
+"No antibiotics until blood cultures are positive",
+"Rickettsial infection: oral doxycycline"
 ],
 "a": 1,
 "w": [
@@ -666,7 +666,7 @@ null,
 "Untreated typhoid has significant mortality.",
 "Doxycycline treats rickettsial disease. Typhoid needs ceftriaxone or azithromycin."
 ],
-"e": "Enteric fever (Salmonella Typhi or Paratyphi) presents with fever, abdominal symptoms, rose spots and relative bradycardia. Rosen's lists typhoid among causes of fever with rash. Blood cultures are most sensitive in the first week. Complications are intestinal perforation and haemorrhage in week 3.",
+"e": "Enteric fever (Salmonella Typhi or Paratyphi) presents with fever, abdominal symptoms, rose spots and relative bradycardia. Rosen's lists typhoid among causes of fever with rash. Blood cultures are most sensitive in the first week. Complications are intestinal perforation and haemorrhage in week 3. Key point: Typhoid fever: IV ceftriaxone, or azithromycin if mild; consider carbapenem if from areas with XDR typhoid (Pakistan).",
 "p": [
 "Relative bradycardia with high fever: think typhoid, legionella or leptospirosis."
 ],
@@ -687,10 +687,10 @@ null,
 ],
 "q": "A patient who has had a splenectomy has fever and feels unwell. What is the priority?",
 "o": [
-"Observe for 24 h",
-"Immediate empirical IV antibiotics (e.g. ceftriaxone) after cultures, because of the risk of overwhelming post-splenectomy infection",
+"Observe for 24 hours with paracetamol",
+"Immediate IV antibiotics after cultures",
 "Oral antibiotics and discharge",
-"Wait for cultures"
+"Wait for blood culture results"
 ],
 "a": 1,
 "w": [
@@ -699,7 +699,7 @@ null,
 "Fever in an asplenic patient needs IV antibiotics and observation.",
 "Antibiotics must not wait for culture results."
 ],
-"e": "Overwhelming post-splenectomy infection (pneumococcus, meningococcus, Hib, Capnocytophaga) can progress to death within hours. Asplenic patients should carry a standby antibiotic and receive vaccines. Give empirical IV ceftriaxone promptly.",
+"e": "Overwhelming post-splenectomy infection (pneumococcus, meningococcus, Hib, Capnocytophaga) can progress to death within hours. Asplenic patients should carry a standby antibiotic and receive vaccines. Give empirical IV ceftriaxone promptly. Key point: Immediate empirical IV antibiotics (e.g. ceftriaxone) after cultures, because of the risk of overwhelming post-splenectomy infection.",
 "p": [
 "Functional asplenia: sickle cell disease, coeliac disease."
 ],
@@ -720,10 +720,10 @@ null,
 ],
 "q": "An Aboriginal 12-year-old from the Northern Territory presents with polyarthralgia and fever after a skin sore. ASOT is raised. What should be considered?",
 "o": [
-"Viral arthritis",
-"Acute rheumatic fever; assess using the Australian criteria (polyarthralgia counts as a major criterion in high-risk groups), echo for carditis, and start secondary prophylaxis with benzathine penicillin",
-"Septic arthritis",
-"Gout"
+"Post-viral reactive arthritis; NSAIDs",
+"Acute rheumatic fever; arrange an echo",
+"Septic arthritis; aspirate each joint",
+"Juvenile gout; start colchicine"
 ],
 "a": 1,
 "w": [
@@ -732,7 +732,7 @@ null,
 "Possible, but polyarticular.",
 "Unlikely in a child."
 ],
-"e": "Australia's high-risk populations have among the highest ARF rates in the world. The Australian guideline modifies the Jones criteria for high-risk groups. Polyarthralgia, monoarthritis and low-grade fever count. Group A strep skin infections are a trigger. Secondary prophylaxis (benzathine penicillin G every 28 days) prevents rheumatic heart disease.",
+"e": "Australia's high-risk populations have among the highest ARF rates in the world. The Australian guideline modifies the Jones criteria for high-risk groups. Polyarthralgia, monoarthritis and low-grade fever count. Group A strep skin infections are a trigger. Secondary prophylaxis (benzathine penicillin G every 28 days) prevents rheumatic heart disease. Key point: Acute rheumatic fever; assess using the Australian criteria (polyarthralgia counts as a major criterion in high-risk groups), echo for carditis, and start secondary prophylaxis with benzathine penicillin.",
 "p": [
 "Rosen's notes that rheumatic fever can cause bradycardia relative to fever."
 ],
@@ -753,10 +753,10 @@ null,
 ],
 "q": "A 60-year-old (70 kg, normal renal function) has urosepsis. Which empirical regimen matches Australian Therapeutic Guidelines?",
 "o": [
-"Oral amoxicillin",
-"IV amoxicillin/ampicillin 2 g 6-hourly plus gentamicin (once daily, e.g. 7 mg/kg)",
-"Oral cefalexin",
-"Nitrofurantoin"
+"Oral amoxicillin 875 mg twice daily",
+"IV amoxicillin 2 g 6-hourly plus gentamicin",
+"Oral cefalexin 500 mg four times daily",
+"Oral nitrofurantoin 100 mg twice daily"
 ],
 "a": 1,
 "w": [
@@ -765,7 +765,7 @@ null,
 "Inadequate in sepsis.",
 "Doesn't reach the kidneys or blood."
 ],
-"e": "Therapeutic Guidelines: amoxicillin/ampicillin plus gentamicin for sepsis of urinary origin (ceftriaxone if gentamicin is contraindicated). Gentamicin dosing is by adjusted body weight; limit the empirical course to 48–72 hours. Check previous cultures for resistant organisms (ESBL).",
+"e": "Therapeutic Guidelines: amoxicillin/ampicillin plus gentamicin for sepsis of urinary origin (ceftriaxone if gentamicin is contraindicated). Gentamicin dosing is by adjusted body weight; limit the empirical course to 48–72 hours. Check previous cultures for resistant organisms (ESBL). Key point: IV amoxicillin/ampicillin 2 g 6-hourly plus gentamicin (once daily, e.g. 7 mg/kg).",
 "p": [
 "Obstructed infected kidney: urgent decompression."
 ],
@@ -786,10 +786,10 @@ null,
 ],
 "q": "A febrile traveller from Papua New Guinea has a single negative malaria film. What is next?",
 "o": [
-"Malaria excluded",
-"Repeat thick and thin films (and rapid antigen test) every 12–24 hours for a total of three negative sets",
-"Treat empirically",
-"Discharge, as one negative film excludes malaria"
+"Malaria is excluded by a single negative film",
+"Repeat films every 12–24 hours for three sets",
+"Treat empirically with artemether–lumefantrine",
+"Discharge with advice to return if fever persists"
 ],
 "a": 1,
 "w": [
@@ -798,7 +798,7 @@ null,
 "Diagnosis should be confirmed.",
 "One negative film doesn't exclude malaria. Parasitaemia can be low early, so repeat films over 24–48 hours."
 ],
-"e": "Parasitaemia can be low initially. Three negative sets are needed to exclude malaria. P. falciparum can be rapidly fatal. Severe malaria: IV artesunate. Rosen's covers malaria diagnosis.",
+"e": "Parasitaemia can be low initially. Three negative sets are needed to exclude malaria. P. falciparum can be rapidly fatal. Severe malaria: IV artesunate. Rosen's covers malaria diagnosis. Key point: Repeat thick and thin films (and rapid antigen test) every 12–24 hours for a total of three negative sets.",
 "p": [
 "Fever in a returned traveller is malaria until proven otherwise."
 ],
@@ -818,10 +818,10 @@ null,
 ],
 "q": "What is true about meningeal signs in adult bacterial meningitis?",
 "o": [
-"Their absence excludes meningitis",
-"Kernig's and Brudzinski's signs have low sensitivity; LP shouldn't be withheld because of their absence",
-"They are highly sensitive",
-"They're only present in children"
+"Their absence reliably excludes meningitis",
+"They are insensitive; don't withhold LP if absent",
+"They are highly sensitive for meningitis",
+"They are only present in young children"
 ],
 "a": 1,
 "w": [
@@ -830,7 +830,7 @@ null,
 "Their sensitivity is low (about 5–30%).",
 "They are present in adults, though insensitive."
 ],
-"e": "Rosen's describes Kernig's and Brudzinski's signs. Studies show low sensitivity (about 5–10%) but high specificity. Jolt accentuation of headache is also insensitive. Clinical suspicion should drive LP.",
+"e": "Rosen's describes Kernig's and Brudzinski's signs. Studies show low sensitivity (about 5–10%) but high specificity. Jolt accentuation of headache is also insensitive. Clinical suspicion should drive LP. Key point: Kernig's and Brudzinski's signs have low sensitivity; LP shouldn't be withheld because of their absence.",
 "p": [
 "Elderly or immunocompromised patients may have few signs."
 ],
@@ -850,10 +850,10 @@ null,
 ],
 "q": "Close contacts of a patient with invasive meningococcal disease should receive what?",
 "o": [
-"Observation only, with treatment if symptoms develop",
-"Chemoprophylaxis: ciprofloxacin 500 mg single dose (adults), rifampicin or ceftriaxone; public health notification",
-"Vaccine only",
-"Penicillin"
+"Observation, treating only if symptoms develop",
+"Chemoprophylaxis (e.g. single-dose ciprofloxacin)",
+"Meningococcal vaccination only",
+"Oral penicillin V for 10 days"
 ],
 "a": 1,
 "w": [
@@ -862,7 +862,7 @@ null,
 "Vaccine is given as well, but chemoprophylaxis is the main measure.",
 "Penicillin doesn't eradicate carriage."
 ],
-"e": "Household and intimate contacts in the 7 days before onset need clearance antibiotics. Ceftriaxone is preferred in pregnancy. Healthcare workers only need prophylaxis if directly exposed to respiratory secretions (e.g. intubation without a mask).",
+"e": "Household and intimate contacts in the 7 days before onset need clearance antibiotics. Ceftriaxone is preferred in pregnancy. Healthcare workers only need prophylaxis if directly exposed to respiratory secretions (e.g. intubation without a mask). Key point: Chemoprophylaxis: ciprofloxacin 500 mg single dose (adults), rifampicin or ceftriaxone; public health notification.",
 "p": [
 "Notify public health immediately."
 ],
@@ -1199,10 +1199,10 @@ null,
 ],
 "q": "An injecting drug user is septic with a tricuspid regurgitation murmur and multiple lung nodules. What empirical regimen is reasonable?",
 "o": [
-"Oral amoxicillin",
-"Vancomycin plus gentamicin or flucloxacillin, per local guidelines, covering MRSA and MSSA",
-"Ceftriaxone alone",
-"Metronidazole"
+"Oral amoxicillin 1 g three times daily",
+"Vancomycin plus flucloxacillin or gentamicin",
+"IV ceftriaxone 2 g daily alone",
+"IV metronidazole 500 mg 12-hourly"
 ],
 "a": 1,
 "w": [
@@ -1211,7 +1211,7 @@ null,
 "Inadequate Staph cover.",
 "Metronidazole covers anaerobes, not S. aureus."
 ],
-"e": "Right-sided endocarditis in injecting drug users is usually caused by Staph aureus (Rosen's). Septic pulmonary emboli are common. Take three sets of blood cultures, then start empirical therapy. Get an echo and refer to cardiothoracic surgery if needed.",
+"e": "Right-sided endocarditis in injecting drug users is usually caused by Staph aureus (Rosen's). Septic pulmonary emboli are common. Take three sets of blood cultures, then start empirical therapy. Get an echo and refer to cardiothoracic surgery if needed. Key point: Vancomycin plus gentamicin or flucloxacillin, per local guidelines, covering MRSA and MSSA.",
 "p": [
 "Address harm reduction during admission."
 ],

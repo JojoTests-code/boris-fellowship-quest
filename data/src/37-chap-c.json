@@ -12,10 +12,10 @@
 ],
 "q": "In which adult with acute diarrhoea is stool testing (multiplex PCR/culture) most indicated?",
 "o": [
-"Two days of watery diarrhoea, afebrile, tolerating fluids",
-"Bloody diarrhoea, fever, severe dehydration or sepsis, immunocompromise, recent antibiotics/hospitalisation (C. difficile), symptoms >7 days, food handlers/childcare workers, or suspected outbreak",
-"All patients",
-"Only if vomiting"
+"Two days of watery diarrhoea, afebrile",
+"Bloody diarrhoea, fever or immunocompromise",
+"All patients with diarrhoea",
+"Only if there is also vomiting"
 ],
 "a": 1,
 "w": [
@@ -24,7 +24,7 @@ null,
 "Low yield and costly.",
 "Vomiting is not an indication."
 ],
-"e": "Rosen's describes selective testing based on severity, inflammatory features and host factors. Most acute diarrhoea is viral and self-limiting.",
+"e": "Rosen's describes selective testing based on severity, inflammatory features and host factors. Most acute diarrhoea is viral and self-limiting. Key point: Bloody diarrhoea, fever, severe dehydration or sepsis, immunocompromise, recent antibiotics/hospitalisation (C. difficile), symptoms >7 days, food handlers/childcare workers, or suspected outbreak.",
 "p": [
 "Test the bloody, the febrile, the immunocompromised and the recently treated."
 ],
@@ -45,9 +45,9 @@ null,
 "q": "A traveller returned from Bali 2 days ago with moderate watery diarrhoea, no blood, no fever. What is appropriate?",
 "o": [
 "IV antibiotics",
-"Oral rehydration; loperamide is acceptable without blood/fever; a single dose of azithromycin may be considered for moderate–severe symptoms (fluoroquinolone resistance is common in South-East Asia)",
+"Oral rehydration ± loperamide",
 "Ciprofloxacin for 14 days",
-"Metronidazole"
+"Oral metronidazole"
 ],
 "a": 1,
 "w": [
@@ -56,7 +56,7 @@ null,
 "Resistance and side effects.",
 "For giardia or amoebiasis only."
 ],
-"e": "Rosen's discusses empirical antibiotics in travellers' diarrhoea. Azithromycin is preferred after travel to South and South-East Asia because of Campylobacter quinolone resistance. Persistent symptoms suggest giardia.",
+"e": "Rosen's discusses empirical antibiotics in travellers' diarrhoea. Azithromycin is preferred after travel to South and South-East Asia because of Campylobacter quinolone resistance. Persistent symptoms suggest giardia. Key point: Oral rehydration; loperamide is acceptable without blood/fever; a single dose of azithromycin may be considered for moderate–severe symptoms (fluoroquinolone resistance is common in South-East Asia).",
 "p": [
 "Bali belly: ORS, loperamide, and maybe single-dose azithromycin."
 ],
@@ -78,9 +78,9 @@ null,
 ],
 "q": "A bedbound 85-year-old with dementia has frequent small-volume liquid stools. Abdominal X-ray shows a large faecal load in the rectum. What is the diagnosis and management?",
 "o": [
-"Gastroenteritis; loperamide",
-"Faecal impaction with overflow diarrhoea: digital rectal exam, disimpaction (enemas/manual), then osmotic laxative; avoid antimotility agents",
-"C. difficile; vancomycin",
+"Gastroenteritis: loperamide",
+"Faecal impaction with overflow",
+"C. difficile: oral vancomycin",
 "Ischaemic colitis"
 ],
 "a": 1,
@@ -90,7 +90,7 @@ null,
 "Test only if the history suggests it.",
 "Ischaemic colitis causes pain with bloody diarrhoea. Overflow from impaction is more likely here."
 ],
-"e": "Rosen's notes that faecal impaction can present as diarrhoea, especially in older patients. Complications include stercoral ulceration, urinary retention and delirium.",
+"e": "Rosen's notes that faecal impaction can present as diarrhoea, especially in older patients. Complications include stercoral ulceration, urinary retention and delirium. Key point: Faecal impaction with overflow diarrhoea: digital rectal exam, disimpaction (enemas/manual), then osmotic laxative; avoid antimotility agents.",
 "p": [
 "Old, constipated and suddenly 'diarrhoea' = overflow."
 ],
@@ -111,10 +111,10 @@ null,
 ],
 "q": "When should loperamide be avoided in acute diarrhoea?",
 "o": [
-"Non-bloody watery diarrhoea in an adult",
-"Bloody diarrhoea, high fever or suspected invasive infection (e.g. STEC, Shigella, C. difficile), and in young children",
-"After travel",
-"It is safe in all adults and children"
+"Non-bloody watery diarrhoea in adults",
+"Bloody diarrhoea or high fever",
+"Diarrhoea after travel",
+"Never: it's safe for everyone"
 ],
 "a": 1,
 "w": [
@@ -123,7 +123,7 @@ null,
 "Fine without blood or fever.",
 "It is contraindicated in invasive or bloody diarrhoea and in young children."
 ],
-"e": "Rosen's discusses the role of antimotility agents and their risks in invasive infection, including toxic megacolon and HUS.",
+"e": "Rosen's discusses the role of antimotility agents and their risks in invasive infection, including toxic megacolon and HUS. Key point: Bloody diarrhoea, high fever or suspected invasive infection (e.g. STEC, Shigella, C. difficile), and in young children.",
 "p": [
 "No loperamide for blood, fever or small children."
 ],
@@ -143,8 +143,8 @@ null,
 ],
 "q": "Which feature of constipation warrants colonoscopy referral?",
 "o": [
-"Lifelong infrequent stools in a 25-year-old",
-"New-onset change in bowel habit over age 50, rectal bleeding, iron-deficiency anaemia, weight loss, or family history of colorectal cancer",
+"Lifelong infrequent stools at 25",
+"New change in bowel habit over 50",
 "Constipation after starting codeine",
 "Constipation during travel"
 ],
@@ -155,7 +155,7 @@ null,
 "Opioid-induced constipation has an obvious cause and doesn't need colonoscopy.",
 "Travel-related constipation is situational and resolves."
 ],
-"e": "Rosen's lists alarm features suggesting colorectal malignancy. Consider obstruction if the patient has vomiting and distension.",
+"e": "Rosen's lists alarm features suggesting colorectal malignancy. Consider obstruction if the patient has vomiting and distension. Key point: New-onset change in bowel habit over age 50, rectal bleeding, iron-deficiency anaemia, weight loss, or family history of colorectal cancer.",
 "p": [
 "Over 50 with new constipation, bleeding or weight loss: refer for colonoscopy."
 ],
@@ -176,10 +176,10 @@ null,
 ],
 "q": "A palliative patient on regular oxycodone has 5 days of constipation despite docusate. What is the most appropriate management?",
 "o": [
-"Stop all opioids",
-"Regular stimulant ± osmotic laxative (e.g. senna with macrogol); if refractory, a peripherally acting mu-opioid receptor antagonist (e.g. methylnaltrexone SC, naloxegol); exclude obstruction and impaction",
-"Docusate alone",
-"Loperamide"
+"Stop all opioids and use paracetamol",
+"A regular stimulant ± osmotic laxative",
+"Continue docusate alone",
+"Add regular loperamide"
 ],
 "a": 1,
 "w": [
@@ -188,7 +188,7 @@ null,
 "A stool softener alone is ineffective.",
 "Loperamide is an antidiarrhoeal and worsens constipation."
 ],
-"e": "Rosen's describes opioid-induced constipation and peripheral opioid antagonists. Prescribe laxatives with every opioid. Methylnaltrexone is contraindicated in mechanical obstruction.",
+"e": "Rosen's describes opioid-induced constipation and peripheral opioid antagonists. Prescribe laxatives with every opioid. Methylnaltrexone is contraindicated in mechanical obstruction. Key point: Regular stimulant ± osmotic laxative (e.g. senna with macrogol); if refractory, a peripherally acting mu-opioid receptor antagonist (e.g. methylnaltrexone SC, naloxegol); exclude obstruction and impaction.",
 "p": [
 "Every opioid script needs a laxative with it."
 ],
@@ -210,9 +210,9 @@ null,
 "q": "An older patient has a hard faecal mass on rectal exam and is uncomfortable. What is the first-line management?",
 "o": [
 "Oral bisacodyl alone",
-"Rectal therapy first (enema, e.g. phosphate or microlax/mineral oil, and/or manual disimpaction with analgesia), then an oral osmotic regimen to prevent recurrence",
+"Enema or manual disimpaction",
 "Immediate surgery",
-"Opioid analgesia only"
+"Opioid analgesia and observe"
 ],
 "a": 1,
 "w": [
@@ -221,7 +221,7 @@ null,
 "Faecal impaction rarely needs surgery.",
 "Opioids worsen constipation."
 ],
-"e": "Rosen's describes clearing the rectum before giving oral therapy. Avoid phosphate enemas in renal impairment (phosphate nephropathy) and use caution in older patients.",
+"e": "Rosen's describes clearing the rectum before giving oral therapy. Avoid phosphate enemas in renal impairment (phosphate nephropathy) and use caution in older patients. Key point: Rectal therapy first (enema, e.g. phosphate or microlax/mineral oil, and/or manual disimpaction with analgesia), then an oral osmotic regimen to prevent recurrence.",
 "p": [
 "Impaction: clear from below first."
 ],
@@ -242,10 +242,10 @@ null,
 ],
 "q": "A 3-week-old has chronic constipation, abdominal distension and passed meconium only on day 3. He now has fever, explosive foul diarrhoea and lethargy. What must be suspected?",
 "o": [
-"Functional constipation",
-"Hirschsprung-associated enterocolitis: resuscitation, IV antibiotics, rectal decompression/washouts, and urgent paediatric surgical referral (rectal biopsy confirms Hirschsprung disease)",
-"Gastroenteritis; oral rehydration",
-"Lactose intolerance"
+"Functional constipation: oral laxatives",
+"Hirschsprung enterocolitis: antibiotics, washouts",
+"Gastroenteritis: oral rehydration",
+"Lactose intolerance: change the formula"
 ],
 "a": 1,
 "w": [
@@ -254,7 +254,7 @@ null,
 "A dangerous misdiagnosis.",
 "Lactose intolerance doesn't cause delayed meconium, fever or toxicity."
 ],
-"e": "Rosen's notes that delayed passage of meconium suggests Hirschsprung disease. Enterocolitis is the main cause of death and can occur before or after surgery.",
+"e": "Rosen's notes that delayed passage of meconium suggests Hirschsprung disease. Enterocolitis is the main cause of death and can occur before or after surgery. Key point: Hirschsprung-associated enterocolitis: resuscitation, IV antibiotics, rectal decompression/washouts, and urgent paediatric surgical referral (rectal biopsy confirms Hirschsprung disease).",
 "p": [
 "Late meconium + distension + diarrhoea and fever = Hirschsprung enterocolitis."
 ],
@@ -276,8 +276,8 @@ null,
 "q": "A 60-year-old with new constipation, polyuria, confusion and abdominal pain has had recent weight loss. Which test is most likely to reveal the cause?",
 "o": [
 "Stool culture",
-"Serum calcium (hypercalcaemia, e.g. malignancy) along with TFTs, glucose and medication review",
-"Lipase",
+"Serum calcium",
+"Serum lipase",
 "Urine drug screen"
 ],
 "a": 1,
@@ -287,7 +287,7 @@ null,
 "Pancreatitis is less likely here.",
 "Low yield. Hypercalcaemia explains the whole picture."
 ],
-"e": "Rosen's lists metabolic causes of constipation (hypercalcaemia, hypothyroidism, hypokalaemia, diabetes) and drug causes (opioids, anticholinergics, calcium channel blockers, iron). Bones, stones, groans and moans fits this picture.",
+"e": "Rosen's lists metabolic causes of constipation (hypercalcaemia, hypothyroidism, hypokalaemia, diabetes) and drug causes (opioids, anticholinergics, calcium channel blockers, iron). Bones, stones, groans and moans fits this picture. Key point: Serum calcium (hypercalcaemia, e.g. malignancy) along with TFTs, glucose and medication review.",
 "p": [
 "Constipation + confusion + polyuria = check the calcium."
 ],
@@ -308,9 +308,9 @@ null,
 "q": "What is the first investigation in any woman of reproductive age with acute pelvic or abdominal pain?",
 "o": [
 "Pelvic ultrasound",
-"Urine or serum β-hCG, regardless of reported contraception, sexual activity or menstrual history",
+"A β-hCG pregnancy test",
 "CT abdomen",
-"FBC"
+"Full blood count"
 ],
 "a": 1,
 "w": [
@@ -319,7 +319,7 @@ null,
 "Pregnancy status comes first.",
 "FBC is non-specific. Pregnancy status changes the differential and imaging."
 ],
-"e": "Rosen's approach to pelvic pain begins with the pregnancy test, because ectopic pregnancy is the critical diagnosis. Histories are unreliable. Rupture can occur at low hCG levels.",
+"e": "Rosen's approach to pelvic pain begins with the pregnancy test, because ectopic pregnancy is the critical diagnosis. Histories are unreliable. Rupture can occur at low hCG levels. Key point: Urine or serum β-hCG, regardless of reported contraception, sexual activity or menstrual history.",
 "p": [
 "Uterus + pain = pregnancy test, every time."
 ],
@@ -339,8 +339,8 @@ null,
 ],
 "q": "A 24-year-old has sudden unilateral pelvic pain with vomiting. Ultrasound shows a 6 cm ovarian cyst with preserved arterial Doppler flow. What is the correct interpretation?",
 "o": [
-"Torsion is excluded",
-"Preserved Doppler flow does not exclude torsion (dual blood supply, intermittent torsion); with a compatible history and an enlarged ovary or mass, urgent gynaecology review for diagnostic laparoscopy",
+"Torsion is excluded by normal flow",
+"Doppler flow doesn't exclude torsion: refer",
 "Discharge with analgesia",
 "Repeat ultrasound in a week"
 ],
@@ -351,7 +351,7 @@ null,
 "Doppler flow doesn't exclude torsion. Delay risks losing the ovary.",
 "Risks loss of the ovary."
 ],
-"e": "Rosen's notes the limitations of ultrasound in torsion. Torsion is a clinical diagnosis confirmed at surgery. Detorsion preserves ovarian function even when the ovary looks dusky.",
+"e": "Rosen's notes the limitations of ultrasound in torsion. Torsion is a clinical diagnosis confirmed at surgery. Detorsion preserves ovarian function even when the ovary looks dusky. Key point: Preserved Doppler flow does not exclude torsion (dual blood supply, intermittent torsion); with a compatible history and an enlarged ovary or mass, urgent gynaecology review for diagnostic laparoscopy.",
 "p": [
 "Normal Doppler doesn't exclude torsion."
 ],
@@ -372,10 +372,10 @@ null,
 ],
 "q": "A woman on apixaban has sudden pelvic pain after intercourse. Pregnancy test negative. Ultrasound shows a complex adnexal cyst with a moderate volume of echogenic free fluid. HR 110, BP 105/70. What is appropriate?",
 "o": [
-"Discharge with analgesia",
-"Likely ruptured haemorrhagic (corpus luteum) cyst with haemoperitoneum: IV access, FBC and cross-match, consider anticoagulant reversal if ongoing bleeding/instability, serial assessment, and gynaecology review (surgery if unstable)",
-"Antibiotics for PID",
-"CT abdomen without review"
+"Discharge with oral analgesia",
+"Ruptured haemorrhagic cyst: resuscitate",
+"Antibiotics for presumed PID",
+"CT abdomen without gynaecology review"
 ],
 "a": 1,
 "w": [
@@ -384,7 +384,7 @@ null,
 "No infection features. The haemoperitoneum is from a ruptured cyst.",
 "May be useful, but gynaecology review comes first."
 ],
-"e": "Rosen's describes ruptured ovarian cysts as a cause of haemoperitoneum. Anticoagulation increases the risk. Most cases are managed conservatively, but instability needs surgery.",
+"e": "Rosen's describes ruptured ovarian cysts as a cause of haemoperitoneum. Anticoagulation increases the risk. Most cases are managed conservatively, but instability needs surgery. Key point: Likely ruptured haemorrhagic (corpus luteum) cyst with haemoperitoneum: IV access, FBC and cross-match, consider anticoagulant reversal if ongoing bleeding/instability, serial assessment, and gynaecology review (surgery if unstable).",
 "p": [
 "Negative hCG + free fluid + anticoagulated = a bleeding cyst. Watch closely."
 ],
@@ -476,9 +476,9 @@ null,
 "q": "A non-pregnant 35-year-old has heavy vaginal bleeding with Hb 85 g/L and is haemodynamically stable. Which medical treatment is appropriate in the ED?",
 "o": [
 "Observation only",
-"Tranexamic acid (e.g. 1 g orally three times daily) and/or high-dose oral progestogen (e.g. norethisterone) or combined oral contraceptive regimen if no contraindications; iron; gynaecology follow-up; transfuse only if indicated",
-"Immediate hysterectomy",
-"Aspirin"
+"Tranexamic acid ± a progestogen",
+"An immediate hysterectomy",
+"Aspirin for the pain"
 ],
 "a": 1,
 "w": [
@@ -487,7 +487,7 @@ null,
 "Hysterectomy isn't first-line in a stable patient.",
 "Aspirin increases bleeding."
 ],
-"e": "Rosen's discusses hormonal therapy and antifibrinolytics for abnormal uterine bleeding. Unstable bleeding needs IV oestrogen (where available), tamponade (Foley balloon) and urgent gynaecology. Test for pregnancy first.",
+"e": "Rosen's discusses hormonal therapy and antifibrinolytics for abnormal uterine bleeding. Unstable bleeding needs IV oestrogen (where available), tamponade (Foley balloon) and urgent gynaecology. Test for pregnancy first. Key point: Tranexamic acid (e.g. 1 g orally three times daily) and/or high-dose oral progestogen (e.g. norethisterone) or combined oral contraceptive regimen if no contraindications; iron; gynaecology follow-up; transfuse only if indicated.",
 "p": [
 "Heavy period: TXA plus a progestogen, and iron."
 ],
@@ -507,9 +507,9 @@ null,
 ],
 "q": "A 62-year-old has new vaginal spotting 10 years after menopause and is otherwise well. What is the key next step?",
 "o": [
-"Reassure; atrophy is common",
-"Arrange urgent gynaecology referral for transvaginal ultrasound (endometrial thickness) and endometrial sampling, as endometrial cancer must be excluded",
-"Start HRT",
+"Reassure her that atrophy is common",
+"Urgent referral to exclude cancer",
+"Start hormone replacement therapy",
 "Treat empirically for cervicitis"
 ],
 "a": 1,
@@ -519,7 +519,7 @@ null,
 "HRT is inappropriate before excluding endometrial cancer.",
 "Infection is an uncommon cause. Endometrial cancer must be excluded."
 ],
-"e": "Rosen's notes that postmenopausal bleeding is malignant until proven otherwise. Endometrial cancer is the most common gynaecological cancer in Australia.",
+"e": "Rosen's notes that postmenopausal bleeding is malignant until proven otherwise. Endometrial cancer is the most common gynaecological cancer in Australia. Key point: Arrange urgent gynaecology referral for transvaginal ultrasound (endometrial thickness) and endometrial sampling, as endometrial cancer must be excluded.",
 "p": [
 "Any postmenopausal bleeding needs gynaecology to exclude cancer."
 ],
@@ -539,10 +539,10 @@ null,
 ],
 "q": "A 14-year-old has had heavy menstrual bleeding since menarche, requiring transfusion now, with a history of nosebleeds. Which investigation is most important?",
 "o": [
-"Pelvic MRI",
-"Screen for an inherited bleeding disorder (von Willebrand panel, FBC, coagulation, ferritin), ideally before transfusion or hormonal therapy affects results; haematology input",
-"Thyroid ultrasound",
-"No testing; heavy bleeding is normal early after menarche"
+"A pelvic MRI",
+"Screen for von Willebrand disease",
+"A thyroid ultrasound",
+"No tests: it's normal early on"
 ],
 "a": 1,
 "w": [
@@ -551,7 +551,7 @@ null,
 "Thyroid disease may cause menorrhagia, but a bleeding disorder is more likely with this history.",
 "Bleeding needing transfusion is never normal. Up to 20% of these girls have a bleeding disorder."
 ],
-"e": "Rosen's notes that bleeding disorders, especially von Willebrand disease, are a common cause of heavy bleeding in adolescents. VWF levels rise with stress, oestrogen and pregnancy, so repeat testing may be needed.",
+"e": "Rosen's notes that bleeding disorders, especially von Willebrand disease, are a common cause of heavy bleeding in adolescents. VWF levels rise with stress, oestrogen and pregnancy, so repeat testing may be needed. Key point: Screen for an inherited bleeding disorder (von Willebrand panel, FBC, coagulation, ferritin), ideally before transfusion or hormonal therapy affects results; haematology input.",
 "p": [
 "Teenage flooding from menarche: test for von Willebrand disease."
 ],
@@ -572,10 +572,10 @@ null,
 ],
 "q": "A 6-year-old girl has vaginal bleeding. What causes must be considered?",
 "o": [
-"Menarche",
-"Vaginal foreign body (commonly toilet paper), trauma including sexual abuse, urethral prolapse, vulvovaginitis (e.g. Group A strep, Shigella), precocious puberty, or tumour; a sensitive examination by an experienced clinician and child protection consideration",
-"Ovulation",
-"Reassure that it is early menarche"
+"Normal menarche",
+"Foreign body, trauma or abuse",
+"Ovulation bleeding",
+"Early menarche: reassure"
 ],
 "a": 1,
 "w": [
@@ -584,7 +584,7 @@ null,
 "A 6-year-old girl doesn't ovulate. Bleeding needs evaluation for foreign body, trauma, abuse or precocious puberty.",
 "Menarche at 6 is precocious and needs investigation in any case. Foreign body and abuse must be considered."
 ],
-"e": "Rosen's lists foreign bodies, trauma and abuse among the causes of vaginal bleeding in children. Examination under anaesthesia may be needed. Follow child protection reporting requirements where abuse is suspected.",
+"e": "Rosen's lists foreign bodies, trauma and abuse among the causes of vaginal bleeding in children. Examination under anaesthesia may be needed. Follow child protection reporting requirements where abuse is suspected. Key point: Vaginal foreign body (commonly toilet paper), trauma including sexual abuse, urethral prolapse, vulvovaginitis (e.g. Group A strep, Shigella), precocious puberty, or tumour; a sensitive examination by an experienced clinician and child protection consideration.",
 "p": [
 "Prepubertal bleeding: think foreign body and safeguarding."
 ],
@@ -605,10 +605,10 @@ null,
 ],
 "q": "A non-pregnant woman with known fibroids has torrential vaginal bleeding with BP 80/50. What ED measures may control bleeding while awaiting gynaecology?",
 "o": [
-"Oral iron",
-"Resuscitation with blood products, IV tranexamic acid, IV oestrogen where available, uterine tamponade with a Foley catheter balloon or vaginal packing, and urgent gynaecology/IR (uterine artery embolisation or surgery)",
-"Ice packs",
-"Analgesia only"
+"Oral iron supplements",
+"Blood products, TXA and tamponade",
+"Ice packs to the abdomen",
+"Analgesia only and observe"
 ],
 "a": 1,
 "w": [
@@ -617,7 +617,7 @@ null,
 "Ice packs don't control uterine bleeding.",
 "Haemorrhagic shock needs active haemostasis and resuscitation."
 ],
-"e": "Rosen's describes the approach to unstable vaginal bleeding: resuscitate, give hormonal and antifibrinolytic therapy, tamponade, and get definitive control.",
+"e": "Rosen's describes the approach to unstable vaginal bleeding: resuscitate, give hormonal and antifibrinolytic therapy, tamponade, and get definitive control. Key point: Resuscitation with blood products, IV tranexamic acid, IV oestrogen where available, uterine tamponade with a Foley catheter balloon or vaginal packing, and urgent gynaecology/IR (uterine artery embolisation or surgery).",
 "p": [
 "Torrential bleed: blood, TXA, a balloon, and call gynaecology."
 ],
@@ -671,7 +671,7 @@ null,
 "q": "What did the Australian OPAL trial show about opioids (oxycodone–naloxone) for acute low back or neck pain?",
 "o": [
 "Opioids were superior to placebo",
-"Opioids were not superior to placebo for pain at 6 weeks, and were associated with more harmful opioid misuse at 1 year",
+"No better than placebo, with more misuse",
 "Opioids reduced time to recovery",
 "Opioids should be first-line"
 ],
@@ -682,7 +682,7 @@ null,
 "Recovery time wasn't improved.",
 "Opioids shouldn't be first-line for acute low back pain."
 ],
-"e": "OPAL (Jones et al., Lancet 2023) adds to the evidence against routine opioids for acute spinal pain. Rosen's discusses analgesia for back pain.",
+"e": "OPAL (Jones et al., Lancet 2023) adds to the evidence against routine opioids for acute spinal pain. Rosen's discusses analgesia for back pain. Key point: Opioids were not superior to placebo for pain at 6 weeks, and were associated with more harmful opioid misuse at 1 year.",
 "p": [
 "For acute back pain, oxycodone works no better than placebo."
 ],
@@ -704,10 +704,10 @@ null,
 ],
 "q": "Which presentation of back pain most needs exclusion of a vascular or visceral cause?",
 "o": [
-"Mechanical pain worse with movement in a 30-year-old",
-"A 70-year-old smoker with sudden severe back or flank pain, hypotension or syncope (AAA), or back pain with fever and urinary symptoms (pyelonephritis), or tearing interscapular pain (dissection)",
+"Mechanical pain worse with movement at 30",
+"Sudden severe pain in an older smoker",
 "Chronic pain unchanged for years",
-"Pain after gardening"
+"Pain after a day of gardening"
 ],
 "a": 1,
 "w": [
@@ -716,7 +716,7 @@ null,
 "Stable chronic pain.",
 "Pain after exertion is typically mechanical."
 ],
-"e": "Rosen's lists AAA, dissection, pyelonephritis, pancreatitis, renal colic and retroperitoneal haemorrhage as non-spinal causes of back pain. Older patients with 'renal colic' need their aorta imaged.",
+"e": "Rosen's lists AAA, dissection, pyelonephritis, pancreatitis, renal colic and retroperitoneal haemorrhage as non-spinal causes of back pain. Older patients with 'renal colic' need their aorta imaged. Key point: A 70-year-old smoker with sudden severe back or flank pain, hypotension or syncope (AAA), or back pain with fever and urinary symptoms (pyelonephritis), or tearing interscapular pain (dissection).",
 "p": [
 "Older patient with first-ever 'renal colic': scan the aorta."
 ],
@@ -737,10 +737,10 @@ null,
 ],
 "q": "During massive transfusion for trauma, ionised calcium is 0.82 mmol/L. Why does this matter?",
 "o": [
-"It only matters if the ECG shows a long QT",
-"Hypocalcaemia (from citrate in blood products and trauma) worsens coagulopathy and myocardial contractility; together with hypothermia, acidosis and coagulopathy it forms the 'lethal diamond'; replace calcium (e.g. 10 mL 10% calcium chloride) and target iCa >1.1 mmol/L",
+"It only matters if the QT is long",
+"It worsens coagulopathy and contractility",
 "Give bicarbonate instead",
-"Stop transfusion"
+"Stop the transfusion"
 ],
 "a": 1,
 "w": [
@@ -749,7 +749,7 @@ null,
 "Bicarbonate doesn't correct ionised hypocalcaemia.",
 "Stopping transfusion in haemorrhage is dangerous."
 ],
-"e": "Rosen's describes the triad of hypothermia, acidosis and coagulopathy in multiple trauma. Current practice adds hypocalcaemia. Monitor iCa during massive transfusion.",
+"e": "Rosen's describes the triad of hypothermia, acidosis and coagulopathy in multiple trauma. Current practice adds hypocalcaemia. Monitor iCa during massive transfusion. Key point: Hypocalcaemia (from citrate in blood products and trauma) worsens coagulopathy and myocardial contractility; together with hypothermia, acidosis and coagulopathy it forms the 'lethal diamond'; replace calcium (e.g. 10 mL 10% calcium chloride) and target iCa >1.1 mmol/L.",
 "p": [
 "Massive transfusion: check the calcium and replace it."
 ],
@@ -770,10 +770,10 @@ null,
 ],
 "q": "Why is a tertiary survey performed in multiple trauma patients?",
 "o": [
-"It replaces imaging",
-"Missed injuries (often extremity fractures, hand/foot injuries, spinal and abdominal injuries) are common after the primary and secondary surveys; a complete head-to-toe re-examination and review of imaging within 24 hours reduces them",
+"It replaces the need for imaging",
+"Injuries are commonly missed at first",
 "Only for medicolegal reasons",
-"Only for children"
+"It is only needed for children"
 ],
 "a": 1,
 "w": [
@@ -782,7 +782,7 @@ null,
 "The tertiary survey has clinical benefit. It reduces missed injuries.",
 "For all major trauma."
 ],
-"e": "Rosen's notes that missed injuries occur in a significant proportion of patients with multiple trauma. Distracting injuries, intubation and intoxication contribute.",
+"e": "Rosen's notes that missed injuries occur in a significant proportion of patients with multiple trauma. Distracting injuries, intubation and intoxication contribute. Key point: Missed injuries (often extremity fractures, hand/foot injuries, spinal and abdominal injuries) are common after the primary and secondary surveys; a complete head-to-toe re-examination and review of imaging within 24 hours reduces them.",
 "p": [
 "Every major trauma patient gets a tertiary survey within 24 hours."
 ],
@@ -803,9 +803,9 @@ null,
 "q": "A 4-year-old after a car crash has HR 160, capillary refill 4 s, cool peripheries, but BP 95/60. What is the correct interpretation and response?",
 "o": [
 "Normal BP means no shock",
-"Compensated haemorrhagic shock (hypotension is a late sign in children): blood (10 mL/kg PRBC, or balanced products) early, avoid large crystalloid volumes, identify the source, paediatric trauma team",
+"Compensated shock: give blood 10 mL/kg",
 "Give 60 mL/kg crystalloid",
-"Observe with repeat vitals every 30 minutes"
+"Observe with vitals every 30 minutes"
 ],
 "a": 1,
 "w": [
@@ -814,7 +814,7 @@ null,
 "Excess crystalloid worsens coagulopathy.",
 "Waiting for hypotension means waiting for decompensation."
 ],
-"e": "Rosen's describes children's physiological reserve and late hypotension. Tachycardia and poor perfusion are the key signs. Current practice favours early blood.",
+"e": "Rosen's describes children's physiological reserve and late hypotension. Tachycardia and poor perfusion are the key signs. Current practice favours early blood. Key point: Compensated haemorrhagic shock (hypotension is a late sign in children): blood (10 mL/kg PRBC, or balanced products) early, avoid large crystalloid volumes, identify the source, paediatric trauma team.",
 "p": [
 "A tachycardic child with cool peripheries is in shock, whatever the BP."
 ],
@@ -835,9 +835,9 @@ null,
 "q": "A 9-year-old fell onto a bicycle handlebar 6 hours ago. He has epigastric pain, vomiting and a small circular bruise. Initial FAST is negative. What injury must be suspected?",
 "o": [
 "Muscle strain only",
-"Pancreatic or duodenal injury (including duodenal haematoma), which may have delayed presentation: lipase, CT with IV contrast, admit under surgery",
+"Pancreatic or duodenal injury",
 "Splenic laceration only",
-"Abdominal wall contusion only, with simple analgesia"
+"Abdominal wall contusion only"
 ],
 "a": 1,
 "w": [
@@ -846,7 +846,7 @@ null,
 "Possible, but the vomiting and epigastric focus suggest the duodenum or pancreas.",
 "The handlebar mark with vomiting needs imaging for duodenal or pancreatic injury."
 ],
-"e": "Rosen's highlights handlebar injuries as a cause of pancreatic, duodenal and bowel injury in children. FAST is insensitive for retroperitoneal injury, and symptoms may develop late.",
+"e": "Rosen's highlights handlebar injuries as a cause of pancreatic, duodenal and bowel injury in children. FAST is insensitive for retroperitoneal injury, and symptoms may develop late. Key point: Pancreatic or duodenal injury (including duodenal haematoma), which may have delayed presentation: lipase, CT with IV contrast, admit under surgery.",
 "p": [
 "Handlebar mark + vomiting = check the pancreas and duodenum."
 ],
@@ -866,10 +866,10 @@ null,
 ],
 "q": "An 86-year-old fell from standing and hit her forehead. She has high neck pain, no neurological deficit. What is most appropriate?",
 "o": [
-"Canadian C-spine rule says no imaging",
-"CT cervical spine (age ≥65 is a high-risk criterion in the Canadian C-spine rule); odontoid (type II) fractures are common after low-energy falls in older people",
-"Plain X-ray only",
-"Discharge with collar"
+"No imaging under the Canadian rule",
+"CT cervical spine",
+"Plain X-rays only",
+"Discharge in a collar"
 ],
 "a": 1,
 "w": [
@@ -878,7 +878,7 @@ null,
 "Insensitive in degenerative spines.",
 "Not without imaging."
 ],
-"e": "Rosen's describes the high incidence of upper cervical fractures from low-energy falls in older people. Frailty and osteoporosis increase the risk.",
+"e": "Rosen's describes the high incidence of upper cervical fractures from low-energy falls in older people. Frailty and osteoporosis increase the risk. Key point: CT cervical spine (age ≥65 is a high-risk criterion in the Canadian C-spine rule); odontoid (type II) fractures are common after low-energy falls in older people.",
 "p": [
 "Older person + fall + neck pain = CT the C-spine."
 ],
@@ -900,9 +900,9 @@ null,
 "q": "A 79-year-old on warfarin (INR 2.8) fell and has a small subdural haematoma on CT, GCS 15. Which management is most appropriate?",
 "o": [
 "No reversal; recheck INR tomorrow",
-"Urgent reversal (4F-PCC plus IV vitamin K), neurosurgical discussion, admission for neurological observation, and review of the anticoagulation indication",
-"FFP only and wait",
-"Admit without reversal, as the bleed is small"
+"Urgent reversal with 4F-PCC and vitamin K",
+"FFP only, then wait",
+"Admit without reversal, as it's small"
 ],
 "a": 1,
 "w": [
@@ -911,7 +911,7 @@ null,
 "Slower and less effective than PCC.",
 "Small anticoagulated bleeds often expand. Reversal is the priority."
 ],
-"e": "Rosen's notes higher mortality in anticoagulated older trauma patients and the importance of early reversal. Delay increases haematoma expansion.",
+"e": "Rosen's notes higher mortality in anticoagulated older trauma patients and the importance of early reversal. Delay increases haematoma expansion. Key point: Urgent reversal (4F-PCC plus IV vitamin K), neurosurgical discussion, admission for neurological observation, and review of the anticoagulation indication.",
 "p": [
 "Bleed on warfarin: PCC and vitamin K now."
 ],
@@ -932,7 +932,7 @@ null,
 "q": "The Haddon matrix is used in injury prevention. What does it describe?",
 "o": [
 "A triage tool for mass casualties",
-"A framework crossing phases (pre-event, event, post-event) with factors (host, agent/vehicle, physical environment, social environment) to identify prevention strategies",
+"A grid of injury phases against factors",
 "A formula for burns fluid resuscitation",
 "A trauma severity score"
 ],
@@ -943,7 +943,7 @@ null,
 "That describes the Parkland formula.",
 "That describes the ISS."
 ],
-"e": "Rosen's injury prevention chapter describes the Haddon matrix and the public health approach to injury. For example, for motor vehicle crashes: pre-event (driver fatigue, road design), event (seatbelts, airbags), post-event (trauma systems).",
+"e": "Rosen's injury prevention chapter describes the Haddon matrix and the public health approach to injury. For example, for motor vehicle crashes: pre-event (driver fatigue, road design), event (seatbelts, airbags), post-event (trauma systems). Key point: A framework crossing phases (pre-event, event, post-event) with factors (host, agent/vehicle, physical environment, social environment) to identify prevention strategies.",
 "p": [
 "Haddon: before, during and after, by person, vehicle and environment."
 ],
@@ -964,9 +964,9 @@ null,
 "q": "A 22-year-old presents with an alcohol-related assault injury. Which ED intervention has evidence for reducing subsequent alcohol use and injury?",
 "o": [
 "No intervention; refer to the GP only",
-"Screening (e.g. AUDIT-C) and a brief motivational intervention (SBIRT), with referral for those with dependence",
+"Screening and a brief motivational intervention",
 "Mandatory police notification",
-"Prescribing naltrexone to all"
+"Naltrexone for every patient"
 ],
 "a": 1,
 "w": [
@@ -975,7 +975,7 @@ null,
 "Police notification isn't routine and doesn't reduce harmful drinking.",
 "Only for selected patients."
 ],
-"e": "Rosen's describes screening, brief intervention and referral in the ED. Evidence suggests reduced drinking and injury recurrence in some populations.",
+"e": "Rosen's describes screening, brief intervention and referral in the ED. Evidence suggests reduced drinking and injury recurrence in some populations. Key point: Screening (e.g. AUDIT-C) and a brief motivational intervention (SBIRT), with referral for those with dependence.",
 "p": [
 "An alcohol-related injury is a teachable moment."
 ],
@@ -997,7 +997,7 @@ null,
 "q": "Which intervention has the strongest evidence for preventing toddler drowning in home swimming pools in Australia?",
 "o": [
 "Swimming lessons alone",
-"Four-sided isolation pool fencing with self-closing, self-latching gates, plus active adult supervision",
+"Four-sided pool fencing",
 "Floatation devices",
 "Pool alarms only"
 ],
@@ -1008,7 +1008,7 @@ null,
 "Floatation devices give false security and don't replace barriers.",
 "Alarms alone are inferior to four-sided fencing."
 ],
-"e": "Rosen's injury prevention chapter discusses drowning prevention. Australian legislation mandates pool fencing, and four-sided isolation fencing is the most effective measure.",
+"e": "Rosen's injury prevention chapter discusses drowning prevention. Australian legislation mandates pool fencing, and four-sided isolation fencing is the most effective measure. Key point: Four-sided isolation pool fencing with self-closing, self-latching gates, plus active adult supervision.",
 "p": [
 "Pool fence + supervision saves toddlers."
 ],
@@ -1030,10 +1030,10 @@ null,
 ],
 "q": "An 80-year-old is discharged after a fall without serious injury. Which ED action best reduces future falls and injury?",
 "o": [
-"Discharge without follow-up, as there was no injury",
-"Identify risk factors (medications such as sedatives and antihypertensives, orthostasis, vision, gait, home hazards) and refer for multifactorial falls assessment (GP/falls clinic/physiotherapy/OT)",
+"Discharge without follow-up",
+"Assess risk factors and refer",
 "Prescribe a walking stick only",
-"Advise bed rest"
+"Advise bed rest for a week"
 ],
 "a": 1,
 "w": [
@@ -1042,7 +1042,7 @@ null,
 "A walking aid alone is insufficient. Multifactorial assessment is needed.",
 "Bed rest causes deconditioning and increases falls."
 ],
-"e": "Rosen's notes that falls are the leading cause of injury in older adults. Multifactorial interventions reduce falls. Consider fracture risk and osteoporosis treatment too.",
+"e": "Rosen's notes that falls are the leading cause of injury in older adults. Multifactorial interventions reduce falls. Consider fracture risk and osteoporosis treatment too. Key point: Identify risk factors (medications such as sedatives and antihypertensives, orthostasis, vision, gait, home hazards) and refer for multifactorial falls assessment (GP/falls clinic/physiotherapy/OT).",
 "p": [
 "A fall without injury is a warning. Refer."
 ],
@@ -1063,9 +1063,9 @@ null,
 ],
 "q": "A 3-year-old was a front-seat passenger in an adult seatbelt during a crash. Which injury-prevention counselling point is correct under Australian law?",
 "o": [
-"Children may sit in the front at any age",
-"Children under 4 years must use an approved rear- or forward-facing child restraint (and under 7 may not sit in the front seat unless all rear seats are occupied by younger children); adult belts on small children cause 'seatbelt syndrome' injuries",
-"Lap belts are safest",
+"Children may sit in front at any age",
+"Under 4s need an approved child restraint",
+"Lap belts are the safest option",
 "Restraints are optional for short trips"
 ],
 "a": 1,
@@ -1075,7 +1075,7 @@ null,
 "Lap belts cause abdominal and spinal injuries.",
 "Restraint laws apply to every trip."
 ],
-"e": "Rosen's describes the effectiveness of child restraints and helmets. Australian Road Rules set age-based restraint requirements. Seatbelt syndrome is a pattern of Chance fracture plus hollow viscus injury.",
+"e": "Rosen's describes the effectiveness of child restraints and helmets. Australian Road Rules set age-based restraint requirements. Seatbelt syndrome is a pattern of Chance fracture plus hollow viscus injury. Key point: Children under 4 years must use an approved rear- or forward-facing child restraint (and under 7 may not sit in the front seat unless all rear seats are occupied by younger children); adult belts on small children cause 'seatbelt syndrome' injuries.",
 "p": [
 "Right restraint for age, and keep them in the back seat."
 ],

@@ -11,10 +11,10 @@
 ],
 "q": "A haemodynamically stable patient with an upper GI bleed has Hb 78 g/L and no cardiovascular disease. Should they be transfused?",
 "o": [
-"Yes: transfuse to above 100",
-"No: a restrictive threshold (transfuse below about 70 g/L) improves outcomes in most patients",
-"Yes: transfuse 4 units",
-"Only FFP"
+"Yes: transfuse to keep Hb above 100 g/L",
+"No: transfuse only below about 70 g/L",
+"Yes: transfuse 4 units of red cells",
+"No: give FFP only, then reassess"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Liberal transfusion increases rebleeding and mortality (Villanueva, NEJM 2013).",
 "FFP isn't indicated without coagulopathy."
 ],
-"e": "Villanueva (NEJM 2013) found restrictive transfusion (threshold 70, target 70–90) lowered mortality and rebleeding, especially in cirrhosis. Over-transfusion raises portal pressure. Use a higher threshold (80) for cardiovascular disease. Active massive bleeding is handled differently.",
+"e": "Villanueva (NEJM 2013) found restrictive transfusion (threshold 70, target 70–90) lowered mortality and rebleeding, especially in cirrhosis. Over-transfusion raises portal pressure. Use a higher threshold (80) for cardiovascular disease. Active massive bleeding is handled differently. Key point: No: a restrictive threshold (transfuse below about 70 g/L) improves outcomes in most patients.",
 "p": [
 "Transfusing variceal bleeds too much raises portal pressure."
 ],
@@ -45,10 +45,10 @@ null,
 ],
 "q": "In a cirrhotic patient with upper GI bleeding, which intervention reduces mortality besides vasoactive therapy and endoscopy?",
 "o": [
-"PPI infusion",
-"Prophylactic antibiotics (e.g. IV ceftriaxone 1 g daily)",
-"Tranexamic acid",
-"FFP to correct INR"
+"High-dose PPI infusion",
+"Prophylactic IV antibiotics",
+"IV tranexamic acid",
+"FFP to correct the INR"
 ],
 "a": 1,
 "w": [
@@ -57,7 +57,7 @@ null,
 "HALT-IT: no benefit and more VTE.",
 "INR doesn't reflect bleeding risk in cirrhosis; FFP raises portal pressure."
 ],
-"e": "Cirrhotic patients with GI bleeding are at high risk of bacterial infection. Antibiotic prophylaxis reduces infection, rebleeding and mortality. Vasoactive drugs (terlipressin or octreotide) are started before endoscopy; Rosen's recommends octreotide empirically in suspected variceal bleeding. Band ligation should happen within 12 hours.",
+"e": "Cirrhotic patients with GI bleeding are at high risk of bacterial infection. Antibiotic prophylaxis reduces infection, rebleeding and mortality. Vasoactive drugs (terlipressin or octreotide) are started before endoscopy; Rosen's recommends octreotide empirically in suspected variceal bleeding. Band ligation should happen within 12 hours. Key point: Prophylactic antibiotics (e.g. IV ceftriaxone 1 g daily).",
 "p": [
 "Antibiotics + vasoactive drug + early endoscopy."
 ],
@@ -78,10 +78,10 @@ null,
 ],
 "q": "A patient with massive variceal haemorrhage stays unstable despite terlipressin, and endoscopy isn't immediately available. What is a temporising option?",
 "o": [
-"Nasogastric lavage",
-"Balloon tamponade (Sengstaken–Blakemore/Minnesota tube) after airway protection with intubation, as a bridge to endoscopy or TIPS",
-"Surgery",
-"Increase PPI"
+"Nasogastric lavage with iced saline",
+"Balloon tamponade after intubation",
+"Emergency surgical portosystemic shunt",
+"Double the PPI infusion rate"
 ],
 "a": 1,
 "w": [
@@ -90,7 +90,7 @@ null,
 "Surgical shunts are a last resort. TIPS has largely replaced surgery.",
 "PPIs don't control variceal bleeding."
 ],
-"e": "Balloon tamponade controls variceal bleeding in most cases but rebleeding is common after deflation. Complications include oesophageal rupture and aspiration, so intubate first. Inflate the gastric balloon and apply traction; inflate the oesophageal balloon only if bleeding continues. Use for a maximum of about 24 hours. Self-expanding oesophageal stents are an alternative.",
+"e": "Balloon tamponade controls variceal bleeding in most cases but rebleeding is common after deflation. Complications include oesophageal rupture and aspiration, so intubate first. Inflate the gastric balloon and apply traction; inflate the oesophageal balloon only if bleeding continues. Use for a maximum of about 24 hours. Self-expanding oesophageal stents are an alternative. Key point: Balloon tamponade (Sengstaken–Blakemore/Minnesota tube) after airway protection with intubation, as a bridge to endoscopy or TIPS.",
 "p": [
 "Confirm the gastric balloon is in the stomach before full inflation."
 ],
@@ -110,10 +110,10 @@ null,
 ],
 "q": "A patient has large-volume bright red rectal bleeding and is hypotensive. What must be considered?",
 "o": [
-"Haemorrhoids only",
-"A brisk upper GI source (about 10–15% of severe haematochezia); consider early gastroscopy",
-"Anal fissure",
-"Colon cancer only"
+"Bleeding haemorrhoids alone; band them",
+"A brisk upper GI source; consider gastroscopy",
+"An anal fissure; topical GTN",
+"Colon cancer only; outpatient colonoscopy"
 ],
 "a": 1,
 "w": [
@@ -122,7 +122,7 @@ null,
 "A fissure causes small-volume bleeding with pain, not haemodynamic instability.",
 "Usually slow bleeding."
 ],
-"e": "Severe haematochezia with haemodynamic instability may be an upper GI bleed with rapid transit. A raised urea:creatinine ratio supports an upper source (Rosen's notes BUN evaluation). Lower GI causes include diverticular bleeding, angiodysplasia and ischaemic colitis. Use CT angiography to localise active bleeding.",
+"e": "Severe haematochezia with haemodynamic instability may be an upper GI bleed with rapid transit. A raised urea:creatinine ratio supports an upper source (Rosen's notes BUN evaluation). Lower GI causes include diverticular bleeding, angiodysplasia and ischaemic colitis. Use CT angiography to localise active bleeding. Key point: A brisk upper GI source (about 10–15% of severe haematochezia); consider early gastroscopy.",
 "p": [
 "Unstable 'lower' bleed: gastroscopy first."
 ],
@@ -143,9 +143,9 @@ null,
 "q": "A man has a steak bolus impacted in his oesophagus and can't swallow his saliva. What is the management?",
 "o": [
 "Discharge for outpatient endoscopy",
-"Urgent endoscopy (within hours); glucagon may be tried but has limited evidence; avoid papain and gas-forming agents",
-"Meat tenderiser",
-"Ipecac"
+"Urgent endoscopy within hours",
+"Oral meat tenderiser (papain)",
+"Induce vomiting with ipecac"
 ],
 "a": 1,
 "w": [
@@ -154,7 +154,7 @@ null,
 "Can cause perforation.",
 "Induced vomiting risks oesophageal perforation and aspiration."
 ],
-"e": "Rosen's notes glucagon 1 mg IV (up to 2 mg) is anecdotally used. Complete obstruction (drooling, can't swallow secretions) needs urgent endoscopy. Partial obstruction can wait up to 24 hours. Many patients have eosinophilic oesophagitis or a stricture underneath: arrange follow-up biopsy.",
+"e": "Rosen's notes glucagon 1 mg IV (up to 2 mg) is anecdotally used. Complete obstruction (drooling, can't swallow secretions) needs urgent endoscopy. Partial obstruction can wait up to 24 hours. Many patients have eosinophilic oesophagitis or a stricture underneath: arrange follow-up biopsy. Key point: Urgent endoscopy (within hours); glucagon may be tried but has limited evidence; avoid papain and gas-forming agents.",
 "p": [
 "Can't swallow saliva = emergency."
 ],
@@ -174,10 +174,10 @@ null,
 ],
 "q": "A patient with sudden severe epigastric pain and a rigid abdomen has an erect chest X-ray without free air. What is next?",
 "o": [
-"Reassure: perforation excluded",
-"CT abdomen: erect CXR misses a significant proportion of perforations",
-"Discharge with PPI",
-"Barium swallow"
+"Reassure, as perforation has been excluded",
+"CT abdomen, as an erect CXR misses perforations",
+"Discharge on a PPI with GP follow-up",
+"Barium swallow and meal to look for a leak"
 ],
 "a": 1,
 "w": [
@@ -186,7 +186,7 @@ null,
 "A rigid abdomen with negative X-ray still needs CT. Perforation isn't excluded.",
 "Barium is contraindicated in suspected perforation."
 ],
-"e": "Rosen's notes sudden pain worsened by eating suggests ulcer perforation or gastric volvulus. CT is much more sensitive for free air. Management: resuscitation, IV PPI, antibiotics, surgery.",
+"e": "Rosen's notes sudden pain worsened by eating suggests ulcer perforation or gastric volvulus. CT is much more sensitive for free air. Management: resuscitation, IV PPI, antibiotics, surgery. Key point: CT abdomen: erect CXR misses a significant proportion of perforations.",
 "p": [
 "Older or steroid-treated patients may have few peritoneal signs."
 ],
@@ -206,10 +206,10 @@ null,
 ],
 "q": "A patient with acute pancreatitis has lipase 40 times the upper limit of normal. What does the magnitude of lipase indicate?",
 "o": [
-"The disease is severe and needs ICU",
-"It confirms the diagnosis but doesn't correlate with severity; assess severity clinically (organ failure, SIRS, comorbidity)",
-"Pancreatic necrosis is present",
-"A gallstone cause is certain"
+"The disease is severe and needs ICU admission",
+"It confirms the diagnosis but doesn't reflect severity",
+"Pancreatic necrosis must already be present",
+"A gallstone cause is certain at this level"
 ],
 "a": 1,
 "w": [
@@ -218,7 +218,7 @@ null,
 "Necrosis is diagnosed on contrast CT, not by enzyme level.",
 "The cause needs ultrasound and history; very high levels are only weakly associated with gallstones."
 ],
-"e": "Lipase over 3× the upper limit of normal supports the diagnosis of acute pancreatitis. Neither the enzyme level nor the degree of pain correlates with severity; Rosen's notes this for pain. Severity depends on organ failure (persistent beyond 48 hours means severe disease), SIRS, local complications and patient factors such as age and obesity. Serial enzyme measurement doesn't guide management.",
+"e": "Lipase over 3× the upper limit of normal supports the diagnosis of acute pancreatitis. Neither the enzyme level nor the degree of pain correlates with severity; Rosen's notes this for pain. Severity depends on organ failure (persistent beyond 48 hours means severe disease), SIRS, local complications and patient factors such as age and obesity. Serial enzyme measurement doesn't guide management. Key point: It confirms the diagnosis but doesn't correlate with severity; assess severity clinically (organ failure, SIRS, comorbidity).",
 "p": [
 "Lipase makes the diagnosis; organ failure decides severity."
 ],
@@ -237,10 +237,10 @@ null,
 ],
 "q": "What does current evidence suggest about fluid resuscitation in acute pancreatitis?",
 "o": [
-"Aggressive fluids (20 mL/kg bolus then 3 mL/kg/h) for all",
-"Moderate goal-directed fluids with balanced crystalloid (lactated Ringer's/Hartmann's); aggressive fluids increased fluid overload without benefit (WATERFALL trial)",
-"Fluid restriction",
-"Colloids preferred"
+"Aggressive fluids (20 mL/kg, then 3 mL/kg/h) for all",
+"Moderate goal-directed balanced crystalloid",
+"Fluid restriction to limit pancreatic oedema",
+"Colloids in preference to crystalloids"
 ],
 "a": 1,
 "w": [
@@ -249,7 +249,7 @@ null,
 "Dehydration worsens pancreatic necrosis.",
 "Colloids offer no benefit over crystalloids."
 ],
-"e": "WATERFALL (NEJM 2022): aggressive resuscitation caused more fluid overload, with no improvement. Use moderate fluids (e.g. 10 mL/kg bolus if hypovolaemic, then 1.5 mL/kg/h) and reassess. Give analgesia, including opioids. Early oral feeding as tolerated. Antibiotics only for infected necrosis or cholangitis.",
+"e": "WATERFALL (NEJM 2022): aggressive resuscitation caused more fluid overload, with no improvement. Use moderate fluids (e.g. 10 mL/kg bolus if hypovolaemic, then 1.5 mL/kg/h) and reassess. Give analgesia, including opioids. Early oral feeding as tolerated. Antibiotics only for infected necrosis or cholangitis. Key point: Moderate goal-directed fluids with balanced crystalloid (lactated Ringer's/Hartmann's); aggressive fluids increased fluid overload without benefit (WATERFALL trial).",
 "p": [
 "Early feeding is safe and beneficial."
 ],
@@ -269,10 +269,10 @@ null,
 ],
 "q": "Which ultrasound findings support acute cholecystitis?",
 "o": [
-"Gallstones alone",
-"Gallstones with gallbladder wall thickening (over 3 mm), pericholecystic fluid and a sonographic Murphy's sign",
-"Dilated CBD only",
-"Normal gallbladder"
+"Gallstones alone, seen in a non-distended gallbladder",
+"Stones with wall thickening and a sonographic Murphy's",
+"A dilated common bile duct only",
+"A normal gallbladder with sludge"
 ],
 "a": 1,
 "w": [
@@ -281,7 +281,7 @@ null,
 "Suggests obstruction, not cholecystitis.",
 "A normal gallbladder argues against cholecystitis."
 ],
-"e": "Rosen's describes the sonographic signs of cholecystitis. Treat with analgesia, IV antibiotics (e.g. amoxicillin plus gentamicin, or ceftriaxone, per Therapeutic Guidelines) and early laparoscopic cholecystectomy. Elderly and diabetic patients can present atypically, and the condition can progress to gangrene or perforation.",
+"e": "Rosen's describes the sonographic signs of cholecystitis. Treat with analgesia, IV antibiotics (e.g. amoxicillin plus gentamicin, or ceftriaxone, per Therapeutic Guidelines) and early laparoscopic cholecystectomy. Elderly and diabetic patients can present atypically, and the condition can progress to gangrene or perforation. Key point: Gallstones with gallbladder wall thickening (over 3 mm), pericholecystic fluid and a sonographic Murphy's sign.",
 "p": [
 "Biliary colic lasting more than 6 hours suggests cholecystitis."
 ],
@@ -300,10 +300,10 @@ null,
 ],
 "q": "A critically ill ICU patient on TPN develops fever and RUQ tenderness. Ultrasound shows a distended gallbladder with wall thickening but no stones. What is the diagnosis?",
 "o": [
-"Normal finding",
-"Acalculous cholecystitis; antibiotics and percutaneous cholecystostomy or surgery",
-"Biliary colic",
-"Hepatitis"
+"A normal finding in a fasting patient",
+"Acalculous cholecystitis; cholecystostomy",
+"Biliary colic from microlithiasis",
+"Ischaemic hepatitis from shock"
 ],
 "a": 1,
 "w": [
@@ -312,7 +312,7 @@ null,
 "There are no stones. This is acalculous cholecystitis.",
 "Possible, but imaging fits cholecystitis."
 ],
-"e": "Rosen's notes a minority of cholecystitis is acalculous. It occurs in critically ill, burns, trauma, TPN and elderly patients, and has higher rates of gangrene and perforation. Percutaneous drainage is often used in unstable patients.",
+"e": "Rosen's notes a minority of cholecystitis is acalculous. It occurs in critically ill, burns, trauma, TPN and elderly patients, and has higher rates of gangrene and perforation. Percutaneous drainage is often used in unstable patients. Key point: Acalculous cholecystitis; antibiotics and percutaneous cholecystostomy or surgery.",
 "p": [
 "Think acalculous cholecystitis in fevers of unknown origin in ICU."
 ],
@@ -331,10 +331,10 @@ null,
 ],
 "q": "A cirrhotic patient is confused with asterixis. What is the treatment besides correcting precipitants?",
 "o": [
-"Protein restriction",
-"Lactulose titrated to 2–3 soft stools daily, plus rifaximin",
-"Benzodiazepines",
-"High-dose PPI"
+"Strict dietary protein restriction",
+"Lactulose to 2–3 stools a day, plus rifaximin",
+"Benzodiazepines to settle the agitation",
+"High-dose IV PPI infusion"
 ],
 "a": 1,
 "w": [
@@ -362,10 +362,10 @@ null,
 ],
 "q": "A cirrhotic patient with SBP is started on ceftriaxone. What else reduces renal failure and mortality?",
 "o": [
-"Furosemide",
-"IV albumin (1.5 g/kg on day 1 and 1 g/kg on day 3)",
+"IV furosemide",
+"IV albumin on day 1 and day 3",
 "Large-volume paracentesis",
-"Beta-blocker dose increase"
+"Increasing the beta-blocker dose"
 ],
 "a": 1,
 "w": [
@@ -394,10 +394,10 @@ null,
 ],
 "q": "After paracetamol overdose, which finding indicates the need to discuss with a liver transplant unit?",
 "o": [
-"ALT 800",
-"Arterial pH under 7.30 after resuscitation, or INR over 6.5 with creatinine over 300 and grade III–IV encephalopathy (King's College criteria)",
-"Bilirubin 30",
-"Nausea"
+"An ALT of 800 U/L at 24 hours",
+"pH under 7.30 after resuscitation",
+"A bilirubin of 30 µmol/L at 48 hours",
+"Persistent vomiting at 24 hours"
 ],
 "a": 1,
 "w": [
@@ -406,7 +406,7 @@ null,
 "Bilirubin alone isn't a King's College criterion.",
 "Nausea is common and doesn't predict liver failure."
 ],
-"e": "King's College criteria identify poor prognosis without transplant. Earlier discussion is advised for: lactate over 3.5 (or over 3.0 after fluids), rising INR, hypoglycaemia, encephalopathy or AKI. Continue acetylcysteine. Rosen's notes transfer to a transplant-capable facility.",
+"e": "King's College criteria identify poor prognosis without transplant. Earlier discussion is advised for: lactate over 3.5 (or over 3.0 after fluids), rising INR, hypoglycaemia, encephalopathy or AKI. Continue acetylcysteine. Rosen's notes transfer to a transplant-capable facility. Key point: Arterial pH under 7.30 after resuscitation, or INR over 6.5 with creatinine over 300 and grade III–IV encephalopathy (King's College criteria).",
 "p": [
 "Hypoglycaemia in liver failure is a poor sign."
 ],
@@ -427,10 +427,10 @@ null,
 ],
 "q": "HBsAg negative, anti-HBs positive, anti-HBc negative. What does this mean?",
 "o": [
-"Acute infection",
+"Acute hepatitis B infection",
 "Immunity from vaccination",
-"Chronic infection",
-"Past infection"
+"Chronic hepatitis B infection",
+"Resolved past infection"
 ],
 "a": 1,
 "w": [
@@ -459,10 +459,10 @@ null,
 ],
 "q": "An 8-year-old has suspected appendicitis with an equivocal examination. What is the preferred first imaging?",
 "o": [
-"CT abdomen",
+"CT abdomen with contrast",
 "Graded-compression ultrasound",
-"Plain X-ray",
-"MRI first"
+"Plain abdominal X-ray",
+"MRI abdomen first"
 ],
 "a": 1,
 "w": [
@@ -521,10 +521,10 @@ null,
 ],
 "q": "A patient has a tender irreducible inguinal hernia for 4 hours, with no fever or overlying skin change, and normal lactate. What is reasonable?",
 "o": [
-"Never attempt reduction",
-"Analgesia, Trendelenburg and gentle reduction; then elective repair. Don't reduce if strangulation is suspected (toxic, skin changes, peritonism)",
-"Force reduction in all",
-"Discharge with elective surgical referral without attempting reduction"
+"Never attempt reduction of an incarcerated hernia",
+"Analgesia, head-down tilt and gentle reduction",
+"Forceful reduction in all cases",
+"Discharge with elective referral, no reduction"
 ],
 "a": 1,
 "w": [
@@ -533,7 +533,7 @@ null,
 "Risk of reducing dead bowel ('reduction en masse').",
 "An irreducible hernia can strangulate. A gentle reduction attempt with analgesia is appropriate, with surgical review if it fails."
 ],
-"e": "Incarcerated hernias without signs of strangulation can be reduced with sedation. Signs of strangulation need surgery. After reduction, observe for peritonitis.",
+"e": "Incarcerated hernias without signs of strangulation can be reduced with sedation. Signs of strangulation need surgery. After reduction, observe for peritonitis. Key point: Analgesia, Trendelenburg and gentle reduction; then elective repair. Don't reduce if strangulation is suspected (toxic, skin changes, peritonism).",
 "p": [
 "Femoral hernias are more likely to strangulate."
 ],
@@ -552,10 +552,10 @@ null,
 ],
 "q": "An elderly post-operative patient has massive colonic dilation without mechanical obstruction (caecum 11 cm). What treatment can be tried?",
 "o": [
-"Laxatives",
-"Neostigmine IV (with cardiac monitoring and atropine available) or colonoscopic decompression",
-"Morphine",
-"Observation only"
+"Oral laxatives and enemas",
+"IV neostigmine with cardiac monitoring",
+"Morphine for the pain",
+"Observation alone for 72 hours"
 ],
 "a": 1,
 "w": [
@@ -564,7 +564,7 @@ null,
 "Opioids worsen colonic dysmotility.",
 "Risk of perforation at this caecal diameter."
 ],
-"e": "Rosen's describes Ogilvie's syndrome (pseudo-obstruction), treated with colonoscopic or pharmacological (neostigmine) intervention; surgery is reserved for failure. Correct electrolytes and stop opioids or anticholinergics. Caecal diameter over 12 cm risks perforation.",
+"e": "Rosen's describes Ogilvie's syndrome (pseudo-obstruction), treated with colonoscopic or pharmacological (neostigmine) intervention; surgery is reserved for failure. Correct electrolytes and stop opioids or anticholinergics. Caecal diameter over 12 cm risks perforation. Key point: Neostigmine IV (with cardiac monitoring and atropine available) or colonoscopic decompression.",
 "p": [
 "Neostigmine causes bradycardia: monitor."
 ],
@@ -583,10 +583,10 @@ null,
 ],
 "q": "A well, immunocompetent patient has CT-confirmed uncomplicated diverticulitis. What does current evidence suggest?",
 "o": [
-"Antibiotics are always needed",
-"Selected patients can be managed without antibiotics (analgesia, diet), with follow-up",
-"Admit for IV antibiotics",
-"Urgent colectomy"
+"Antibiotics are always needed for 7 days",
+"Selected patients can avoid antibiotics",
+"Admit all for IV antibiotics and rest",
+"Urgent colectomy to prevent recurrence"
 ],
 "a": 1,
 "w": [
@@ -595,7 +595,7 @@ null,
 "Not required for mild cases.",
 "Uncomplicated diverticulitis doesn't need surgery."
 ],
-"e": "The AVOD and DIABOLO trials found antibiotics didn't speed recovery or prevent complications in uncomplicated diverticulitis. Australian Therapeutic Guidelines now recommend observation without antibiotics in selected patients. Complicated disease (abscess, perforation, obstruction) or immunosuppression needs antibiotics and possibly drainage. Rosen's (2014) lists antibiotic regimens.",
+"e": "The AVOD and DIABOLO trials found antibiotics didn't speed recovery or prevent complications in uncomplicated diverticulitis. Australian Therapeutic Guidelines now recommend observation without antibiotics in selected patients. Complicated disease (abscess, perforation, obstruction) or immunosuppression needs antibiotics and possibly drainage. Rosen's (2014) lists antibiotic regimens. Key point: Selected patients can be managed without antibiotics (analgesia, diet), with follow-up.",
 "p": [
 "Colonoscopy after recovery to exclude cancer (if not recent)."
 ],
@@ -617,9 +617,9 @@ null,
 "q": "A patient with UC has 8 bloody stools per day, HR 105, temperature 38 °C and CRP 80. What is the management?",
 "o": [
 "Oral mesalazine and discharge",
-"Admit; IV hydrocortisone 100 mg qid (or methylprednisolone), VTE prophylaxis, stool cultures and C. difficile, flexible sigmoidoscopy, and early gastroenterology and colorectal input",
-"Antidiarrhoeal",
-"Oral antibiotics"
+"Admit for IV hydrocortisone and stool tests",
+"Loperamide to reduce stool frequency",
+"Oral ciprofloxacin and metronidazole"
 ],
 "a": 1,
 "w": [
@@ -628,7 +628,7 @@ null,
 "Antidiarrhoeals can precipitate toxic megacolon.",
 "Not the main treatment."
 ],
-"e": "Truelove and Witts criteria: 6 or more bloody stools plus at least one systemic feature (HR over 90, temperature over 37.8, Hb under 105, ESR over 30 or raised CRP) define severe UC. Rescue therapy (infliximab or ciclosporin) or colectomy is needed if no response by day 3.",
+"e": "Truelove and Witts criteria: 6 or more bloody stools plus at least one systemic feature (HR over 90, temperature over 37.8, Hb under 105, ESR over 30 or raised CRP) define severe UC. Rescue therapy (infliximab or ciclosporin) or colectomy is needed if no response by day 3. Key point: Admit; IV hydrocortisone 100 mg qid (or methylprednisolone), VTE prophylaxis, stool cultures and C. difficile, flexible sigmoidoscopy, and early gastroenterology and colorectal input.",
 "p": [
 "IBD patients are at high VTE risk, even with rectal bleeding."
 ],
@@ -648,10 +648,10 @@ null,
 ],
 "q": "A patient has an anal fissure located laterally (at 3 o'clock). What does this suggest?",
 "o": [
-"Typical fissure",
-"Atypical location: consider Crohn's disease, STI (syphilis, HSV), HIV, TB or malignancy",
-"A sentinel skin tag of a chronic posterior fissure",
-"A typical idiopathic fissure; topical GTN only"
+"A typical idiopathic fissure",
+"An atypical site: consider Crohn's, STI or malignancy",
+"A sentinel tag of a chronic posterior fissure",
+"A typical fissure; topical GTN only"
 ],
 "a": 1,
 "w": [
@@ -660,7 +660,7 @@ null,
 "A sentinel tag accompanies a chronic midline fissure. A lateral fissure is atypical.",
 "Lateral fissures need investigation for Crohn's, STI, malignancy or HIV."
 ],
-"e": "Rosen's: fissure pain is sharp and associated with bright blood. Most are posterior midline (about 90%), some anterior (more in women postpartum). Treatment: fibre, sitz baths, topical GTN or diltiazem, botulinum toxin for chronic fissures.",
+"e": "Rosen's: fissure pain is sharp and associated with bright blood. Most are posterior midline (about 90%), some anterior (more in women postpartum). Treatment: fibre, sitz baths, topical GTN or diltiazem, botulinum toxin for chronic fissures. Key point: Atypical location: consider Crohn's disease, STI (syphilis, HSV), HIV, TB or malignancy.",
 "p": [
 "Off-midline fissures need investigation."
 ],
@@ -679,10 +679,10 @@ null,
 ],
 "q": "A patient has a fluctuant perianal abscess. What is the management?",
 "o": [
-"Antibiotics alone",
-"Incision and drainage (simple perianal abscess can be drained in ED); deeper (ischiorectal, supralevator, intersphincteric) abscesses need theatre",
-"Sitz baths",
-"Warm compresses and review in 48 hours"
+"Oral antibiotics alone",
+"Incision and drainage",
+"Sitz baths and analgesia",
+"Warm compresses, review in 48 h"
 ],
 "a": 1,
 "w": [
@@ -691,7 +691,7 @@ null,
 "Sitz baths don't drain an abscess.",
 "The abscess will progress and may form a fistula."
 ],
-"e": "Rosen's describes anorectal abscesses and fistulae. Simple perianal abscesses can be drained under local anaesthetic. Deep abscesses, diabetes or immunosuppression warrant surgical drainage. About a third develop a fistula.",
+"e": "Rosen's describes anorectal abscesses and fistulae. Simple perianal abscesses can be drained under local anaesthetic. Deep abscesses, diabetes or immunosuppression warrant surgical drainage. About a third develop a fistula. Key point: Incision and drainage (simple perianal abscess can be drained in ED); deeper (ischiorectal, supralevator, intersphincteric) abscesses need theatre.",
 "p": [
 "Pain with no visible abscess: think deep (intersphincteric or supralevator) abscess."
 ],
@@ -710,10 +710,10 @@ null,
 ],
 "q": "What is true about acute abdominal pain in patients over 65?",
 "o": [
-"Usually benign",
-"Higher rates of surgical disease and mortality; atypical presentations; liberal use of CT and observation",
-"Fever is always present",
-"Labs are reliable"
+"It is usually benign and self-limiting",
+"Surgical disease and mortality are more common",
+"Fever is present in almost all serious causes",
+"A normal WCC reliably excludes serious disease"
 ],
 "a": 1,
 "w": [
@@ -722,7 +722,7 @@ null,
 "Fever is often absent in older patients.",
 "Normal WCC doesn't exclude serious disease."
 ],
-"e": "Rosen's notes elderly patients with abdominal pain have increased mortality. Consider vascular catastrophes (AAA, mesenteric ischaemia), MI, perforation, obstruction and biliary disease. Many have few signs.",
+"e": "Rosen's notes elderly patients with abdominal pain have increased mortality. Consider vascular catastrophes (AAA, mesenteric ischaemia), MI, perforation, obstruction and biliary disease. Many have few signs. Key point: Higher rates of surgical disease and mortality; atypical presentations; liberal use of CT and observation.",
 "p": [
 "Pain out of proportion to examination: mesenteric ischaemia."
 ],
@@ -777,9 +777,9 @@ null,
 "q": "A patient's established PEG tube fell out 2 hours ago. What is the priority?",
 "o": [
 "Wait for gastroenterology next week",
-"Insert a replacement tube or Foley catheter into the stoma promptly to maintain the tract (it can close within hours), then confirm position before use",
-"Antibiotics only",
-"Leave it out"
+"Insert a replacement tube or Foley promptly",
+"Start antibiotics and cover the stoma",
+"Leave it out and let the stoma heal"
 ],
 "a": 1,
 "w": [
@@ -788,7 +788,7 @@ null,
 "Antibiotics don't preserve the tract.",
 "The tract can close within hours."
 ],
-"e": "Mature tracts (over 4–6 weeks) can have a replacement or Foley inserted. Immature tracts (recent placement) risk peritoneal placement: get specialist input. Confirm position with gastric aspirate, or a contrast study if uncertain. Rosen's has a table on troubleshooting gastrostomy tubes.",
+"e": "Mature tracts (over 4–6 weeks) can have a replacement or Foley inserted. Immature tracts (recent placement) risk peritoneal placement: get specialist input. Confirm position with gastric aspirate, or a contrast study if uncertain. Rosen's has a table on troubleshooting gastrostomy tubes. Key point: Insert a replacement tube or Foley catheter into the stoma promptly to maintain the tract (it can close within hours), then confirm position before use.",
 "p": [
 "Under 4 weeks: don't blindly reinsert."
 ],
@@ -808,9 +808,9 @@ null,
 "q": "A daily cannabis user has recurrent cyclical vomiting relieved by hot showers. What is effective?",
 "o": [
 "Ondansetron alone is very effective",
-"Cannabis cessation (definitive); acute symptoms may respond to haloperidol or droperidol and topical capsaicin",
-"More cannabis",
-"PPI"
+"Stop cannabis; haloperidol or capsaicin acutely",
+"Using more cannabis to settle the nausea",
+"A high-dose PPI for 8 weeks, then review"
 ],
 "a": 1,
 "w": [
@@ -819,7 +819,7 @@ null,
 "Ongoing cannabis use perpetuates the syndrome.",
 "PPIs don't treat cannabinoid hyperemesis."
 ],
-"e": "Cannabinoid hyperemesis syndrome: cyclical vomiting in chronic users, with compulsive hot showers. Haloperidol was superior to ondansetron in the HaVOC trial (2021). Watch for electrolyte disturbance and AKI.",
+"e": "Cannabinoid hyperemesis syndrome: cyclical vomiting in chronic users, with compulsive hot showers. Haloperidol was superior to ondansetron in the HaVOC trial (2021). Watch for electrolyte disturbance and AKI. Key point: Cannabis cessation (definitive); acute symptoms may respond to haloperidol or droperidol and topical capsaicin.",
 "p": [
 "Hot-shower relief is a key clue."
 ],
@@ -839,10 +839,10 @@ null,
 ],
 "q": "A 3-year-old swallowed a coin. X-ray shows it in the stomach and she is well. What is appropriate?",
 "o": [
-"Urgent endoscopy",
-"Discharge with advice; most coins in the stomach pass spontaneously; return if symptoms",
-"Laxatives",
-"Surgery"
+"Urgent endoscopic removal",
+"Discharge, as most gastric coins pass",
+"Oral laxatives to speed passage",
+"Surgical removal"
 ],
 "a": 1,
 "w": [
@@ -851,7 +851,7 @@ null,
 "Laxatives aren't needed.",
 "Surgery isn't indicated."
 ],
-"e": "Coins in the oesophagus need removal (usually within 24 hours, urgently if symptomatic). Rosen's shows orientation on X-ray: oesophageal coins appear face-on on AP view, tracheal coins side-on. Once in the stomach, most pass. Exclude a button battery (halo sign).",
+"e": "Coins in the oesophagus need removal (usually within 24 hours, urgently if symptomatic). Rosen's shows orientation on X-ray: oesophageal coins appear face-on on AP view, tracheal coins side-on. Once in the stomach, most pass. Exclude a button battery (halo sign). Key point: Discharge with advice; most coins in the stomach pass spontaneously; return if symptoms.",
 "p": [
 "Image from neck to anus to locate the coin."
 ],
@@ -870,10 +870,10 @@ null,
 ],
 "q": "A patient with a large hiatus hernia has severe epigastric pain, retching without vomiting, and an NG tube can't be passed. What is the diagnosis?",
 "o": [
-"Gastritis",
-"Gastric volvulus (Borchardt's triad)",
-"Pancreatitis",
-"MI"
+"Acute gastritis",
+"Gastric volvulus",
+"Acute pancreatitis",
+"Inferior myocardial infarction"
 ],
 "a": 1,
 "w": [
@@ -1047,10 +1047,10 @@ null,
 ],
 "q": "Why is appendicitis harder to diagnose in late pregnancy?",
 "o": [
-"It's rare",
-"The appendix is displaced upward by the uterus, leucocytosis is normal in pregnancy, and nausea is common; perforation risk and fetal loss are higher with delay",
-"It never perforates",
-"Pain is always typical"
+"It is rare in pregnancy, so it is rarely considered",
+"The appendix moves up and leucocytosis is normal",
+"It never perforates in pregnancy",
+"Pain is always typical in pregnancy"
 ],
 "a": 1,
 "w": [
@@ -1059,7 +1059,7 @@ null,
 "Perforation is more common in pregnancy because of delayed diagnosis.",
 "Pain is often atypical in pregnancy."
 ],
-"e": "Rosen's notes pregnant women have a similar overall appendicitis risk but more diagnostic difficulty. Ultrasound first, then MRI. Don't delay surgery: perforation greatly increases fetal loss.",
+"e": "Rosen's notes pregnant women have a similar overall appendicitis risk but more diagnostic difficulty. Ultrasound first, then MRI. Don't delay surgery: perforation greatly increases fetal loss. Key point: The appendix is displaced upward by the uterus, leucocytosis is normal in pregnancy, and nausea is common; perforation risk and fetal loss are higher with delay.",
 "p": [
 "RUQ pain in third trimester can be appendicitis."
 ],
@@ -1080,7 +1080,7 @@ null,
 "q": "An elderly patient with vascular disease has mild left-sided abdominal pain followed by bloody diarrhoea. CT shows splenic flexure wall thickening. What is the likely diagnosis?",
 "o": [
 "Diverticulitis",
-"Ischaemic colitis (watershed area)",
+"Ischaemic colitis",
 "Ulcerative colitis",
 "Haemorrhoids"
 ],
@@ -1111,10 +1111,10 @@ null,
 ],
 "q": "A patient has fever, jaundice, RUQ pain, confusion and hypotension. What is this and what's the definitive management?",
 "o": [
-"Hepatitis; supportive care",
-"Reynolds' pentad (severe cholangitis); resuscitation, IV antibiotics and urgent biliary decompression (ERCP)",
-"Cholecystitis; cholecystectomy",
-"Pancreatitis; fluids"
+"Viral hepatitis: supportive care only",
+"Severe cholangitis: antibiotics and ERCP",
+"Acute cholecystitis: cholecystectomy",
+"Acute pancreatitis: IV fluids"
 ],
 "a": 1,
 "w": [
@@ -1123,7 +1123,7 @@ null,
 "Partially; the obstruction needs drainage.",
 "The pentad indicates cholangitis needing biliary drainage."
 ],
-"e": "Charcot's triad plus confusion and shock (Reynolds' pentad) means suppurative cholangitis. Rosen's notes biliary obstruction and cholangitis can cause severe illness. Antibiotics: amoxicillin + gentamicin (or piperacillin–tazobactam). Urgent ERCP or percutaneous drainage.",
+"e": "Charcot's triad plus confusion and shock (Reynolds' pentad) means suppurative cholangitis. Rosen's notes biliary obstruction and cholangitis can cause severe illness. Antibiotics: amoxicillin + gentamicin (or piperacillin–tazobactam). Urgent ERCP or percutaneous drainage. Key point: Reynolds' pentad (severe cholangitis); resuscitation, IV antibiotics and urgent biliary decompression (ERCP).",
 "p": [
 "Obstructed and infected bile is an abscess: drain it."
 ],
@@ -1143,10 +1143,10 @@ null,
 ],
 "q": "A young man has a tender fluctuant swelling in the natal cleft. What is ED management?",
 "o": [
-"Antibiotics only",
-"Incision and drainage (off-midline incision), wound care and surgical follow-up for definitive treatment",
-"Excision in ED",
-"Warm compresses and review in 48 hours"
+"Oral antibiotics alone",
+"Off-midline incision and drainage",
+"Formal excision in the ED",
+"Warm compresses, review in 48 h"
 ],
 "a": 1,
 "w": [
@@ -1155,7 +1155,7 @@ null,
 "Definitive excision is elective.",
 "Abscess will progress."
 ],
-"e": "Pilonidal abscesses need drainage. Rosen's lists pilonidal disease among painful perianal lesions. Off-midline incisions heal better. Recurrence is common; definitive surgery is planned later.",
+"e": "Pilonidal abscesses need drainage. Rosen's lists pilonidal disease among painful perianal lesions. Off-midline incisions heal better. Recurrence is common; definitive surgery is planned later. Key point: Incision and drainage (off-midline incision), wound care and surgical follow-up for definitive treatment.",
 "p": [
 "Hair removal reduces recurrence."
 ],
@@ -1174,10 +1174,10 @@ null,
 ],
 "q": "What is the benefit of starting a high-dose IV PPI before endoscopy in suspected non-variceal UGIB?",
 "o": [
-"Reduces mortality",
-"Reduces high-risk stigmata and the need for endoscopic therapy, without proven mortality benefit; shouldn't delay endoscopy",
-"Stops variceal bleeding",
-"It significantly reduces mortality"
+"It clearly reduces overall mortality",
+"Fewer high-risk stigmata, no mortality benefit",
+"It stops variceal bleeding effectively",
+"It removes the need for endoscopy in most patients"
 ],
 "a": 1,
 "w": [
@@ -1186,7 +1186,7 @@ null,
 "Not effective for varices.",
 "Pre-endoscopy PPI reduces high-risk stigmata and need for therapy but not mortality, rebleeding or surgery."
 ],
-"e": "Pre-endoscopic PPIs downstage lesions (Cochrane review). After endoscopic haemostasis of high-risk ulcers, high-dose PPI reduces rebleeding. Erythromycin before endoscopy improves visualisation.",
+"e": "Pre-endoscopic PPIs downstage lesions (Cochrane review). After endoscopic haemostasis of high-risk ulcers, high-dose PPI reduces rebleeding. Erythromycin before endoscopy improves visualisation. Key point: Reduces high-risk stigmata and the need for endoscopic therapy, without proven mortality benefit; shouldn't delay endoscopy.",
 "p": [
 "Test and treat H. pylori."
 ],
@@ -1206,10 +1206,10 @@ null,
 ],
 "q": "Which pattern of liver function tests suggests extrahepatic biliary obstruction?",
 "o": [
-"ALT 2000, ALP 120",
-"Markedly raised ALP and GGT, raised conjugated bilirubin, with modest ALT rise",
-"Isolated unconjugated bilirubin",
-"Normal LFTs"
+"ALT 2000 U/L with a normal ALP",
+"Raised ALP and GGT with conjugated bilirubin",
+"An isolated rise in unconjugated bilirubin",
+"Normal liver function tests"
 ],
 "a": 1,
 "w": [
@@ -1218,7 +1218,7 @@ null,
 "Haemolysis or Gilbert's.",
 "Biliary obstruction causes a cholestatic pattern."
 ],
-"e": "Cholestatic pattern: ALP and GGT raised more than transaminases. Ultrasound shows dilated ducts. Rosen's describes how LFT patterns help distinguish hepatocellular, cholestatic and haemolytic jaundice. Painless jaundice with weight loss: think pancreatic cancer.",
+"e": "Cholestatic pattern: ALP and GGT raised more than transaminases. Ultrasound shows dilated ducts. Rosen's describes how LFT patterns help distinguish hepatocellular, cholestatic and haemolytic jaundice. Painless jaundice with weight loss: think pancreatic cancer. Key point: Markedly raised ALP and GGT, raised conjugated bilirubin, with modest ALT rise.",
 "p": [
 "Courvoisier's law: palpable gallbladder + painless jaundice = unlikely to be stones."
 ],
@@ -1237,10 +1237,10 @@ null,
 ],
 "q": "After oesophageal dilatation, a patient develops chest pain, fever and subcutaneous emphysema. What investigation is best?",
 "o": [
-"Barium swallow first",
-"CT chest with oral water-soluble contrast",
-"Repeat endoscopy",
-"ECG only"
+"Barium swallow as the first test",
+"CT with oral water-soluble contrast",
+"Repeat endoscopy to inspect the tear",
+"ECG and serial troponin only"
 ],
 "a": 1,
 "w": [

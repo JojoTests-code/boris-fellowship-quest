@@ -43,10 +43,10 @@ null,
 ],
 "q": "A patient ingested 15 g of modified-release paracetamol (665 mg tablets). Which approach is correct?",
 "o": [
-"Single 4-hour level and the nomogram",
-"Start acetylcysteine; take two paracetamol levels 4 hours apart (the first at 4 h or later). Consider charcoal up to 4 h if 10 g or more",
+"A single 4-hour level plotted on the nomogram",
+"Start acetylcysteine; take two levels 4 hours apart",
 "Discharge if the first level is below the line",
-"Whole bowel irrigation for all"
+"Whole bowel irrigation for all MR ingestions"
 ],
 "a": 1,
 "w": [
@@ -55,7 +55,7 @@ null,
 "Levels may rise later.",
 "WBI is reserved for very large ingestions under toxicology advice. It isn't routine for MR paracetamol."
 ],
-"e": "The ANZ guideline: for ingestions of 10 g or 200 mg/kg or more (whichever is less) of MR paracetamol, start acetylcysteine and take serial levels 4 hours apart. If either level is above the nomogram line, or if levels are rising, continue treatment. Larger doses may need a prolonged or increased dose.",
+"e": "The ANZ guideline: for ingestions of 10 g or 200 mg/kg or more (whichever is less) of MR paracetamol, start acetylcysteine and take serial levels 4 hours apart. If either level is above the nomogram line, or if levels are rising, continue treatment. Larger doses may need a prolonged or increased dose. Key point: Start acetylcysteine; take two paracetamol levels 4 hours apart (the first at 4 h or later). Consider charcoal up to 4 h if 10 g or more.",
 "p": [
 "The nomogram applies only to single, acute, immediate-release ingestions with a known time."
 ],
@@ -74,10 +74,10 @@ null,
 ],
 "q": "A patient took about 12 g of paracetamol over 24 hours for toothache. How is the risk assessed?",
 "o": [
-"Plot the level on the nomogram",
-"Nomogram doesn't apply; treat with acetylcysteine if more than 10 g or 200 mg/kg (whichever is less) in 24 h. Check paracetamol level and ALT and use these to decide when to stop",
-"No treatment if asymptomatic",
-"Treat only if ALT is above 1000"
+"Plot the paracetamol level on the standard nomogram line",
+"The nomogram doesn't apply; treat, as over 10 g was taken",
+"No treatment is needed if she is asymptomatic",
+"Treat with acetylcysteine only if the ALT is above 1000"
 ],
 "a": 1,
 "w": [
@@ -86,7 +86,7 @@ null,
 "Symptoms are a late sign.",
 "Waiting for marked ALT elevation risks liver failure."
 ],
-"e": "Repeated supratherapeutic ingestion: start acetylcysteine if ingestion exceeded 200 mg/kg or 10 g in 24 h (or the ANZ thresholds for longer periods), and stop when paracetamol is undetectable and ALT is normal (or not rising). Risk is higher with fasting, malnutrition and chronic alcohol use.",
+"e": "Repeated supratherapeutic ingestion: start acetylcysteine if ingestion exceeded 200 mg/kg or 10 g in 24 h (or the ANZ thresholds for longer periods), and stop when paracetamol is undetectable and ALT is normal (or not rising). Risk is higher with fasting, malnutrition and chronic alcohol use. Key point: Nomogram doesn't apply; treat with acetylcysteine if more than 10 g or 200 mg/kg (whichever is less) in 24 h. Check paracetamol level and ALT and use these to decide when to stop.",
 "p": [
 "Ask about all paracetamol-containing combination products."
 ],
@@ -107,10 +107,10 @@ null,
 ],
 "q": "A patient with severe salicylate poisoning becomes obtunded and needs intubation. What is the critical ventilator consideration?",
 "o": [
-"Normal tidal volume and rate",
-"Match or exceed the pre-intubation minute ventilation (high rate) to maintain respiratory alkalosis; give bicarbonate around intubation",
-"Permissive hypercapnia",
-"Low rate to avoid barotrauma"
+"Standard tidal volume and rate, as for any patient",
+"Match or exceed the pre-intubation minute ventilation",
+"Permissive hypercapnia to limit lung injury",
+"A low rate to avoid barotrauma and breath stacking"
 ],
 "a": 1,
 "w": [
@@ -119,7 +119,7 @@ null,
 "Hypercapnia is lethal here.",
 "A low rate removes the respiratory compensation. The rising PaCO2 drives salicylate into the CNS and can precipitate arrest."
 ],
-"e": "Salicylate stimulates the respiratory centre, causing respiratory alkalosis that protects against acidaemia (Rosen's). Acidaemia increases the non-ionised fraction, which crosses into the CNS. Intubation removes this compensation and can cause rapid deterioration. Avoid intubating if possible; if needed, hyperventilate and alkalinise, and arrange urgent haemodialysis.",
+"e": "Salicylate stimulates the respiratory centre, causing respiratory alkalosis that protects against acidaemia (Rosen's). Acidaemia increases the non-ionised fraction, which crosses into the CNS. Intubation removes this compensation and can cause rapid deterioration. Avoid intubating if possible; if needed, hyperventilate and alkalinise, and arrange urgent haemodialysis. Key point: Match or exceed the pre-intubation minute ventilation (high rate) to maintain respiratory alkalosis; give bicarbonate around intubation.",
 "p": [
 "Salicylate patients who deteriorate after intubation: check the ventilator settings and the gas."
 ],
@@ -139,10 +139,10 @@ null,
 ],
 "q": "Which finding is an indication for haemodialysis in salicylate poisoning?",
 "o": [
-"Tinnitus",
-"Altered mental status, regardless of level",
-"Salicylate level of 2.5 mmol/L",
-"Mild nausea"
+"Tinnitus and hearing loss",
+"Altered mental status, at any level",
+"A salicylate level of 2.5 mmol/L",
+"Nausea with mild tachypnoea"
 ],
 "a": 1,
 "w": [
@@ -204,10 +204,10 @@ null,
 ],
 "q": "A patient with TCA overdose has a QRS of 140 ms and BP 80/50. Which treatment sequence is most appropriate?",
 "o": [
-"Amiodarone",
-"Sodium bicarbonate 1–2 mmol/kg IV boluses, repeated to narrow QRS; fluids, then noradrenaline/adrenaline; intubate and hyperventilate if needed",
-"Physostigmine",
-"Procainamide"
+"Amiodarone 300 mg IV over 20 minutes, then an infusion",
+"Sodium bicarbonate 1–2 mmol/kg boluses, then vasopressors",
+"Physostigmine 1 mg IV slowly for the anticholinergic signs",
+"Procainamide 15 mg/kg IV to stabilise the rhythm"
 ],
 "a": 1,
 "w": [
@@ -216,7 +216,7 @@ null,
 "Physostigmine can cause asystole in TCA toxicity (Rosen's).",
 "Class IA drugs worsen toxicity (Rosen's)."
 ],
-"e": "Sodium bicarbonate raises extracellular sodium and pH, overcoming sodium channel blockade. Rosen's: bolus 1–2 mEq/kg for QRS over 100 ms, repeat, infuse to keep pH 7.50–7.55; 3% saline for refractory arrhythmias; benzodiazepines for seizures; lipid emulsion as a last resort. Avoid class IA and IC antiarrhythmics and physostigmine.",
+"e": "Sodium bicarbonate raises extracellular sodium and pH, overcoming sodium channel blockade. Rosen's: bolus 1–2 mEq/kg for QRS over 100 ms, repeat, infuse to keep pH 7.50–7.55; 3% saline for refractory arrhythmias; benzodiazepines for seizures; lipid emulsion as a last resort. Avoid class IA and IC antiarrhythmics and physostigmine. Key point: Sodium bicarbonate 1–2 mmol/kg IV boluses, repeated to narrow QRS; fluids, then noradrenaline/adrenaline; intubate and hyperventilate if needed.",
 "p": [
 "Prolonged CPR is justified in TCA arrest: consider ECMO."
 ],
@@ -236,10 +236,10 @@ null,
 ],
 "q": "A patient took amitriptyline 4 hours ago. When can they be medically cleared if they remain well?",
 "o": [
-"After 2 hours",
-"After 6 hours if there's no tachycardia, ECG changes, decreased consciousness or seizures",
-"After 24 hours for all",
-"Immediately if the first ECG is normal"
+"At 2 hours after ingestion, if the ECG is normal",
+"At 6 hours, if there are no ECG or clinical signs",
+"Only after 24 hours of monitoring for all patients",
+"Immediately, if the first ECG is normal"
 ],
 "a": 1,
 "w": [
@@ -248,7 +248,7 @@ null,
 "Most can be cleared earlier if they meet criteria.",
 "Toxicity may develop later."
 ],
-"e": "Rosen's: if no sinus tachycardia, decreased consciousness or seizures develop within 6 hours, and the ECG is normal, serious toxicity is unlikely. These patients can then be referred for mental health assessment. Patients with any signs of toxicity need admission to a monitored setting.",
+"e": "Rosen's: if no sinus tachycardia, decreased consciousness or seizures develop within 6 hours, and the ECG is normal, serious toxicity is unlikely. These patients can then be referred for mental health assessment. Patients with any signs of toxicity need admission to a monitored setting. Key point: After 6 hours if there's no tachycardia, ECG changes, decreased consciousness or seizures.",
 "p": [
 "Take a risk assessment approach: dose, time, clinical features, and expected course."
 ],
@@ -269,7 +269,7 @@ null,
 "q": "Which SSRI is most associated with QTc prolongation and seizures in overdose, with delayed onset of QTc changes?",
 "o": [
 "Sertraline",
-"Citalopram (and escitalopram, to a lesser extent)",
+"Citalopram",
 "Fluoxetine",
 "Paroxetine"
 ],
@@ -280,7 +280,7 @@ null,
 "Fluoxetine is relatively benign in overdose.",
 "Paroxetine is usually benign."
 ],
-"e": "Rosen's notes citalopram has higher rates of QTc prolongation and seizures than other SSRIs, and QTc prolongation may be delayed up to 13 hours. Escitalopram is less toxic. Management: ECG monitoring, magnesium for a prolonged QT, benzodiazepines for seizures. Australian practice often uses a QT nomogram (QT vs heart rate) for risk.",
+"e": "Rosen's notes citalopram has higher rates of QTc prolongation and seizures than other SSRIs, and QTc prolongation may be delayed up to 13 hours. Escitalopram is less toxic. Management: ECG monitoring, magnesium for a prolonged QT, benzodiazepines for seizures. Australian practice often uses a QT nomogram (QT vs heart rate) for risk. Key point: Citalopram (and escitalopram, to a lesser extent).",
 "p": [
 "Monitor for longer after large citalopram ingestions."
 ],
@@ -331,10 +331,10 @@ null,
 ],
 "q": "Which feature best distinguishes NMS from serotonin toxicity?",
 "o": [
-"Fever",
-"Slow onset over days with lead-pipe rigidity and bradyreflexia",
-"Diaphoresis",
-"Tachycardia"
+"A temperature above 38.5 °C at triage",
+"Onset over days with lead-pipe rigidity",
+"Profuse sweating with skin flushing",
+"A sinus tachycardia above 120/min"
 ],
 "a": 1,
 "w": [
@@ -343,7 +343,7 @@ null,
 "Both can cause diaphoresis.",
 "Both cause tachycardia."
 ],
-"e": "NMS (Rosen's) is an idiosyncratic reaction to dopamine antagonists, developing over days, with rigidity, hyperthermia, altered mental state and autonomic instability; reflexes are normal or reduced. Serotonin toxicity develops within hours with clonus and hyperreflexia. Treatment of NMS: stop the agent, supportive care, cooling, benzodiazepines; bromocriptine and dantrolene are controversial.",
+"e": "NMS (Rosen's) is an idiosyncratic reaction to dopamine antagonists, developing over days, with rigidity, hyperthermia, altered mental state and autonomic instability; reflexes are normal or reduced. Serotonin toxicity develops within hours with clonus and hyperreflexia. Treatment of NMS: stop the agent, supportive care, cooling, benzodiazepines; bromocriptine and dantrolene are controversial. Key point: Slow onset over days with lead-pipe rigidity and bradyreflexia.",
 "p": [
 "Raised CK is common in NMS but non-specific."
 ],
@@ -362,9 +362,9 @@ null,
 ],
 "q": "An elderly patient on lithium has gastroenteritis and is now confused, with coarse tremor and myoclonus. Lithium is 2.6 mmol/L and creatinine is elevated. What is the most appropriate treatment?",
 "o": [
-"Activated charcoal",
-"IV normal saline and urgent haemodialysis discussion",
-"Sodium bicarbonate",
+"Activated charcoal 50 g orally",
+"IV saline and urgent haemodialysis discussion",
+"Urinary alkalinisation with sodium bicarbonate",
 "Withhold lithium and repeat the level in 24 hours"
 ],
 "a": 1,
@@ -395,10 +395,10 @@ null,
 ],
 "q": "What is the recommended gut decontamination for a large overdose of sustained-release lithium?",
 "o": [
-"Activated charcoal",
-"Whole bowel irrigation with polyethylene glycol",
+"Multiple-dose charcoal",
+"Whole bowel irrigation",
 "Gastric lavage",
-"Single-dose activated charcoal 50 g"
+"Single-dose charcoal"
 ],
 "a": 1,
 "w": [
@@ -407,7 +407,7 @@ null,
 "SR tablets are too large for a lavage tube (Rosen's).",
 "Lithium is a metal ion that charcoal doesn't adsorb."
 ],
-"e": "Rosen's recommends whole bowel irrigation (PEG via nasogastric tube, 2 L/h in adults) until the effluent is clear for sustained-release lithium. It requires a protected airway and a functioning gut. Toxicologist advice is useful.",
+"e": "Rosen's recommends whole bowel irrigation (PEG via nasogastric tube, 2 L/h in adults) until the effluent is clear for sustained-release lithium. It requires a protected airway and a functioning gut. Toxicologist advice is useful. Key point: Whole bowel irrigation with polyethylene glycol.",
 "p": [
 "WBI targets: SR preparations, iron, potassium, lithium, body packers."
 ],
@@ -460,8 +460,8 @@ null,
 "q": "Which arrhythmia is most specific for digoxin toxicity?",
 "o": [
 "Sinus tachycardia",
-"Bidirectional ventricular tachycardia",
-"Atrial flutter with 2:1 block",
+"Bidirectional VT",
+"Atrial flutter, 2:1",
 "Torsades de pointes"
 ],
 "a": 1,
@@ -491,10 +491,10 @@ null,
 ],
 "q": "A patient with verapamil overdose is hypotensive despite fluids and calcium. What is the key next therapy?",
 "o": [
-"Glucagon alone",
-"High-dose insulin euglycaemic therapy (1 unit/kg bolus then 1–10 units/kg/h) with dextrose and potassium monitoring, alongside vasopressors",
-"Flumazenil",
-"Naloxone"
+"Glucagon infusion alone, titrated to blood pressure",
+"High-dose insulin euglycaemic therapy with dextrose",
+"Flumazenil 0.2 mg IV, repeated to a total of 1 mg",
+"Naloxone 2 mg IV, then an infusion if it responds"
 ],
 "a": 1,
 "w": [
@@ -503,7 +503,7 @@ null,
 "Flumazenil reverses benzodiazepines and has no effect on calcium channel blockade.",
 "Naloxone reverses opioids and does nothing for CCB-induced vasodilation or myocardial depression."
 ],
-"e": "CCB toxicity causes hypotension, bradycardia and hyperglycaemia (insulin release is blocked). High-dose insulin improves myocardial carbohydrate use and contractility. Rosen's: calcium (3 g gluconate or 1 g chloride), then high-dose insulin; consider lipid emulsion, pacing and ECMO in refractory cases. Monitor glucose every 15–30 min and potassium hourly.",
+"e": "CCB toxicity causes hypotension, bradycardia and hyperglycaemia (insulin release is blocked). High-dose insulin improves myocardial carbohydrate use and contractility. Rosen's: calcium (3 g gluconate or 1 g chloride), then high-dose insulin; consider lipid emulsion, pacing and ECMO in refractory cases. Monitor glucose every 15–30 min and potassium hourly. Key point: High-dose insulin euglycaemic therapy (1 unit/kg bolus then 1–10 units/kg/h) with dextrose and potassium monitoring, alongside vasopressors.",
 "p": [
 "Hyperglycaemia in an unknown overdose with bradycardia: think CCB."
 ],
@@ -554,10 +554,10 @@ null,
 ],
 "q": "A patient drank methanol 3 hours ago. Osmolar gap is raised, and the patient isn't yet acidotic. What is the key treatment?",
 "o": [
-"Wait until acidosis develops",
-"Block alcohol dehydrogenase (fomepizole 15 mg/kg loading dose or ethanol), plus haemodialysis if indicated; folate",
-"Activated charcoal",
-"Thiamine only"
+"Wait until acidosis develops before treating",
+"Fomepizole (or ethanol), plus dialysis if indicated",
+"Activated charcoal 50 g via nasogastric tube",
+"IV thiamine and pyridoxine only"
 ],
 "a": 1,
 "w": [
@@ -566,7 +566,7 @@ null,
 "Charcoal doesn't bind alcohols well.",
 "Thiamine is for ethylene glycol, alongside ADH blockade."
 ],
-"e": "Methanol is metabolised to formic acid, causing optic neuropathy and putaminal necrosis (Rosen's). ADH blockade prevents this; fomepizole is preferred (Rosen's: 15 mg/kg then 10 mg/kg q12h). Ethanol is an alternative in Australia (target 22 mmol/L / 100 mg/dL). Haemodialysis removes the parent alcohol and acid. Folate/folinic acid helps formate metabolism.",
+"e": "Methanol is metabolised to formic acid, causing optic neuropathy and putaminal necrosis (Rosen's). ADH blockade prevents this; fomepizole is preferred (Rosen's: 15 mg/kg then 10 mg/kg q12h). Ethanol is an alternative in Australia (target 22 mmol/L / 100 mg/dL). Haemodialysis removes the parent alcohol and acid. Folate/folinic acid helps formate metabolism. Key point: Block alcohol dehydrogenase (fomepizole 15 mg/kg loading dose or ethanol), plus haemodialysis if indicated; folate.",
 "p": [
 "An early osmolar gap becomes an anion gap as the toxic metabolites accumulate."
 ],
@@ -585,10 +585,10 @@ null,
 ],
 "q": "Which finding is characteristic of ethylene glycol but not methanol poisoning?",
 "o": [
-"High anion gap acidosis",
-"Calcium oxalate crystalluria, hypocalcaemia and acute kidney injury",
-"Raised osmolar gap",
-"CNS depression"
+"A high anion gap metabolic acidosis",
+"Oxalate crystalluria, hypocalcaemia and AKI",
+"A raised osmolar gap early after ingestion",
+"Inebriation and CNS depression"
 ],
 "a": 1,
 "w": [
@@ -597,7 +597,7 @@ null,
 "Both parent alcohols are osmotically active early.",
 "Both cause inebriation and CNS depression. Methanol's distinctive feature is visual toxicity."
 ],
-"e": "Ethylene glycol is metabolised to glycolic and oxalic acids. Oxalate combines with calcium to form crystals in the renal tubules (Rosen's), causing AKI and hypocalcaemia. Thiamine and pyridoxine are co-factors that shift metabolism to less toxic products. Methanol causes visual loss.",
+"e": "Ethylene glycol is metabolised to glycolic and oxalic acids. Oxalate combines with calcium to form crystals in the renal tubules (Rosen's), causing AKI and hypocalcaemia. Thiamine and pyridoxine are co-factors that shift metabolism to less toxic products. Methanol causes visual loss. Key point: Calcium oxalate crystalluria, hypocalcaemia and acute kidney injury.",
 "p": [
 "Normal osmolar gap doesn't exclude toxic alcohol poisoning if the presentation is late."
 ],
@@ -649,10 +649,10 @@ null,
 ],
 "q": "A known heroin user is found with RR 6 and pinpoint pupils. What naloxone approach is best?",
 "o": [
-"2 mg IV bolus",
-"Support ventilation and titrate small IV doses (e.g. 0.04–0.1 mg increments) to adequate breathing, not full arousal",
-"Flumazenil",
-"No antidote; intubate"
+"A 2 mg IV bolus to fully reverse the opioid",
+"Ventilate, then titrate small IV doses to breathing",
+"Flumazenil 0.2 mg IV for presumed co-ingestion",
+"No antidote; intubate and ventilate instead"
 ],
 "a": 1,
 "w": [
@@ -661,7 +661,7 @@ null,
 "Flumazenil reverses benzodiazepines, not opioids, and can precipitate seizures.",
 "Naloxone avoids intubation in most cases."
 ],
-"e": "Rosen's: in opioid-dependent patients, start naloxone at 0.04–0.2 mg and titrate. The goal is adequate ventilation. Naloxone's duration (about 30–90 min) is shorter than many opioids; observe or infuse for long-acting opioids (methadone, MR oxycodone). IM or intranasal routes work when there's no IV access.",
+"e": "Rosen's: in opioid-dependent patients, start naloxone at 0.04–0.2 mg and titrate. The goal is adequate ventilation. Naloxone's duration (about 30–90 min) is shorter than many opioids; observe or infuse for long-acting opioids (methadone, MR oxycodone). IM or intranasal routes work when there's no IV access. Key point: Support ventilation and titrate small IV doses (e.g. 0.04–0.1 mg increments) to adequate breathing, not full arousal.",
 "p": [
 "Bag-mask ventilation first: hypoxia is what kills."
 ],
@@ -680,10 +680,10 @@ null,
 ],
 "q": "A patient responds to naloxone after a methadone overdose. What is the appropriate disposition?",
 "o": [
-"Discharge after 1 hour",
-"Admit for prolonged observation, likely with a naloxone infusion, because of methadone's long half-life (15–40 h); ECG for QT",
-"Discharge with take-home naloxone",
-"Send to the methadone clinic"
+"Discharge after 1 hour if he remains alert and breathing well",
+"Admit for prolonged observation, likely with a naloxone infusion",
+"Discharge with take-home naloxone and harm-reduction advice",
+"Refer directly to the methadone clinic for a dose review today"
 ],
 "a": 1,
 "w": [
@@ -692,7 +692,7 @@ null,
 "Methadone's long half-life outlasts naloxone (about 60–90 minutes), so re-sedation is likely after discharge.",
 "A patient who needed naloxone for methadone needs medical observation, not transfer to a community clinic."
 ],
-"e": "Methadone's half-life (Rosen's: 15–40 hours) exceeds naloxone's duration. Infusion: about two-thirds of the effective bolus dose per hour, titrated. Methadone also prolongs the QT (hERG blockade), causing torsades.",
+"e": "Methadone's half-life (Rosen's: 15–40 hours) exceeds naloxone's duration. Infusion: about two-thirds of the effective bolus dose per hour, titrated. Methadone also prolongs the QT (hERG blockade), causing torsades. Key point: Admit for prolonged observation, likely with a naloxone infusion, because of methadone's long half-life (15–40 h); ECG for QT.",
 "p": [
 "Children who take methadone may need 24 h or more of monitoring."
 ],
@@ -712,10 +712,10 @@ null,
 ],
 "q": "In which patient is flumazenil most appropriate?",
 "o": [
-"Unknown overdose with a wide QRS",
-"Iatrogenic benzodiazepine oversedation during a procedure in a non-dependent patient",
-"Long-term benzodiazepine user with mixed overdose",
-"Patient with a seizure disorder"
+"An unknown overdose with a wide QRS complex",
+"Procedural benzodiazepine oversedation, not dependent",
+"A long-term benzodiazepine user with a mixed overdose",
+"A patient with a known seizure disorder who is drowsy"
 ],
 "a": 1,
 "w": [
@@ -724,7 +724,7 @@ null,
 "Risk of withdrawal seizures.",
 "Flumazenil can precipitate refractory seizures in patients with seizure disorders or on chronic benzodiazepines."
 ],
-"e": "Rosen's Box 165-2: flumazenil is indicated for isolated benzodiazepine overdose in non-dependent patients (e.g. procedural sedation reversal). Contraindications: benzodiazepine dependence, proconvulsant co-ingestants (TCA), seizure history. Most benzodiazepine overdoses only need supportive care.",
+"e": "Rosen's Box 165-2: flumazenil is indicated for isolated benzodiazepine overdose in non-dependent patients (e.g. procedural sedation reversal). Contraindications: benzodiazepine dependence, proconvulsant co-ingestants (TCA), seizure history. Most benzodiazepine overdoses only need supportive care. Key point: Iatrogenic benzodiazepine oversedation during a procedure in a non-dependent patient.",
 "p": [
 "Resedation can occur: flumazenil's duration is short."
 ],
@@ -743,10 +743,10 @@ null,
 ],
 "q": "A young man at a party has a GCS of 3, bradycardia and adequate breathing with an airway adjunct. He awoke suddenly 2 hours later. What drug is most likely?",
 "o": [
-"Heroin",
-"GHB (gamma-hydroxybutyrate)",
-"Cocaine",
-"Cannabis"
+"Heroin with a long-acting opioid",
+"Gamma-hydroxybutyrate (GHB)",
+"Cocaine and alcohol together",
+"Synthetic cannabinoids"
 ],
 "a": 1,
 "w": [
@@ -774,10 +774,10 @@ null,
 ],
 "q": "A patient with methamphetamine toxicity is agitated with temperature 41.2 °C. What is the priority?",
 "o": [
-"Paracetamol",
-"Rapid sedation (benzodiazepines), aggressive cooling within minutes; intubate and paralyse if agitation or rigidity prevent cooling",
-"Physical restraint only",
-"Dantrolene"
+"Regular paracetamol and a fan, then reassess",
+"Rapid benzodiazepine sedation and aggressive cooling",
+"Physical restraint alone until the agitation settles",
+"IV dantrolene 2.5 mg/kg for the hyperthermia"
 ],
 "a": 1,
 "w": [
@@ -786,7 +786,7 @@ null,
 "Restraint alone worsens hyperthermia and acidosis.",
 "Hyperthermia from stimulants is driven by agitation and muscle activity. Sedation and cooling work. Dantrolene has no proven benefit."
 ],
-"e": "Hyperthermia is the main cause of death in sympathomimetic toxicity. Rosen's: sedation with benzodiazepines and rapid cooling (target within 20 minutes). Use ice-water immersion or evaporative cooling. Monitor for rhabdomyolysis, hyperkalaemia, DIC.",
+"e": "Hyperthermia is the main cause of death in sympathomimetic toxicity. Rosen's: sedation with benzodiazepines and rapid cooling (target within 20 minutes). Use ice-water immersion or evaporative cooling. Monitor for rhabdomyolysis, hyperkalaemia, DIC. Key point: Rapid sedation (benzodiazepines), aggressive cooling within minutes; intubate and paralyse if agitation or rigidity prevent cooling.",
 "p": [
 "Physical restraint without sedation is dangerous."
 ],
@@ -807,7 +807,7 @@ null,
 "q": "A young woman who took MDMA at a festival presents with confusion and a seizure. What metabolic cause should be checked first?",
 "o": [
 "Hypercalcaemia",
-"Hyponatraemia (from SIADH and excess water drinking)",
+"Hyponatraemia",
 "Hypokalaemia",
 "Hypermagnesaemia"
 ],
@@ -818,7 +818,7 @@ null,
 "Possible, but not the classic cause.",
 "Not a recognised effect of MDMA."
 ],
-"e": "MDMA causes SIADH and people drink large volumes of water. Rosen's notes hyponatraemia can cause seizures and death. Treat severe symptomatic hyponatraemia with hypertonic saline (e.g. 3% saline 100–150 mL boluses). Women are at higher risk.",
+"e": "MDMA causes SIADH and people drink large volumes of water. Rosen's notes hyponatraemia can cause seizures and death. Treat severe symptomatic hyponatraemia with hypertonic saline (e.g. 3% saline 100–150 mL boluses). Women are at higher risk. Key point: Hyponatraemia (from SIADH and excess water drinking).",
 "p": [
 "Seizure after MDMA: check sodium urgently."
 ],
@@ -838,10 +838,10 @@ null,
 ],
 "q": "In anticholinergic delirium, what is required before physostigmine is given?",
 "o": [
-"No precautions; it can be given as a rapid bolus",
-"A normal QRS on ECG and monitoring with atropine available",
-"Prior intubation",
-"A benzodiazepine first"
+"No precautions; give it as a rapid IV bolus",
+"A normal QRS and monitoring, with atropine ready",
+"Intubation and ventilation beforehand",
+"A loading dose of a benzodiazepine first"
 ],
 "a": 1,
 "w": [
@@ -870,10 +870,10 @@ null,
 ],
 "q": "In organophosphate poisoning, what is the endpoint for atropine therapy?",
 "o": [
-"Pupil dilation",
-"Drying of bronchial secretions and clear chest, with HR over 80 and SBP over 80",
-"Heart rate over 150",
-"Return of consciousness"
+"Full dilation of both pupils",
+"A dry chest, with HR and SBP over 80",
+"A heart rate above 150/min",
+"Return of full consciousness"
 ],
 "a": 1,
 "w": [
@@ -882,7 +882,7 @@ null,
 "Excessive tachycardia indicates overtreatment.",
 "Not a reliable endpoint."
 ],
-"e": "Atropine blocks muscarinic effects (bronchorrhoea, bronchospasm, bradycardia) but not nicotinic effects (weakness). Give escalating (doubling) doses until atropinised: clear chest, HR above 80, SBP above 80, dry axillae. Rosen's describes atropine and oximes (pralidoxime) for nicotinic effects. Watch for the intermediate syndrome (proximal weakness at 24–96 h).",
+"e": "Atropine blocks muscarinic effects (bronchorrhoea, bronchospasm, bradycardia) but not nicotinic effects (weakness). Give escalating (doubling) doses until atropinised: clear chest, HR above 80, SBP above 80, dry axillae. Rosen's describes atropine and oximes (pralidoxime) for nicotinic effects. Watch for the intermediate syndrome (proximal weakness at 24–96 h). Key point: Drying of bronchial secretions and clear chest, with HR over 80 and SBP over 80.",
 "p": [
 "Large doses may be needed: tens of milligrams."
 ],
@@ -902,10 +902,10 @@ null,
 ],
 "q": "A family presents with headache after using a generator indoors. SpO2 is 99%. How is CO poisoning diagnosed?",
 "o": [
-"Normal SpO2 excludes CO poisoning",
-"Co-oximetry (blood carboxyhaemoglobin) because pulse oximetry overestimates saturation",
-"Chest X-ray",
-"CT brain"
+"A normal SpO2 excludes CO poisoning",
+"Co-oximetry for carboxyhaemoglobin",
+"Chest X-ray for pulmonary oedema",
+"CT brain for basal ganglia changes"
 ],
 "a": 1,
 "w": [
@@ -914,7 +914,7 @@ null,
 "A CXR may be normal and doesn't measure COHb.",
 "CT may show late basal ganglia changes but doesn't diagnose acute CO poisoning."
 ],
-"e": "Rosen's: blood gas analysis and pulse oximetry may be inaccurate in CO-poisoned patients; use co-oximetry. Treat with 100% oxygen, which shortens the COHb half-life to about 1 hour. Hyperbaric oxygen is controversial (Rosen's); discuss with a hyperbaric unit for severe cases (LOC, neurological signs, pregnancy, very high COHb).",
+"e": "Rosen's: blood gas analysis and pulse oximetry may be inaccurate in CO-poisoned patients; use co-oximetry. Treat with 100% oxygen, which shortens the COHb half-life to about 1 hour. Hyperbaric oxygen is controversial (Rosen's); discuss with a hyperbaric unit for severe cases (LOC, neurological signs, pregnancy, very high COHb). Key point: Co-oximetry (blood carboxyhaemoglobin) because pulse oximetry overestimates saturation.",
 "p": [
 "Several household members with headache: think CO."
 ],
@@ -933,10 +933,10 @@ null,
 ],
 "q": "An adult intentionally ingested a strong alkaline drain cleaner and has drooling and stridor. What is appropriate?",
 "o": [
-"Activated charcoal",
-"Secure the airway early if needed; no emesis, lavage or charcoal; endoscopy within 12–24 h",
-"Induce vomiting",
-"Give vinegar to neutralise"
+"Activated charcoal 50 g to adsorb the remaining alkali",
+"Secure the airway early; no decontamination; early endoscopy",
+"Induce vomiting to empty the stomach of the caustic",
+"Give dilute vinegar orally to neutralise the alkali"
 ],
 "a": 1,
 "w": [
@@ -945,7 +945,7 @@ null,
 "Re-exposes the oesophagus.",
 "Neutralisation causes an exothermic reaction."
 ],
-"e": "Alkali causes liquefactive necrosis. Rosen's: intentional ingestions or symptomatic patients need endoscopy within 12–24 hours to grade injury. Airway compromise (stridor, drooling) needs early intubation by an expert. Late complications: strictures, oesophageal cancer.",
+"e": "Alkali causes liquefactive necrosis. Rosen's: intentional ingestions or symptomatic patients need endoscopy within 12–24 hours to grade injury. Airway compromise (stridor, drooling) needs early intubation by an expert. Late complications: strictures, oesophageal cancer. Key point: Secure the airway early if needed; no emesis, lavage or charcoal; endoscopy within 12–24 h.",
 "p": [
 "Lack of oral burns doesn't exclude oesophageal injury."
 ],
@@ -997,10 +997,10 @@ null,
 ],
 "q": "A toddler ingested an unknown number of iron tablets and is vomiting, with radio-opaque tablets on abdominal X-ray. What is true?",
 "o": [
-"Charcoal is the main decontamination",
-"Toxicity is based on elemental iron dose (over 60 mg/kg is potentially severe); whole bowel irrigation for visible tablets; desferrioxamine for systemic toxicity",
-"Iron levels don't matter",
-"Iron is benign in children"
+"Activated charcoal is the main method of decontamination",
+"Over 60 mg/kg elemental iron is severe; whole bowel irrigation",
+"Serum iron levels don't help guide treatment decisions",
+"Iron is generally benign in children, so observe only"
 ],
 "a": 1,
 "w": [
@@ -1009,7 +1009,7 @@ null,
 "Serum iron at 4–6 h helps guide treatment.",
 "Iron is a leading cause of fatal paediatric poisoning. Over 60 mg/kg elemental iron is potentially lethal."
 ],
-"e": "Rosen's: calculate toxicity on elemental iron. Many tablets are radio-opaque (but not always). WBI removes tablets. Desferrioxamine (Rosen's: 15 mg/kg/h IV) for shock, acidosis, or high levels. Phases: GI, latent, shock/acidosis, hepatic failure, then strictures.",
+"e": "Rosen's: calculate toxicity on elemental iron. Many tablets are radio-opaque (but not always). WBI removes tablets. Desferrioxamine (Rosen's: 15 mg/kg/h IV) for shock, acidosis, or high levels. Phases: GI, latent, shock/acidosis, hepatic failure, then strictures. Key point: Toxicity is based on elemental iron dose (over 60 mg/kg is potentially severe); whole bowel irrigation for visible tablets; desferrioxamine for systemic toxicity.",
 "p": [
 "A latent phase can be falsely reassuring."
 ],
@@ -1029,10 +1029,10 @@ null,
 ],
 "q": "During a nerve block, a patient has a seizure and then a wide-complex arrhythmia. What is the key antidote?",
 "o": [
-"Amiodarone",
-"20% lipid emulsion 1.5 mL/kg bolus then infusion",
-"Lidocaine",
-"Vasopressin"
+"Amiodarone 300 mg",
+"20% lipid emulsion",
+"Lignocaine 1 mg/kg",
+"Vasopressin 40 units"
 ],
 "a": 1,
 "w": [
@@ -1062,10 +1062,10 @@ null,
 ],
 "q": "A patient on TB treatment has refractory seizures after an overdose. What is the specific antidote?",
 "o": [
-"Phenytoin",
-"Pyridoxine (gram for gram of isoniazid, or 5 g empirically)",
-"Thiamine",
-"Flumazenil"
+"Phenytoin 20 mg/kg IV loading dose",
+"Pyridoxine, gram for gram of isoniazid",
+"Thiamine 300 mg IV, then orally",
+"Flumazenil 0.2 mg IV, repeated"
 ],
 "a": 1,
 "w": [
@@ -1094,7 +1094,7 @@ null,
 "q": "A patient with a large valproate overdose has a raised ammonia and is drowsy. What specific therapy is used?",
 "o": [
 "Fomepizole",
-"L-carnitine (Rosen's: 100 mg/kg IV loading dose)",
+"L-carnitine",
 "Naloxone",
 "Physostigmine"
 ],
@@ -1105,7 +1105,7 @@ null,
 "Not relevant, though some advocate a trial for CNS depression.",
 "Physostigmine treats anticholinergic delirium."
 ],
-"e": "Valproate can cause hyperammonaemic encephalopathy, hepatotoxicity, cerebral oedema and metabolic acidosis. L-carnitine is used for hyperammonaemia or hepatotoxicity. Haemodialysis is indicated for very high levels with severe toxicity (EXTRIP). Monitor ammonia, LFTs and platelets.",
+"e": "Valproate can cause hyperammonaemic encephalopathy, hepatotoxicity, cerebral oedema and metabolic acidosis. L-carnitine is used for hyperammonaemia or hepatotoxicity. Haemodialysis is indicated for very high levels with severe toxicity (EXTRIP). Monitor ammonia, LFTs and platelets. Key point: L-carnitine (Rosen's: 100 mg/kg IV loading dose).",
 "p": [
 "Hyperammonaemia can occur with therapeutic levels."
 ],

@@ -47,8 +47,8 @@ null,
 "q": "A cirrhotic with ascites has creatinine rising from 90 to 210 µmol/L over 3 days, with no response to stopping diuretics and 2 days of albumin 1 g/kg/day. No shock, nephrotoxins or structural kidney disease. Urine sodium <10 mmol/L. What is the most appropriate treatment?",
 "o": [
 "Large-volume IV crystalloid",
-"Vasoconstrictor (terlipressin, or noradrenaline in ICU) plus albumin, with hepatology input regarding transplant",
-"Furosemide infusion",
+"Terlipressin plus albumin",
+"A furosemide infusion",
 "Immediate haemodialysis"
 ],
 "a": 1,
@@ -58,7 +58,7 @@ null,
 "Diuretics worsen renal perfusion in hepatorenal syndrome.",
 "Reserved for transplant candidates as a bridge, or for standard dialysis indications."
 ],
-"e": "HRS-AKI is a diagnosis of exclusion. It requires a lack of response to volume expansion with albumin and the absence of shock, nephrotoxins or parenchymal disease. Terlipressin plus albumin improves renal function (CONFIRM), but watch for respiratory failure and ischaemic complications. Rosen's notes that rising creatinine in liver disease may herald HRS and needs admission. Transplant is the definitive treatment.",
+"e": "HRS-AKI is a diagnosis of exclusion. It requires a lack of response to volume expansion with albumin and the absence of shock, nephrotoxins or parenchymal disease. Terlipressin plus albumin improves renal function (CONFIRM), but watch for respiratory failure and ischaemic complications. Rosen's notes that rising creatinine in liver disease may herald HRS and needs admission. Transplant is the definitive treatment. Key point: Vasoconstrictor (terlipressin, or noradrenaline in ICU) plus albumin, with hepatology input regarding transplant.",
 "p": [
 "HRS: albumin first, then terlipressin plus albumin, and think about transplant."
 ],
@@ -79,10 +79,10 @@ null,
 ],
 "q": "A 70-year-old who had an open AAA repair with graft 6 years ago has a brief episode of haematemesis that stopped spontaneously. He is now stable. What is the most important next step?",
 "o": [
-"Discharge with PPI and outpatient endoscopy",
-"Treat as a 'herald bleed' of aortoenteric fistula: urgent CT angiography and vascular surgery involvement (with endoscopy as directed), while preparing for massive haemorrhage",
-"Barium swallow",
-"Oral iron and review"
+"Discharge with a PPI and outpatient endoscopy",
+"Herald bleed: urgent CT angiography",
+"Barium swallow and outpatient review",
+"Oral iron and GP review in a week"
 ],
 "a": 1,
 "w": [
@@ -91,7 +91,7 @@ null,
 "Not useful, and it delays definitive care.",
 "A herald bleed after aortic graft surgery can precede fatal haemorrhage. It needs urgent CTA."
 ],
-"e": "An aortic graft plus GI bleeding means aortoenteric fistula until proven otherwise. The fistula usually involves the third or fourth part of the duodenum. Rosen's describes the herald bleed that precedes catastrophic haemorrhage. CTA may show ectopic gas, loss of the fat plane or contrast extravasation. Endoscopy can miss distal duodenal lesions. Cross-match and alert vascular surgery.",
+"e": "An aortic graft plus GI bleeding means aortoenteric fistula until proven otherwise. The fistula usually involves the third or fourth part of the duodenum. Rosen's describes the herald bleed that precedes catastrophic haemorrhage. CTA may show ectopic gas, loss of the fat plane or contrast extravasation. Endoscopy can miss distal duodenal lesions. Cross-match and alert vascular surgery. Key point: Treat as a 'herald bleed' of aortoenteric fistula: urgent CT angiography and vascular surgery involvement (with endoscopy as directed), while preparing for massive haemorrhage.",
 "p": [
 "Graft + GI bleed = AEF until proven otherwise."
 ],
@@ -112,10 +112,10 @@ null,
 ],
 "q": "An 80-year-old has large-volume fresh rectal bleeding with HR 120 and BP 90/60 that responds transiently to 2 units of blood. Gastroscopy is normal. What is the best next investigation?",
 "o": [
-"Colonoscopy after bowel prep tomorrow",
-"CT angiography now, to localise bleeding for catheter embolisation (IR) or surgery",
+"Colonoscopy after prep tomorrow",
+"CT angiography now",
 "Capsule endoscopy",
-"Technetium-labelled red cell scan in 3 days"
+"Red cell scan in 3 days"
 ],
 "a": 1,
 "w": [
@@ -124,7 +124,7 @@ null,
 "Not for active haemorrhage.",
 "Slow, and poor for localisation for intervention."
 ],
-"e": "In a patient with haemodynamically significant lower GI bleeding, the BSG guideline recommends CTA first. If it is positive, catheter angiography and embolisation follow within hours. A brisk upper GI source must be excluded; a normal gastroscopy has done that here. Rosen's describes angiography for localisation and treatment.",
+"e": "In a patient with haemodynamically significant lower GI bleeding, the BSG guideline recommends CTA first. If it is positive, catheter angiography and embolisation follow within hours. A brisk upper GI source must be excluded; a normal gastroscopy has done that here. Rosen's describes angiography for localisation and treatment. Key point: CT angiography now, to localise bleeding for catheter embolisation (IR) or surgery.",
 "p": [
 "Unstable lower GI bleed: CTA, then IR."
 ],
@@ -145,9 +145,9 @@ null,
 ],
 "q": "A 60-year-old has predicted severe gallstone pancreatitis (no cholangitis). Bilirubin is mildly raised. The registrar suggests urgent ERCP within 24 hours to 'prevent complications'. What does the evidence show?",
 "o": [
-"Urgent ERCP reduces mortality in all severe gallstone pancreatitis",
-"Urgent ERCP with sphincterotomy did not reduce major complications or mortality in predicted severe gallstone pancreatitis without cholangitis (APEC); reserve urgent ERCP for cholangitis or persistent obstruction",
-"ERCP is contraindicated in pancreatitis",
+"Urgent ERCP reduces mortality in all severe cases",
+"Urgent ERCP didn't reduce complications or mortality",
+"ERCP is contraindicated in acute pancreatitis",
 "Prophylactic meropenem should be given instead"
 ],
 "a": 1,
@@ -157,7 +157,7 @@ null,
 "ERCP is indicated for cholangitis.",
 "Prophylactic antibiotics do not improve outcomes in sterile pancreatitis."
 ],
-"e": "The APEC trial found no benefit from urgent ERCP in predicted severe gallstone pancreatitis without cholangitis. Cholangitis remains a clear indication. Infected necrosis is managed with a delayed, step-up approach (drainage, then minimally invasive necrosectomy). Rosen's discusses ERCP indications and the limited role of antibiotics.",
+"e": "The APEC trial found no benefit from urgent ERCP in predicted severe gallstone pancreatitis without cholangitis. Cholangitis remains a clear indication. Infected necrosis is managed with a delayed, step-up approach (drainage, then minimally invasive necrosectomy). Rosen's discusses ERCP indications and the limited role of antibiotics. Key point: Urgent ERCP with sphincterotomy did not reduce major complications or mortality in predicted severe gallstone pancreatitis without cholangitis (APEC); reserve urgent ERCP for cholangitis or persistent obstruction.",
 "p": [
 "ERCP for cholangitis, not for pancreatitis alone."
 ],
@@ -180,9 +180,9 @@ null,
 "q": "A patient on haemodialysis in ICU on high-dose noradrenaline develops abdominal distension, rising lactate and bloody stool. CT angiography shows patent mesenteric vessels with diffuse vasospasm and bowel wall thinning. What is the diagnosis?",
 "o": [
 "Mesenteric arterial embolus",
-"Non-occlusive mesenteric ischaemia (NOMI)",
+"Non-occlusive mesenteric ischaemia",
 "Mesenteric venous thrombosis",
-"Ischaemic colitis only"
+"Isolated ischaemic colitis"
 ],
 "a": 1,
 "w": [
@@ -211,10 +211,10 @@ null,
 ],
 "q": "A 25-year-old man with atopy has had a steak bolus impacted for 3 hours. He is drooling and cannot swallow saliva. This is his third episode. What is the best approach?",
 "o": [
-"IV glucagon and discharge if it passes",
-"Urgent endoscopy (within hours, as he cannot manage secretions), with biopsies for suspected eosinophilic oesophagitis",
-"Give a carbonated drink and observe for 24 hours",
-"Barium swallow"
+"IV glucagon, and discharge if it passes",
+"Urgent endoscopy with oesophageal biopsies",
+"A carbonated drink and 24 hours' observation",
+"A barium swallow to locate the bolus"
 ],
 "a": 1,
 "w": [
@@ -223,7 +223,7 @@ null,
 "Total obstruction with drooling needs endoscopy within about 6 hours.",
 "Contrast increases aspiration risk and coats the bolus."
 ],
-"e": "Complete obstruction (unable to swallow saliva) warrants emergency endoscopy, ideally within 6 hours (ESGE), and partial obstruction within 24 hours. Recurrent bolus obstruction in young atopic men suggests eosinophilic oesophagitis. Rosen's notes its association with food impaction. Biopsies at endoscopy confirm the diagnosis.",
+"e": "Complete obstruction (unable to swallow saliva) warrants emergency endoscopy, ideally within 6 hours (ESGE), and partial obstruction within 24 hours. Recurrent bolus obstruction in young atopic men suggests eosinophilic oesophagitis. Rosen's notes its association with food impaction. Biopsies at endoscopy confirm the diagnosis. Key point: Urgent endoscopy (within hours, as he cannot manage secretions), with biopsies for suspected eosinophilic oesophagitis.",
 "p": [
 "Drooling = endoscopy now. Young atopic man = think EoE."
 ],
@@ -245,10 +245,10 @@ null,
 ],
 "q": "A 48-year-old with alcohol-related cirrhosis (still drinking) has sepsis, AKI, grade 3 encephalopathy and needs intubation. The ICU registrar says cirrhosis makes ICU 'futile'. What is the most appropriate response?",
 "o": [
-"Agree: cirrhosis precludes ICU",
-"Recognise ACLF, which has high but not uniform mortality; advocate for an ICU trial with reassessment at 48–72 h (organ failure trajectory), involve hepatology, and discuss goals with family",
-"Transfer to the ward with palliative care immediately without discussion",
-"Wait for MELD to be calculated before deciding"
+"Agree: cirrhosis precludes ICU admission",
+"Recognise ACLF; advocate an ICU trial with review at 48–72 h",
+"Transfer to the ward for palliative care without discussion",
+"Wait for the MELD score before deciding"
 ],
 "a": 1,
 "w": [
@@ -257,7 +257,7 @@ null,
 "Goals should be discussed, not assumed.",
 "A single score shouldn't delay decisions."
 ],
-"e": "ACLF (EASL-CLIF) means acute decompensation with organ failure and carries high short-term mortality, which rises with the number of failing organs. Survival is not universally poor, and response at days 3–7 predicts outcome. A time-limited ICU trial is a reasonable way to frame the decision. Active drinking affects transplant candidacy but not ICU eligibility on its own.",
+"e": "ACLF (EASL-CLIF) means acute decompensation with organ failure and carries high short-term mortality, which rises with the number of failing organs. Survival is not universally poor, and response at days 3–7 predicts outcome. A time-limited ICU trial is a reasonable way to frame the decision. Active drinking affects transplant candidacy but not ICU eligibility on its own. Key point: Recognise ACLF, which has high but not uniform mortality; advocate for an ICU trial with reassessment at 48–72 h (organ failure trajectory), involve hepatology, and discuss goals with family.",
 "p": [
 "Cirrhosis isn't an automatic 'no'. Offer a time-limited ICU trial."
 ],
@@ -529,10 +529,10 @@ null,
 ],
 "q": "An intubated patient with a tibial shaft fracture has a tense calf. Compartment pressure is 38 mmHg and diastolic BP 60 mmHg. What does this mean?",
 "o": [
-"Normal; absolute pressure <40 mmHg excludes compartment syndrome",
-"The perfusion gradient (ΔP = diastolic − compartment pressure) is 22 mmHg (<30), consistent with compartment syndrome: urgent fasciotomy",
-"Elevate the leg above heart level and recheck in 6 hours",
-"Apply a tighter backslab"
+"Normal: a pressure under 40 mmHg excludes it",
+"ΔP is 22 mmHg (< 30): compartment syndrome; fasciotomy",
+"Elevate the leg above the heart and recheck in 6 h",
+"Apply a tighter backslab to support the fracture"
 ],
 "a": 1,
 "w": [
@@ -541,7 +541,7 @@ null,
 "Elevation reduces arterial inflow. Keep the limb at heart level.",
 "Circumferential constriction worsens it."
 ],
-"e": "Clinical signs (pain on passive stretch) cannot be elicited in obtunded patients, so pressure measurement is needed. A ΔP below 30 mmHg (McQueen) indicates compartment syndrome needing decompression. Rosen's notes that microcirculation is impaired from about 30 mmHg but tolerance varies. Split casts and dressings down to skin, and get orthopaedics urgently.",
+"e": "Clinical signs (pain on passive stretch) cannot be elicited in obtunded patients, so pressure measurement is needed. A ΔP below 30 mmHg (McQueen) indicates compartment syndrome needing decompression. Rosen's notes that microcirculation is impaired from about 30 mmHg but tolerance varies. Split casts and dressings down to skin, and get orthopaedics urgently. Key point: The perfusion gradient (ΔP = diastolic − compartment pressure) is 22 mmHg (<30), consistent with compartment syndrome: urgent fasciotomy.",
 "p": [
 "Delta P <30 = cut."
 ],
@@ -563,10 +563,10 @@ null,
 ],
 "q": "A diabetic man has a swollen painful thigh with pain beyond the visible erythema, tachycardia and mild hyponatraemia. LRINEC score is 4. What is the right decision?",
 "o": [
-"LRINEC <6 excludes NSTI; treat as cellulitis",
-"Clinical suspicion overrides a low LRINEC: urgent surgical exploration ('finger test'/debridement), broad-spectrum antibiotics including clindamycin",
-"MRI first, then decide",
-"Observe for 24 hours"
+"LRINEC < 6 excludes NSTI; treat as cellulitis",
+"Clinical suspicion overrides LRINEC: urgent surgery",
+"MRI of the thigh first, then decide",
+"Observe on IV antibiotics for 24 hours"
 ],
 "a": 1,
 "w": [
@@ -575,7 +575,7 @@ null,
 "Imaging must not delay surgery when suspicion is high.",
 "Mortality rises with every hour of delay."
 ],
-"e": "In Fernando's meta-analysis, LRINEC ≥6 had low sensitivity. Pain out of proportion, rapid progression, systemic toxicity, bullae and crepitus (late) should prompt surgery. Antibiotics: meropenem or piperacillin–tazobactam plus clindamycin (toxin suppression) ± vancomycin. IVIG is considered for streptococcal TSS.",
+"e": "In Fernando's meta-analysis, LRINEC ≥6 had low sensitivity. Pain out of proportion, rapid progression, systemic toxicity, bullae and crepitus (late) should prompt surgery. Antibiotics: meropenem or piperacillin–tazobactam plus clindamycin (toxin suppression) ± vancomycin. IVIG is considered for streptococcal TSS. Key point: Clinical suspicion overrides a low LRINEC: urgent surgical exploration ('finger test'/debridement), broad-spectrum antibiotics including clindamycin.",
 "p": [
 "A low LRINEC doesn't rule out nec fasc. Get surgery to look."
 ],
@@ -597,10 +597,10 @@ null,
 ],
 "q": "A farmer has an open tibial fracture with a 12 cm wound heavily contaminated with soil and manure. Which antibiotic plan is most appropriate?",
 "o": [
-"Oral cefalexin",
-"IV cefazolin as soon as possible (ideally within 1 hour), plus gram-negative cover (e.g. gentamicin) for a severe (Gustilo III) contaminated wound; consider metronidazole/penicillin for farmyard (clostridial) contamination; tetanus prophylaxis",
-"No antibiotics until surgical washout",
-"Vancomycin alone"
+"Oral cefalexin 500 mg four times daily",
+"IV cefazolin within 1 hour plus gram-negative cover",
+"No antibiotics until the surgical washout",
+"IV vancomycin alone"
 ],
 "a": 1,
 "w": [
@@ -609,7 +609,7 @@ null,
 "Delay increases the deep infection rate.",
 "Lacks gram-negative and anaerobic cover."
 ],
-"e": "Rosen's recommends a first-generation cephalosporin for all open fractures, adding an aminoglycoside for grade II and III. Give antibiotics as early as possible. Farmyard contamination adds a clostridial risk. Photograph, irrigate gross debris, apply a sterile dressing, splint, give tetanus prophylaxis, and arrange early combined ortho-plastics debridement (BOAST).",
+"e": "Rosen's recommends a first-generation cephalosporin for all open fractures, adding an aminoglycoside for grade II and III. Give antibiotics as early as possible. Farmyard contamination adds a clostridial risk. Photograph, irrigate gross debris, apply a sterile dressing, splint, give tetanus prophylaxis, and arrange early combined ortho-plastics debridement (BOAST). Key point: IV cefazolin as soon as possible (ideally within 1 hour), plus gram-negative cover (e.g. gentamicin) for a severe (Gustilo III) contaminated wound; consider metronidazole/penicillin for farmyard (clostridial) contamination; tetanus prophylaxis.",
 "p": [
 "Open fracture: cefazolin within the hour. Dirty wound: add gentamicin, and cover clostridia for farmyard soil."
 ],
@@ -631,10 +631,10 @@ null,
 ],
 "q": "36 hours after a closed femoral shaft fracture in a 22-year-old, he becomes hypoxic and confused with petechiae on the axillae and conjunctivae. CT brain is normal and CTPA shows no PE. What is the most likely diagnosis and management?",
 "o": [
-"Pulmonary embolism; thrombolysis",
-"Fat embolism syndrome; supportive care (oxygen/ventilation), early fracture stabilisation; steroids and heparin are not routinely recommended",
-"Meningococcal sepsis",
-"Alcohol withdrawal"
+"Pulmonary embolism: systemic thrombolysis",
+"Fat embolism syndrome: supportive care",
+"Meningococcal sepsis: IV ceftriaxone",
+"Alcohol withdrawal: IV benzodiazepines"
 ],
 "a": 1,
 "w": [
@@ -643,7 +643,7 @@ null,
 "Possible but less likely given the timing and triad.",
 "Does not explain the hypoxia and petechiae."
 ],
-"e": "The classic triad is respiratory distress, neurological dysfunction and petechiae, 24–72 hours after long-bone or pelvic fracture (Gurd criteria). MRI may show a 'starfield' pattern. Rosen's describes the syndrome and supportive treatment. Early fixation reduces the incidence.",
+"e": "The classic triad is respiratory distress, neurological dysfunction and petechiae, 24–72 hours after long-bone or pelvic fracture (Gurd criteria). MRI may show a 'starfield' pattern. Rosen's describes the syndrome and supportive treatment. Early fixation reduces the incidence. Key point: Fat embolism syndrome; supportive care (oxygen/ventilation), early fracture stabilisation; steroids and heparin are not routinely recommended.",
 "p": [
 "Long-bone fracture + day 2 + hypoxia + confusion + axillary petechiae = fat embolism."
 ],
@@ -664,10 +664,10 @@ null,
 ],
 "q": "A 40-year-old with sciatica has new bilateral leg pain and subjective perineal numbness, but is passing urine. Bladder scan post-void residual is 120 mL. What is the correct next step?",
 "o": [
-"Reassure; a PVR <200 mL excludes CES",
-"Emergency MRI lumbar spine (same day), because incomplete CES (CES-I) may precede retention; surgery is more beneficial before retention",
+"Reassure: a PVR under 200 mL excludes CES",
+"Emergency same-day MRI lumbar spine",
 "Outpatient MRI within 6 weeks",
-"Steroids and physiotherapy"
+"Oral steroids and physiotherapy"
 ],
 "a": 1,
 "w": [
@@ -676,7 +676,7 @@ null,
 "Delay risks permanent sphincter dysfunction.",
 "Not appropriate for suspected CES."
 ],
-"e": "Bilateral radicular symptoms, saddle sensory change and early bladder or bowel symptoms are red flags. A low PVR makes painless retention (CES-R) less likely but does not exclude CES-I. National pathways mandate emergency MRI. Rosen's describes PVR measurement and MRI in cauda equina.",
+"e": "Bilateral radicular symptoms, saddle sensory change and early bladder or bowel symptoms are red flags. A low PVR makes painless retention (CES-R) less likely but does not exclude CES-I. National pathways mandate emergency MRI. Rosen's describes PVR measurement and MRI in cauda equina. Key point: Emergency MRI lumbar spine (same day), because incomplete CES (CES-I) may precede retention; surgery is more beneficial before retention.",
 "p": [
 "Suspected CES: MRI today, whatever the bladder scan says."
 ],
@@ -698,10 +698,10 @@ null,
 ],
 "q": "An 84-year-old with a neck of femur fracture takes apixaban (last dose 10 hours ago); creatinine clearance 45 mL/min. The orthopaedic team want to 'wait until it wears off'. Which approach aligns with the Australian Hip Fracture Clinical Care Standard?",
 "o": [
-"Delay surgery for 5 days",
-"Aim for surgery within 48 hours: withhold apixaban, typically operate after a short washout (~48 h or less, guided by local perioperative protocol/anaesthesia; neuraxial anaesthesia timing considered), without routine reversal; provide early nerve-block analgesia",
-"Give andexanet routinely",
-"Give vitamin K"
+"Delay surgery for 5 days off apixaban",
+"Withhold apixaban; operate within 48 hours",
+"Give andexanet alfa routinely",
+"Give IV vitamin K 10 mg"
 ],
 "a": 1,
 "w": [
@@ -710,7 +710,7 @@ null,
 "Reversal is for life-threatening bleeding, not elective timing.",
 "Ineffective for DOACs."
 ],
-"e": "The standard recommends surgery within 48 hours, with early fascia iliaca or femoral nerve block, delirium prevention and orthogeriatric care. DOAC timing balances surgical bleeding and neuraxial anaesthesia against the harm of delay, and protocols are local. Reversal agents are for major bleeding.",
+"e": "The standard recommends surgery within 48 hours, with early fascia iliaca or femoral nerve block, delirium prevention and orthogeriatric care. DOAC timing balances surgical bleeding and neuraxial anaesthesia against the harm of delay, and protocols are local. Reversal agents are for major bleeding. Key point: Aim for surgery within 48 hours: withhold apixaban, typically operate after a short washout (~48 h or less, guided by local perioperative protocol/anaesthesia; neuraxial anaesthesia timing considered), without routine reversal; provide early nerve-block analgesia.",
 "p": [
 "Hip fracture: nerve block in ED, theatre within 48 hours, no routine DOAC reversal."
 ],
@@ -731,10 +731,10 @@ null,
 ],
 "q": "A 65-year-old with gout has a hot swollen knee, fever 38.6 °C. Synovial fluid: WCC 85,000/µL, negatively birefringent needle-shaped crystals, Gram stain negative. What is the correct management?",
 "o": [
-"Gout flare; colchicine and discharge",
-"Treat as septic arthritis until cultures are negative: IV antibiotics and orthopaedic washout/aspiration, as crystals can coexist with infection",
-"NSAIDs and review in a week",
-"Intra-articular steroid injection"
+"Gout flare: oral colchicine and discharge",
+"Treat as septic arthritis until cultures are back",
+"Oral NSAIDs and review in one week",
+"An intra-articular steroid injection today"
 ],
 "a": 1,
 "w": [
@@ -743,7 +743,7 @@ null,
 "Risks joint destruction.",
 "Contraindicated until infection is excluded."
 ],
-"e": "Gout and septic arthritis can coexist. Fever and a very high synovial WCC (>50,000/µL) warrant treatment for sepsis regardless of crystals, and Gram stain is insensitive. Empirical flucloxacillin (± vancomycin if MRSA risk) per Australian guidelines, pending culture.",
+"e": "Gout and septic arthritis can coexist. Fever and a very high synovial WCC (>50,000/µL) warrant treatment for sepsis regardless of crystals, and Gram stain is insensitive. Empirical flucloxacillin (± vancomycin if MRSA risk) per Australian guidelines, pending culture. Key point: Treat as septic arthritis until cultures are negative: IV antibiotics and orthopaedic washout/aspiration, as crystals can coexist with infection.",
 "p": [
 "Crystals don't protect you. Culture everything."
 ],
@@ -765,10 +765,10 @@ null,
 ],
 "q": "After a generalised seizure, a man holds his arm internally rotated and cannot externally rotate. AP X-ray shows a 'light bulb' humeral head. What view confirms the diagnosis, and what must be checked?",
 "o": [
-"Apical oblique only; no further checks",
-"Axillary or scapular Y view to confirm posterior dislocation; check for associated reverse Hill–Sachs and lesser tuberosity fractures, and bilateral dislocation; consider CT",
-"Elbow X-ray",
-"MRI cervical spine"
+"An apical oblique view only",
+"An axillary or scapular Y view",
+"An elbow X-ray series",
+"MRI of the cervical spine"
 ],
 "a": 1,
 "w": [
@@ -777,7 +777,7 @@ null,
 "The injury is at the shoulder.",
 "Not indicated without neck signs."
 ],
-"e": "Posterior dislocations are frequently missed on AP films alone. Seizures and electrocution are classic causes, and dislocations can be bilateral. Associated fractures change reduction safety: a large reverse Hill–Sachs lesion may need operative management. Rosen's covers the radiographic clues.",
+"e": "Posterior dislocations are frequently missed on AP films alone. Seizures and electrocution are classic causes, and dislocations can be bilateral. Associated fractures change reduction safety: a large reverse Hill–Sachs lesion may need operative management. Rosen's covers the radiographic clues. Key point: Axillary or scapular Y view to confirm posterior dislocation; check for associated reverse Hill–Sachs and lesser tuberosity fractures, and bilateral dislocation; consider CT.",
 "p": [
 "Seizure + can't externally rotate = posterior dislocation. Get the axillary view."
 ],
@@ -964,10 +964,10 @@ null,
 ],
 "q": "A patient detained under the state Mental Health Act for psychosis has a paracetamol overdose with a 4-hour level above the treatment line. He refuses acetylcysteine. Which statement is correct?",
 "o": [
-"The Mental Health Act authorises any treatment, including acetylcysteine",
-"Mental Health Acts generally authorise treatment of the mental illness; treating the overdose requires capacity-based consent, or, if he lacks capacity for this decision, treatment under guardianship/substitute consent or the emergency (necessity) doctrine",
+"The Act authorises any treatment, including acetylcysteine",
+"The Act covers mental illness; the overdose needs capacity law",
 "He must be discharged if he refuses",
-"Treatment can only be given after a tribunal hearing"
+"Treatment must wait for a tribunal hearing"
 ],
 "a": 1,
 "w": [
@@ -976,7 +976,7 @@ null,
 "Unsafe and inconsistent with duty of care.",
 "Emergency treatment does not wait for a tribunal."
 ],
-"e": "Detention under a Mental Health Act does not by itself remove capacity for other decisions. Assess decision-specific capacity for the overdose treatment. If he lacks it and treatment is urgent, the common law doctrine of necessity or state guardianship legislation authorises it. Document carefully, and involve psychiatry and senior staff.",
+"e": "Detention under a Mental Health Act does not by itself remove capacity for other decisions. Assess decision-specific capacity for the overdose treatment. If he lacks it and treatment is urgent, the common law doctrine of necessity or state guardianship legislation authorises it. Document carefully, and involve psychiatry and senior staff. Key point: Mental Health Acts generally authorise treatment of the mental illness; treating the overdose requires capacity-based consent, or, if he lacks capacity for this decision, treatment under guardianship/substitute consent or the emergency (necessity) doctrine.",
 "p": [
 "The MHA treats the mind. Capacity law covers the liver."
 ],
@@ -1000,9 +1000,9 @@ null,
 "q": "During assessment, a patient says credibly that he intends to kill his ex-partner tonight and names her address. He refuses consent to any disclosure. What is the correct approach?",
 "o": [
 "Maintain confidentiality absolutely",
-"Disclosure without consent is permitted (and ethically expected) to lessen a serious threat to life or safety: inform police, consider involuntary assessment if mental illness is present, document the reasoning",
-"Tell him to calm down and discharge",
-"Wait for the psychiatry registrar the next morning"
+"Disclose to lessen a serious threat: warn police",
+"Tell him to calm down and discharge him",
+"Wait for psychiatry review next morning"
 ],
 "a": 1,
 "w": [
@@ -1011,7 +1011,7 @@ null,
 "Failing to act on a credible, specific threat breaches the duty to protect a third party.",
 "Too slow for an imminent threat."
 ],
-"e": "Australian privacy law (Privacy Act 1988 APP 6, 'permitted general situation') and the Medical Board code allow disclosure without consent when it is necessary to lessen or prevent a serious threat to an individual's life, health or safety. Disclose only what is necessary, to the appropriate people. Rosen's discusses the duty to warn in the context of suicide and violence.",
+"e": "Australian privacy law (Privacy Act 1988 APP 6, 'permitted general situation') and the Medical Board code allow disclosure without consent when it is necessary to lessen or prevent a serious threat to an individual's life, health or safety. Disclose only what is necessary, to the appropriate people. Rosen's discusses the duty to warn in the context of suicide and violence. Key point: Disclosure without consent is permitted (and ethically expected) to lessen a serious threat to life or safety: inform police, consider involuntary assessment if mental illness is present, document the reasoning.",
 "p": [
 "Credible threat to a named person: call the police and write down why."
 ],
@@ -1035,9 +1035,9 @@ null,
 "q": "A 30-year-old on methamphetamine is extremely agitated, temperature 40.4 °C, HR 160, being held prone by four security staff. What is the most important immediate action?",
 "o": [
 "Continue prone restraint until he settles",
-"Rapid parenteral sedation (e.g. IV/IM ketamine or droperidol ± midazolam), move out of prone position as soon as possible, then active cooling, fluids, and monitor for rhabdomyolysis, acidosis and hyperkalaemia",
-"Oral diazepam",
-"Physical restraint with zip ties and observe"
+"Rapid parenteral sedation and active cooling",
+"Oral diazepam 20 mg, then observe",
+"Restrain him with zip ties and observe"
 ],
 "a": 1,
 "w": [
@@ -1046,7 +1046,7 @@ null,
 "Ineffective and unsafe.",
 "Struggling against restraint worsens hyperthermia and acidosis."
 ],
-"e": "Severe agitation with hyperthermia is a medical emergency with high mortality. It has been called 'excited delirium', a term now discouraged. Sedate rapidly to stop the struggling, then cool, give fluids and check for acidosis, hyperkalaemia and rhabdomyolysis. Rosen's warns about the risks of restraint and positional asphyxia. Benzodiazepines also help the sympathomimetic toxicity.",
+"e": "Severe agitation with hyperthermia is a medical emergency with high mortality. It has been called 'excited delirium', a term now discouraged. Sedate rapidly to stop the struggling, then cool, give fluids and check for acidosis, hyperkalaemia and rhabdomyolysis. Rosen's warns about the risks of restraint and positional asphyxia. Benzodiazepines also help the sympathomimetic toxicity. Key point: Rapid parenteral sedation (e.g. IV/IM ketamine or droperidol ± midazolam), move out of prone position as soon as possible, then active cooling, fluids, and monitor for rhabdomyolysis, acidosis and hyperkalaemia.",
 "p": [
 "Hot, agitated and prone is a pre-arrest state. Sedate, roll and cool."
 ],
@@ -1069,9 +1069,9 @@ null,
 "q": "A colleague avoids droperidol for agitation because of the FDA 'black box' QT warning. What do Australian ED data show?",
 "o": [
 "Droperidol commonly causes torsades at ED doses",
-"Large Australian studies (e.g. DORM, Calver et al.) found IM droperidol (10–20 mg) effective with very low rates of QT prolongation or arrhythmia; it is a reasonable first-line agent with monitoring",
+"Australian data show it's effective with rare QT problems",
 "Droperidol is less effective than oral lorazepam",
-"Droperidol is contraindicated in all alcohol-intoxicated patients"
+"It is contraindicated in all intoxicated patients"
 ],
 "a": 1,
 "w": [
@@ -1080,7 +1080,7 @@ null,
 "Parenteral droperidol is more effective for acute severe behavioural disturbance.",
 "Commonly and safely used in intoxicated patients."
 ],
-"e": "The FDA warning was based on case reports, many at high doses. DORM showed droperidol was as effective as midazolam with fewer adverse events in some analyses. Calver et al. (n=1,009) reported abnormal QT in very few patients and no torsades. Use caution with known prolonged QT, and monitor.",
+"e": "The FDA warning was based on case reports, many at high doses. DORM showed droperidol was as effective as midazolam with fewer adverse events in some analyses. Calver et al. (n=1,009) reported abnormal QT in very few patients and no torsades. Use caution with known prolonged QT, and monitor. Key point: Large Australian studies (e.g. DORM, Calver et al.) found IM droperidol (10–20 mg) effective with very low rates of QT prolongation or arrhythmia; it is a reasonable first-line agent with monitoring.",
 "p": [
 "Droperidol in the ED: evidence-based, and the black box is overcalled."
 ],
@@ -1103,10 +1103,10 @@ null,
 ],
 "q": "A woman with borderline personality disorder presents for the fifth time this month with suicidal thoughts after an argument, without a new plan or recent attempt. She has a community case manager. What is the most appropriate approach?",
 "o": [
-"Admit every time to be safe",
-"Assess for acute-on-chronic change in risk; if no acute change, use a collaborative safety plan, brief validating intervention, contact her case manager and follow her agreed crisis plan; avoid long admissions which may be iatrogenic",
-"Discharge without assessment",
-"Detain under the Mental Health Act"
+"Admit her every time to be safe",
+"Check for acute change; if none, a safety plan",
+"Discharge her without assessment",
+"Detain her under the Mental Health Act"
 ],
 "a": 1,
 "w": [
@@ -1115,7 +1115,7 @@ null,
 "Every presentation needs assessment.",
 "Not indicated without acute change and with capacity."
 ],
-"e": "Chronic suicidality in BPD calls for consistent, collaborative care plans across services. Brief admissions are used only for acute changes in risk. NHMRC guidelines discourage routine admission. Risk scores do not predict suicide. Focus on the person's needs.",
+"e": "Chronic suicidality in BPD calls for consistent, collaborative care plans across services. Brief admissions are used only for acute changes in risk. NHMRC guidelines discourage routine admission. Risk scores do not predict suicide. Focus on the person's needs. Key point: Assess for acute-on-chronic change in risk; if no acute change, use a collaborative safety plan, brief validating intervention, contact her case manager and follow her agreed crisis plan; avoid long admissions which may be iatrogenic.",
 "p": [
 "Look for what has changed from her usual baseline."
 ],
@@ -1137,10 +1137,10 @@ null,
 ],
 "q": "A young man under a Mental Health Act order has waited 36 hours in the ED for an inpatient bed. As senior ED doctor, which action is most appropriate?",
 "o": [
-"Accept this as normal",
-"Escalate through hospital access/executive pathways, ensure ongoing psychiatric review and treatment in the ED, minimise restrictive practice, document harms, and report as a clinical incident if required by local policy",
-"Discharge him to free the bed",
-"Transfer him to the waiting room"
+"Accept this as normal ED practice",
+"Escalate via access pathways; keep treating",
+"Discharge him to free up the bed",
+"Move him to the general waiting room"
 ],
 "a": 1,
 "w": [
@@ -1149,7 +1149,7 @@ null,
 "Unsafe and probably unlawful.",
 "An involuntary patient needs a safe, supervised environment. The waiting room puts him and others at risk."
 ],
-"e": "ACEM's 'The Long Wait' report showed people with mental health presentations wait much longer in Australian EDs than others, with associated harms including restraint, agitation and absconding. Emergency physicians have a duty to escalate and advocate. Treatment should not stop while the patient waits.",
+"e": "ACEM's 'The Long Wait' report showed people with mental health presentations wait much longer in Australian EDs than others, with associated harms including restraint, agitation and absconding. Emergency physicians have a duty to escalate and advocate. Treatment should not stop while the patient waits. Key point: Escalate through hospital access/executive pathways, ensure ongoing psychiatric review and treatment in the ED, minimise restrictive practice, document harms, and report as a clinical incident if required by local policy.",
 "p": [
 "A 24-hour-plus mental health stay is an incident. Escalate it."
 ],
@@ -1171,9 +1171,9 @@ null,
 "q": "A 70-year-old on long-term lithium recently started an ACE inhibitor and became dehydrated with gastroenteritis. She is confused with coarse tremor and myoclonus. Lithium 2.4 mmol/L; eGFR 25. What is the definitive treatment?",
 "o": [
 "Activated charcoal",
-"Haemodialysis (EXTRIP: recommended with impaired kidney function and level >4.0, or decreased consciousness/seizures/dysrhythmias; suggested with confusion or level >5.0, or expected time to <1.0 mmol/L over 36 h)",
+"Haemodialysis",
 "Oral fluids only",
-"Sodium polystyrene sulfonate alone"
+"Sodium polystyrene sulfonate"
 ],
 "a": 1,
 "w": [
@@ -1182,7 +1182,7 @@ null,
 "Inadequate in neurotoxic chronic toxicity with renal impairment.",
 "SPS binds lithium poorly and slowly. Dialysis is the definitive treatment for severe toxicity."
 ],
-"e": "Chronic lithium toxicity causes neurotoxicity at lower levels than acute poisoning. Rosen's describes the precipitants: ACE inhibitors, diuretics, NSAIDs and dehydration. EXTRIP criteria guide dialysis. Here, confusion plus renal impairment with a slow expected clearance supports haemodialysis. Give IV saline meanwhile.",
+"e": "Chronic lithium toxicity causes neurotoxicity at lower levels than acute poisoning. Rosen's describes the precipitants: ACE inhibitors, diuretics, NSAIDs and dehydration. EXTRIP criteria guide dialysis. Here, confusion plus renal impairment with a slow expected clearance supports haemodialysis. Give IV saline meanwhile. Key point: Haemodialysis (EXTRIP: recommended with impaired kidney function and level >4.0, or decreased consciousness/seizures/dysrhythmias; suggested with confusion or level >5.0, or expected time to <1.0 mmol/L over 36 h).",
 "p": [
 "Chronic lithium toxicity: confusion plus poor kidneys = dialysis."
 ],
@@ -1204,10 +1204,10 @@ null,
 ],
 "q": "A woman at 30 weeks' gestation with known bipolar disorder is severely agitated and attempting to leave, with risk to herself. De-escalation has failed. Which is most appropriate?",
 "o": [
-"No medication at all is allowed in pregnancy",
-"Use an antipsychotic (e.g. olanzapine or haloperidol) ± a benzodiazepine at the lowest effective dose; position in left lateral tilt if restrained; involve obstetrics and monitor the fetus",
-"Ketamine only",
-"Valproate loading"
+"No medication is allowed in pregnancy",
+"An antipsychotic ± benzodiazepine, lowest dose",
+"IM ketamine as the only safe option",
+"An IV valproate loading dose"
 ],
 "a": 1,
 "w": [
@@ -1216,7 +1216,7 @@ null,
 "Data are limited. Antipsychotics are preferred.",
 "Teratogenic, and not for acute agitation."
 ],
-"e": "Sedate a pregnant patient when the risk of agitation exceeds the drug risk. Antipsychotics and benzodiazepines have reasonable safety data. Avoid supine restraint (aortocaval compression), and arrange fetal monitoring once the mother is safe.",
+"e": "Sedate a pregnant patient when the risk of agitation exceeds the drug risk. Antipsychotics and benzodiazepines have reasonable safety data. Avoid supine restraint (aortocaval compression), and arrange fetal monitoring once the mother is safe. Key point: Use an antipsychotic (e.g. olanzapine or haloperidol) ± a benzodiazepine at the lowest effective dose; position in left lateral tilt if restrained; involve obstetrics and monitor the fetus.",
 "p": [
 "Treat the mother. That protects the fetus too."
 ],
@@ -1236,10 +1236,10 @@ null,
 ],
 "q": "A patient on haloperidol and recently started sertraline is febrile and confused. Which finding most strongly favours serotonin syndrome over NMS?",
 "o": [
-"Lead-pipe rigidity with onset over days",
-"Rapid onset (hours) with clonus (inducible/ocular) and hyperreflexia, especially in the lower limbs",
-"Very high CK",
-"Bradykinesia"
+"Lead-pipe rigidity developing over days",
+"Rapid onset with clonus and hyperreflexia",
+"A very high creatine kinase",
+"Prominent bradykinesia"
 ],
 "a": 1,
 "w": [
@@ -1248,7 +1248,7 @@ null,
 "Can occur in both, but is more marked in NMS.",
 "Bradykinesia suggests NMS or parkinsonism, not serotonin toxicity."
 ],
-"e": "Serotonin toxicity (Hunter criteria) develops quickly after a serotonergic drug, with clonus and hyperreflexia. NMS develops over days with bradyreflexia and lead-pipe rigidity. Rosen's contrasts the two. Treatment for serotonin toxicity is cyproheptadine and benzodiazepines. NMS needs supportive care ± bromocriptine or dantrolene.",
+"e": "Serotonin toxicity (Hunter criteria) develops quickly after a serotonergic drug, with clonus and hyperreflexia. NMS develops over days with bradyreflexia and lead-pipe rigidity. Rosen's contrasts the two. Treatment for serotonin toxicity is cyproheptadine and benzodiazepines. NMS needs supportive care ± bromocriptine or dantrolene. Key point: Rapid onset (hours) with clonus (inducible/ocular) and hyperreflexia, especially in the lower limbs.",
 "p": [
 "Clonus means serotonin toxicity. Lead-pipe rigidity means NMS."
 ],

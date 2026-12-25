@@ -12,9 +12,9 @@
 "q": "Which situation makes a standard two-wavelength pulse oximeter reading most misleading?",
 "o": [
 "Mild anaemia (Hb 100 g/L)",
-"Carbon monoxide poisoning, where carboxyhaemoglobin is read as oxyhaemoglobin and SpO2 appears falsely normal",
+"Carbon monoxide poisoning",
 "Sinus tachycardia at 110",
-"A patient on 2 L of nasal oxygen"
+"A patient on 2 L nasal oxygen"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Tachycardia does not affect accuracy if the waveform is good.",
 "Supplemental oxygen does not cause inaccuracy. It can, however, mask hypoventilation."
 ],
-"e": "Conventional oximeters compare two wavelengths and cannot tell COHb from O2Hb, so SpO2 overestimates true saturation. Methaemoglobinaemia drives readings towards about 85%. Poor perfusion, motion, vasoconstriction and some nail polishes cause error. Darker skin pigmentation is associated with overestimation of saturation in the hypoxaemic range. Rosen's discusses these limitations. Use co-oximetry on a blood gas when in doubt.",
+"e": "Conventional oximeters compare two wavelengths and cannot tell COHb from O2Hb, so SpO2 overestimates true saturation. Methaemoglobinaemia drives readings towards about 85%. Poor perfusion, motion, vasoconstriction and some nail polishes cause error. Darker skin pigmentation is associated with overestimation of saturation in the hypoxaemic range. Rosen's discusses these limitations. Use co-oximetry on a blood gas when in doubt. Key point: Carbon monoxide poisoning, where carboxyhaemoglobin is read as oxyhaemoglobin and SpO2 appears falsely normal.",
 "p": [
 "Pink, 'normal' SpO2 and a headache in a closed room = check COHb on co-oximetry."
 ],
@@ -46,9 +46,9 @@ null,
 "q": "During propofol sedation with supplemental oxygen, which monitor detects hypoventilation earliest?",
 "o": [
 "Pulse oximetry",
-"Waveform capnography (rising ETCO2, falling respiratory rate, or loss of waveform)",
-"Non-invasive blood pressure",
-"ECG"
+"Waveform capnography",
+"Non-invasive BP",
+"Continuous ECG"
 ],
 "a": 1,
 "w": [
@@ -57,7 +57,7 @@ null,
 "Hypotension from propofol is separate from ventilation, and BP is measured only intermittently.",
 "ECG changes (bradycardia, arrhythmia) come late, after significant hypoxia."
 ],
-"e": "Capnography detects apnoea and hypoventilation before desaturation, especially when oxygen is given. Rosen's describes capnography in non-intubated patients. Australian standards (ANZCA PS09) include capnography for moderate and deep sedation.",
+"e": "Capnography detects apnoea and hypoventilation before desaturation, especially when oxygen is given. Rosen's describes capnography in non-intubated patients. Australian standards (ANZCA PS09) include capnography for moderate and deep sedation. Key point: Waveform capnography (rising ETCO2, falling respiratory rate, or loss of waveform).",
 "p": [
 "With oxygen on, the oximeter is the last to know."
 ],
@@ -79,10 +79,10 @@ null,
 ],
 "q": "After 20 minutes of high-quality CPR for an unwitnessed asystolic arrest, the ETCO2 has remained 6–8 mmHg with a confirmed tracheal tube. How is this best interpreted?",
 "o": [
-"ETCO2 has no prognostic value",
-"A persistently low ETCO2 (<10 mmHg) after 20 minutes is associated with a very low chance of ROSC and can support (not alone determine) a decision to stop",
-"It means oesophageal intubation",
-"It indicates hyperventilation, so slow the rate"
+"ETCO2 has no prognostic value in arrest",
+"Persistently < 10 mmHg predicts a poor chance of ROSC",
+"It means the tube is in the oesophagus",
+"It shows hyperventilation, so slow the rate"
 ],
 "a": 1,
 "w": [
@@ -91,7 +91,7 @@ null,
 "A waveform is present and the tube is confirmed.",
 "Hyperventilation lowers ETCO2 a little, but not to this degree."
 ],
-"e": "During CPR, ETCO2 reflects pulmonary blood flow. A sudden rise (often above 35–40 mmHg) suggests ROSC. Rosen's notes that a persistently low ETCO2 predicts failure of resuscitation. Interpret it alongside the clinical context. Low ETCO2 can also reflect poor compressions, PE or bronchospasm.",
+"e": "During CPR, ETCO2 reflects pulmonary blood flow. A sudden rise (often above 35–40 mmHg) suggests ROSC. Rosen's notes that a persistently low ETCO2 predicts failure of resuscitation. Interpret it alongside the clinical context. Low ETCO2 can also reflect poor compressions, PE or bronchospasm. Key point: A persistently low ETCO2 (<10 mmHg) after 20 minutes is associated with a very low chance of ROSC and can support (not alone determine) a decision to stop.",
 "p": [
 "ETCO2 <10 after 20 minutes: outlook very poor, but consider the context."
 ],
@@ -112,9 +112,9 @@ null,
 ],
 "q": "In a vasoconstricted, hypotensive patient on noradrenaline, how does oscillometric non-invasive BP compare with an arterial line?",
 "o": [
-"NIBP is more accurate",
-"NIBP tends to be inaccurate at extremes (often overestimating low pressures) and gives only intermittent readings; an arterial line is preferred for titrating vasopressors",
-"They are identical",
+"NIBP is more accurate than an arterial line",
+"NIBP is inaccurate at extremes and intermittent",
+"The two are identical",
 "Arterial lines underestimate MAP"
 ],
 "a": 1,
@@ -124,7 +124,7 @@ null,
 "Discrepancies are clinically significant.",
 "MAP is the most reliable arterial-line value."
 ],
-"e": "Rosen's discusses the limits of oscillometric BP. Invasive monitoring gives beat-to-beat pressures and allows arterial blood gases. In the ED, start vasopressors before the arterial line goes in rather than delaying them.",
+"e": "Rosen's discusses the limits of oscillometric BP. Invasive monitoring gives beat-to-beat pressures and allows arterial blood gases. In the ED, start vasopressors before the arterial line goes in rather than delaying them. Key point: NIBP tends to be inaccurate at extremes (often overestimating low pressures) and gives only intermittent readings; an arterial line is preferred for titrating vasopressors.",
 "p": [
 "Titrate pressors to an arterial line, but don't wait for it to start them."
 ],
@@ -145,9 +145,9 @@ null,
 "q": "In severe TBI, which secondary insults have the greatest association with increased mortality?",
 "o": [
 "Mild hyperthermia only",
-"Hypotension (SBP <90 mmHg) and hypoxia (SpO2 <90%), each of which markedly increases mortality, with the worst outcomes when both occur",
+"Hypotension and hypoxia",
 "Hyperglycaemia of 9 mmol/L",
-"Tachycardia"
+"Sinus tachycardia"
 ],
 "a": 1,
 "w": [
@@ -156,7 +156,7 @@ null,
 "Mild hyperglycaemia matters less.",
 "Tachycardia isn't independently linked to TBI mortality the way hypotension and hypoxia are."
 ],
-"e": "A single episode of hypotension or hypoxia after TBI substantially raises mortality (Chesnut et al.). Brain resuscitation means maintaining oxygenation, perfusion pressure and normocapnia, and avoiding hyperthermia and hypo- or hyperglycaemia. Rosen's covers these priorities.",
+"e": "A single episode of hypotension or hypoxia after TBI substantially raises mortality (Chesnut et al.). Brain resuscitation means maintaining oxygenation, perfusion pressure and normocapnia, and avoiding hyperthermia and hypo- or hyperglycaemia. Rosen's covers these priorities. Key point: Hypotension (SBP <90 mmHg) and hypoxia (SpO2 <90%), each of which markedly increases mortality, with the worst outcomes when both occur.",
 "p": [
 "In TBI, avoid even one episode of hypotension or hypoxia."
 ],
@@ -177,10 +177,10 @@ null,
 ],
 "q": "A 58-year-old remains comatose 12 hours after ROSC from a VF arrest. Relatives ask whether he will recover. What is the most appropriate approach to prognosis?",
 "o": [
-"Tell them prognosis is hopeless because he is still comatose at 12 hours",
-"Defer formal neuroprognostication until at least 72 hours after ROSC, once sedation has cleared, using several modalities",
-"Base the prognosis on the duration of CPR alone",
-"Withdraw treatment if pupils were fixed and dilated during the arrest"
+"It's hopeless because he's comatose at 12 hours",
+"Defer prognosis until at least 72 hours, multimodal",
+"Base prognosis on the duration of CPR",
+"Withdraw care if pupils were fixed during CPR"
 ],
 "a": 1,
 "w": [
@@ -189,7 +189,7 @@ null,
 "CPR duration is associated with outcome but is not reliable enough on its own to predict a poor outcome.",
 "Pupils during CPR are affected by adrenaline and hypoxia, and don't predict outcome."
 ],
-"e": "Most patients are comatose on admission after cardiac arrest, and there are no early findings that reliably predict a good or bad outcome. Rosen's advises minimising sedation and allowing time, with neurological evaluation at about 72 hours, so that prognostication is accurate. Current ANZCOR/ERC guidance uses a multimodal approach (examination, EEG, SSEPs, biomarkers such as NSE, and imaging) no earlier than 72 hours. Self-fulfilling prophecies from premature withdrawal are a recognised harm.",
+"e": "Most patients are comatose on admission after cardiac arrest, and there are no early findings that reliably predict a good or bad outcome. Rosen's advises minimising sedation and allowing time, with neurological evaluation at about 72 hours, so that prognostication is accurate. Current ANZCOR/ERC guidance uses a multimodal approach (examination, EEG, SSEPs, biomarkers such as NSE, and imaging) no earlier than 72 hours. Self-fulfilling prophecies from premature withdrawal are a recognised harm. Key point: Defer formal neuroprognostication until at least 72 hours after ROSC, once sedation has cleared, using several modalities.",
 "p": [
 "Comatose after ROSC: don't prognosticate before 72 hours, and use more than one test."
 ],
@@ -210,9 +210,9 @@ null,
 ],
 "q": "On day 1 after a cardiac arrest, a comatose patient has generalised myoclonic jerks. What is correct?",
 "o": [
-"Early myoclonus alone justifies immediate withdrawal of care",
-"Early myoclonus is associated with poor outcome but is not, alone, reliable for prognostication; EEG should characterise it (some patterns, e.g. Lance–Adams, have good outcomes), treat seizures, and use delayed multimodal prognostication",
-"Myoclonus is always non-epileptic and needs no evaluation",
+"It alone justifies immediate withdrawal of care",
+"It's linked to poor outcome but not reliable alone; get EEG",
+"It's always non-epileptic and needs no evaluation",
 "Give neuromuscular blockade and ignore it"
 ],
 "a": 1,
@@ -222,7 +222,7 @@ null,
 "It may be epileptic. Get an EEG.",
 "Paralysis masks seizures."
 ],
-"e": "Rosen's discusses post-arrest seizures and myoclonus. Current guidelines advise against using any single sign for prognosis. Combine examination, EEG, SSEPs, biomarkers and imaging from 72 hours or later after ROSC.",
+"e": "Rosen's discusses post-arrest seizures and myoclonus. Current guidelines advise against using any single sign for prognosis. Combine examination, EEG, SSEPs, biomarkers and imaging from 72 hours or later after ROSC. Key point: Early myoclonus is associated with poor outcome but is not, alone, reliable for prognostication; EEG should characterise it (some patterns, e.g. Lance–Adams, have good outcomes), treat seizures, and use delayed multimodal prognostication.",
 "p": [
 "One jerk is not a prognosis."
 ],
@@ -244,10 +244,10 @@ null,
 ],
 "q": "An 88-year-old from residential care has new confusion and falls but a temperature of 37.4 °C. How should the absence of fever be interpreted?",
 "o": [
-"It effectively excludes serious infection",
-"Older adults often mount a blunted febrile response; serious bacterial infection may present with delirium, functional decline or falls, and a lower threshold for fever (e.g. a rise of 1.1 °C above baseline) is used",
-"Fever must be >39 °C to be meaningful",
-"Give paracetamol to unmask fever"
+"It effectively excludes a serious infection",
+"Fever is often blunted: look for infection",
+"Fever must be over 39 °C to be meaningful",
+"Give paracetamol to unmask a fever"
 ],
 "a": 1,
 "w": [
@@ -256,7 +256,7 @@ null,
 "Not applicable to older people.",
 "Antipyretics lower temperature. They don't reveal infection, and they delay diagnosis."
 ],
-"e": "Rosen's notes the reduced febrile response in elderly patients and the higher risk that fever represents serious infection. Assess for pneumonia, urosepsis, intra-abdominal infection and skin and soft tissue infection.",
+"e": "Rosen's notes the reduced febrile response in elderly patients and the higher risk that fever represents serious infection. Assess for pneumonia, urosepsis, intra-abdominal infection and skin and soft tissue infection. Key point: Older adults often mount a blunted febrile response; serious bacterial infection may present with delirium, functional decline or falls, and a lower threshold for fever (e.g. a rise of 1.1 °C above baseline) is used.",
 "p": [
 "A cold old person can still be septic."
 ],
@@ -277,10 +277,10 @@ null,
 ],
 "q": "A patient has temperature 41.5 °C, rigidity and agitation after starting a new medication. Antipyretics have no effect. What is the key distinction?",
 "o": [
-"This is fever and needs more paracetamol",
-"This is hyperthermia (failure of heat dissipation or excess heat production, e.g. NMS, serotonin toxicity, sympathomimetics, heat stroke), not a hypothalamic set-point change; antipyretics are ineffective, and active cooling and treatment of the cause are needed",
-"It is drug fever, so continue the drug",
-"It is sepsis only"
+"It's fever and needs more paracetamol",
+"It's hyperthermia: cool actively",
+"It's drug fever, so continue the drug",
+"It's sepsis only; give antibiotics"
 ],
 "a": 1,
 "w": [
@@ -289,7 +289,7 @@ null,
 "Drug fever does not cause rigidity and agitation of this kind.",
 "Possible, but the picture suggests a toxic or environmental hyperthermia."
 ],
-"e": "Rosen's distinguishes fever (a raised set point mediated by cytokines) from hyperthermia (uncontrolled heat gain). Very high temperatures with neuromuscular findings suggest a toxidrome or heat stroke. Cool actively, and paralyse with intubation if temperature does not respond.",
+"e": "Rosen's distinguishes fever (a raised set point mediated by cytokines) from hyperthermia (uncontrolled heat gain). Very high temperatures with neuromuscular findings suggest a toxidrome or heat stroke. Cool actively, and paralyse with intubation if temperature does not respond. Key point: This is hyperthermia (failure of heat dissipation or excess heat production, e.g. NMS, serotonin toxicity, sympathomimetics, heat stroke), not a hypothalamic set-point change; antipyretics are ineffective, and active cooling and treatment of the cause are needed.",
 "p": [
 "Paracetamol doesn't work on hyperthermia. Cool them actively."
 ],
@@ -310,10 +310,10 @@ null,
 ],
 "q": "A 40-year-old with pneumonia has a temperature of 39.2 °C and is otherwise stable. Which statement about antipyretic treatment is correct?",
 "o": [
-"Antipyretics are essential because fever at this level damages neurons",
-"Routine antipyretics haven't been shown to improve outcomes but are reasonable for comfort; temperatures above about 41 °C need prompt antipyretics and external cooling",
-"Antipyretics should be withheld because fever is always protective",
-"Response to paracetamol distinguishes bacterial from viral infection"
+"They're essential, as 39 °C damages neurons",
+"They're reasonable for comfort but don't improve outcomes",
+"Withhold them, as fever is always protective",
+"Response to them distinguishes bacterial infection"
 ],
 "a": 1,
 "w": [
@@ -322,7 +322,7 @@ null,
 "Antipyretics aren't harmful and help symptoms; withholding them isn't required.",
 "Defervescence after antipyretics doesn't reliably separate bacterial from viral causes."
 ],
-"e": "Rosen's states that temperatures above 41.0 °C need prompt, vigorous treatment with antipyretics and possibly external cooling, because higher temperatures can damage neural tissue. There is no evidence that routine antipyretics such as paracetamol improve outcome without extreme temperature elevation, but they aren't harmful and improve comfort. Antibiotic choice depends on the likely source and host factors such as neutropenia. Hyperthermia (heatstroke, NMS) doesn't respond to antipyretics.",
+"e": "Rosen's states that temperatures above 41.0 °C need prompt, vigorous treatment with antipyretics and possibly external cooling, because higher temperatures can damage neural tissue. There is no evidence that routine antipyretics such as paracetamol improve outcome without extreme temperature elevation, but they aren't harmful and improve comfort. Antibiotic choice depends on the likely source and host factors such as neutropenia. Hyperthermia (heatstroke, NMS) doesn't respond to antipyretics. Key point: Routine antipyretics haven't been shown to improve outcomes but are reasonable for comfort; temperatures above about 41 °C need prompt antipyretics and external cooling.",
 "p": [
 "Treat fever for comfort; treat >41 °C urgently with cooling."
 ],
@@ -342,8 +342,8 @@ null,
 ],
 "q": "A 30-year-old has 6 hours of symmetrical proximal weakness with normal sensation and reduced reflexes after a large carbohydrate meal. Which test is most likely to make the diagnosis quickly?",
 "o": [
-"MRI spine",
-"Serum potassium (hypokalaemic periodic paralysis, including thyrotoxic), plus ECG and thyroid function",
+"MRI of the spine",
+"Serum potassium",
 "Nerve conduction studies",
 "Lumbar puncture"
 ],
@@ -354,7 +354,7 @@ null,
 "Not quick, and not the first test.",
 "LP may help with GBS later, but potassium is the immediate test for acute proximal weakness with areflexia."
 ],
-"e": "Rosen's approach to weakness separates true motor weakness from fatigue and starts with treatable metabolic causes (K⁺, Ca²⁺, Mg²⁺, PO4³⁻, glucose). Thyrotoxic periodic paralysis is more common in Asian men. Replace potassium cautiously because of rebound hyperkalaemia, and consider a non-selective beta-blocker.",
+"e": "Rosen's approach to weakness separates true motor weakness from fatigue and starts with treatable metabolic causes (K⁺, Ca²⁺, Mg²⁺, PO4³⁻, glucose). Thyrotoxic periodic paralysis is more common in Asian men. Replace potassium cautiously because of rebound hyperkalaemia, and consider a non-selective beta-blocker. Key point: Serum potassium (hypokalaemic periodic paralysis, including thyrotoxic), plus ECG and thyroid function.",
 "p": [
 "Sudden floppy limbs after a big meal: check the potassium."
 ],
@@ -375,10 +375,10 @@ null,
 ],
 "q": "A patient with GBS has SpO2 98% on air and normal ABG but cannot count to 15 in one breath. Which finding most strongly indicates the need for ICU and possible intubation?",
 "o": [
-"Normal SpO2 means no risk",
-"Forced vital capacity <20 mL/kg (or a falling trend), maximum inspiratory pressure weaker than −30 cmH2O, or maximum expiratory pressure <40 cmH2O (the 20/30/40 rule), along with bulbar weakness",
-"Heart rate 100",
-"Pain in the back"
+"Normal SpO2 means there's no risk",
+"FVC under 20 mL/kg or falling",
+"A heart rate of 100",
+"Back pain"
 ],
 "a": 1,
 "w": [
@@ -387,7 +387,7 @@ null,
 "Autonomic instability matters, but it is not a respiratory criterion.",
 "Common in GBS, but not an indicator here."
 ],
-"e": "Neuromuscular respiratory failure progresses insidiously. Rosen's covers GBS, myasthenia and botulism in the weakness approach. Measure bedside spirometry serially. Bulbar dysfunction, a weak cough and rapid progression favour early elective intubation. Avoid suxamethonium if there is denervation.",
+"e": "Neuromuscular respiratory failure progresses insidiously. Rosen's covers GBS, myasthenia and botulism in the weakness approach. Measure bedside spirometry serially. Bulbar dysfunction, a weak cough and rapid progression favour early elective intubation. Avoid suxamethonium if there is denervation. Key point: Forced vital capacity <20 mL/kg (or a falling trend), maximum inspiratory pressure weaker than −30 cmH2O, or maximum expiratory pressure <40 cmH2O (the 20/30/40 rule), along with bulbar weakness.",
 "p": [
 "Neuromuscular weakness: follow the FVC, not the SpO2."
 ],
@@ -408,10 +408,10 @@ null,
 ],
 "q": "An 84-year-old presents with 'generalised weakness' and no focal neurological signs. Which is the most appropriate approach?",
 "o": [
-"Discharge with physiotherapy",
-"Treat as a potential serious illness presentation: screen for infection (urine, chest), ACS (ECG, troponin), electrolytes, glucose, anaemia, medications (new drugs, toxicity), and functional safety",
-"Head CT only",
-"Psychiatric review"
+"Discharge with a physiotherapy referral",
+"Screen for infection, ACS and electrolyte disorders",
+"A CT head as the only investigation",
+"A psychiatric review first"
 ],
 "a": 1,
 "w": [
@@ -420,7 +420,7 @@ null,
 "Low yield without focal signs.",
 "Psychiatric review is premature. 'Weakness' in older people often hides sepsis, ACS or electrolyte disorders."
 ],
-"e": "Rosen's notes that 'weakness' in older patients is often a non-specific presentation of systemic illness, such as sepsis, MI, metabolic derangement or drug effects. A structured screen and a functional assessment before discharge are essential.",
+"e": "Rosen's notes that 'weakness' in older patients is often a non-specific presentation of systemic illness, such as sepsis, MI, metabolic derangement or drug effects. A structured screen and a functional assessment before discharge are essential. Key point: Treat as a potential serious illness presentation: screen for infection (urine, chest), ACS (ECG, troponin), electrolytes, glucose, anaemia, medications (new drugs, toxicity), and functional safety.",
 "p": [
 "'Weak and dizzy' in an 85-year-old: look for sepsis, MI and medications."
 ],
@@ -513,9 +513,9 @@ null,
 "q": "Why may a severely anaemic patient (Hb 60 g/L) with significant hypoxaemia not appear cyanotic?",
 "o": [
 "Anaemia increases oxygen saturation",
-"Cyanosis requires an absolute concentration of about 50 g/L (5 g/dL) of deoxygenated haemoglobin in capillary blood, which may not be reached when total Hb is low",
+"Cyanosis needs about 50 g/L of deoxyhaemoglobin",
 "Cyanosis is only due to methaemoglobin",
-"Anaemia causes peripheral vasodilation that hides cyanosis"
+"Anaemia causes vasodilation that hides it"
 ],
 "a": 1,
 "w": [
@@ -524,7 +524,7 @@ null,
 "Only one cause of cyanosis.",
 "The mechanism is the absolute deoxyhaemoglobin threshold, not vasodilation."
 ],
-"e": "Rosen's explains that cyanosis depends on the absolute amount of reduced haemoglobin. Polycythaemic patients look cyanotic at milder hypoxaemia, and anaemic patients may not look cyanotic at all. Rely on measured saturation and ABG.",
+"e": "Rosen's explains that cyanosis depends on the absolute amount of reduced haemoglobin. Polycythaemic patients look cyanotic at milder hypoxaemia, and anaemic patients may not look cyanotic at all. Rely on measured saturation and ABG. Key point: Cyanosis requires an absolute concentration of about 50 g/L (5 g/dL) of deoxygenated haemoglobin in capillary blood, which may not be reached when total Hb is low.",
 "p": [
 "Anaemic patients can be hypoxic without looking blue."
 ],
@@ -544,10 +544,10 @@ null,
 ],
 "q": "A patient who used topical benzocaine spray before endoscopy is cyanotic, with SpO2 85% unresponsive to oxygen. ABG shows PaO2 450 mmHg. What is the diagnosis and treatment?",
 "o": [
-"Pulmonary embolism; thrombolysis",
-"Methaemoglobinaemia (saturation gap; chocolate-brown blood): confirm with co-oximetry; methylene blue 1–2 mg/kg IV if symptomatic or MetHb >20–30% (avoid in G6PD deficiency)",
-"Carbon monoxide; hyperbaric oxygen",
-"Pneumothorax"
+"Pulmonary embolism: thrombolysis",
+"Methaemoglobinaemia: methylene blue",
+"Carbon monoxide: hyperbaric oxygen",
+"Pneumothorax: chest drain"
 ],
 "a": 1,
 "w": [
@@ -556,7 +556,7 @@ null,
 "CO gives a normal-looking SpO2.",
 "Pneumothorax would cause a low PaO2 and abnormal chest signs."
 ],
-"e": "A high PaO2 with low SpO2 (a saturation gap) and cyanosis unresponsive to oxygen suggests a dyshaemoglobinaemia. Rosen's describes acquired methaemoglobinaemia from oxidant drugs such as local anaesthetics, dapsone and nitrites, and its treatment with methylene blue.",
+"e": "A high PaO2 with low SpO2 (a saturation gap) and cyanosis unresponsive to oxygen suggests a dyshaemoglobinaemia. Rosen's describes acquired methaemoglobinaemia from oxidant drugs such as local anaesthetics, dapsone and nitrites, and its treatment with methylene blue. Key point: Methaemoglobinaemia (saturation gap; chocolate-brown blood): confirm with co-oximetry; methylene blue 1–2 mg/kg IV if symptomatic or MetHb >20–30% (avoid in G6PD deficiency).",
 "p": [
 "Cyanosis despite oxygen + high PaO2 = MetHb. Methylene blue."
 ],
@@ -577,10 +577,10 @@ null,
 ],
 "q": "A 3-day-old is centrally cyanotic with SpO2 75% and minimal respiratory distress. After 100% oxygen for 10 minutes, the right radial PaO2 remains 45 mmHg. What does this suggest, and what is the next step?",
 "o": [
-"Lung disease; continue oxygen",
-"A cyanotic (likely duct-dependent) congenital heart lesion; start prostaglandin E1 infusion and arrange urgent echocardiography and cardiology/retrieval",
-"Methaemoglobinaemia",
-"Sepsis only"
+"Lung disease: continue high-flow oxygen",
+"Duct-dependent heart lesion: prostaglandin E1",
+"Methaemoglobinaemia: methylene blue",
+"Sepsis only: IV antibiotics"
 ],
 "a": 1,
 "w": [
@@ -589,7 +589,7 @@ null,
 "PaO2 would be normal.",
 "May coexist, but the pattern suggests a cardiac cause."
 ],
-"e": "Failure of PaO2 to rise above about 100–150 mmHg suggests a fixed right-to-left cardiac shunt. Watch for apnoea on PGE1 and be ready to intubate. Rosen's discusses the cyanotic infant and the evaluation of cardiac and pulmonary causes.",
+"e": "Failure of PaO2 to rise above about 100–150 mmHg suggests a fixed right-to-left cardiac shunt. Watch for apnoea on PGE1 and be ready to intubate. Rosen's discusses the cyanotic infant and the evaluation of cardiac and pulmonary causes. Key point: A cyanotic (likely duct-dependent) congenital heart lesion; start prostaglandin E1 infusion and arrange urgent echocardiography and cardiology/retrieval.",
 "p": [
 "Cyanotic newborn whose PaO2 doesn't rise on oxygen: start PGE1."
 ],
@@ -610,10 +610,10 @@ null,
 ],
 "q": "Which variables make up the Canadian Syncope Risk Score?",
 "o": [
-"Age, sex and BMI only",
-"Predisposition to vasovagal symptoms (protective), heart disease history, any SBP <90 or >180, troponin above the 99th percentile, abnormal QRS axis, QRS >130 ms, QTc >480 ms, and ED diagnosis of vasovagal (protective) or cardiac syncope",
-"Wells score components",
-"Orthostatic vitals only"
+"Age, sex, body mass index and smoking",
+"Vasovagal features, SBP, troponin and ECG findings",
+"The components of the Wells and PERC scores",
+"Orthostatic vital signs and age alone"
 ],
 "a": 1,
 "w": [
@@ -622,7 +622,7 @@ null,
 "The Wells score is for VTE probability, not syncope risk.",
 "Orthostatic vitals have poor predictive value."
 ],
-"e": "The CSRS (Thiruganasambandamoorthy et al.) stratifies 30-day serious outcomes into very low to very high risk. Rosen's describes decision rules for syncope and their limitations. Use them to support clinical judgement, not replace it.",
+"e": "The CSRS (Thiruganasambandamoorthy et al.) stratifies 30-day serious outcomes into very low to very high risk. Rosen's describes decision rules for syncope and their limitations. Use them to support clinical judgement, not replace it. Key point: Predisposition to vasovagal symptoms (protective), heart disease history, any SBP <90 or >180, troponin above the 99th percentile, abnormal QRS axis, QRS >130 ms, QTc >480 ms, and ED diagnosis of vasovagal (protective) or cardiac syncope.",
 "p": [
 "CSRS: vasovagal features are protective. Heart disease, BP, troponin and ECG features add risk."
 ],
@@ -645,9 +645,9 @@ null,
 "q": "A 17-year-old footballer collapsed mid-sprint and recovered in a minute. His uncle died suddenly at 35. ECG shows LVH voltages with deep T-wave inversion laterally. What is the most appropriate disposition?",
 "o": [
 "Discharge with hydration advice",
-"Treat as high-risk cardiac syncope: no sport, admit or urgent cardiology for echocardiography (suspected HCM), telemetry, and family screening",
-"Exercise stress test in the ED",
-"Tilt-table test outpatient"
+"High-risk cardiac syncope: urgent echo",
+"An exercise stress test in ED",
+"An outpatient tilt-table test"
 ],
 "a": 1,
 "w": [
@@ -656,7 +656,7 @@ null,
 "Potentially dangerous before structural assessment.",
 "Exertional syncope with a family history of sudden death needs urgent cardiac work-up, not an outpatient tilt test."
 ],
-"e": "Syncope during exertion (as opposed to after it), a family history of sudden death and an abnormal ECG suggest a structural or electrical cause: HCM, ARVC, coronary anomalies, channelopathies. Rosen's lists exertional syncope among the high-risk features.",
+"e": "Syncope during exertion (as opposed to after it), a family history of sudden death and an abnormal ECG suggest a structural or electrical cause: HCM, ARVC, coronary anomalies, channelopathies. Rosen's lists exertional syncope among the high-risk features. Key point: Treat as high-risk cardiac syncope: no sport, admit or urgent cardiology for echocardiography (suspected HCM), telemetry, and family screening.",
 "p": [
 "Syncope during exercise is cardiac until proven otherwise."
 ],
@@ -677,9 +677,9 @@ null,
 "q": "Which feature best favours seizure over syncope as the cause of transient loss of consciousness?",
 "o": [
 "A few myoclonic jerks lasting seconds",
-"Lateral tongue biting and prolonged post-ictal confusion",
+"Lateral tongue biting and prolonged confusion",
 "Brief pallor and sweating before collapse",
-"Rapid return to normal orientation"
+"A rapid return to normal orientation"
 ],
 "a": 1,
 "w": [
@@ -708,8 +708,8 @@ null,
 ],
 "q": "A 70-year-old has syncope preceded by sudden severe back pain. BP 100/60. What is the most important consideration?",
 "o": [
-"Vasovagal syncope from pain",
-"Ruptured abdominal aortic aneurysm or aortic dissection: urgent bedside ultrasound/CT and vascular surgery",
+"Vasovagal syncope from the pain",
+"Ruptured AAA or aortic dissection",
 "Orthostatic hypotension",
 "Hypoglycaemia"
 ],
@@ -720,7 +720,7 @@ null,
 "Does not explain the pain.",
 "Check it, but it does not explain the pain."
 ],
-"e": "Rosen's stresses syncope as a presenting feature of life-threatening conditions: AAA, dissection, PE, SAH, ectopic pregnancy and GI bleeding. Associated symptoms (pain, headache, dyspnoea) point to them.",
+"e": "Rosen's stresses syncope as a presenting feature of life-threatening conditions: AAA, dissection, PE, SAH, ectopic pregnancy and GI bleeding. Associated symptoms (pain, headache, dyspnoea) point to them. Key point: Ruptured abdominal aortic aneurysm or aortic dissection: urgent bedside ultrasound/CT and vascular surgery.",
 "p": [
 "Syncope + pain = a big diagnosis until proven otherwise."
 ],
@@ -740,10 +740,10 @@ null,
 ],
 "q": "A comatose patient has a unilateral fixed dilated pupil with contralateral posturing. What does this indicate?",
 "o": [
-"Metabolic coma",
-"Uncal (transtentorial) herniation with ipsilateral third nerve compression: emergency osmotherapy, brief hyperventilation as a bridge, urgent CT and neurosurgery",
-"Opioid toxicity",
-"Psychogenic coma"
+"Metabolic coma: check glucose and electrolytes",
+"Uncal herniation: osmotherapy and neurosurgery",
+"Opioid toxicity: give naloxone",
+"Psychogenic coma: reassure and observe"
 ],
 "a": 1,
 "w": [
@@ -752,7 +752,7 @@ null,
 "Causes small, reactive pupils.",
 "Pupils would be normal."
 ],
-"e": "Rosen's describes how preserved pupillary reflexes suggest a metabolic cause, while asymmetric or fixed pupils suggest a structural cause. Pinpoint pupils suggest opioids or a pontine lesion. A fixed dilated pupil with deteriorating consciousness is a neurosurgical emergency.",
+"e": "Rosen's describes how preserved pupillary reflexes suggest a metabolic cause, while asymmetric or fixed pupils suggest a structural cause. Pinpoint pupils suggest opioids or a pontine lesion. A fixed dilated pupil with deteriorating consciousness is a neurosurgical emergency. Key point: Uncal (transtentorial) herniation with ipsilateral third nerve compression: emergency osmotherapy, brief hyperventilation as a bridge, urgent CT and neurosurgery.",
 "p": [
 "A blown pupil in coma = herniation until proven otherwise."
 ],
@@ -773,9 +773,9 @@ null,
 "q": "In a comatose patient (cervical spine cleared), cold water irrigation of the right ear produces slow tonic deviation of both eyes towards the right without fast-phase nystagmus. What does this indicate?",
 "o": [
 "Brain death",
-"Intact brainstem (pontine) vestibulo-ocular pathways with depressed cortical function, consistent with coma of cortical or metabolic origin",
+"Intact brainstem, depressed cortex",
 "Psychogenic unresponsiveness",
-"Right sixth nerve palsy"
+"A right sixth nerve palsy"
 ],
 "a": 1,
 "w": [
@@ -784,7 +784,7 @@ null,
 "In psychogenic unresponsiveness, cold calorics cause nystagmus with a fast phase away (COWS), because the cortex is intact.",
 "Both eyes moved conjugately, so a CN VI palsy isn't shown."
 ],
-"e": "Rosen's explains how oculocephalic and caloric testing assess brainstem integrity in coma. Tonic deviation towards the cold ear without nystagmus means the brainstem is intact but the cortex is not correcting. Nystagmus suggests an awake patient.",
+"e": "Rosen's explains how oculocephalic and caloric testing assess brainstem integrity in coma. Tonic deviation towards the cold ear without nystagmus means the brainstem is intact but the cortex is not correcting. Nystagmus suggests an awake patient. Key point: Intact brainstem (pontine) vestibulo-ocular pathways with depressed cortical function, consistent with coma of cortical or metabolic origin.",
 "p": [
 "Tonic deviation without nystagmus = brainstem intact, cortex off."
 ],
@@ -804,8 +804,8 @@ null,
 ],
 "q": "Which combination fulfils the Confusion Assessment Method (CAM) for delirium?",
 "o": [
-"Memory loss over 2 years and normal attention",
-"Acute onset or fluctuating course AND inattention, plus either disorganised thinking or an altered level of consciousness",
+"Memory loss over 2 years with normal attention",
+"Acute onset and inattention, plus one more",
 "Hallucinations alone",
 "Agitation alone"
 ],
@@ -816,7 +816,7 @@ null,
 "Hallucinations alone don't meet CAM criteria.",
 "Not sufficient. Hypoactive delirium is common."
 ],
-"e": "Rosen's highlights inattention as the cardinal feature of delirium. Brief tools such as the CAM, bCAM and 4AT make the diagnosis quick in the ED. Delirium is a medical emergency with high mortality.",
+"e": "Rosen's highlights inattention as the cardinal feature of delirium. Brief tools such as the CAM, bCAM and 4AT make the diagnosis quick in the ED. Delirium is a medical emergency with high mortality. Key point: Acute onset or fluctuating course AND inattention, plus either disorganised thinking or an altered level of consciousness.",
 "p": [
 "Delirium = acute, fluctuating and inattentive."
 ],
@@ -839,9 +839,9 @@ null,
 "q": "An 87-year-old with dementia has increased confusion. Urine dipstick shows leucocytes and nitrites; she has no dysuria, fever or flank pain. Which approach is best?",
 "o": [
 "Diagnose UTI and stop looking",
-"Avoid attributing delirium to a positive urinalysis alone (asymptomatic bacteriuria is very common in this group); search for other causes (drugs, constipation, retention, pneumonia, pain, dehydration, ACS) and treat UTI only if clinical features support it",
+"Don't attribute it to the dipstick alone",
 "Start IV meropenem",
-"Insert a urinary catheter for monitoring"
+"Insert a catheter for monitoring"
 ],
 "a": 1,
 "w": [
@@ -850,7 +850,7 @@ null,
 "Unnecessary broad-spectrum antibiotics.",
 "Catheters increase infection and delirium."
 ],
-"e": "Bacteriuria is present in a large proportion of older women and residents of aged care, and it alone does not explain delirium. Rosen's lists the medication, infective and metabolic causes of confusion. Antibiotic stewardship guidelines advise against treating asymptomatic bacteriuria.",
+"e": "Bacteriuria is present in a large proportion of older women and residents of aged care, and it alone does not explain delirium. Rosen's lists the medication, infective and metabolic causes of confusion. Antibiotic stewardship guidelines advise against treating asymptomatic bacteriuria. Key point: Avoid attributing delirium to a positive urinalysis alone (asymptomatic bacteriuria is very common in this group); search for other causes (drugs, constipation, retention, pneumonia, pain, dehydration, ACS) and treat UTI only if clinical features support it.",
 "p": [
 "Positive dipstick + confusion ≠ UTI. Keep looking."
 ],
@@ -871,8 +871,8 @@ null,
 ],
 "q": "An 80-year-old became confused after starting oxybutynin and amitriptyline for sleep. What is the most appropriate first intervention?",
 "o": [
-"Add haloperidol",
-"Identify and stop the anticholinergic drugs (high anticholinergic burden), check for urinary retention and constipation, and provide non-pharmacological delirium care",
+"Add haloperidol at night",
+"Stop the anticholinergic drugs",
 "Add a benzodiazepine",
 "Increase the amitriptyline"
 ],
@@ -883,7 +883,7 @@ null,
 "Benzodiazepines worsen delirium in older people.",
 "Amitriptyline is strongly anticholinergic. Increasing it worsens confusion."
 ],
-"e": "Rosen's lists medications, especially anticholinergics, sedatives and opioids, as common reversible causes of confusion. Anticholinergic burden scales help identify the culprits.",
+"e": "Rosen's lists medications, especially anticholinergics, sedatives and opioids, as common reversible causes of confusion. Anticholinergic burden scales help identify the culprits. Key point: Identify and stop the anticholinergic drugs (high anticholinergic burden), check for urinary retention and constipation, and provide non-pharmacological delirium care.",
 "p": [
 "New confusion in an older person: look at the drug chart first."
 ],
@@ -904,7 +904,7 @@ null,
 "q": "Which test should be performed immediately in every patient presenting with acute confusion?",
 "o": [
 "CT brain",
-"Point-of-care blood glucose",
+"Point-of-care glucose",
 "EEG",
 "Urine drug screen"
 ],
@@ -1010,10 +1010,10 @@ null,
 ],
 "q": "Which feature most suggests a psychogenic non-epileptic seizure (functional seizure) rather than a generalised epileptic seizure?",
 "o": [
-"Cyanosis and post-ictal stertorous breathing",
-"Eyes forcefully closed during the event, side-to-side head movements, waxing and waning asynchronous movements, and prolonged duration with rapid recovery",
-"Tongue bitten on the lateral border",
-"Elevated lactate"
+"Cyanosis and stertorous breathing afterwards",
+"Eyes forcefully closed during the event",
+"A bitten lateral border of the tongue",
+"An elevated lactate"
 ],
 "a": 1,
 "w": [
@@ -1022,7 +1022,7 @@ null,
 "Lateral tongue biting is specific for epileptic seizures.",
 "Favours epilepsy, though it is non-specific."
 ],
-"e": "Rosen's discusses psychogenic seizures and the risk of iatrogenic harm (intubation, toxic doses of benzodiazepines). Some patients have both. Video EEG is definitive. Avoid escalating sedation when features strongly suggest PNES, and keep the patient safe.",
+"e": "Rosen's discusses psychogenic seizures and the risk of iatrogenic harm (intubation, toxic doses of benzodiazepines). Some patients have both. Video EEG is definitive. Avoid escalating sedation when features strongly suggest PNES, and keep the patient safe. Key point: Eyes forcefully closed during the event, side-to-side head movements, waxing and waning asynchronous movements, and prolonged duration with rapid recovery.",
 "p": [
 "Eyes screwed shut, still talking? Think functional seizure, but stay safe."
 ],
@@ -1043,10 +1043,10 @@ null,
 ],
 "q": "A woman at 34 weeks' gestation with no history of epilepsy has a generalised tonic–clonic seizure. BP 150/95. What is the first-line anticonvulsant?",
 "o": [
-"Phenytoin",
-"Magnesium sulfate 4 g IV over 10–15 minutes, then infusion (treat as eclampsia); benzodiazepine if magnesium is not immediately available",
-"Levetiracetam only",
-"Propofol infusion"
+"Phenytoin 20 mg/kg IV",
+"Magnesium sulfate 4 g IV",
+"Levetiracetam alone",
+"A propofol infusion"
 ],
 "a": 1,
 "w": [
@@ -1055,7 +1055,7 @@ null,
 "Not first-line for eclampsia.",
 "Propofol isn't first-line for eclampsia."
 ],
-"e": "Rosen's notes that seizures after 20 weeks' gestation are eclampsia until proven otherwise, even with only mildly raised BP. Magnesium is superior to phenytoin and diazepam (Eclampsia Trial). Control BP and arrange delivery planning.",
+"e": "Rosen's notes that seizures after 20 weeks' gestation are eclampsia until proven otherwise, even with only mildly raised BP. Magnesium is superior to phenytoin and diazepam (Eclampsia Trial). Control BP and arrange delivery planning. Key point: Magnesium sulfate 4 g IV over 10–15 minutes, then infusion (treat as eclampsia); benzodiazepine if magnesium is not immediately available.",
 "p": [
 "Pregnant (20 weeks or more) + seizure = magnesium."
 ],
@@ -1076,10 +1076,10 @@ null,
 ],
 "q": "A marathon runner has a seizure; Na⁺ 119 mmol/L. Benzodiazepines have stopped the seizure. What is the most important next treatment?",
 "o": [
-"Oral fluid restriction only",
-"3% hypertonic saline bolus (e.g. 100–150 mL), repeated if needed, to raise Na⁺ by 4–6 mmol/L",
-"IV normal saline 2 L rapidly",
-"Phenytoin load"
+"Fluid restriction only",
+"A 3% saline bolus",
+"2 L normal saline",
+"A phenytoin load"
 ],
 "a": 1,
 "w": [
@@ -1088,7 +1088,7 @@ null,
 "Ineffective and may worsen it.",
 "Does not treat the cause."
 ],
-"e": "Rosen's discusses metabolic causes of seizures, of which hyponatraemia is a key one. Treat the cause. Antiepileptics are ineffective against hyponatraemic seizures. Exercise-associated hyponatraemia is common in endurance events.",
+"e": "Rosen's discusses metabolic causes of seizures, of which hyponatraemia is a key one. Treat the cause. Antiepileptics are ineffective against hyponatraemic seizures. Exercise-associated hyponatraemia is common in endurance events. Key point: 3% hypertonic saline bolus (e.g. 100–150 mL), repeated if needed, to raise Na⁺ by 4–6 mmol/L.",
 "p": [
 "Hyponatraemic seizure: hypertonic saline, not phenytoin."
 ],
@@ -1109,9 +1109,9 @@ null,
 ],
 "q": "A 35-year-old has a first unprovoked generalised seizure and has returned to baseline with a normal neurological exam. Which ED workup is appropriate?",
 "o": [
-"No investigations if back to baseline; discharge",
-"Glucose, electrolytes (Na, Ca, Mg), pregnancy test, ECG; neuroimaging (CT in ED, or arranged MRI if fully recovered with reliable follow-up); EEG and neurology follow-up; driving advice",
-"LP for everyone",
+"No tests if he's back to baseline",
+"Glucose, electrolytes, ECG and neuroimaging",
+"A lumbar puncture for everyone",
 "Start valproate routinely"
 ],
 "a": 1,
@@ -1121,7 +1121,7 @@ null,
 "Only if infection or SAH is suspected.",
 "Not routine after a single unprovoked seizure."
 ],
-"e": "Rosen's describes the yield of electrolytes and imaging in a first seizure. An ECG matters because arrhythmic syncope can mimic a seizure. Discuss starting antiepileptics with neurology.",
+"e": "Rosen's describes the yield of electrolytes and imaging in a first seizure. An ECG matters because arrhythmic syncope can mimic a seizure. Discuss starting antiepileptics with neurology. Key point: Glucose, electrolytes (Na, Ca, Mg), pregnancy test, ECG; neuroimaging (CT in ED, or arranged MRI if fully recovered with reliable follow-up); EEG and neurology follow-up; driving advice.",
 "p": [
 "First fit: check the glucose, Na and ECG, arrange imaging and neurology, and advise on driving."
 ],
@@ -1217,10 +1217,10 @@ null,
 ],
 "q": "Current best practice in assessing acute dizziness emphasises which approach?",
 "o": [
-"Asking the patient to choose between 'vertigo' and 'light-headedness'",
-"Classifying by timing and triggers (acute continuous, triggered episodic, spontaneous episodic), then targeted examination (HINTS, Dix–Hallpike) and testing",
+"Ask: 'vertigo' or 'light-headedness'?",
+"Classify by timing and triggers",
 "Routine CT brain for all",
-"Meclizine trial"
+"A trial of an antivertigo drug"
 ],
 "a": 1,
 "w": [
@@ -1229,7 +1229,7 @@ null,
 "CT is insensitive for posterior circulation stroke.",
 "Empirical antivertigo drugs don't diagnose the cause and may mask central signs."
 ],
-"e": "The timing-and-triggers approach (TiTrATE, Newman-Toker) outperforms symptom-quality approaches. Rosen's describes episodic and continuous presentations. Acute continuous vertigo needs HINTS. Triggered episodic vertigo needs positional testing.",
+"e": "The timing-and-triggers approach (TiTrATE, Newman-Toker) outperforms symptom-quality approaches. Rosen's describes episodic and continuous presentations. Acute continuous vertigo needs HINTS. Triggered episodic vertigo needs positional testing. Key point: Classifying by timing and triggers (acute continuous, triggered episodic, spontaneous episodic), then targeted examination (HINTS, Dix–Hallpike) and testing.",
 "p": [
 "Ask how and when, not 'spinning or light-headed?'."
 ],
@@ -1250,10 +1250,10 @@ null,
 ],
 "q": "A patient's positional vertigo is worst when rolling in bed. Dix–Hallpike is negative, but the supine roll test produces horizontal nystagmus. What is the diagnosis and treatment?",
 "o": [
-"Posterior canal BPPV; Epley manoeuvre",
-"Horizontal (lateral) canal BPPV; a barbecue (Lempert) roll or Gufoni manoeuvre",
-"Vestibular neuritis; steroids",
-"Stroke; thrombolysis"
+"Posterior canal BPPV: Epley manoeuvre",
+"Horizontal canal BPPV: barbecue roll",
+"Vestibular neuritis: steroids",
+"Stroke: thrombolysis"
 ],
 "a": 1,
 "w": [
@@ -1262,7 +1262,7 @@ null,
 "That causes continuous, not positional, vertigo.",
 "Positional brief vertigo with typical nystagmus suggests BPPV."
 ],
-"e": "Horizontal canal BPPV accounts for a minority of cases and is diagnosed with the supine roll test. Rosen's describes the positional tests and repositioning manoeuvres. Atypical nystagmus (downbeat, not fatiguing) needs central evaluation.",
+"e": "Horizontal canal BPPV accounts for a minority of cases and is diagnosed with the supine roll test. Rosen's describes the positional tests and repositioning manoeuvres. Atypical nystagmus (downbeat, not fatiguing) needs central evaluation. Key point: Horizontal (lateral) canal BPPV; a barbecue (Lempert) roll or Gufoni manoeuvre.",
 "p": [
 "Dix–Hallpike negative? Do the supine roll test."
 ],
@@ -1284,9 +1284,9 @@ null,
 "q": "The Ottawa SAH rule applies to alert patients over 15 with new severe non-traumatic headache peaking within 1 hour. Which finding mandates investigation?",
 "o": [
 "Headache improving with paracetamol",
-"Any of: age ≥40, neck pain or stiffness, witnessed loss of consciousness, onset during exertion, thunderclap (instantly peaking) headache, limited neck flexion on examination",
-"Nausea only",
-"Photophobia only"
+"Age ≥ 40, neck pain or exertional onset",
+"Nausea without vomiting",
+"Photophobia alone"
 ],
 "a": 1,
 "w": [
@@ -1295,7 +1295,7 @@ null,
 "Not part of the rule.",
 "Not part of the rule."
 ],
-"e": "The Ottawa SAH rule (Perry et al., JAMA 2013) has high sensitivity but low specificity. CT within 6 hours of onset, interpreted by experienced radiologists on modern scanners, has near-100% sensitivity in neurologically intact patients (Perry, BMJ 2011). LP or CTA follows if CT is negative after 6 hours. Rosen's discusses the approach to SAH.",
+"e": "The Ottawa SAH rule (Perry et al., JAMA 2013) has high sensitivity but low specificity. CT within 6 hours of onset, interpreted by experienced radiologists on modern scanners, has near-100% sensitivity in neurologically intact patients (Perry, BMJ 2011). LP or CTA follows if CT is negative after 6 hours. Rosen's discusses the approach to SAH. Key point: Any of: age ≥40, neck pain or stiffness, witnessed loss of consciousness, onset during exertion, thunderclap (instantly peaking) headache, limited neck flexion on examination.",
 "p": [
 "CT within 6 hours that is negative, in an alert patient, essentially excludes SAH."
 ],
@@ -1317,10 +1317,10 @@ null,
 ],
 "q": "A mother and two children present in winter with headache, nausea and dizziness that improve when they leave the house. They use a gas heater. What is the next step?",
 "o": [
-"Viral illness; discharge",
-"Suspect CO poisoning: co-oximetry COHb (SpO2 unreliable), high-flow oxygen, assess for hyperbaric criteria, and ensure the source is addressed before they return home",
-"Migraine treatment",
-"CT brain for all"
+"A viral illness: discharge",
+"Carbon monoxide poisoning",
+"Migraine: treat all three",
+"CT brain for all three"
 ],
 "a": 1,
 "w": [
@@ -1329,7 +1329,7 @@ null,
 "Symptoms in several household members that improve outside point to an environmental toxin, not migraine.",
 "CT isn't first-line. Co-oximetry gives the diagnosis."
 ],
-"e": "Rosen's lists CO poisoning as an important secondary cause of headache, especially with clustered household cases. Advise against returning until the appliance has been checked.",
+"e": "Rosen's lists CO poisoning as an important secondary cause of headache, especially with clustered household cases. Advise against returning until the appliance has been checked. Key point: Suspect CO poisoning: co-oximetry COHb (SpO2 unreliable), high-flow oxygen, assess for hyperbaric criteria, and ensure the source is addressed before they return home.",
 "p": [
 "A household with the same headache: check COHb."
 ],
@@ -1352,7 +1352,7 @@ null,
 "q": "A patient with advanced HIV (CD4 40) has 2 weeks of headache and mild confusion. CT brain is normal. LP opening pressure is 38 cmH2O. What is the most likely diagnosis and key management?",
 "o": [
 "Migraine",
-"Cryptococcal meningitis: CSF cryptococcal antigen; induction amphotericin B + flucytosine; therapeutic LPs to reduce raised ICP; delay ART initiation by several weeks",
+"Cryptococcal meningitis",
 "Tension headache",
 "Bacterial meningitis only"
 ],
@@ -1363,7 +1363,7 @@ null,
 "New headache with confusion at a CD4 of 40 needs LP for cryptococcus.",
 "Possible, but the subacute course and immunosuppression suggest cryptococcus."
 ],
-"e": "Rosen's highlights opportunistic CNS infections as a cause of headache in immunocompromised patients. Raised ICP drives mortality in cryptococcal meningitis, and serial LPs are lifesaving. Starting ART early worsens survival (COAT trial).",
+"e": "Rosen's highlights opportunistic CNS infections as a cause of headache in immunocompromised patients. Raised ICP drives mortality in cryptococcal meningitis, and serial LPs are lifesaving. Starting ART early worsens survival (COAT trial). Key point: Cryptococcal meningitis: CSF cryptococcal antigen; induction amphotericin B + flucytosine; therapeutic LPs to reduce raised ICP; delay ART initiation by several weeks.",
 "p": [
 "Low CD4 + headache + high opening pressure = cryptococcus. Drain the CSF."
 ],
@@ -1385,9 +1385,9 @@ null,
 "q": "A patient's double vision persists when the unaffected eye is covered. What does this indicate?",
 "o": [
 "A cranial nerve palsy",
-"Monocular diplopia from an ocular cause (refractive error, cataract, corneal irregularity, lens dislocation), not a neurological misalignment",
-"Brainstem stroke",
-"Myasthenia"
+"Monocular diplopia (eye cause)",
+"A brainstem stroke",
+"Ocular myasthenia gravis"
 ],
 "a": 1,
 "w": [
@@ -1396,7 +1396,7 @@ null,
 "Causes binocular diplopia.",
 "Causes binocular diplopia."
 ],
-"e": "Rosen's notes that binocular diplopia indicates misalignment (neurological or orbital) and resolves with either eye covered. Monocular diplopia is optical, and a pinhole often improves it.",
+"e": "Rosen's notes that binocular diplopia indicates misalignment (neurological or orbital) and resolves with either eye covered. Monocular diplopia is optical, and a pinhole often improves it. Key point: Monocular diplopia from an ocular cause (refractive error, cataract, corneal irregularity, lens dislocation), not a neurological misalignment.",
 "p": [
 "Cover one eye. If the double vision goes, it's binocular and may be neurological."
 ],
@@ -1416,8 +1416,8 @@ null,
 ],
 "q": "A 65-year-old has variable diplopia and ptosis that worsen through the day, with normal pupils. Which bedside test supports ocular myasthenia gravis?",
 "o": [
-"Pupil dilation",
-"Ice pack test: improvement of ptosis after 2 minutes of ice to the eyelid; also fatigable ptosis on sustained upgaze",
+"Checking for pupil dilation",
+"The ice pack test",
 "Fundoscopy",
 "Visual acuity"
 ],
@@ -1428,7 +1428,7 @@ null,
 "Normal in myasthenia.",
 "Visual acuity is usually normal and doesn't help diagnose myasthenia."
 ],
-"e": "Myasthenia never affects the pupil and can mimic any ocular motor palsy. Rosen's describes fatigability. Check bulbar and respiratory involvement, and send acetylcholine receptor antibodies. Avoid drugs that worsen myasthenia, such as aminoglycosides, fluoroquinolones and magnesium.",
+"e": "Myasthenia never affects the pupil and can mimic any ocular motor palsy. Rosen's describes fatigability. Check bulbar and respiratory involvement, and send acetylcholine receptor antibodies. Avoid drugs that worsen myasthenia, such as aminoglycosides, fluoroquinolones and magnesium. Key point: Ice pack test: improvement of ptosis after 2 minutes of ice to the eyelid; also fatigable ptosis on sustained upgaze.",
 "p": [
 "Fatigable ptosis with normal pupils: think myasthenia."
 ],
@@ -1449,8 +1449,8 @@ null,
 ],
 "q": "A patient with a facial furuncle and sinusitis has fever, bilateral proptosis, chemosis, ophthalmoplegia (III, IV, VI) and reduced V1 sensation. What is the diagnosis and management?",
 "o": [
-"Orbital cellulitis only; oral antibiotics",
-"Septic cavernous sinus thrombosis: MRI/MR venogram (or CT venogram), IV broad-spectrum antibiotics covering S. aureus (including MRSA), source control, and consideration of anticoagulation with specialist input",
+"Orbital cellulitis; oral antibiotics",
+"Septic cavernous sinus thrombosis",
 "Thyroid eye disease",
 "Migraine with aura"
 ],
@@ -1461,7 +1461,7 @@ null,
 "Subacute, without fever.",
 "Migraine does not cause fever, proptosis, chemosis or fixed cranial nerve palsies."
 ],
-"e": "Rosen's notes that the cavernous sinus contains cranial nerves III, IV, VI, V1 and V2. Involvement of several of them, especially bilaterally, localises there. Mortality and morbidity are high.",
+"e": "Rosen's notes that the cavernous sinus contains cranial nerves III, IV, VI, V1 and V2. Involvement of several of them, especially bilaterally, localises there. Mortality and morbidity are high. Key point: Septic cavernous sinus thrombosis: MRI/MR venogram (or CT venogram), IV broad-spectrum antibiotics covering S. aureus (including MRSA), source control, and consideration of anticoagulation with specialist input.",
 "p": [
 "Multiple cranial nerve palsies + proptosis + fever = cavernous sinus."
 ],

@@ -11,10 +11,10 @@
 ],
 "q": "A 60-year-old myope reports new floaters, flashes and a 'curtain' over part of his vision. What is the likely diagnosis and disposition?",
 "o": [
-"Migraine aura",
-"Retinal detachment: same-day ophthalmology review (urgent if the macula is still attached)",
-"Vitreous haemorrhage only; routine review",
-"Conjunctivitis"
+"Migraine aura: analgesia and review",
+"Retinal detachment: same-day ophthalmology",
+"Vitreous haemorrhage: routine review",
+"Conjunctivitis: topical antibiotics"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Can coexist; still needs urgent assessment.",
 "Conjunctivitis doesn't cause flashes, floaters or a visual field 'curtain'."
 ],
-"e": "Rosen's describes retinal detachment. Risk factors: myopia, cataract surgery, trauma. Bedside ocular ultrasound can show a detached retina (a tethered membrane attached at the optic disc). A 'macula-on' detachment needs repair before the macula detaches.",
+"e": "Rosen's describes retinal detachment. Risk factors: myopia, cataract surgery, trauma. Bedside ocular ultrasound can show a detached retina (a tethered membrane attached at the optic disc). A 'macula-on' detachment needs repair before the macula detaches. Key point: Retinal detachment: same-day ophthalmology review (urgent if the macula is still attached).",
 "p": [
 "Flashes + floaters + curtain = detachment until proven otherwise."
 ],
@@ -75,10 +75,10 @@ null,
 ],
 "q": "After a hammer-on-metal injury, a patient has a peaked pupil and positive Seidel test. What should be avoided?",
 "o": [
-"Rigid eye shield",
-"Measuring intraocular pressure or applying pressure to the eye",
-"IV antibiotics",
-"Antiemetics"
+"Applying a rigid protective eye shield",
+"Measuring IOP or pressing on the eye",
+"IV prophylactic antibiotics",
+"Antiemetics to prevent vomiting"
 ],
 "a": 1,
 "w": [
@@ -87,7 +87,7 @@ null,
 "Recommended (e.g. ciprofloxacin or cefazolin plus gentamicin, per local protocol).",
 "Recommended to prevent Valsalva."
 ],
-"e": "Open globe (Rosen's): peaked or teardrop pupil, Seidel sign, shallow anterior chamber, extruded contents. Steps: shield, NBM, analgesia, antiemetics, tetanus, CT orbits for intraocular foreign body (no MRI if metal), urgent ophthalmology.",
+"e": "Open globe (Rosen's): peaked or teardrop pupil, Seidel sign, shallow anterior chamber, extruded contents. Steps: shield, NBM, analgesia, antiemetics, tetanus, CT orbits for intraocular foreign body (no MRI if metal), urgent ophthalmology. Key point: Measuring intraocular pressure or applying pressure to the eye.",
 "p": [
 "Hammering metal = intraocular foreign body until proven otherwise."
 ],
@@ -107,10 +107,10 @@ null,
 ],
 "q": "A child hit in the eye by a cricket ball has a layered hyphaema. What is a key complication to watch for?",
 "o": [
-"Cataract tomorrow",
-"Rebleeding (typically within 2–5 days) and raised intraocular pressure; sickle cell patients are at particular risk",
-"Retinal detachment always",
-"Corneal abrasion"
+"A traumatic cataract by the next day",
+"Rebleeding and raised intraocular pressure",
+"Retinal detachment in all cases",
+"A secondary corneal abrasion"
 ],
 "a": 1,
 "w": [
@@ -119,7 +119,7 @@ null,
 "Possible but not the main concern.",
 "Possible but not the key complication."
 ],
-"e": "Rosen's describes hyphaema management: head elevation, eye shield, cycloplegic, avoid NSAIDs and antiplatelets, control IOP, and ophthalmology follow-up. Corneal blood staining can occur.",
+"e": "Rosen's describes hyphaema management: head elevation, eye shield, cycloplegic, avoid NSAIDs and antiplatelets, control IOP, and ophthalmology follow-up. Corneal blood staining can occur. Key point: Rebleeding (typically within 2–5 days) and raised intraocular pressure; sickle cell patients are at particular risk.",
 "p": [
 "Avoid NSAIDs in hyphaema."
 ],
@@ -139,9 +139,9 @@ null,
 "q": "A patient has a simple corneal abrasion (non-contact lens wearer). What is appropriate?",
 "o": [
 "Discharge with topical anaesthetic drops",
-"Topical antibiotic (e.g. chloramphenicol), oral analgesia, no patching; review if not improving in 24–48 h",
-"Double patch for 48 h",
-"Topical steroids"
+"Topical antibiotic, oral analgesia, no patch",
+"Double-pad the eye for 48 hours",
+"Topical steroid drops four times daily"
 ],
 "a": 1,
 "w": [
@@ -150,7 +150,7 @@ null,
 "Patching doesn't improve healing.",
 "Contraindicated without ophthalmology review."
 ],
-"e": "Fluorescein staining under cobalt blue light shows the defect. Vertical linear abrasions suggest a retained foreign body under the upper lid: evert the lid.",
+"e": "Fluorescein staining under cobalt blue light shows the defect. Vertical linear abrasions suggest a retained foreign body under the upper lid: evert the lid. Key point: Topical antibiotic (e.g. chloramphenicol), oral analgesia, no patching; review if not improving in 24–48 h.",
 "p": [
 "Vertical scratches = look under the lid."
 ],
@@ -170,10 +170,10 @@ null,
 ],
 "q": "A contact lens wearer has a painful red eye and a corneal infiltrate with an overlying epithelial defect. What is the management?",
 "o": [
-"Chloramphenicol drops and GP review",
-"Stop lens wear; urgent ophthalmology review for corneal scrapes and intensive topical anti-pseudomonal antibiotics (e.g. fluoroquinolone)",
-"Patch the eye",
-"Topical steroids"
+"Chloramphenicol drops and GP review in 48 hours",
+"Stop lens wear; same-day ophthalmology",
+"Patch the eye overnight and review tomorrow",
+"Topical steroid drops to reduce inflammation"
 ],
 "a": 1,
 "w": [
@@ -182,7 +182,7 @@ null,
 "Contraindicated in contact lens wearers.",
 "Steroids worsen microbial keratitis before organism-specific therapy."
 ],
-"e": "Contact lens wearers are at risk of Pseudomonas and Acanthamoeba keratitis, which can perforate the cornea within days. Rosen's: contact lens–related abrasions need anti-pseudomonal coverage, and patching should be avoided.",
+"e": "Contact lens wearers are at risk of Pseudomonas and Acanthamoeba keratitis, which can perforate the cornea within days. Rosen's: contact lens–related abrasions need anti-pseudomonal coverage, and patching should be avoided. Key point: Stop lens wear; urgent ophthalmology review for corneal scrapes and intensive topical anti-pseudomonal antibiotics (e.g. fluoroquinolone).",
 "p": [
 "Never patch a contact lens wearer's eye."
 ],
@@ -202,10 +202,10 @@ null,
 ],
 "q": "A patient has shingles in the V1 distribution with vesicles on the tip of the nose. Why does this matter?",
 "o": [
-"It predicts post-herpetic neuralgia",
-"Hutchinson's sign: nasociliary nerve involvement predicts eye involvement; start oral antivirals and arrange ophthalmology review",
-"Indicates meningitis",
-"Indicates bacterial superinfection"
+"It predicts severe post-herpetic neuralgia",
+"It predicts eye involvement",
+"It indicates viral meningitis needing LP",
+"It indicates bacterial superinfection"
 ],
 "a": 1,
 "w": [
@@ -214,7 +214,7 @@ null,
 "Doesn't indicate meningitis.",
 "Doesn't indicate superinfection."
 ],
-"e": "Rosen's describes herpes zoster ophthalmicus and Hutchinson's sign. Treat with oral antivirals (valaciclovir or famciclovir) within 72 hours. Ocular complications include keratitis, uveitis and glaucoma.",
+"e": "Rosen's describes herpes zoster ophthalmicus and Hutchinson's sign. Treat with oral antivirals (valaciclovir or famciclovir) within 72 hours. Ocular complications include keratitis, uveitis and glaucoma. Key point: Hutchinson's sign: nasociliary nerve involvement predicts eye involvement; start oral antivirals and arrange ophthalmology review.",
 "p": [
 "Nose-tip vesicles = look at the eye."
 ],
@@ -266,10 +266,10 @@ null,
 ],
 "q": "Which finding suggests orbital (post-septal) rather than preseptal cellulitis?",
 "o": [
-"Eyelid swelling",
-"Painful or restricted eye movements, proptosis, reduced visual acuity or RAPD",
-"Erythema of the lid",
-"Recent insect bite"
+"Marked eyelid swelling",
+"Painful or restricted eye movements",
+"Erythema of the eyelid",
+"A recent insect bite near the eyelid"
 ],
 "a": 1,
 "w": [
@@ -278,7 +278,7 @@ null,
 "Lid erythema occurs in both.",
 "More typical of preseptal."
 ],
-"e": "Orbital cellulitis (Rosen's) usually spreads from ethmoid sinusitis. It needs CT orbits and sinuses with contrast, IV antibiotics (e.g. flucloxacillin plus ceftriaxone), and ENT and ophthalmology input. Complications: subperiosteal abscess, cavernous sinus thrombosis, meningitis.",
+"e": "Orbital cellulitis (Rosen's) usually spreads from ethmoid sinusitis. It needs CT orbits and sinuses with contrast, IV antibiotics (e.g. flucloxacillin plus ceftriaxone), and ENT and ophthalmology input. Complications: subperiosteal abscess, cavernous sinus thrombosis, meningitis. Key point: Painful or restricted eye movements, proptosis, reduced visual acuity or RAPD.",
 "p": [
 "Check eye movements and vision in every swollen eyelid."
 ],
@@ -330,9 +330,9 @@ null,
 "q": "Three days after cataract surgery, a patient has a painful red eye with reduced vision and hypopyon. What is this?",
 "o": [
 "Normal post-operative inflammation",
-"Endophthalmitis: emergency ophthalmology referral for intravitreal antibiotics",
-"Conjunctivitis",
-"Corneal abrasion"
+"Endophthalmitis: emergency ophthalmology",
+"Bacterial conjunctivitis",
+"A corneal abrasion from the speculum"
 ],
 "a": 1,
 "w": [
@@ -341,7 +341,7 @@ null,
 "Conjunctivitis doesn't cause hypopyon or reduced vision.",
 "An abrasion doesn't cause hypopyon after surgery."
 ],
-"e": "Rosen's notes endophthalmitis after surgery or penetrating trauma. It's vision-threatening. Endogenous endophthalmitis occurs in bacteraemia or fungaemia (IVDU, line sepsis).",
+"e": "Rosen's notes endophthalmitis after surgery or penetrating trauma. It's vision-threatening. Endogenous endophthalmitis occurs in bacteraemia or fungaemia (IVDU, line sepsis). Key point: Endophthalmitis: emergency ophthalmology referral for intravitreal antibiotics.",
 "p": [
 "Post-op red eye with worse vision = ophthalmology now."
 ],
@@ -391,10 +391,10 @@ null,
 ],
 "q": "A metallic corneal foreign body was removed with a needle under slit lamp. A rust ring remains. What is appropriate?",
 "o": [
-"Leave it permanently",
-"Remove with burr if easy, or arrange ophthalmology review within 24–48 h for removal; topical antibiotic",
-"Topical steroids",
-"Patch for a week"
+"Leave it permanently; it will cause no harm",
+"Remove with a burr, or ophthalmology within 24–48 h",
+"Topical steroid drops to dissolve the rust",
+"Patch the eye for a week to allow healing"
 ],
 "a": 1,
 "w": [
@@ -403,7 +403,7 @@ null,
 "Steroids aren't indicated after foreign body removal.",
 "Patching for a week isn't recommended."
 ],
-"e": "Rosen's describes rust ring formation within hours of a metallic foreign body. It can be removed at a follow-up visit once softened. Central (visual axis) or deep foreign bodies need ophthalmology.",
+"e": "Rosen's describes rust ring formation within hours of a metallic foreign body. It can be removed at a follow-up visit once softened. Central (visual axis) or deep foreign bodies need ophthalmology. Key point: Remove with burr if easy, or arrange ophthalmology review within 24–48 h for removal; topical antibiotic.",
 "p": [
 "Exclude penetrating injury with high-velocity mechanisms."
 ],
@@ -423,10 +423,10 @@ null,
 ],
 "q": "A 3-day-old has profuse purulent conjunctival discharge and lid swelling. What is the likely organism and management?",
 "o": [
-"Chemical conjunctivitis; reassure",
-"Neisseria gonorrhoeae: urgent admission, IV ceftriaxone (or cefotaxime), eye irrigation, and treat parents",
-"Adenovirus; supportive",
-"Staph; topical chloramphenicol"
+"Chemical conjunctivitis: reassure",
+"Gonococcus: admit for IV ceftriaxone and irrigation",
+"Adenovirus: supportive care only",
+"Staphylococcus: topical chloramphenicol"
 ],
 "a": 1,
 "w": [
@@ -435,7 +435,7 @@ null,
 "Day-3 hyperacute purulent conjunctivitis is gonococcal until proven otherwise.",
 "Inadequate if gonococcal."
 ],
-"e": "Gonococcal ophthalmia neonatorum presents in days 2–5 and can rapidly perforate the cornea. Chlamydia presents later (days 5–14), treated with oral azithromycin or erythromycin. Rosen's describes gonococcal conjunctivitis.",
+"e": "Gonococcal ophthalmia neonatorum presents in days 2–5 and can rapidly perforate the cornea. Chlamydia presents later (days 5–14), treated with oral azithromycin or erythromycin. Rosen's describes gonococcal conjunctivitis. Key point: Neisseria gonorrhoeae: urgent admission, IV ceftriaxone (or cefotaxime), eye irrigation, and treat parents.",
 "p": [
 "Hyperacute purulent conjunctivitis = gonococcus."
 ],
@@ -454,9 +454,9 @@ null,
 ],
 "q": "A patient with rheumatoid arthritis has a deep boring eye pain that wakes them at night and a violaceous red eye. Redness doesn't blanch with phenylephrine. What is this?",
 "o": [
-"Episcleritis",
-"Scleritis: urgent ophthalmology (systemic therapy)",
-"Conjunctivitis",
+"Episcleritis: topical lubricants",
+"Scleritis: urgent ophthalmology",
+"Allergic conjunctivitis",
 "Subconjunctival haemorrhage"
 ],
 "a": 1,
@@ -486,10 +486,10 @@ null,
 ],
 "q": "Which eyelid laceration should be referred to ophthalmology rather than closed in ED?",
 "o": [
-"Superficial horizontal laceration",
-"Laceration involving the medial lid margin near the canaliculus, the lid margin itself, or with fat prolapse",
-"Small eyebrow laceration",
-"Superficial upper lid laceration"
+"A superficial horizontal skin laceration",
+"One involving the lid margin or canaliculus",
+"A small eyebrow laceration",
+"A superficial upper lid skin laceration"
 ],
 "a": 1,
 "w": [
@@ -498,7 +498,7 @@ null,
 "Can be closed in ED.",
 "Can be closed in ED."
 ],
-"e": "Lacerations through the lid margin, canaliculus or levator need specialist repair. Fat in the wound means orbital septum violation. Rosen's covers lid lacerations. Always exclude globe injury.",
+"e": "Lacerations through the lid margin, canaliculus or levator need specialist repair. Fat in the wound means orbital septum violation. Rosen's covers lid lacerations. Always exclude globe injury. Key point: Laceration involving the medial lid margin near the canaliculus, the lid margin itself, or with fat prolapse.",
 "p": [
 "Medial lid laceration = check the tear duct."
 ],
@@ -518,10 +518,10 @@ null,
 ],
 "q": "In the swinging flashlight test, both pupils dilate when the light moves to the right eye. What does this mean?",
 "o": [
-"Right oculomotor palsy",
-"Right relative afferent pupillary defect (optic nerve or extensive retinal disease)",
-"Normal",
-"Horner's syndrome"
+"Right oculomotor (third) nerve palsy",
+"Right relative afferent pupillary defect",
+"A normal, symmetrical pupil response",
+"Right-sided Horner's syndrome"
 ],
 "a": 1,
 "w": [
@@ -530,7 +530,7 @@ null,
 "Both pupils dilating when light moves to one eye is abnormal.",
 "Horner's causes miosis and ptosis, not an RAPD."
 ],
-"e": "RAPD (Marcus Gunn pupil) suggests optic neuritis, CRAO, ischaemic optic neuropathy, large retinal detachment or optic nerve trauma. Rosen's describes RAPD in eye examination.",
+"e": "RAPD (Marcus Gunn pupil) suggests optic neuritis, CRAO, ischaemic optic neuropathy, large retinal detachment or optic nerve trauma. Rosen's describes RAPD in eye examination. Key point: Right relative afferent pupillary defect (optic nerve or extensive retinal disease).",
 "p": [
 "Cataract and vitreous haemorrhage don't usually cause RAPD."
 ],
@@ -551,9 +551,9 @@ null,
 "q": "A 68-year-old had 5 minutes of painless monocular vision loss 'like a curtain coming down', now resolved. What is the management?",
 "o": [
 "Reassure, as vision has fully recovered",
-"Treat as TIA: urgent stroke work-up including carotid imaging, ECG and antiplatelet therapy",
-"Glasses check",
-"MRI orbits only"
+"Treat as a TIA: urgent stroke work-up",
+"Optometry review for new glasses",
+"MRI of the orbits only"
 ],
 "a": 1,
 "w": [
@@ -562,7 +562,7 @@ null,
 "Doesn't address the stroke risk.",
 "Doesn't address embolic source."
 ],
-"e": "Transient monocular vision loss is a retinal TIA, often from carotid emboli. Rosen's lists amaurosis fugax with retinal vascular disease. Consider GCA in older patients (check ESR/CRP).",
+"e": "Transient monocular vision loss is a retinal TIA, often from carotid emboli. Rosen's lists amaurosis fugax with retinal vascular disease. Consider GCA in older patients (check ESR/CRP). Key point: Treat as TIA: urgent stroke work-up including carotid imaging, ECG and antiplatelet therapy.",
 "p": [
 "Retinal TIA = brain TIA."
 ],
@@ -615,10 +615,10 @@ null,
 ],
 "q": "What is first-line management of anterior epistaxis?",
 "o": [
-"Ice to the back of the neck",
-"Sit forward and compress the soft part of the nose for 10–15 minutes; then topical vasoconstrictor and cautery of a visible bleeding point (one side only)",
-"Posterior pack",
-"Tilt head back"
+"An ice pack to the back of the neck",
+"Sit forward and pinch the soft nose",
+"Insert a posterior nasal pack early",
+"Tilt the head back and pinch the bridge"
 ],
 "a": 1,
 "w": [
@@ -627,7 +627,7 @@ null,
 "For posterior bleeding.",
 "Blood is swallowed, causing vomiting and aspiration."
 ],
-"e": "Most epistaxis is from Kiesselbach's plexus (Little's area). Rosen's describes compression, silver nitrate cautery and anterior packing (nasal tampon). Avoid bilateral septal cautery (perforation risk). Address anticoagulants and BP.",
+"e": "Most epistaxis is from Kiesselbach's plexus (Little's area). Rosen's describes compression, silver nitrate cautery and anterior packing (nasal tampon). Avoid bilateral septal cautery (perforation risk). Address anticoagulants and BP. Key point: Sit forward and compress the soft part of the nose for 10–15 minutes; then topical vasoconstrictor and cautery of a visible bleeding point (one side only).",
 "p": [
 "Cauterise one side of the septum only."
 ],
@@ -647,9 +647,9 @@ null,
 ],
 "q": "After a nasal injury, there's a boggy purple swelling of the nasal septum. What is the management?",
 "o": [
-"Review in 1 week",
-"Incision and drainage, packing to prevent reaccumulation, antibiotics, and ENT follow-up",
-"Ice packs only",
+"Review in 1 week once swelling settles",
+"Incision and drainage, packing and antibiotics",
+"Ice packs and analgesia only",
 "Reduce the nasal fracture now"
 ],
 "a": 1,
@@ -659,7 +659,7 @@ null,
 "Ice alone won't drain a haematoma, which risks septal necrosis.",
 "Fracture reduction can wait. The haematoma needs drainage now."
 ],
-"e": "Untreated septal haematoma causes avascular necrosis of cartilage, septal abscess and saddle nose deformity. Rosen's notes septal haematoma needs to be sought in all nasal trauma.",
+"e": "Untreated septal haematoma causes avascular necrosis of cartilage, septal abscess and saddle nose deformity. Rosen's notes septal haematoma needs to be sought in all nasal trauma. Key point: Incision and drainage, packing to prevent reaccumulation, antibiotics, and ENT follow-up.",
 "p": [
 "Always look inside the nose after nasal trauma."
 ],
@@ -679,9 +679,9 @@ null,
 ],
 "q": "A rugby player has a fluctuant swelling of the anterior pinna after a tackle. What is the management?",
 "o": [
-"Ice only",
-"Drainage (aspiration or incision) and a compressive dressing; review in 24 h to prevent reaccumulation",
-"Antibiotics only",
+"Ice packs and review in 24 hours",
+"Drain it and apply a pressure dressing",
+"Oral flucloxacillin for 7 days",
 "Ice and analgesia; review in a week"
 ],
 "a": 1,
@@ -691,7 +691,7 @@ null,
 "Doesn't treat haematoma.",
 "Undrained haematoma leads to cauliflower ear."
 ],
-"e": "Blood separates perichondrium from cartilage, causing necrosis and fibrosis ('cauliflower ear'). Rosen's describes this injury. Drain promptly (within 7 days).",
+"e": "Blood separates perichondrium from cartilage, causing necrosis and fibrosis ('cauliflower ear'). Rosen's describes this injury. Drain promptly (within 7 days). Key point: Drainage (aspiration or incision) and a compressive dressing; review in 24 h to prevent reaccumulation.",
 "p": [
 "Compression after drainage is key."
 ],
@@ -711,9 +711,9 @@ null,
 ],
 "q": "A patient has an isolated nasal fracture with deformity, no septal haematoma and no other injury. What is appropriate?",
 "o": [
-"CT face",
-"Analgesia, ice, and ENT review in 5–7 days (once swelling subsides) for possible closed reduction",
-"Immediate reduction in all",
+"CT facial bones in ED",
+"Analgesia, ice and ENT review in 5–7 days",
+"Immediate open reduction",
 "Immediate closed reduction in ED"
 ],
 "a": 1,
@@ -723,7 +723,7 @@ null,
 "Swelling makes assessment difficult.",
 "Swelling obscures alignment. Reduction is best at 5–10 days once swelling settles."
 ],
-"e": "Rosen's notes nasal fractures are a clinical diagnosis; imaging rarely changes management. Closed reduction is best within about 2 weeks. CSF rhinorrhoea or other facial fractures need further imaging.",
+"e": "Rosen's notes nasal fractures are a clinical diagnosis; imaging rarely changes management. Closed reduction is best within about 2 weeks. CSF rhinorrhoea or other facial fractures need further imaging. Key point: Analgesia, ice, and ENT review in 5–7 days (once swelling subsides) for possible closed reduction.",
 "p": [
 "Check for septal haematoma before discharge."
 ],
@@ -743,10 +743,10 @@ null,
 ],
 "q": "An elderly diabetic has severe otalgia, granulation tissue in the ear canal and a new facial nerve palsy. What is the diagnosis?",
 "o": [
-"Simple otitis externa",
-"Necrotising (malignant) otitis externa: Pseudomonas skull-base osteomyelitis; IV anti-pseudomonal antibiotics, CT/MRI, ENT",
-"Bell's palsy",
-"Cholesteatoma"
+"Simple otitis externa: topical drops and wick",
+"Necrotising otitis externa: IV antibiotics",
+"Bell's palsy: oral prednisolone",
+"Cholesteatoma: outpatient ENT review"
 ],
 "a": 1,
 "w": [
@@ -755,7 +755,7 @@ null,
 "Ear findings suggest infection.",
 "Possible, but this presentation is infective."
 ],
-"e": "Rosen's describes malignant otitis externa in diabetic and immunocompromised patients. Facial nerve palsy is the most common cranial nerve involvement.",
+"e": "Rosen's describes malignant otitis externa in diabetic and immunocompromised patients. Facial nerve palsy is the most common cranial nerve involvement. Key point: Necrotising (malignant) otitis externa: Pseudomonas skull-base osteomyelitis; IV anti-pseudomonal antibiotics, CT/MRI, ENT.",
 "p": [
 "Diabetic + severe ear pain + granulation = skull-base osteomyelitis."
 ],
@@ -777,8 +777,8 @@ null,
 "q": "A child with recent otitis media has postauricular swelling and erythema with the pinna pushed forward. What is the management?",
 "o": [
 "Oral amoxicillin and GP review",
-"Admit for IV antibiotics, CT temporal bones (intracranial complications), ENT review",
-"Warm compress",
+"Admit for IV antibiotics, CT and ENT review",
+"Warm compresses and analgesia",
 "Topical antibiotic drops and GP review"
 ],
 "a": 1,
@@ -788,7 +788,7 @@ null,
 "A warm compress doesn't treat mastoiditis.",
 "Topical drops don't treat mastoiditis."
 ],
-"e": "Mastoiditis (Rosen's) can cause subperiosteal abscess, meningitis, sinus thrombosis and brain abscess. Cultures and possibly surgery.",
+"e": "Mastoiditis (Rosen's) can cause subperiosteal abscess, meningitis, sinus thrombosis and brain abscess. Cultures and possibly surgery. Key point: Admit for IV antibiotics, CT temporal bones (intracranial complications), ENT review.",
 "p": [
 "Protruding ear = mastoiditis."
 ],
@@ -808,10 +808,10 @@ null,
 ],
 "q": "A swimmer has a painful swollen ear canal with debris and pain on tragal pressure. The canal is too swollen for drops to enter. What is the management?",
 "o": [
-"Oral antibiotics",
-"Aural toilet, wick insertion and topical antibiotic–steroid drops; keep the ear dry",
-"Syringe the ear",
-"Oral antibiotics alone"
+"Oral flucloxacillin 500 mg four times daily",
+"Aural toilet, a wick and steroid–antibiotic drops",
+"Syringe the ear canal with warm water",
+"Oral amoxicillin alone"
 ],
 "a": 1,
 "w": [
@@ -820,7 +820,7 @@ null,
 "Syringing is painful and risks spreading infection.",
 "Oral antibiotics are less effective than topical therapy with a wick."
 ],
-"e": "Rosen's describes otitis externa management. If the tympanic membrane is perforated, use non-ototoxic drops (e.g. ciprofloxacin). Topical therapy is first line.",
+"e": "Rosen's describes otitis externa management. If the tympanic membrane is perforated, use non-ototoxic drops (e.g. ciprofloxacin). Topical therapy is first line. Key point: Aural toilet, wick insertion and topical antibiotic–steroid drops; keep the ear dry.",
 "p": [
 "Wick if the canal is too swollen."
 ],
@@ -841,10 +841,10 @@ null,
 ],
 "q": "A child has a button battery in the nostril. What is the management?",
 "o": [
-"Review in clinic",
-"Urgent removal: electrochemical injury causes septal necrosis and perforation within hours",
-"Irrigate",
-"Leave to fall out"
+"Review in ENT clinic",
+"Urgent removal",
+"Saline irrigation",
+"Leave it to fall out"
 ],
 "a": 1,
 "w": [
@@ -853,7 +853,7 @@ null,
 "Irrigation may worsen electrochemical injury.",
 "Button batteries cause necrosis within hours."
 ],
-"e": "Rosen's notes button batteries cause injury anywhere in the body. For nasal foreign bodies in children, positive pressure ('parent's kiss') is a non-invasive first option. Live insects in the ear: kill with lignocaine or oil, then remove.",
+"e": "Rosen's notes button batteries cause injury anywhere in the body. For nasal foreign bodies in children, positive pressure ('parent's kiss') is a non-invasive first option. Live insects in the ear: kill with lignocaine or oil, then remove. Key point: Urgent removal: electrochemical injury causes septal necrosis and perforation within hours.",
 "p": [
 "Batteries in any orifice = urgent removal."
 ],
@@ -874,8 +874,8 @@ null,
 ],
 "q": "A 3-year-old has fever, neck stiffness (reluctant to extend the neck), drooling and muffled voice. Lateral neck X-ray shows widened prevertebral soft tissue. What is the diagnosis?",
 "o": [
-"Meningitis",
-"Retropharyngeal abscess: CT with contrast, IV antibiotics and ENT drainage",
+"Bacterial meningitis",
+"Retropharyngeal abscess",
 "Croup",
 "Tonsillitis"
 ],
@@ -886,7 +886,7 @@ null,
 "Croup has a barking cough, not neck stiffness and drooling.",
 "Tonsillitis doesn't cause neck stiffness with a muffled voice."
 ],
-"e": "Rosen's describes retropharyngeal abscess, most common in young children. Complications: airway obstruction, mediastinitis, carotid erosion, rupture and aspiration. Get an airway expert early.",
+"e": "Rosen's describes retropharyngeal abscess, most common in young children. Complications: airway obstruction, mediastinitis, carotid erosion, rupture and aspiration. Get an airway expert early. Key point: Retropharyngeal abscess: CT with contrast, IV antibiotics and ENT drainage.",
 "p": [
 "Neck extension pain + fever in a toddler: think retropharyngeal."
 ],
@@ -906,10 +906,10 @@ null,
 ],
 "q": "An adult has 5 days of nasal congestion, purulent discharge and facial pain, with no red flags. What is appropriate?",
 "o": [
-"Amoxicillin–clavulanate for all",
-"Symptomatic care (saline irrigation, analgesia, intranasal steroid); antibiotics only if symptoms last more than 10 days, worsen after improving, or are severe",
-"CT sinuses",
-"IV antibiotics"
+"Amoxicillin–clavulanate for every patient",
+"Symptomatic care; antibiotics only if prolonged",
+"CT sinuses to confirm the diagnosis",
+"IV antibiotics and ENT admission"
 ],
 "a": 1,
 "w": [
@@ -918,7 +918,7 @@ null,
 "Not needed for uncomplicated sinusitis.",
 "Uncomplicated sinusitis doesn't need IV antibiotics."
 ],
-"e": "Red flags include periorbital swelling, visual change, severe headache, neurological signs, and frontal swelling (Pott's puffy tumour). These suggest orbital or intracranial spread and need CT and IV antibiotics. Rosen's covers rhinosinusitis.",
+"e": "Red flags include periorbital swelling, visual change, severe headache, neurological signs, and frontal swelling (Pott's puffy tumour). These suggest orbital or intracranial spread and need CT and IV antibiotics. Rosen's covers rhinosinusitis. Key point: Symptomatic care (saline irrigation, analgesia, intranasal steroid); antibiotics only if symptoms last more than 10 days, worsen after improving, or are severe.",
 "p": [
 "Periorbital swelling with sinusitis = orbital cellulitis until proven otherwise."
 ],
@@ -940,9 +940,9 @@ null,
 "q": "A 10-year-old Aboriginal child in remote Northern Territory has sore throat. What is recommended?",
 "o": [
 "No antibiotics unless a rapid strep test is positive",
-"Treat empirically for Group A strep (e.g. benzathine penicillin G IM or oral penicillin for 10 days) to prevent acute rheumatic fever",
-"Clinic review in 1 week",
-"Azithromycin 1 day"
+"Empirical penicillin to prevent rheumatic fever",
+"Clinic review in 1 week if still sore",
+"Azithromycin for 1 day"
 ],
 "a": 1,
 "w": [
@@ -951,7 +951,7 @@ null,
 "Waiting delays treatment needed to prevent rheumatic fever.",
 "Penicillin is first-line."
 ],
-"e": "Australia has some of the highest rates of acute rheumatic fever and rheumatic heart disease, among Aboriginal and Torres Strait Islander people. The RHDAustralia guideline recommends treating sore throat in high-risk populations. Rosen's describes rheumatic fever prevention with streptococcal pharyngitis treatment.",
+"e": "Australia has some of the highest rates of acute rheumatic fever and rheumatic heart disease, among Aboriginal and Torres Strait Islander people. The RHDAustralia guideline recommends treating sore throat in high-risk populations. Rosen's describes rheumatic fever prevention with streptococcal pharyngitis treatment. Key point: Treat empirically for Group A strep (e.g. benzathine penicillin G IM or oral penicillin for 10 days) to prevent acute rheumatic fever.",
 "p": [
 "Context changes management."
 ],
@@ -972,9 +972,9 @@ null,
 ],
 "q": "An 18-year-old with infectious mononucleosis plays contact sport. What advice?",
 "o": [
-"Return immediately",
-"Avoid contact sport for at least 3–4 weeks from symptom onset (splenic rupture risk)",
-"Antibiotics needed",
+"Return to sport immediately if he feels well",
+"Avoid contact sport for at least 3–4 weeks",
+"Oral amoxicillin before returning to sport",
 "Avoid all exercise for 6 months"
 ],
 "a": 1,
@@ -984,7 +984,7 @@ null,
 "Viral; amoxicillin may cause a rash.",
 "Excessive. Splenic rupture risk falls after 3–4 weeks."
 ],
-"e": "Rosen's notes splenic rupture is a rare but serious complication of EBV infection. Steroids are reserved for airway compromise or severe complications. Amoxicillin commonly causes a maculopapular rash in EBV.",
+"e": "Rosen's notes splenic rupture is a rare but serious complication of EBV infection. Steroids are reserved for airway compromise or severe complications. Amoxicillin commonly causes a maculopapular rash in EBV. Key point: Avoid contact sport for at least 3–4 weeks from symptom onset (splenic rupture risk).",
 "p": [
 "LUQ pain in mono = splenic rupture until proven otherwise."
 ],
@@ -1005,9 +1005,9 @@ null,
 "q": "A patient with a tracheostomy (patent upper airway) is in respiratory distress. A suction catheter won't pass. What is next?",
 "o": [
 "Insert a smaller tube via the stoma immediately",
-"Remove the inner cannula; if no improvement, deflate the cuff; if still obstructed, remove the tracheostomy tube and oxygenate via face and stoma; then attempt reinsertion or oral intubation",
-"Cricothyroidotomy",
-"Bag via the trache only"
+"Remove the inner cannula, then deflate the cuff",
+"Perform a surgical cricothyroidotomy",
+"Bag forcefully via the tracheostomy only"
 ],
 "a": 1,
 "w": [
@@ -1016,7 +1016,7 @@ null,
 "A cric isn't first-line. The upper airway is patent.",
 "Bagging via a blocked tube won't ventilate."
 ],
-"e": "National Tracheostomy Safety Project algorithm. Apply oxygen to face and stoma. Distinguish a laryngectomy patient (neck breather only; oral intubation impossible). Rosen's discusses tracheostomy complications.",
+"e": "National Tracheostomy Safety Project algorithm. Apply oxygen to face and stoma. Distinguish a laryngectomy patient (neck breather only; oral intubation impossible). Rosen's discusses tracheostomy complications. Key point: Remove the inner cannula; if no improvement, deflate the cuff; if still obstructed, remove the tracheostomy tube and oxygenate via face and stoma; then attempt reinsertion or oral intubation.",
 "p": [
 "Check the bedhead sign: tracheostomy or laryngectomy?"
 ],
@@ -1037,10 +1037,10 @@ null,
 ],
 "q": "An 11-year-old knocked out a permanent incisor 20 minutes ago. What is the best management?",
 "o": [
-"Scrub the root and keep dry",
-"Hold by the crown, rinse briefly with saline (don't scrub), reimplant immediately, splint, and dental follow-up; store in milk or saline if can't reimplant",
-"Discard",
-"Reimplant a primary tooth too"
+"Scrub the root clean and keep it dry",
+"Hold the crown, rinse briefly, reimplant now",
+"Discard the tooth and refer for an implant",
+"Store it in tap water for the dentist"
 ],
 "a": 1,
 "w": [
@@ -1049,7 +1049,7 @@ null,
 "Reimplantation can save the tooth.",
 "Primary teeth aren't reimplanted."
 ],
-"e": "Rosen's describes dental avulsion. Success depends on time out of mouth and periodontal ligament viability. Give tetanus and consider antibiotics.",
+"e": "Rosen's describes dental avulsion. Success depends on time out of mouth and periodontal ligament viability. Give tetanus and consider antibiotics. Key point: Hold by the crown, rinse briefly with saline (don't scrub), reimplant immediately, splint, and dental follow-up; store in milk or saline if can't reimplant.",
 "p": [
 "Primary teeth: don't reimplant."
 ],
@@ -1070,9 +1070,9 @@ null,
 "q": "A fractured tooth shows a pink blush (bleeding point) at the fracture. What does this mean?",
 "o": [
 "Enamel-only fracture",
-"Pulp exposure (Ellis III): cover and arrange urgent dental review",
-"Normal",
-"Root fracture"
+"Pulp exposure",
+"A normal finding",
+"A root fracture"
 ],
 "a": 1,
 "w": [
@@ -1081,7 +1081,7 @@ null,
 "A pink blush is abnormal.",
 "Root fractures aren't visible on the crown."
 ],
-"e": "Ellis classification (Rosen's): I enamel, II dentin (yellow), III pulp (pink or blood). Cover dentin and pulp exposures and refer for dental care.",
+"e": "Ellis classification (Rosen's): I enamel, II dentin (yellow), III pulp (pink or blood). Cover dentin and pulp exposures and refer for dental care. Key point: Pulp exposure (Ellis III): cover and arrange urgent dental review.",
 "p": [
 "Pink = pulp."
 ],
@@ -1100,10 +1100,10 @@ null,
 ],
 "q": "Three days after a molar extraction, a patient has severe pain and a foul taste. The socket is empty with exposed bone. What is the treatment?",
 "o": [
-"IV antibiotics",
-"Irrigation and packing (e.g. medicated dressing), analgesia, dental follow-up",
-"Re-extraction",
-"Oral antibiotics and review in a week"
+"IV antibiotics and admission",
+"Irrigation and a medicated dressing",
+"Re-extraction of the socket",
+"Oral antibiotics, review in a week"
 ],
 "a": 1,
 "w": [
@@ -1112,7 +1112,7 @@ null,
 "Re-extraction isn't indicated.",
 "Alveolar osteitis isn't primarily infective. It needs irrigation and packing."
 ],
-"e": "Dry socket (Rosen's): loss of clot from the socket. Dental block helps analgesia.",
+"e": "Dry socket (Rosen's): loss of clot from the socket. Dental block helps analgesia. Key point: Irrigation and packing (e.g. medicated dressing), analgesia, dental follow-up.",
 "p": [
 "Day 2–4 after extraction is typical."
 ],
@@ -1131,10 +1131,10 @@ null,
 ],
 "q": "After yawning, a patient can't close their mouth. The jaw is open and protruded. What is the management?",
 "o": [
-"CT before anything",
-"Manual reduction: thumbs (wrapped) on the lower molars pressing downward and backward, with sedation or muscle relaxation if needed",
-"Surgery",
-"Wire jaw shut"
+"CT before any attempt at reduction",
+"Manual reduction, pressing down and back",
+"Surgical reduction in theatre",
+"Wire the jaw shut"
 ],
 "a": 1,
 "w": [
@@ -1143,7 +1143,7 @@ null,
 "Most dislocations reduce manually.",
 "Wiring isn't indicated acutely."
 ],
-"e": "Rosen's describes anterior TMJ dislocation and reduction techniques. The syringe technique (patient bites on a syringe and rolls it) is an alternative. Advise limiting mouth opening afterwards.",
+"e": "Rosen's describes anterior TMJ dislocation and reduction techniques. The syringe technique (patient bites on a syringe and rolls it) is an alternative. Advise limiting mouth opening afterwards. Key point: Manual reduction: thumbs (wrapped) on the lower molars pressing downward and backward, with sedation or muscle relaxation if needed.",
 "p": [
 "Protect your thumbs."
 ],
@@ -1298,10 +1298,10 @@ null,
 ],
 "q": "A cockroach is alive in a patient's ear canal. What is the first step?",
 "o": [
-"Forceps removal while alive",
-"Kill the insect with lignocaine or mineral oil, then remove (irrigation or forceps) and inspect the TM",
-"Syringe with hot water",
-"Leave it"
+"Remove it with forceps while alive",
+"Kill it with lignocaine or oil first",
+"Syringe the canal with hot water",
+"Leave it to crawl out on its own"
 ],
 "a": 1,
 "w": [
@@ -1310,7 +1310,7 @@ null,
 "Hot water risks burns.",
 "A live insect causes pain and canal injury."
 ],
-"e": "Rosen's describes ear foreign body removal. Avoid irrigation for organic material that swells (seeds) or button batteries, and if the TM is perforated.",
+"e": "Rosen's describes ear foreign body removal. Avoid irrigation for organic material that swells (seeds) or button batteries, and if the TM is perforated. Key point: Kill the insect with lignocaine or mineral oil, then remove (irrigation or forceps) and inspect the TM.",
 "p": [
 "Kill it before you remove it."
 ],
@@ -1329,10 +1329,10 @@ null,
 ],
 "q": "A patient has a painful, red, tender swelling at the eyelid margin with a pustule at a lash follicle. What is the diagnosis and initial management?",
 "o": [
-"Chalazion; incision and curettage today",
-"External hordeolum (stye): warm compresses and lid hygiene; antibiotics only if spreading cellulitis",
-"Basal cell carcinoma",
-"Orbital cellulitis"
+"Chalazion: incision and curettage today",
+"Stye: warm compresses and lid hygiene",
+"Basal cell carcinoma: refer",
+"Orbital cellulitis: IV antibiotics"
 ],
 "a": 1,
 "w": [
@@ -1341,7 +1341,7 @@ null,
 "Usually painless, chronic.",
 "No restricted eye movement or proptosis."
 ],
-"e": "Rosen's describes hordeolum (acute staphylococcal infection of a lash follicle or meibomian gland) and chalazion (chronic granulomatous lump). Most resolve with warm compresses. A recurrent chalazion in the same location in an older patient needs biopsy to exclude sebaceous carcinoma.",
+"e": "Rosen's describes hordeolum (acute staphylococcal infection of a lash follicle or meibomian gland) and chalazion (chronic granulomatous lump). Most resolve with warm compresses. A recurrent chalazion in the same location in an older patient needs biopsy to exclude sebaceous carcinoma. Key point: External hordeolum (stye): warm compresses and lid hygiene; antibiotics only if spreading cellulitis.",
 "p": [
 "Recurrent 'chalazion' in the same spot: think malignancy."
 ],

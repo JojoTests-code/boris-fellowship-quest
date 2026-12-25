@@ -11,11 +11,11 @@
 ],
 "q": "A 78-year-old presents 2 hours after sudden right hemiparesis and aphasia (NIHSS 12). Non-contrast CT shows no haemorrhage. Which statement about IV thrombolysis is correct?",
 "o": [
-"Age over 80 is an absolute contraindication",
-"BP must be lowered to < 185/110 mmHg before lysis and kept < 180/105 mmHg for 24 hours afterwards",
-"A dose of apixaban 6 hours ago does not matter",
-"CT perfusion is mandatory before lysis within 4.5 hours",
-"A capillary glucose of 2.4 mmol/L can be ignored if the deficit is typical"
+"Age over 80 years is an absolute contraindication to thrombolysis",
+"BP must be under 185/110 before lysis and under 180/105 for 24 hours",
+"A dose of apixaban 6 hours ago doesn't affect eligibility for lysis",
+"CT perfusion is mandatory before lysis even within 4.5 hours",
+"A glucose of 2.4 mmol/L can be ignored if the deficit is typical"
 ],
 "a": 1,
 "w": [
@@ -25,7 +25,7 @@ null,
 "Non-contrast CT is sufficient within 4.5 hours; perfusion imaging is used for later or wake-up presentations and for thrombectomy selection.",
 "Hypoglycaemia is a classic stroke mimic and must be corrected and the patient reassessed before thrombolysis."
 ],
-"e": "The Australian and NZ Living Stroke Guidelines recommend IV thrombolysis within 4.5 hours of onset for eligible patients. Tenecteplase 0.25 mg/kg (max 25 mg) single bolus is now recommended in Australia as an alternative to (and is widely replacing) alteplase 0.9 mg/kg. BP must be < 185/110 before and < 180/105 for 24 hours after. Check glucose. With NIHSS 12 and aphasia, also get a CT angiogram for large vessel occlusion; this must not delay lysis.",
+"e": "The Australian and NZ Living Stroke Guidelines recommend IV thrombolysis within 4.5 hours of onset for eligible patients. Tenecteplase 0.25 mg/kg (max 25 mg) single bolus is now recommended in Australia as an alternative to (and is widely replacing) alteplase 0.9 mg/kg. BP must be < 185/110 before and < 180/105 for 24 hours after. Check glucose. With NIHSS 12 and aphasia, also get a CT angiogram for large vessel occlusion; this must not delay lysis. Key point: BP must be lowered to < 185/110 mmHg before lysis and kept < 180/105 mmHg for 24 hours afterwards.",
 "p": [
 "Door-to-needle target is under 60 minutes; lysis is not delayed for CTA or bloods unless coagulopathy is suspected.",
 "Watch for orolingual angioedema after lysis, especially with ACE inhibitors."
@@ -174,11 +174,11 @@ null,
 ],
 "q": "A 70 kg man continues to seize after two appropriately dosed benzodiazepines. Which second-line agent and dose is appropriate?",
 "o": [
-"Levetiracetam 60 mg/kg IV (max 4500 mg) over about 10 minutes",
+"Levetiracetam 60 mg/kg IV (max 4500 mg)",
 "Phenytoin 5 mg/kg IV over 5 minutes",
-"Levetiracetam 500 mg IV",
-"Sodium valproate 10 mg/kg IV",
-"Third dose of midazolam then wait 20 minutes"
+"Levetiracetam 500 mg IV over 10 minutes",
+"Sodium valproate 10 mg/kg IV over 5 minutes",
+"A third dose of midazolam, then wait 20 minutes"
 ],
 "a": 0,
 "w": [
@@ -188,7 +188,7 @@ null,
 "The valproate loading dose is 40 mg/kg (max 3000 mg); avoid it in pregnancy and liver disease.",
 "Benzodiazepine-refractory status needs a second-line agent now; delays increase refractoriness."
 ],
-"e": "ESETT (NEJM 2019) found levetiracetam (60 mg/kg, max 4500 mg), fosphenytoin (20 mg PE/kg) and valproate (40 mg/kg, max 3000 mg) similarly effective (about 45–47% cessation) for benzodiazepine-refractory convulsive status. Choose based on comorbidities: levetiracetam is easy and safe. If seizures continue (refractory status), proceed to anaesthetic agents (midazolam, propofol or thiopentone infusion) with intubation and EEG monitoring. Always check glucose and consider eclampsia, toxins (isoniazid → pyridoxine), hyponatraemia and infection.",
+"e": "ESETT (NEJM 2019) found levetiracetam (60 mg/kg, max 4500 mg), fosphenytoin (20 mg PE/kg) and valproate (40 mg/kg, max 3000 mg) similarly effective (about 45–47% cessation) for benzodiazepine-refractory convulsive status. Choose based on comorbidities: levetiracetam is easy and safe. If seizures continue (refractory status), proceed to anaesthetic agents (midazolam, propofol or thiopentone infusion) with intubation and EEG monitoring. Always check glucose and consider eclampsia, toxins (isoniazid → pyridoxine), hyponatraemia and infection. Key point: Levetiracetam 60 mg/kg IV (max 4500 mg) over about 10 minutes.",
 "p": [
 "First-line benzodiazepine: midazolam 10 mg IM (≥ 40 kg) is as good as or better than IV lorazepam if access is delayed (RAMPART).",
 "Non-convulsive status: suspect it if consciousness doesn't recover; get an EEG."
@@ -363,11 +363,11 @@ null,
 ],
 "q": "A 30-year-old with a high-speed MVA has a pelvic fracture and SBP 85 mmHg, injured 90 minutes ago. What is the correct tranexamic acid regimen?",
 "o": [
-"2 g IV only if more than 3 hours have passed since injury",
-"1 g IV over 10 minutes, then 1 g over 8 hours (given within 3 hours of injury)",
-"1 g orally",
-"TXA is contraindicated in pelvic fracture",
-"10 mg/kg IV after the massive transfusion protocol is complete"
+"2 g IV bolus, but only once 3 hours have passed",
+"1 g IV over 10 minutes, then 1 g over 8 hours",
+"1 g orally now, repeated 8-hourly for 24 hours",
+"None: TXA is contraindicated in pelvic fracture",
+"10 mg/kg IV after the transfusion protocol ends"
 ],
 "a": 1,
 "w": [
@@ -523,11 +523,11 @@ null,
 ],
 "q": "A 22-year-old with blunt chest trauma loses output in the resus bay (PEA). Ultrasound shows no pericardial effusion. Which approach best reflects traumatic cardiac arrest management?",
 "o": [
-"Standard ALS with adrenaline every 3–5 minutes and chest compressions as the priority",
-"Simultaneously address reversible causes: airway and oxygenation, bilateral finger thoracostomies, rapid blood product volume replacement, and haemorrhage control; compressions and adrenaline are lower priorities",
-"Cease resuscitation immediately, as blunt traumatic arrest is always futile",
-"Resuscitative thoracotomy is first-line in all blunt arrests",
-"Needle decompression on one side only, then reassess for 10 minutes"
+"Standard ALS with adrenaline every 3–5 minutes and chest compressions as the main priority",
+"Treat reversible causes together: oxygenation, finger thoracostomies, blood, haemorrhage control",
+"Cease resuscitation immediately, because blunt traumatic cardiac arrest is always futile",
+"Resuscitative thoracotomy as the first-line intervention in all blunt traumatic arrests",
+"Needle decompression of one side only, then reassess the rhythm after 10 minutes of CPR"
 ],
 "a": 1,
 "w": [
@@ -537,7 +537,7 @@ null,
 "Thoracotomy in blunt trauma has very poor outcomes and is reserved for specific circumstances (e.g., arrest within minutes with tamponade, or in specialised centres).",
 "Bilateral decompression (finger thoracostomy preferred in ventilated patients) is recommended; needles often fail."
 ],
-"e": "The ANZCOR and ERC traumatic cardiac arrest algorithms prioritise the reversible 'HOTT' causes: Hypovolaemia (blood products, haemorrhage control including pelvic binder, REBOA or aortic compression), Oxygenation (airway, ventilation), Tension pneumothorax (bilateral thoracostomy), Tamponade (thoracotomy or pericardiotomy in penetrating trauma). Chest compressions and adrenaline should not delay these. POCUS helps identify cardiac activity and tamponade.",
+"e": "The ANZCOR and ERC traumatic cardiac arrest algorithms prioritise the reversible 'HOTT' causes: Hypovolaemia (blood products, haemorrhage control including pelvic binder, REBOA or aortic compression), Oxygenation (airway, ventilation), Tension pneumothorax (bilateral thoracostomy), Tamponade (thoracotomy or pericardiotomy in penetrating trauma). Chest compressions and adrenaline should not delay these. POCUS helps identify cardiac activity and tamponade. Key point: Simultaneously address reversible causes: airway and oxygenation, bilateral finger thoracostomies, rapid blood product volume replacement, and haemorrhage control; compressions and adrenaline are lower priorities.",
 "p": [
 "Finger thoracostomy beats needle decompression in a ventilated patient.",
 "Penetrating trauma with tamponade: resuscitative thoracotomy within the time window has the best salvage rates."
@@ -559,11 +559,11 @@ null,
 ],
 "q": "A 35-year-old is intubated after a severe TBI (GCS 6 pre-intubation, no signs of herniation). Which physiological target is most appropriate in the ED?",
 "o": [
-"PaCO2 25–30 mmHg routinely",
-"SBP ≥ 110 mmHg (age 15–49 years), SpO2 > 94%, PaCO2 35–40 mmHg, head up 30° and neutral neck",
-"Hypotonic fluids to reduce sodium",
-"Target temperature 33 °C",
-"Glucose 3–5 mmol/L"
+"PaCO2 25–30 mmHg routinely, with SBP above 90 mmHg",
+"SBP ≥ 110, SpO2 > 94%, PaCO2 35–40 mmHg, head up 30°",
+"Hypotonic maintenance fluids to keep sodium 135–140",
+"Target temperature 33 °C started in the ED for 48 hours",
+"Tight glucose control at 3–5 mmol/L with an insulin infusion"
 ],
 "a": 1,
 "w": [
@@ -573,7 +573,7 @@ null,
 "Prophylactic hypothermia did not improve outcomes (POLAR) and is not routine.",
 "Hypoglycaemia is harmful; avoid both hypo- and hyperglycaemia."
 ],
-"e": "Secondary brain injury from hypotension, hypoxia, hypo- or hypercapnia, hyperthermia and hypo- or hyperglycaemia must be prevented. A single episode of hypotension or hypoxia substantially increases mortality. Brain Trauma Foundation: SBP ≥ 100 mmHg for ages 50–69, ≥ 110 mmHg for ages 15–49 or > 70. Other measures: PaO2 > 60–80 mmHg, normocapnia, head up 30°, ETT ties not compressing jugular veins, adequate sedation, seizure prophylaxis (levetiracetam or phenytoin for 7 days, per local practice), and hyperosmolar therapy for signs of raised ICP (3% saline or mannitol). TXA within 3 hours for mild to moderate TBI (CRASH-3).",
+"e": "Secondary brain injury from hypotension, hypoxia, hypo- or hypercapnia, hyperthermia and hypo- or hyperglycaemia must be prevented. A single episode of hypotension or hypoxia substantially increases mortality. Brain Trauma Foundation: SBP ≥ 100 mmHg for ages 50–69, ≥ 110 mmHg for ages 15–49 or > 70. Other measures: PaO2 > 60–80 mmHg, normocapnia, head up 30°, ETT ties not compressing jugular veins, adequate sedation, seizure prophylaxis (levetiracetam or phenytoin for 7 days, per local practice), and hyperosmolar therapy for signs of raised ICP (3% saline or mannitol). TXA within 3 hours for mild to moderate TBI (CRASH-3). Key point: SBP ≥ 110 mmHg (age 15–49 years), SpO2 > 94%, PaCO2 35–40 mmHg, head up 30° and neutral neck.",
 "p": [
 "One hypotensive episode roughly doubles TBI mortality.",
 "Herniation signs: blown pupil, extensor posturing, Cushing's triad → hyperosmolar therapy plus brief hyperventilation to PaCO2 about 30–35 as a bridge to theatre."
@@ -632,11 +632,11 @@ null,
 ],
 "q": "After a diving accident into shallow water, a 19-year-old has C5 quadriplegia, BP 80/45, HR 48, and warm, well-perfused peripheries. eFAST and pelvic X-ray are normal. What is the most likely cause of his hypotension and the appropriate management?",
 "o": [
-"Haemorrhagic shock; activate the MTP",
-"Neurogenic shock from loss of sympathetic tone; judicious fluids then vasopressor (e.g. noradrenaline) and atropine for symptomatic bradycardia, while continuing to search for haemorrhage",
-"Spinal shock; no treatment needed",
-"Cardiac tamponade; pericardiocentesis",
-"Septic shock; antibiotics"
+"Haemorrhagic shock: activate the massive transfusion protocol and call surgery",
+"Neurogenic shock: cautious fluids, vasopressor and atropine; keep seeking bleeding",
+"Spinal shock: no specific treatment is needed as it resolves within 24–48 hours",
+"Cardiac tamponade from blunt injury: perform pericardiocentesis in the bay",
+"Septic shock from aspiration: take cultures and start broad-spectrum antibiotics"
 ],
 "a": 1,
 "w": [
@@ -646,7 +646,7 @@ null,
 "eFAST shows no effusion.",
 "There is no infective source; the context is acute trauma."
 ],
-"e": "Neurogenic shock follows cord injury above T6 with loss of sympathetic outflow: vasodilation (warm skin) and unopposed vagal tone (bradycardia). Management: exclude haemorrhage, then give fluids and a vasopressor with alpha and beta activity (noradrenaline), atropine or pacing for bradycardia, and avoid hypotension (MAP 85–90 mmHg for 7 days is a traditional target, with limited evidence). Also: spinal precautions, early MRI and spinal surgery, high-cervical injuries may need ventilatory support, and watch for diaphragmatic fatigue.",
+"e": "Neurogenic shock follows cord injury above T6 with loss of sympathetic outflow: vasodilation (warm skin) and unopposed vagal tone (bradycardia). Management: exclude haemorrhage, then give fluids and a vasopressor with alpha and beta activity (noradrenaline), atropine or pacing for bradycardia, and avoid hypotension (MAP 85–90 mmHg for 7 days is a traditional target, with limited evidence). Also: spinal precautions, early MRI and spinal surgery, high-cervical injuries may need ventilatory support, and watch for diaphragmatic fatigue. Key point: Neurogenic shock from loss of sympathetic tone; judicious fluids then vasopressor (e.g. noradrenaline) and atropine for symptomatic bradycardia, while continuing to search for haemorrhage.",
 "p": [
 "Bradycardia plus hypotension after trauma: think neurogenic (or beta-blockers or hypothermia), but rule out bleeding.",
 "Suctioning and intubation can cause severe bradycardia or asystole in high cord injury; give atropine first."
@@ -749,11 +749,11 @@ null,
 ],
 "q": "A 60 kg woman ingested 40 g of immediate-release paracetamol 3 hours ago. Her 4-hour paracetamol level is 380 mg/L. According to the 2020 ANZ paracetamol guideline, which management is correct?",
 "o": [
-"Standard two-bag acetylcysteine (200 mg/kg over 4 h, then 100 mg/kg over 16 h)",
-"Start acetylcysteine and increase the second bag to 200 mg/kg over 16 hours because the level is above double the nomogram line; give activated charcoal (massive ingestion within 4 hours); discuss with a toxicologist",
-"No treatment until a 6-hour level",
-"Haemodialysis immediately in all patients",
-"Oral methionine"
+"Standard two-bag acetylcysteine (200 mg/kg over 4 h, then 100 mg/kg over 16 h) only",
+"Acetylcysteine with the second bag increased to 200 mg/kg; charcoal; call a toxicologist",
+"No treatment yet; repeat the paracetamol level at 6 hours, then decide",
+"Immediate haemodialysis, as recommended for all ingestions over 30 g",
+"Oral methionine 2.5 g every 4 hours for four doses instead of acetylcysteine"
 ],
 "a": 1,
 "w": [
@@ -763,7 +763,7 @@ null,
 "Haemodialysis is reserved for very high levels with metabolic acidosis and altered consciousness (mitochondrial toxicity), not every case.",
 "Methionine is not used in ANZ practice."
 ],
-"e": "2020 ANZ guideline (Chiew et al., MJA): use the two-bag regimen (200 mg/kg over 4 hours, then 100 mg/kg over 16 hours). If the paracetamol level is ≥ double the nomogram line (≥ 300 mg/L at 4 hours), increase the second bag to 200 mg/kg over 16 hours. Activated charcoal is recommended within 2 hours of ingesting ≥ 10 g or ≥ 200 mg/kg (whichever is less), and can be given up to 4 hours after large ingestions (≥ 30 g). Contact a toxicologist for massive ingestion (e.g. ≥ 3 times the nomogram line); fomepizole and haemodialysis are considered in extreme cases. Nomogram line: 150 mg/L at 4 hours. At the end of the infusion, check ALT and the paracetamol level to decide on continuation.",
+"e": "2020 ANZ guideline (Chiew et al., MJA): use the two-bag regimen (200 mg/kg over 4 hours, then 100 mg/kg over 16 hours). If the paracetamol level is ≥ double the nomogram line (≥ 300 mg/L at 4 hours), increase the second bag to 200 mg/kg over 16 hours. Activated charcoal is recommended within 2 hours of ingesting ≥ 10 g or ≥ 200 mg/kg (whichever is less), and can be given up to 4 hours after large ingestions (≥ 30 g). Contact a toxicologist for massive ingestion (e.g. ≥ 3 times the nomogram line); fomepizole and haemodialysis are considered in extreme cases. Nomogram line: 150 mg/L at 4 hours. At the end of the infusion, check ALT and the paracetamol level to decide on continuation. Key point: Start acetylcysteine and increase the second bag to 200 mg/kg over 16 hours because the level is above double the nomogram line; give activated charcoal (massive ingestion within 4 hours); discuss with a toxicologist.",
 "p": [
 "Massive ingestion (> 50 g or > 1 g/kg) can cause early metabolic acidosis and coma from mitochondrial toxicity.",
 "Modified-release paracetamol needs two levels 4 hours apart (per guideline)."
@@ -787,11 +787,11 @@ null,
 ],
 "q": "A 30-year-old intubated after an amitriptyline overdose develops a QRS of 160 ms, an R wave in aVR of 4 mm, and runs of broad-complex tachycardia with BP 80/50. What is the most important immediate therapy?",
 "o": [
-"Amiodarone 300 mg IV",
-"Sodium bicarbonate 8.4% 100 mmol (1–2 mmol/kg) IV bolus, repeated to a target pH of 7.50–7.55, with hyperventilation",
-"Phenytoin 20 mg/kg IV",
-"Flecainide",
-"Physostigmine for the anticholinergic toxidrome"
+"Amiodarone 300 mg IV over 20 minutes, then an infusion",
+"Sodium bicarbonate 1–2 mmol/kg IV bolus, repeated, with hyperventilation",
+"Phenytoin 20 mg/kg IV to stabilise the cardiac membrane",
+"Flecainide 2 mg/kg IV to terminate the broad-complex tachycardia",
+"Physostigmine 1 mg IV slowly for the anticholinergic toxidrome"
 ],
 "a": 1,
 "w": [
@@ -904,11 +904,11 @@ null,
 ],
 "q": "A 25-year-old took MDMA and is on an SSRI. Temperature 40.8 °C, HR 145, agitated, with marked truncal rigidity, ocular and lower-limb clonus. What is the most important intervention?",
 "o": [
-"Paracetamol and ice packs",
-"Dantrolene",
-"Benzodiazepines; if hyperthermia and rigidity persist, RSI with non-depolarising paralysis, mechanical ventilation and active cooling",
-"Cyproheptadine 12 mg orally as sole treatment",
-"Haloperidol for agitation"
+"Regular paracetamol and ice packs, with continuous temperature monitoring",
+"IV dantrolene 1–2.5 mg/kg for the muscle rigidity and hyperthermia",
+"Benzodiazepines; if rigidity persists, paralyse, ventilate and actively cool",
+"Cyproheptadine 12 mg orally as the sole treatment, then observe",
+"IV haloperidol 5 mg for the agitation, repeated every 15 minutes"
 ],
 "a": 2,
 "w": [
@@ -918,7 +918,7 @@ null,
 "Cyproheptadine (oral only) is an adjunct for moderate toxicity and is insufficient for life-threatening hyperthermia.",
 "Haloperidol is anticholinergic and lowers the seizure threshold; it may worsen hyperthermia."
 ],
-"e": "Hunter criteria: in the context of a serotonergic agent, spontaneous clonus, or inducible or ocular clonus plus agitation or diaphoresis, or tremor plus hyperreflexia, or hypertonia with temperature > 38 °C and ocular or inducible clonus. Severe toxicity (temperature > 38.5 °C and rising, rigidity) is life-threatening: sedation, then paralysis with a non-depolarising agent (avoid suxamethonium given the rhabdomyolysis and hyperkalaemia risk), ventilation and active cooling. Chlorpromazine has been used in moderate cases with adequate fluids. Watch for rhabdomyolysis, DIC and hyponatraemia (MDMA).",
+"e": "Hunter criteria: in the context of a serotonergic agent, spontaneous clonus, or inducible or ocular clonus plus agitation or diaphoresis, or tremor plus hyperreflexia, or hypertonia with temperature > 38 °C and ocular or inducible clonus. Severe toxicity (temperature > 38.5 °C and rising, rigidity) is life-threatening: sedation, then paralysis with a non-depolarising agent (avoid suxamethonium given the rhabdomyolysis and hyperkalaemia risk), ventilation and active cooling. Chlorpromazine has been used in moderate cases with adequate fluids. Watch for rhabdomyolysis, DIC and hyponatraemia (MDMA). Key point: Benzodiazepines; if hyperthermia and rigidity persist, RSI with non-depolarising paralysis, mechanical ventilation and active cooling.",
 "p": [
 "Serotonin toxicity: rapid onset (hours), clonus, hyperreflexia (lower limbs > upper). NMS: slower (days), bradyreflexia, lead-pipe rigidity.",
 "MDMA also causes SIADH and hyponatraemia, which causes seizures."
@@ -941,11 +941,11 @@ null,
 ],
 "q": "A 68-year-old on long-term lithium has 3 days of diarrhoea, new coarse tremor, ataxia and confusion. Lithium is 3.2 mmol/L, creatinine 210 µmol/L (baseline 90). What is the best management?",
 "o": [
-"Activated charcoal",
-"IV fluids only, as the level is below 4.0",
-"Haemodialysis (EXTRIP recommends it given decreased consciousness), plus IV fluids and stopping lithium",
-"Furosemide-forced diuresis",
-"Sodium polystyrene sulfonate only"
+"Activated charcoal 50 g and stop the lithium",
+"IV fluids only, as the level is below 4.0 mmol/L",
+"Haemodialysis, plus IV fluids and stopping lithium",
+"Forced diuresis with IV furosemide and saline",
+"Sodium polystyrene sulfonate alone to bind lithium"
 ],
 "a": 2,
 "w": [
@@ -978,11 +978,11 @@ null,
 ],
 "q": "An 84-year-old on digoxin with AKI has nausea, xanthopsia and an ECG showing slow AF with frequent ventricular ectopics and runs of bidirectional VT. K+ 5.9 mmol/L. Digoxin level 4.1 nmol/L. What is the most appropriate treatment?",
 "o": [
-"IV calcium chloride for hyperkalaemia, then observe",
-"Digoxin-specific antibody fragments (Fab): 1–2 vials (40 mg each), titrated to response, repeated as needed",
-"Amiodarone infusion",
-"Synchronised cardioversion at 200 J",
-"Haemodialysis to clear digoxin"
+"IV calcium chloride for the hyperkalaemia, then observe closely",
+"Digoxin-specific Fab fragments, 1–2 vials, titrated to response",
+"Amiodarone 300 mg IV then an infusion for the bidirectional VT",
+"Synchronised cardioversion at 200 J for the ventricular tachycardia",
+"Urgent haemodialysis to remove digoxin and correct the potassium"
 ],
 "a": 1,
 "w": [
@@ -992,7 +992,7 @@ null,
 "Cardioversion in digoxin toxicity risks refractory VF; use the lowest energy only if essential.",
 "Digoxin has a large volume of distribution; dialysis is ineffective."
 ],
-"e": "Bidirectional VT is almost pathognomonic of digoxin (or aconite) toxicity. Toxicology Handbook (ANZ) recommends titrated Fab dosing in chronic toxicity: 1–2 vials (40 mg each), repeated every 60 minutes as required, rather than full neutralising doses. Indications include life-threatening dysrhythmias, K+ > 6 mmol/L (acute), and end-organ dysfunction. Avoid hypokalaemia and hypomagnesaemia. After Fab, total digoxin levels are not interpretable.",
+"e": "Bidirectional VT is almost pathognomonic of digoxin (or aconite) toxicity. Toxicology Handbook (ANZ) recommends titrated Fab dosing in chronic toxicity: 1–2 vials (40 mg each), repeated every 60 minutes as required, rather than full neutralising doses. Indications include life-threatening dysrhythmias, K+ > 6 mmol/L (acute), and end-organ dysfunction. Avoid hypokalaemia and hypomagnesaemia. After Fab, total digoxin levels are not interpretable. Key point: Digoxin-specific antibody fragments (Fab): 1–2 vials (40 mg each), titrated to response, repeated as needed.",
 "p": [
 "In acute overdose, K+ reflects severity; in chronic toxicity it often reflects renal function.",
 "Fab works within 30–60 minutes."
@@ -1015,11 +1015,11 @@ null,
 ],
 "q": "A 40-year-old with visual blurring 18 hours after drinking homemade spirits has pH 7.05, HCO3 6 mmol/L, anion gap 32, measured osmolality 330 mOsm/kg and calculated osmolality 290 mOsm/kg. Lactate 2.1. What is the most appropriate treatment?",
 "o": [
-"Sodium bicarbonate alone",
-"Fomepizole (or IV ethanol) plus urgent haemodialysis, folinic or folic acid, and correction of acidaemia",
-"Activated charcoal",
-"N-acetylcysteine",
-"Thiamine and observe"
+"Sodium bicarbonate infusion alone to correct the acidaemia",
+"Fomepizole (or ethanol) plus urgent haemodialysis and folate",
+"Activated charcoal 50 g via nasogastric tube, then observe",
+"IV N-acetylcysteine using the standard two-bag regimen",
+"IV thiamine and pyridoxine, then observe in short stay"
 ],
 "a": 1,
 "w": [
@@ -1029,7 +1029,7 @@ null,
 "NAC treats paracetamol toxicity.",
 "Thiamine is an adjunct for ethylene glycol and alcoholics, but it does not treat methanol."
 ],
-"e": "Methanol is metabolised by alcohol dehydrogenase to formaldehyde and then formic acid, which causes a high anion gap metabolic acidosis, an osmolar gap, retinal toxicity ('snowfield vision') and basal ganglia necrosis. Treatment: ADH blockade (fomepizole 15 mg/kg loading, or ethanol to a blood concentration of 0.1%), haemodialysis for severe acidosis, visual changes or high levels, folinic acid or folate to enhance formate metabolism, and bicarbonate to maintain pH. The osmolar gap narrows as the parent alcohol is metabolised, so a late presentation can have a high anion gap with a normal osmolar gap.",
+"e": "Methanol is metabolised by alcohol dehydrogenase to formaldehyde and then formic acid, which causes a high anion gap metabolic acidosis, an osmolar gap, retinal toxicity ('snowfield vision') and basal ganglia necrosis. Treatment: ADH blockade (fomepizole 15 mg/kg loading, or ethanol to a blood concentration of 0.1%), haemodialysis for severe acidosis, visual changes or high levels, folinic acid or folate to enhance formate metabolism, and bicarbonate to maintain pH. The osmolar gap narrows as the parent alcohol is metabolised, so a late presentation can have a high anion gap with a normal osmolar gap. Key point: Fomepizole (or IV ethanol) plus urgent haemodialysis, folinic or folic acid, and correction of acidaemia.",
 "p": [
 "Osmolar gap = measured − (2Na + glucose + urea [+ ethanol/4.6 in mmol]); normal < 10.",
 "Ethylene glycol: calcium oxalate crystals, hypocalcaemia, AKI; adjuncts are thiamine and pyridoxine."
@@ -1052,11 +1052,11 @@ null,
 ],
 "q": "In severe organophosphate poisoning with bronchorrhoea, how should atropine be titrated?",
 "o": [
-"To pupil dilation",
-"To a heart rate > 120/min",
-"Doubling doses (e.g. 1.2 mg, then 2.4, 4.8 mg…) every 5 minutes until the chest is clear of secretions with adequate SBP and HR > 80, then infusion",
-"A single 0.6 mg dose",
-"Until fasciculations stop"
+"Titrate to full pupil dilation, then stop and observe for recurrence",
+"Titrate to a heart rate above 120/min, then convert to an infusion",
+"Double the dose every 5 minutes until the chest is clear, then infuse",
+"Give a single 0.6 mg dose and repeat only if bradycardia recurs",
+"Titrate until fasciculations stop, then maintain with an infusion"
 ],
 "a": 2,
 "w": [
@@ -1066,7 +1066,7 @@ null,
 "Severe cases need large, escalating doses, often tens of milligrams.",
 "Atropine does not affect nicotinic effects (fasciculations, weakness)."
 ],
-"e": "Muscarinic toxicity (DUMBELS: diarrhoea, urination, miosis, bronchorrhoea/bronchospasm/bradycardia, emesis, lacrimation, salivation) kills via respiratory failure. Atropinise rapidly with doubling doses targeting a clear chest on auscultation, SBP > 80 mmHg, HR > 80 and dry axillae, then infuse about 10–20% of the loading dose per hour. Nicotinic effects (weakness, fasciculations) need supportive ventilation. Pralidoxime has unproven benefit. Decontaminate with PPE. Avoid suxamethonium (prolonged paralysis).",
+"e": "Muscarinic toxicity (DUMBELS: diarrhoea, urination, miosis, bronchorrhoea/bronchospasm/bradycardia, emesis, lacrimation, salivation) kills via respiratory failure. Atropinise rapidly with doubling doses targeting a clear chest on auscultation, SBP > 80 mmHg, HR > 80 and dry axillae, then infuse about 10–20% of the loading dose per hour. Nicotinic effects (weakness, fasciculations) need supportive ventilation. Pralidoxime has unproven benefit. Decontaminate with PPE. Avoid suxamethonium (prolonged paralysis). Key point: Doubling doses (e.g. 1.2 mg, then 2.4, 4.8 mg…) every 5 minutes until the chest is clear of secretions with adequate SBP and HR > 80, then infusion.",
 "p": [
 "Intermediate syndrome: proximal weakness and respiratory failure at 24–96 hours; monitor FVC."
 ],
@@ -1088,11 +1088,11 @@ null,
 ],
 "q": "A 19-year-old is agitated and picking at the air after an unknown ingestion. Findings: HR 130, temperature 38.2 °C, dilated pupils, dry flushed skin, urinary retention, absent bowel sounds. ECG: sinus tachycardia, QRS 88 ms. What is the most specific treatment?",
 "o": [
-"Haloperidol",
-"Physostigmine, given cautiously in consultation with a toxicologist, with ECG monitoring and atropine available",
-"Sodium bicarbonate",
-"Flumazenil",
-"Cyproheptadine"
+"IV haloperidol 5 mg, repeated as needed to control the agitation",
+"Physostigmine, cautiously, with ECG monitoring and toxicology advice",
+"Sodium bicarbonate 1–2 mmol/kg IV to prevent dysrhythmias",
+"Flumazenil 0.2 mg IV to reverse a possible benzodiazepine co-ingestion",
+"Cyproheptadine 12 mg orally via nasogastric tube, then observe"
 ],
 "a": 1,
 "w": [
@@ -1102,7 +1102,7 @@ null,
 "Flumazenil precipitates seizures and has no role.",
 "Cyproheptadine is an antiserotonergic and is itself anticholinergic."
 ],
-"e": "Central anticholinergic syndrome ('mad as a hatter, red as a beet, dry as a bone, blind as a bat, hot as a hare, full as a flask') responds to physostigmine, a central-acting cholinesterase inhibitor. It reverses delirium better than benzodiazepines, which remain first-line for agitation control. Contraindications include QRS widening or TCA ingestion (bradyasystole risk). Give it slowly (e.g. 0.5–1 mg IV over 5 minutes, repeat). Rivastigmine has been used where physostigmine is unavailable. Catheterise for retention, and cool.",
+"e": "Central anticholinergic syndrome ('mad as a hatter, red as a beet, dry as a bone, blind as a bat, hot as a hare, full as a flask') responds to physostigmine, a central-acting cholinesterase inhibitor. It reverses delirium better than benzodiazepines, which remain first-line for agitation control. Contraindications include QRS widening or TCA ingestion (bradyasystole risk). Give it slowly (e.g. 0.5–1 mg IV over 5 minutes, repeat). Rivastigmine has been used where physostigmine is unavailable. Catheterise for retention, and cool. Key point: Physostigmine, given cautiously in consultation with a toxicologist, with ECG monitoring and atropine available.",
 "p": [
 "Anticholinergic vs sympathomimetic: dry skin vs sweaty skin.",
 "Retained urine can drive agitation: bladder scan."

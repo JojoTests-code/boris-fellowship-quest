@@ -12,9 +12,9 @@
 "q": "A large RCT of a new sepsis drug is neutral overall, but the authors highlight a 'significant' mortality benefit in women under 50 (one of 14 subgroups examined; not prespecified; interaction p = 0.04). How should you interpret this?",
 "o": [
 "Adopt the drug for women under 50",
-"Treat it as hypothesis-generating: post hoc, one of many comparisons, borderline interaction test, likely chance; credibility is low (e.g. by ICEMAN criteria)",
-"The overall result is wrong",
-"Subgroups always override the main result"
+"It's hypothesis-generating and likely due to chance",
+"The neutral overall result must be wrong",
+"Subgroup results override the main result"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "The primary analysis is the most reliable estimate.",
 "The reverse is true."
 ],
-"e": "Credible subgroup effects are prespecified with a stated direction, few in number, supported by a significant test of interaction (not separate p values), biologically plausible and consistent across studies. ISIS-2 famously found aspirin 'did not work' in Gemini and Libra patients, which illustrates the danger.",
+"e": "Credible subgroup effects are prespecified with a stated direction, few in number, supported by a significant test of interaction (not separate p values), biologically plausible and consistent across studies. ISIS-2 famously found aspirin 'did not work' in Gemini and Libra patients, which illustrates the danger. Key point: Treat it as hypothesis-generating: post hoc, one of many comparisons, borderline interaction test, likely chance; credibility is low (e.g. by ICEMAN criteria).",
 "p": [
 "Subgroups generate hypotheses. They rarely change practice."
 ],
@@ -44,10 +44,10 @@ null,
 ],
 "q": "A trial reports a 25% relative reduction in a composite of 'death, MI, or unplanned ED revisit'. Almost all of the benefit came from fewer ED revisits. What is the main problem?",
 "o": [
-"No concern; composite outcomes always increase statistical power without drawbacks",
-"The components differ greatly in importance and the effect is driven by the least important one, so the headline result overstates benefit on hard outcomes",
-"Composites are always invalid",
-"The trial needed a larger sample to detect revisits"
+"No concern: composites only add power",
+"The effect is driven by the least important component",
+"Composite outcomes are always invalid",
+"The trial was too small to detect revisits"
 ],
 "a": 1,
 "w": [
@@ -56,7 +56,7 @@ null,
 "They can be valid when well constructed.",
 "Power is not the issue here."
 ],
-"e": "Composite outcomes are useful when the components matter similarly to patients and change in the same direction. Always look at the individual components and their event numbers. A composite driven by 'soft' outcomes can mislead.",
+"e": "Composite outcomes are useful when the components matter similarly to patients and change in the same direction. Always look at the individual components and their event numbers. A composite driven by 'soft' outcomes can mislead. Key point: The components differ greatly in importance and the effect is driven by the least important one, so the headline result overstates benefit on hard outcomes.",
 "p": [
 "Always break the composite down into its parts."
 ],
@@ -76,10 +76,10 @@ null,
 ],
 "q": "In a study of a new decision rule for intracranial injury, only patients with a positive rule result got CT; the rest got telephone follow-up. What bias is this, and what is its effect?",
 "o": [
-"Spectrum bias; underestimates specificity",
-"Partial/differential verification (work-up) bias: the reference standard differs by test result, which can inflate sensitivity",
-"Incorporation bias; deflates specificity",
-"Selection bias; no effect"
+"Spectrum (case-mix) bias",
+"Partial verification bias",
+"Incorporation bias",
+"Selection (referral) bias"
 ],
 "a": 1,
 "w": [
@@ -88,7 +88,7 @@ null,
 "Incorporation bias is when the index test forms part of the reference standard.",
 "There is a predictable effect."
 ],
-"e": "When test-negative patients get a weaker reference standard (follow-up instead of CT), missed injuries may not be detected, and sensitivity looks better than it is. Many ED rules accept follow-up as a pragmatic reference, which is reasonable if follow-up is robust. QUADAS-2 is the tool for assessing this.",
+"e": "When test-negative patients get a weaker reference standard (follow-up instead of CT), missed injuries may not be detected, and sensitivity looks better than it is. Many ED rules accept follow-up as a pragmatic reference, which is reasonable if follow-up is robust. QUADAS-2 is the tool for assessing this. Key point: Partial/differential verification (work-up) bias: the reference standard differs by test result, which can inflate sensitivity.",
 "p": [
 "Different reference standards for different patients inflate sensitivity."
 ],
@@ -109,7 +109,7 @@ null,
 "q": "After a delayed diagnosis caused harm, a consultant is reluctant to say 'I'm sorry' to the family for fear it admits liability. What is correct in Australia?",
 "o": [
 "Any apology is an admission of liability",
-"Civil liability legislation in each state and territory generally protects an apology or expression of regret from being an admission of liability; the Australian Open Disclosure Framework expects an apology, factual explanation and ongoing communication",
+"State laws protect an apology from being an admission",
 "Only the hospital lawyer may speak to the family",
 "Disclosure should wait until the RCA is complete"
 ],
@@ -120,7 +120,7 @@ null,
 "Open disclosure is a clinical and organisational responsibility.",
 "Initial disclosure should be prompt. The RCA findings come later."
 ],
-"e": "The Australian Open Disclosure Framework calls for an early apology or expression of regret, a factual explanation, the family's perspective, the steps being taken, and ongoing communication. Apology protections exist across states, with varying scope, so seek advice on the specific wording if unsure. Open disclosure is also an NSQHS Standard requirement.",
+"e": "The Australian Open Disclosure Framework calls for an early apology or expression of regret, a factual explanation, the family's perspective, the steps being taken, and ongoing communication. Apology protections exist across states, with varying scope, so seek advice on the specific wording if unsure. Open disclosure is also an NSQHS Standard requirement. Key point: Civil liability legislation in each state and territory generally protects an apology or expression of regret from being an admission of liability; the Australian Open Disclosure Framework expects an apology, factual explanation and ongoing communication.",
 "p": [
 "Saying sorry is protected and expected."
 ],
@@ -141,10 +141,10 @@ null,
 ],
 "q": "You are asked to write a statement for the Coroner about a patient who died in the ED. Which approach is correct?",
 "o": [
-"Write from memory and speculate about what others did",
-"Write a factual, chronological account based on the clinical record, distinguishing what you observed and did from what you were told; use plain language, explain abbreviations, avoid speculation about others' actions, and seek advice from your medical defence organisation",
-"Alter the medical record to clarify it",
-"Decline to respond"
+"Write from memory and speculate about others",
+"A factual, chronological account from the record",
+"Amend the medical record to clarify it first",
+"Decline to respond to the Coroner"
 ],
 "a": 1,
 "w": [
@@ -153,7 +153,7 @@ null,
 "Altering records is unethical and potentially criminal. An additional dated note is acceptable.",
 "Statements may be compelled."
 ],
-"e": "Coronial statements should be accurate, objective and based on contemporaneous records. Medical defence organisations and hospital legal units can review drafts. You may later be called to give evidence.",
+"e": "Coronial statements should be accurate, objective and based on contemporaneous records. Medical defence organisations and hospital legal units can review drafts. You may later be called to give evidence. Key point: Write a factual, chronological account based on the clinical record, distinguishing what you observed and did from what you were told; use plain language, explain abbreviations, avoid speculation about others' actions, and seek advice from your medical defence organisation.",
 "p": [
 "Facts, chronology, plain English, and no blaming."
 ],
@@ -174,10 +174,10 @@ null,
 ],
 "q": "Your ED is choosing between two published chest pain guidelines. Which feature most strongly indicates a trustworthy guideline?",
 "o": [
-"Written by famous authors",
-"Systematic evidence review, explicit links between evidence and recommendations (e.g. GRADE), management of conflicts of interest, multidisciplinary panel including consumers, external review, and update plans (AGREE II domains)",
-"Recently published only",
-"Longest document"
+"It was written by famous authors",
+"A systematic review with GRADE",
+"It was published most recently",
+"It is the longest document"
 ],
 "a": 1,
 "w": [
@@ -186,7 +186,7 @@ null,
 "Recency alone is not quality.",
 "Length is irrelevant."
 ],
-"e": "AGREE II assesses scope, stakeholder involvement, rigour of development, clarity, applicability and editorial independence. GRADE rates the certainty of evidence and the strength of recommendations.",
+"e": "AGREE II assesses scope, stakeholder involvement, rigour of development, clarity, applicability and editorial independence. GRADE rates the certainty of evidence and the strength of recommendations. Key point: Systematic evidence review, explicit links between evidence and recommendations (e.g. GRADE), management of conflicts of interest, multidisciplinary panel including consumers, external review, and update plans (AGREE II domains).",
 "p": [
 "Rigour and independence matter most."
 ],
@@ -365,9 +365,9 @@ null,
 "q": "A brown snake bite causes venom-induced consumption coagulopathy (unrecordable INR, fibrinogen <0.5 g/L). One vial of brown snake antivenom has been given. He is not bleeding. Which statement is correct?",
 "o": [
 "Give more antivenom until the INR normalises",
-"Further antivenom does not speed recovery of the coagulopathy (the venom is already neutralised; factors take hours to regenerate); FFP after antivenom may speed recovery and is considered if bleeding or high risk",
-"Give cryoprecipitate before antivenom",
-"Give vitamin K"
+"No more antivenom: wait for factor recovery",
+"Give cryoprecipitate before more antivenom",
+"Give IV vitamin K 10 mg"
 ],
 "a": 1,
 "w": [
@@ -376,7 +376,7 @@ null,
 "Factor replacement before neutralisation is likely futile.",
 "VICC is a consumptive coagulopathy, not vitamin K deficiency."
 ],
-"e": "Australian research (ASP, Isbister et al.) shows one vial of antivenom neutralises circulating venom. Clotting factors recover over 12–18 hours regardless. In ASP-18, FFP after antivenom gave faster recovery without improving clinical outcomes, so use it selectively (active bleeding, urgent procedures). Rosen's also advises giving blood products after antivenom.",
+"e": "Australian research (ASP, Isbister et al.) shows one vial of antivenom neutralises circulating venom. Clotting factors recover over 12–18 hours regardless. In ASP-18, FFP after antivenom gave faster recovery without improving clinical outcomes, so use it selectively (active bleeding, urgent procedures). Rosen's also advises giving blood products after antivenom. Key point: Further antivenom does not speed recovery of the coagulopathy (the venom is already neutralised; factors take hours to regenerate); FFP after antivenom may speed recovery and is considered if bleeding or high risk.",
 "p": [
 "One vial. The INR lags because factors have to be rebuilt."
 ],
@@ -400,9 +400,9 @@ null,
 "q": "Two days after brown snake envenoming treated with antivenom, a patient has a falling platelet count, schistocytes and rising creatinine. What is the most appropriate management?",
 "o": [
 "Plasma exchange immediately",
-"Supportive care, including dialysis if needed; plasma exchange has not shown benefit in snakebite-associated TMA",
-"More antivenom",
-"High-dose steroids"
+"Supportive care, with dialysis if needed",
+"Further doses of antivenom",
+"High-dose methylprednisolone"
 ],
 "a": 1,
 "w": [
@@ -411,7 +411,7 @@ null,
 "TMA after envenoming isn't reversed by further antivenom.",
 "No evidence of benefit."
 ],
-"e": "TMA occurs in a minority of brown snake and other Australian elapid envenomings and can cause AKI that needs dialysis. Australian cohort data found no benefit from therapeutic plasma exchange. Monitor platelets, haemolysis and renal function after VICC. Rosen's notes that renal failure can complicate envenomation.",
+"e": "TMA occurs in a minority of brown snake and other Australian elapid envenomings and can cause AKI that needs dialysis. Australian cohort data found no benefit from therapeutic plasma exchange. Monitor platelets, haemolysis and renal function after VICC. Rosen's notes that renal failure can complicate envenomation. Key point: Supportive care, including dialysis if needed; plasma exchange has not shown benefit in snakebite-associated TMA.",
 "p": [
 "Snakebite TMA: supportive care and dialysis, not plasma exchange."
 ],
@@ -434,9 +434,9 @@ null,
 "q": "During a heatwave, an 86-year-old on an anticholinergic and a diuretic is found confused at home with temperature 41.2 °C and dry skin. What is the most practical, effective cooling strategy in the ED?",
 "o": [
 "Paracetamol and dantrolene",
-"Evaporative cooling (strip, spray tepid water, fans) ± ice packs to the neck, axillae and groin, aiming for <39 °C quickly; ice-water immersion is ideal for exertional heat stroke but is often impractical in frail elderly patients",
-"Cold IV fluids only",
-"Wait for ICU"
+"Evaporative cooling, aiming for < 39 °C",
+"Cold IV fluids as the only method",
+"Wait for ICU before cooling"
 ],
 "a": 1,
 "w": [
@@ -445,7 +445,7 @@ null,
 "Cold fluids alone cool too slowly. Use them as an adjunct to evaporative cooling.",
 "Delaying cooling increases mortality."
 ],
-"e": "Classic heat stroke affects elderly patients and those with chronic disease or drugs that impair thermoregulation, during heatwaves. Rosen's describes evaporative cooling as effective and practical. Cold-water immersion has the fastest cooling rate and is the gold standard in young exertional cases. Stop cooling around 38.5–39 °C to avoid overshoot. Watch for coagulopathy, rhabdomyolysis and liver injury.",
+"e": "Classic heat stroke affects elderly patients and those with chronic disease or drugs that impair thermoregulation, during heatwaves. Rosen's describes evaporative cooling as effective and practical. Cold-water immersion has the fastest cooling rate and is the gold standard in young exertional cases. Stop cooling around 38.5–39 °C to avoid overshoot. Watch for coagulopathy, rhabdomyolysis and liver injury. Key point: Evaporative cooling (strip, spray tepid water, fans) ± ice packs to the neck, axillae and groin, aiming for <39 °C quickly; ice-water immersion is ideal for exertional heat stroke but is often impractical in frail elderly patients.",
 "p": [
 "Old and hot: strip, spray and fan."
 ],
@@ -466,9 +466,9 @@ null,
 ],
 "q": "A 4-year-old is retrieved after an estimated 30-minute submersion in a backyard pool on a summer day, in asystole. Which factor most strongly predicts a poor neurological outcome?",
 "o": [
-"Water temperature 26 °C",
-"Submersion duration >25 minutes (and prolonged resuscitation without ROSC), particularly in warm water",
-"Fresh vs salt water",
+"A water temperature of 26 °C",
+"Submersion longer than 25 minutes",
+"Fresh rather than salt water",
 "Vomiting during CPR"
 ],
 "a": 1,
@@ -478,7 +478,7 @@ null,
 "Fresh versus salt water makes no clinical difference.",
 "Common, and does not predict outcome."
 ],
-"e": "Submersion duration is the strongest predictor: under 5 minutes is favourable, and over 25 minutes is very poor except in icy water. Rosen's notes the prognostic factors. Resuscitation should still begin and focus on oxygenation and ventilation. Decisions to stop are individualised.",
+"e": "Submersion duration is the strongest predictor: under 5 minutes is favourable, and over 25 minutes is very poor except in icy water. Rosen's notes the prognostic factors. Resuscitation should still begin and focus on oxygenation and ventilation. Decisions to stop are individualised. Key point: Submersion duration >25 minutes (and prolonged resuscitation without ROSC), particularly in warm water.",
 "p": [
 "Drowning: oxygen first. Submersion time predicts outcome."
 ],
@@ -500,10 +500,10 @@ null,
 ],
 "q": "A swimmer in North Queensland has severe back pain, sweating, agitation and hypertension 30 minutes after a minimal sting. Despite fentanyl, he becomes breathless with pulmonary oedema and a raised troponin. What is the most appropriate management?",
 "o": [
-"Box jellyfish antivenom",
-"Treat as Irukandji syndrome with catecholamine-mediated cardiomyopathy: titrated opioids, treat hypertension (e.g. GTN/phentolamine), NIV/ventilatory support, inotropic support if cardiogenic shock; echo; magnesium is not proven",
-"Vinegar and discharge",
-"IV beta-blocker bolus"
+"Box jellyfish antivenom IV",
+"Irukandji syndrome: opioids and BP control",
+"Vinegar to the sting and discharge",
+"An IV beta-blocker bolus"
 ],
 "a": 1,
 "w": [
@@ -512,7 +512,7 @@ null,
 "Not appropriate once systemic.",
 "Unopposed alpha-agonism worsens hypertension."
 ],
-"e": "Irukandji syndrome (Carukia barnesi and other small jellyfish) causes catecholamine excess, with severe pain, hypertension and sometimes myocardial dysfunction and pulmonary oedema. An Australian RCT found no benefit from magnesium. Management is supportive.",
+"e": "Irukandji syndrome (Carukia barnesi and other small jellyfish) causes catecholamine excess, with severe pain, hypertension and sometimes myocardial dysfunction and pulmonary oedema. An Australian RCT found no benefit from magnesium. Management is supportive. Key point: Treat as Irukandji syndrome with catecholamine-mediated cardiomyopathy: titrated opioids, treat hypertension (e.g. GTN/phentolamine), NIV/ventilatory support, inotropic support if cardiogenic shock; echo; magnesium is not proven.",
 "p": [
 "Pain, sweating and high BP after a 'nothing' sting = Irukandji. Watch the heart."
 ],
@@ -604,9 +604,9 @@ null,
 "q": "A 30-year-old who started topiramate for migraine 10 days ago has sudden bilateral blurred vision and eye pain, with shallow anterior chambers, myopic shift and IOP 45 mmHg in both eyes. What is the most important step?",
 "o": [
 "Pilocarpine drops and laser iridotomy",
-"Stop topiramate, treat with aqueous suppressants (topical beta-blocker, alpha-agonist, ± IV/oral acetazolamide used cautiously given sulfonamide structure) and cycloplegics; urgent ophthalmology; avoid miotics",
-"Bilateral lateral canthotomy",
-"Topical steroids only"
+"Stop topiramate; aqueous suppressants",
+"Bilateral lateral canthotomy now",
+"Topical steroid drops only"
 ],
 "a": 1,
 "w": [
@@ -615,7 +615,7 @@ null,
 "No orbital compartment syndrome.",
 "Angle closure from ciliary effusion needs topiramate stopped and pressure lowered. Steroids alone are inadequate."
 ],
-"e": "Bilateral angle closure in a young person suggests a drug cause: topiramate and other sulfonamide-type drugs. Management differs from primary pupil-block angle closure. The key step is stopping the drug. Cycloplegia helps by pulling the lens–iris diaphragm back.",
+"e": "Bilateral angle closure in a young person suggests a drug cause: topiramate and other sulfonamide-type drugs. Management differs from primary pupil-block angle closure. The key step is stopping the drug. Cycloplegia helps by pulling the lens–iris diaphragm back. Key point: Stop topiramate, treat with aqueous suppressants (topical beta-blocker, alpha-agonist, ± IV/oral acetazolamide used cautiously given sulfonamide structure) and cycloplegics; urgent ophthalmology; avoid miotics.",
 "p": [
 "Bilateral angle closure + new topiramate = stop the drug, no pilocarpine."
 ],
@@ -636,10 +636,10 @@ null,
 ],
 "q": "After a severe alkali injury, irrigation has normalised the conjunctival pH. Which examination finding most strongly predicts a poor visual outcome?",
 "o": [
-"Conjunctival hyperaemia",
-"Extent of limbal ischaemia (blanched limbal vessels, e.g. >50% of the circumference) and corneal opacity obscuring iris details",
-"Tearing",
-"Photophobia"
+"Marked conjunctival hyperaemia",
+"The extent of limbal ischaemia",
+"Profuse tearing",
+"Severe photophobia"
 ],
 "a": 1,
 "w": [
@@ -648,7 +648,7 @@ null,
 "Tearing is non-specific and doesn't grade severity.",
 "Photophobia is non-specific and doesn't predict outcome."
 ],
-"e": "Roper-Hall and Dua classifications grade severity by corneal clarity and the extent of limbal ischaemia. Limbal stem cell loss drives poor healing. Rosen's describes copious irrigation, pH checks, and examination for limbal blanching after alkali burns. Severe burns need same-day ophthalmology.",
+"e": "Roper-Hall and Dua classifications grade severity by corneal clarity and the extent of limbal ischaemia. Limbal stem cell loss drives poor healing. Rosen's describes copious irrigation, pH checks, and examination for limbal blanching after alkali burns. Severe burns need same-day ophthalmology. Key point: Extent of limbal ischaemia (blanched limbal vessels, e.g. >50% of the circumference) and corneal opacity obscuring iris details.",
 "p": [
 "After a chemical burn, a white eye is the worst sign."
 ],
@@ -669,9 +669,9 @@ null,
 ],
 "q": "A patient with a dental abscess and neck swelling develops chest pain, worsening sepsis and fever 2 days after starting oral antibiotics. What is the key investigation and why?",
 "o": [
-"Neck X-ray only",
-"CT of the neck AND chest with contrast, to identify descending necrotising mediastinitis which requires urgent surgical (cervical ± thoracic) drainage",
-"Echocardiogram first",
+"A lateral soft-tissue neck X-ray only",
+"Contrast CT of the neck and chest",
+"An echocardiogram first",
 "Repeat bloods in 24 hours"
 ],
 "a": 1,
@@ -681,7 +681,7 @@ null,
 "Not the primary issue.",
 "Descending mediastinitis has high mortality. Delay is dangerous."
 ],
-"e": "Deep neck infections can track down fascial planes, especially the retropharyngeal 'danger space', into the mediastinum. Mortality is high. CT must include the chest. Treatment is broad-spectrum antibiotics plus surgical drainage, with airway assessment.",
+"e": "Deep neck infections can track down fascial planes, especially the retropharyngeal 'danger space', into the mediastinum. Mortality is high. CT must include the chest. Treatment is broad-spectrum antibiotics plus surgical drainage, with airway assessment. Key point: CT of the neck AND chest with contrast, to identify descending necrotising mediastinitis which requires urgent surgical (cervical ± thoracic) drainage.",
 "p": [
 "Neck infection + chest pain = scan the chest too."
 ],
@@ -779,10 +779,10 @@ null,
 ],
 "q": "An 80-year-old on regular high-dose aspirin for arthritis has confusion, tachypnoea, fever and a mixed respiratory alkalosis and metabolic acidosis. Her salicylate level is only modestly raised. What is correct?",
 "o": [
-"A modest level excludes significant salicylate toxicity",
-"Chronic salicylate toxicity can be severe at lower levels and is often misdiagnosed as sepsis or delirium; treat clinically, including haemodialysis if indicated",
+"A modest level excludes significant toxicity",
+"Toxicity can be severe at lower levels",
 "Give activated charcoal and discharge",
-"Treat as alcohol withdrawal"
+"Treat it as alcohol withdrawal"
 ],
 "a": 1,
 "w": [
@@ -791,7 +791,7 @@ null,
 "Charcoal has little role in chronic toxicity, and discharge would be dangerous.",
 "The acid–base pattern and history point to salicylate toxicity, not withdrawal."
 ],
-"e": "Rosen's notes that ageing predisposes to toxicity from chronic therapeutic ingestion, and that morbidity and mortality rise with delayed diagnosis in older patients. Chronic toxicity presents with confusion, fever, tachypnoea and non-cardiogenic pulmonary oedema, mimicking sepsis, delirium or other illness. Serum concentrations are lower than in acute overdose for the same severity. Treat with urinary alkalinisation and potassium. Have a low threshold for haemodialysis (altered mental state, pulmonary oedema, renal failure).",
+"e": "Rosen's notes that ageing predisposes to toxicity from chronic therapeutic ingestion, and that morbidity and mortality rise with delayed diagnosis in older patients. Chronic toxicity presents with confusion, fever, tachypnoea and non-cardiogenic pulmonary oedema, mimicking sepsis, delirium or other illness. Serum concentrations are lower than in acute overdose for the same severity. Treat with urinary alkalinisation and potassium. Have a low threshold for haemodialysis (altered mental state, pulmonary oedema, renal failure). Key point: Chronic salicylate toxicity can be severe at lower levels and is often misdiagnosed as sepsis or delirium; treat clinically, including haemodialysis if indicated.",
 "p": [
 "Older adult on aspirin with confusion + mixed acid–base disorder: check salicylate."
 ],
@@ -814,8 +814,8 @@ null,
 "q": "A hypoxaemic patient (SpO2 88% on NRB) needs RSI. Which preoxygenation strategy reduced peri-intubation hypoxaemia compared with an oxygen mask in a large multicentre RCT?",
 "o": [
 "High-flow nasal oxygen alone",
-"Non-invasive ventilation (PREOXI trial)",
-"Bag-valve-mask without PEEP",
+"Non-invasive ventilation",
+"A BVM without a PEEP valve",
 "No preoxygenation"
 ],
 "a": 1,
@@ -846,10 +846,10 @@ null,
 ],
 "q": "Which statement about laryngoscope choice for emergency intubation in critically ill adults is best supported by recent RCT evidence?",
 "o": [
-"Direct laryngoscopy has higher first-pass success",
-"Video laryngoscopy increased first-attempt success compared with direct laryngoscopy (DEVICE trial)",
-"There is no difference in any outcome",
-"Video laryngoscopy should be used only after failure"
+"DL had higher first-attempt success",
+"VL increased first-attempt success",
+"No difference in any outcome",
+"Use VL only after a failed DL"
 ],
 "a": 1,
 "w": [
@@ -858,7 +858,7 @@ null,
 "First-pass success differed.",
 "DEVICE supports VL as a first-line device."
 ],
-"e": "DEVICE (Prekker et al., NEJM 2023) found higher first-pass success with VL (85% vs 71%) in EDs and ICUs. Skills in direct laryngoscopy remain important for when VL fails (blood, secretions, device failure). The BOUGIE trial found no first-pass difference between bougie and stylet.",
+"e": "DEVICE (Prekker et al., NEJM 2023) found higher first-pass success with VL (85% vs 71%) in EDs and ICUs. Skills in direct laryngoscopy remain important for when VL fails (blood, secretions, device failure). The BOUGIE trial found no first-pass difference between bougie and stylet. Key point: Video laryngoscopy increased first-attempt success compared with direct laryngoscopy (DEVICE trial).",
 "p": [
 "VL first, but keep your direct laryngoscopy skills."
 ],
@@ -953,10 +953,10 @@ null,
 ],
 "q": "A woman at 28 weeks' gestation with type 1 diabetes has vomiting, glucose 13 mmol/L, pH 7.21, ketones 4.5 mmol/L. Which statement is correct?",
 "o": [
-"This cannot be DKA with glucose of 13",
-"DKA in pregnancy often occurs at lower glucose levels and progresses faster; treat as DKA, involve obstetrics, monitor the fetus (fetal distress often improves with maternal correction), use dextrose-containing fluids early to continue insulin",
+"It can't be DKA with a glucose of 13",
+"Euglycaemic DKA: treat as DKA",
 "Deliver urgently by caesarean section",
-"Withhold insulin until glucose >14"
+"Withhold insulin until glucose exceeds 14"
 ],
 "a": 1,
 "w": [
@@ -965,7 +965,7 @@ null,
 "Delivery during maternal acidosis is hazardous. Correct the mother first.",
 "Insulin is needed to clear ketones."
 ],
-"e": "Pregnancy causes relative insulin resistance and a compensated respiratory alkalosis (lower bicarbonate buffer), predisposing to DKA at lower glucose. Precipitants include hyperemesis, infection and steroids for fetal lung maturity. Fetal mortality is significant. Rosen's notes the pregnancy-specific features of diabetes.",
+"e": "Pregnancy causes relative insulin resistance and a compensated respiratory alkalosis (lower bicarbonate buffer), predisposing to DKA at lower glucose. Precipitants include hyperemesis, infection and steroids for fetal lung maturity. Fetal mortality is significant. Rosen's notes the pregnancy-specific features of diabetes. Key point: DKA in pregnancy often occurs at lower glucose levels and progresses faster; treat as DKA, involve obstetrics, monitor the fetus (fetal distress often improves with maternal correction), use dextrose-containing fluids early to continue insulin.",
 "p": [
 "Pregnant + vomiting + type 1 diabetes = check ketones, whatever the glucose."
 ],
@@ -988,8 +988,8 @@ null,
 "q": "Which statement about fluid choice in adult DKA reflects current evidence?",
 "o": [
 "Normal saline is clearly superior",
-"Balanced crystalloids (e.g. Plasma-Lyte/Hartmann's) may lead to faster DKA resolution and less hyperchloraemic acidosis than 0.9% saline, though both are acceptable",
-"Colloids are first-line",
+"Balanced crystalloids may resolve DKA faster",
+"Colloids are the first-line fluid",
 "Hypotonic saline is first-line"
 ],
 "a": 1,
@@ -999,7 +999,7 @@ null,
 "Colloids have no role in DKA fluid resuscitation.",
 "Risk of cerebral oedema and of worsening hypovolaemia early on."
 ],
-"e": "Secondary analyses of the SMART and SALT-ED trials, and subsequent meta-analyses, suggest faster DKA resolution with balanced crystalloids. Saline's chloride load causes a normal anion gap acidosis that can be confused with persisting DKA. Use the anion gap and ketones to track resolution. Rosen's discusses fluid choice.",
+"e": "Secondary analyses of the SMART and SALT-ED trials, and subsequent meta-analyses, suggest faster DKA resolution with balanced crystalloids. Saline's chloride load causes a normal anion gap acidosis that can be confused with persisting DKA. Use the anion gap and ketones to track resolution. Rosen's discusses fluid choice. Key point: Balanced crystalloids (e.g. Plasma-Lyte/Hartmann's) may lead to faster DKA resolution and less hyperchloraemic acidosis than 0.9% saline, though both are acceptable.",
 "p": [
 "Saline chloride can mimic persisting DKA. Follow the ketones."
 ],
@@ -1021,10 +1021,10 @@ null,
 ],
 "q": "An intubated septic patient has glucose 13.5 mmol/L. What glucose target is supported by the largest RCT evidence?",
 "o": [
-"4.5–6.0 mmol/L (tight control)",
-"About 8–10 mmol/L (≤10 mmol/L), avoiding hypoglycaemia",
-"No treatment unless >20 mmol/L",
-"5–7 mmol/L with frequent boluses"
+"4.5–6.0 mmol/L",
+"About 8–10 mmol/L",
+"Treat only above 20",
+"5–7 mmol/L"
 ],
 "a": 1,
 "w": [
@@ -1033,7 +1033,7 @@ null,
 "Severe hyperglycaemia causes harm.",
 "Risks hypoglycaemia."
 ],
-"e": "NICE-SUGAR (6,104 patients) found intensive glucose control increased 90-day mortality compared with a target of 10 mmol/L or less. Guidelines recommend starting insulin at about 10 mmol/L and targeting 8–10.",
+"e": "NICE-SUGAR (6,104 patients) found intensive glucose control increased 90-day mortality compared with a target of 10 mmol/L or less. Guidelines recommend starting insulin at about 10 mmol/L and targeting 8–10. Key point: About 8–10 mmol/L (≤10 mmol/L), avoiding hypoglycaemia.",
 "p": [
 "ICU glucose target: about 8 to 10."
 ],
@@ -1125,10 +1125,10 @@ null,
 ],
 "q": "A malnourished alcohol-dependent patient with sodium 108 mmol/L received 3% saline for a seizure. Eight hours later, after a brisk water diuresis, sodium is 119 mmol/L. What should you do?",
 "o": [
-"Continue — the faster the better after a seizure",
-"Stop hypertonic/isotonic fluids and re-lower or halt the rise: give desmopressin (e.g. 2 µg IV) ± 5% dextrose to bring the 24-hour rise to ≤8 mmol/L in this high-ODS-risk patient; check sodium every 2 hours",
-"Give furosemide",
-"Fluid restrict only"
+"Continue; faster is better after a seizure",
+"Halt the rise: desmopressin ± 5% dextrose",
+"Give IV furosemide",
+"Fluid restriction only"
 ],
 "a": 1,
 "w": [
@@ -1137,7 +1137,7 @@ null,
 "Promotes further free water loss and a faster rise in sodium.",
 "Restriction worsens the rise in sodium during a water diuresis."
 ],
-"e": "Patients with alcohol use disorder, malnutrition, hypokalaemia or liver disease have the highest risk of osmotic demyelination. Limit correction to 8 mmol/L in 24 hours (some guidance allows 10–12 in lower-risk patients). The aim of 3% saline is to raise sodium by 4–6 mmol/L to stop symptoms. After that, use a desmopressin clamp or re-lowering when overcorrection occurs. Rosen's discusses correction rates and ODS.",
+"e": "Patients with alcohol use disorder, malnutrition, hypokalaemia or liver disease have the highest risk of osmotic demyelination. Limit correction to 8 mmol/L in 24 hours (some guidance allows 10–12 in lower-risk patients). The aim of 3% saline is to raise sodium by 4–6 mmol/L to stop symptoms. After that, use a desmopressin clamp or re-lowering when overcorrection occurs. Rosen's discusses correction rates and ODS. Key point: Stop hypertonic/isotonic fluids and re-lower or halt the rise: give desmopressin (e.g. 2 µg IV) ± 5% dextrose to bring the 24-hour rise to ≤8 mmol/L in this high-ODS-risk patient; check sodium every 2 hours.",
 "p": [
 "High ODS risk: 8 in 24 hours maximum. Use DDAVP to put the brakes on."
 ],
@@ -1159,8 +1159,8 @@ null,
 ],
 "q": "A septic patient has pH 7.12, HCO3 11 mmol/L, PaCO2 34 mmHg (not ketoacidosis), with AKI (KDIGO stage 2). Which statement reflects the BICAR-ICU trial?",
 "o": [
-"Bicarbonate improves survival in all metabolic acidosis",
-"Sodium bicarbonate (targeting pH ≥7.30) did not improve the primary outcome overall, but in the prespecified AKI stratum it reduced mortality and dialysis need",
+"Bicarbonate improves survival in all acidosis",
+"No overall benefit, but benefit in the AKI subgroup",
 "Bicarbonate is harmful in all cases",
 "Bicarbonate is only for DKA"
 ],
@@ -1171,7 +1171,7 @@ null,
 "No overall harm was shown.",
 "Not recommended in DKA unless pH is very low."
 ],
-"e": "BICAR-ICU (Jaber et al., Lancet 2018) randomised 389 patients with severe metabolic acidaemia (pH ≤7.20, PaCO2 ≤45 mmHg, HCO3 ≤20). In the AKI stratum, bicarbonate reduced day-28 mortality and the need for RRT. The patient must be able to clear the CO2 generated, and hypernatraemia, hypocalcaemia and volume load need monitoring.",
+"e": "BICAR-ICU (Jaber et al., Lancet 2018) randomised 389 patients with severe metabolic acidaemia (pH ≤7.20, PaCO2 ≤45 mmHg, HCO3 ≤20). In the AKI stratum, bicarbonate reduced day-28 mortality and the need for RRT. The patient must be able to clear the CO2 generated, and hypernatraemia, hypocalcaemia and volume load need monitoring. Key point: Sodium bicarbonate (targeting pH ≥7.30) did not improve the primary outcome overall, but in the prespecified AKI stratum it reduced mortality and dialysis need.",
 "p": [
 "Severe metabolic acidaemia with AKI: consider bicarbonate."
 ],
@@ -1193,8 +1193,8 @@ null,
 ],
 "q": "A patient with a single functioning kidney has renal colic and creatinine 3× baseline; CT shows a 6 mm obstructing ureteric stone. No fever. What is required?",
 "o": [
-"Analgesia, tamsulosin, discharge",
-"Urgent urological decompression (ureteric stent or nephrostomy), as obstruction of a solitary kidney with AKI is an emergency",
+"Analgesia, tamsulosin and discharge",
+"Urgent decompression (stent or nephrostomy)",
 "Repeat CT in 1 week",
 "Oral fluids to flush the stone"
 ],
@@ -1205,7 +1205,7 @@ null,
 "Obstruction of a solitary kidney with AKI needs urgent decompression.",
 "Forcing fluids does not relieve obstruction."
 ],
-"e": "Indications for urgent decompression include infection behind an obstruction, obstruction of a solitary or transplanted kidney, bilateral obstruction, AKI and intractable pain. Rosen's describes obstructive causes of AKI.",
+"e": "Indications for urgent decompression include infection behind an obstruction, obstruction of a solitary or transplanted kidney, bilateral obstruction, AKI and intractable pain. Rosen's describes obstructive causes of AKI. Key point: Urgent urological decompression (ureteric stent or nephrostomy), as obstruction of a solitary kidney with AKI is an emergency.",
 "p": [
 "Obstructed solitary kidney: call urology now."
 ],

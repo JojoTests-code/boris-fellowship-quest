@@ -12,9 +12,9 @@
 "q": "A 70-year-old with unknown vaccination history has a soil-contaminated puncture wound to the foot. What is the tetanus management?",
 "o": [
 "Tetanus toxoid only",
-"Tetanus-containing vaccine (e.g. dTpa) plus tetanus immunoglobulin (250 IU IM at a different site), wound debridement, and complete primary course",
-"No action needed if the wound is cleaned well",
-"Antibiotics only"
+"dTpa plus tetanus immunoglobulin",
+"Nothing if the wound is well cleaned",
+"Oral antibiotics only"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Cleaning does not remove the risk from a soil-contaminated puncture in a person who may never have been immunised.",
 "Antibiotics don't neutralise tetanus toxin or provide immunity. Vaccine and TIG are needed."
 ],
-"e": "Rosen's describes tetanus prevention. The Australian Immunisation Handbook gives the wound management table. Older people are often under-immunised.",
+"e": "Rosen's describes tetanus prevention. The Australian Immunisation Handbook gives the wound management table. Older people are often under-immunised. Key point: Tetanus-containing vaccine (e.g. dTpa) plus tetanus immunoglobulin (250 IU IM at a different site), wound debridement, and complete primary course.",
 "p": [
 "Dirty wound + unknown vaccination = vaccine AND immunoglobulin."
 ],
@@ -45,9 +45,9 @@ null,
 "q": "A woman using tampons has fever, hypotension, diffuse erythroderma, vomiting and diarrhoea. What is the key management?",
 "o": [
 "Antibiotics only",
-"Remove the source (tampon), aggressive resuscitation, and antibiotics including a protein synthesis inhibitor (clindamycin or lincomycin) plus an anti-staphylococcal agent; consider IVIG for refractory cases",
+"Remove the tampon; resuscitate; add clindamycin",
 "IV antihistamine and adrenaline for anaphylaxis",
-"High-dose IV hydrocortisone as primary therapy"
+"High-dose IV hydrocortisone"
 ],
 "a": 1,
 "w": [
@@ -56,7 +56,7 @@ null,
 "Erythroderma with shock and GI symptoms after tampon use fits toxin-mediated shock, not anaphylaxis.",
 "Steroids do not treat the infection or the toxin source."
 ],
-"e": "Rosen's describes staphylococcal and streptococcal toxic shock syndrome. Desquamation follows at 1–2 weeks.",
+"e": "Rosen's describes staphylococcal and streptococcal toxic shock syndrome. Desquamation follows at 1–2 weeks. Key point: Remove the source (tampon), aggressive resuscitation, and antibiotics including a protein synthesis inhibitor (clindamycin or lincomycin) plus an anti-staphylococcal agent; consider IVIG for refractory cases.",
 "p": [
 "TSS: remove the source and add clindamycin."
 ],
@@ -77,9 +77,9 @@ null,
 "q": "A tourist is bitten by a pet dog in Melbourne. The dog is healthy and has not been overseas. What rabies-related management is needed?",
 "o": [
 "Rabies immunoglobulin and vaccine",
-"No rabies post-exposure prophylaxis; Australia has no terrestrial rabies. Manage the wound (and tetanus, antibiotics as indicated)",
+"No rabies prophylaxis",
 "Rabies vaccine only",
-"Observe the dog for 10 days before deciding on PEP"
+"Observe the dog for 10 days"
 ],
 "a": 1,
 "w": [
@@ -88,7 +88,7 @@ null,
 "Vaccine alone isn't needed with no risk of rabies.",
 "Dog observation applies in rabies-endemic regions; it isn't needed for a local Australian dog."
 ],
-"e": "Rosen's notes that carnivores and bats are the main rabies reservoirs, and that bats carry rabies-related lyssaviruses in places including Australia. Australia has no terrestrial rabies, so local dog or cat bites don't need PEP. Bat bites and scratches (Australian bat lyssavirus) and animal bites in rabies-endemic countries (e.g. Bali) do. Manage bites with irrigation, debridement, tetanus and antibiotic prophylaxis where indicated.",
+"e": "Rosen's notes that carnivores and bats are the main rabies reservoirs, and that bats carry rabies-related lyssaviruses in places including Australia. Australia has no terrestrial rabies, so local dog or cat bites don't need PEP. Bat bites and scratches (Australian bat lyssavirus) and animal bites in rabies-endemic countries (e.g. Bali) do. Manage bites with irrigation, debridement, tetanus and antibiotic prophylaxis where indicated. Key point: No rabies post-exposure prophylaxis; Australia has no terrestrial rabies. Manage the wound (and tetanus, antibiotics as indicated).",
 "p": [
 "Australian dog bite: no rabies PEP. Australian bat or overseas dog: PEP."
 ],
@@ -110,9 +110,9 @@ null,
 "q": "A traveller who completed pre-exposure rabies vaccination before travel is bitten by a dog in Bali. What PEP is required?",
 "o": [
 "HRIG plus 4 doses of vaccine",
-"Wound care plus 2 booster doses of vaccine (days 0 and 3); HRIG not required",
-"No further vaccine; pre-exposure doses give lifelong protection",
-"HRIG alone without further vaccine"
+"Wound care plus 2 booster doses",
+"No further vaccine needed",
+"HRIG alone"
 ],
 "a": 1,
 "w": [
@@ -121,7 +121,7 @@ null,
 "Boosters are still required after any category II/III exposure.",
 "HRIG is not given to previously vaccinated people because it can blunt the anamnestic response, and boosters are what they need."
 ],
-"e": "Rosen's discusses post-exposure regimens. Bali is rabies-endemic.",
+"e": "Rosen's discusses post-exposure regimens. Bali is rabies-endemic. Key point: Wound care plus 2 booster doses of vaccine (days 0 and 3); HRIG not required.",
 "p": [
 "Pre-vaccinated: 2 boosters, no immunoglobulin."
 ],
@@ -141,9 +141,9 @@ null,
 ],
 "q": "A traveller returned from India 2 months ago has agitation, hydrophobia, hypersalivation and fluctuating consciousness. What is the diagnosis and prognosis?",
 "o": [
-"Viral meningitis; good prognosis",
-"Furious rabies encephalitis: almost uniformly fatal; palliative/supportive care, infection control (staff PEP if exposed to saliva), notify",
-"Tetanus",
+"Viral meningitis: good prognosis",
+"Furious rabies: palliative care",
+"Generalised tetanus",
 "Alcohol withdrawal"
 ],
 "a": 1,
@@ -153,7 +153,7 @@ null,
 "Trismus, without hydrophobia.",
 "Withdrawal causes tremor and autonomic features but not hydrophobia, and needs a drinking history."
 ],
-"e": "Rosen's describes the clinical stages of rabies and the long incubation period.",
+"e": "Rosen's describes the clinical stages of rabies and the long incubation period. Key point: Furious rabies encephalitis: almost uniformly fatal; palliative/supportive care, infection control (staff PEP if exposed to saliva), notify.",
 "p": [
 "Hydrophobia after travel to Asia = rabies."
 ],
@@ -174,9 +174,9 @@ null,
 "q": "For an unvaccinated immunocompetent person with a category III exposure, how many vaccine doses are given in the Australian schedule?",
 "o": [
 "One dose plus HRIG",
-"Four doses (days 0, 3, 7, 14) plus HRIG on day 0 (a fifth dose at day 28 if immunocompromised)",
+"Four doses plus HRIG",
 "Two doses (days 0 and 3)",
-"Five doses plus HRIG for every patient"
+"Five doses plus HRIG"
 ],
 "a": 1,
 "w": [
@@ -185,7 +185,7 @@ null,
 "That is the schedule for previously vaccinated people.",
 "The fifth dose is reserved for immunocompromised patients."
 ],
-"e": "Rosen's discusses regimens. The Australian Immunisation Handbook gives the details.",
+"e": "Rosen's discusses regimens. The Australian Immunisation Handbook gives the details. Key point: Four doses (days 0, 3, 7, 14) plus HRIG on day 0 (a fifth dose at day 28 if immunocompromised).",
 "p": [
 "Unvaccinated: HRIG + 4 doses."
 ],
@@ -206,9 +206,9 @@ null,
 ],
 "q": "A man with advanced HIV (CD4 40) has 2 weeks of headache, fever and malaise, with minimal neck stiffness. CT brain is normal. What is the key diagnostic step?",
 "o": [
-"Discharge with analgesia because meningism is absent",
-"Lumbar puncture with opening pressure and CSF cryptococcal antigen (CrAg); serum CrAg is also useful",
-"MRI spine",
+"Discharge, as meningism is absent",
+"LP with opening pressure and CSF CrAg",
+"MRI of the spine",
 "Treat as migraine with triptans"
 ],
 "a": 1,
@@ -218,7 +218,7 @@ null,
 "Spinal imaging doesn't address a subacute meningitis in advanced HIV.",
 "A new subacute headache in advanced HIV needs investigation for opportunistic infection."
 ],
-"e": "Rosen's notes that cryptococcal meningitis occurs with CD4 counts below 100. It is subacute, with fever, malaise and headache, and later vomiting and altered mental state from raised intracranial pressure. Meningeal signs are frequently absent. Diagnosis is by cryptococcal antigen in CSF or serum, with a low CSF white count. LP is diagnostic and therapeutic: measure opening pressure and drain CSF if it is raised.",
+"e": "Rosen's notes that cryptococcal meningitis occurs with CD4 counts below 100. It is subacute, with fever, malaise and headache, and later vomiting and altered mental state from raised intracranial pressure. Meningeal signs are frequently absent. Diagnosis is by cryptococcal antigen in CSF or serum, with a low CSF white count. LP is diagnostic and therapeutic: measure opening pressure and drain CSF if it is raised. Key point: Lumbar puncture with opening pressure and CSF cryptococcal antigen (CrAg); serum CrAg is also useful.",
 "p": [
 "Advanced HIV + headache: LP with opening pressure and CrAg, even without meningism."
 ],
@@ -239,9 +239,9 @@ null,
 "q": "Three weeks after starting ART, a patient with treated TB has new fever and enlarging lymph nodes. What is the likely diagnosis?",
 "o": [
 "TB treatment failure",
-"Immune reconstitution inflammatory syndrome (paradoxical worsening as immunity recovers); continue ART and TB therapy, NSAIDs/steroids for significant symptoms; exclude drug resistance and new infection",
-"Drug allergy",
-"Lymphoma"
+"IRIS: continue ART and TB therapy",
+"A drug hypersensitivity reaction",
+"HIV-associated lymphoma"
 ],
 "a": 1,
 "w": [
@@ -250,7 +250,7 @@ null,
 "Drug reactions cause rash, fever and hepatitis, but not enlarging lymph nodes at sites of known TB.",
 "Consider, but less likely."
 ],
-"e": "Rosen's describes IRIS.",
+"e": "Rosen's describes IRIS. Key point: Immune reconstitution inflammatory syndrome (paradoxical worsening as immunity recovers); continue ART and TB therapy, NSAIDs/steroids for significant symptoms; exclude drug resistance and new infection.",
 "p": [
 "New ART + flare of an old infection = IRIS."
 ],
@@ -271,8 +271,8 @@ null,
 "q": "A traveller back from PNG has fever, confusion and 8% parasitaemia with P. falciparum. What is the treatment?",
 "o": [
 "Oral artemether–lumefantrine",
-"IV artesunate (severe malaria criteria: impaired consciousness, parasitaemia >2–5%, etc.), ICU, monitor glucose; switch to oral therapy once improving; check for post-artesunate haemolysis",
-"Chloroquine",
+"IV artesunate",
+"Oral chloroquine",
 "Await species confirmation"
 ],
 "a": 1,
@@ -282,7 +282,7 @@ null,
 "Chloroquine resistance is widespread in P. falciparum.",
 "Severe malaria needs IV artesunate immediately."
 ],
-"e": "Rosen's describes falciparum malaria. Severe malaria needs IV artesunate.",
+"e": "Rosen's describes falciparum malaria. Severe malaria needs IV artesunate. Key point: IV artesunate (severe malaria criteria: impaired consciousness, parasitaemia >2–5%, etc.), ICU, monitor glucose; switch to oral therapy once improving; check for post-artesunate haemolysis.",
 "p": [
 "Severe falciparum: IV artesunate now."
 ],
@@ -303,7 +303,7 @@ null,
 "q": "A returned traveller is treated for Plasmodium vivax malaria. What must be checked before giving primaquine to prevent relapse?",
 "o": [
 "Serum potassium",
-"G6PD status, because primaquine can cause severe haemolysis in G6PD deficiency",
+"G6PD status",
 "Thyroid function",
 "QT interval only"
 ],
@@ -314,7 +314,7 @@ null,
 "Thyroid function isn't relevant to primaquine safety.",
 "QT monitoring matters for some antimalarials, but G6PD testing is mandatory before primaquine."
 ],
-"e": "Rosen's notes that P. vivax and P. ovale form dormant liver hypnozoites that can cause relapse months later. Primaquine eliminates the hepatic stages. It causes haemolysis in G6PD-deficient patients, so check G6PD before use. It is also avoided in pregnancy. The blood-stage infection is treated first (e.g. artemether–lumefantrine in Australia).",
+"e": "Rosen's notes that P. vivax and P. ovale form dormant liver hypnozoites that can cause relapse months later. Primaquine eliminates the hepatic stages. It causes haemolysis in G6PD-deficient patients, so check G6PD before use. It is also avoided in pregnancy. The blood-stage infection is treated first (e.g. artemether–lumefantrine in Australia). Key point: G6PD status, because primaquine can cause severe haemolysis in G6PD deficiency.",
 "p": [
 "Vivax/ovale: kill hypnozoites with primaquine, but check G6PD first."
 ],
@@ -336,10 +336,10 @@ null,
 ],
 "q": "A bushwalker in coastal Queensland has fever, headache, a maculopapular rash and an eschar. What is the treatment?",
 "o": [
-"Amoxicillin",
-"Doxycycline (also in children for suspected rickettsial infection), started empirically",
-"Supportive care only; it is self-limiting",
-"Ciprofloxacin"
+"Oral amoxicillin",
+"Empirical doxycycline",
+"Supportive care only",
+"Oral ciprofloxacin"
 ],
 "a": 1,
 "w": [
@@ -348,7 +348,7 @@ null,
 "Rickettsial infections can be severe. Doxycycline shortens illness.",
 "Ciprofloxacin isn't first-line for rickettsia."
 ],
-"e": "Rosen's describes rickettsial diseases and doxycycline. Queensland tick typhus is caused by Rickettsia australis.",
+"e": "Rosen's describes rickettsial diseases and doxycycline. Queensland tick typhus is caused by Rickettsia australis. Key point: Doxycycline (also in children for suspected rickettsial infection), started empirically.",
 "p": [
 "Tick + fever + eschar = doxycycline."
 ],
@@ -368,10 +368,10 @@ null,
 ],
 "q": "A 3-year-old with tick paralysis has had an Ixodes holocyclus tick removed from the scalp. What is important about the subsequent course in Australia?",
 "o": [
-"Recovery is immediate, so discharge straight after removal",
-"Weakness can worsen for 24–48 hours after removal, so admit and monitor respiratory and bulbar function",
-"Antibiotics are required to prevent progression",
-"Tick antitoxin is routinely given to all children"
+"Recovery is immediate, so discharge",
+"Weakness can worsen for 24–48 h: admit",
+"Antibiotics are needed to prevent progression",
+"Tick antitoxin is routinely given"
 ],
 "a": 1,
 "w": [
@@ -401,10 +401,10 @@ null,
 ],
 "q": "A woman 6 weeks into standard TB therapy (isoniazid, rifampicin, pyrazinamide, ethambutol) has nausea, jaundice and ALT 10 times normal. What is the most appropriate step?",
 "o": [
-"Continue all drugs and recheck LFTs in a month",
-"Stop the hepatotoxic TB drugs and discuss urgently with the TB/ID team for monitored reintroduction",
+"Continue all drugs; recheck LFTs in a month",
+"Stop the hepatotoxic drugs; urgent TB review",
 "Stop ethambutol only",
-"Add paracetamol for the nausea and continue"
+"Add paracetamol and continue"
 ],
 "a": 1,
 "w": [
@@ -413,7 +413,7 @@ null,
 "Ethambutol is not hepatotoxic; isoniazid, rifampicin and pyrazinamide are the likely culprits.",
 "Paracetamol adds hepatic stress and doesn't address the cause."
 ],
-"e": "Rosen's notes that isoniazid hepatitis is more common when combined with rifampicin, and that pyrazinamide is also hepatotoxic. Symptomatic hepatitis (or transaminases more than 3× normal with symptoms, or 5× without) means stopping the hepatotoxic drugs. Specialist teams then reintroduce them sequentially once LFTs improve, sometimes with non-hepatotoxic agents bridging. Check for viral hepatitis and alcohol as co-factors.",
+"e": "Rosen's notes that isoniazid hepatitis is more common when combined with rifampicin, and that pyrazinamide is also hepatotoxic. Symptomatic hepatitis (or transaminases more than 3× normal with symptoms, or 5× without) means stopping the hepatotoxic drugs. Specialist teams then reintroduce them sequentially once LFTs improve, sometimes with non-hepatotoxic agents bridging. Check for viral hepatitis and alcohol as co-factors. Key point: Stop the hepatotoxic TB drugs and discuss urgently with the TB/ID team for monitored reintroduction.",
 "p": [
 "Jaundice on TB drugs: stop INH/RIF/PZA and call the TB team."
 ],
@@ -434,10 +434,10 @@ null,
 ],
 "q": "How does HIV infection alter the presentation of TB?",
 "o": [
-"No difference in presentation",
-"Advanced HIV causes atypical TB: lower lobe or miliary disease, lymphadenopathy, extrapulmonary disease, less cavitation, negative smear; the chest X-ray may be normal",
-"HIV prevents active TB, causing only latent infection",
-"TB is less common"
+"There is no difference in presentation",
+"It is atypical, often extrapulmonary",
+"HIV prevents active TB",
+"TB is less common with HIV"
 ],
 "a": 1,
 "w": [
@@ -446,7 +446,7 @@ null,
 "HIV greatly increases the risk of active TB.",
 "TB is more common with HIV."
 ],
-"e": "Rosen's discusses TB in HIV.",
+"e": "Rosen's discusses TB in HIV. Key point: Advanced HIV causes atypical TB: lower lobe or miliary disease, lymphadenopathy, extrapulmonary disease, less cavitation, negative smear; the chest X-ray may be normal.",
 "p": [
 "HIV + TB = atypical films."
 ],
@@ -466,8 +466,8 @@ null,
 ],
 "q": "A patient from a TB-endemic country has 2 weeks of headache, fever, cranial nerve palsy and confusion. CSF shows lymphocytes, very high protein and low glucose. What is the treatment?",
 "o": [
-"Viral meningitis; supportive care",
-"Empirical TB meningitis treatment (four-drug therapy) plus adjunctive dexamethasone; imaging for hydrocephalus and tuberculomas",
+"Viral meningitis: supportive care",
+"Empirical TB therapy plus dexamethasone",
 "Ceftriaxone alone",
 "Aciclovir for HSV encephalitis"
 ],
@@ -478,7 +478,7 @@ null,
 "Ceftriaxone doesn't treat TB meningitis.",
 "HSV typically has normal glucose and a temporal lobe picture."
 ],
-"e": "Rosen's describes extrapulmonary TB, including meningitis. Delay worsens outcome.",
+"e": "Rosen's describes extrapulmonary TB, including meningitis. Delay worsens outcome. Key point: Empirical TB meningitis treatment (four-drug therapy) plus adjunctive dexamethasone; imaging for hydrocephalus and tuberculomas.",
 "p": [
 "Subacute meningitis + low CSF glucose + cranial nerve palsy = TB."
 ],
@@ -530,10 +530,10 @@ null,
 ],
 "q": "A climber has frostbite of both hands. When and how should rewarming occur?",
 "o": [
-"Rub with snow",
-"Rapid rewarming in 37–39 °C circulating water for 15–30 minutes once there is no risk of refreezing; analgesia; then consider thrombolysis (tPA) or iloprost for severe frostbite presenting within 24 hours; delay amputation until demarcation",
-"Dry heat from a fire",
-"Rewarm and allow refreezing"
+"Rub the hands vigorously with snow",
+"In 37–39 °C water, once refreezing won't occur",
+"With dry heat from a fire or heater",
+"Rewarm, even if refreezing may follow"
 ],
 "a": 1,
 "w": [
@@ -542,7 +542,7 @@ null,
 "Dry heat risks burns to insensate tissue.",
 "Refreezing is worse."
 ],
-"e": "Rosen's describes frostbite management. Iloprost and tPA reduce amputation rates. Demarcation takes weeks.",
+"e": "Rosen's describes frostbite management. Iloprost and tPA reduce amputation rates. Demarcation takes weeks. Key point: Rapid rewarming in 37–39 °C circulating water for 15–30 minutes once there is no risk of refreezing; analgesia; then consider thrombolysis (tPA) or iloprost for severe frostbite presenting within 24 hours; delay amputation until demarcation.",
 "p": [
 "Frostbite: warm water bath, never refreeze, and amputate late."
 ],
@@ -562,10 +562,10 @@ null,
 ],
 "q": "Which is correct about blisters in frostbite?",
 "o": [
-"Debride all blisters",
-"Clear blisters may be debrided or aspirated (contain prostaglandins/thromboxanes); haemorrhagic blisters are left intact (deeper injury); topical aloe vera and NSAIDs (ibuprofen) are often used",
-"Leave everything",
-"Apply silver to all"
+"Debride all blisters, including haemorrhagic",
+"Debride clear blisters; leave haemorrhagic ones",
+"Leave all blisters untreated and dry",
+"Apply silver dressings to all blisters"
 ],
 "a": 1,
 "w": [
@@ -574,7 +574,7 @@ null,
 "Leaving everything untreated isn't best practice for clear blisters.",
 "Silver dressings aren't standard for all blisters."
 ],
-"e": "Rosen's describes blister management in frostbite.",
+"e": "Rosen's describes blister management in frostbite. Key point: Clear blisters may be debrided or aspirated (contain prostaglandins/thromboxanes); haemorrhagic blisters are left intact (deeper injury); topical aloe vera and NSAIDs (ibuprofen) are often used.",
 "p": [
 "Clear blisters drained, bloody blisters left alone."
 ],
@@ -594,10 +594,10 @@ null,
 ],
 "q": "Which investigation helps predict tissue viability early in severe frostbite?",
 "o": [
-"X-ray",
-"Technetium-99m bone scan or MRI/MRA (within days) to assess perfusion and guide thrombolysis and surgery",
-"CT",
-"No test predicts viability; wait for demarcation"
+"Plain X-ray",
+"Technetium bone scan or MRA",
+"Non-contrast CT",
+"None: wait for demarcation"
 ],
 "a": 1,
 "w": [
@@ -606,7 +606,7 @@ null,
 "CT doesn't assess viability.",
 "Early perfusion imaging predicts tissue loss and guides thrombolysis."
 ],
-"e": "Rosen's discusses imaging in frostbite.",
+"e": "Rosen's discusses imaging in frostbite. Key point: Technetium-99m bone scan or MRI/MRA (within days) to assess perfusion and guide thrombolysis and surgery.",
 "p": [
 "Bone scan predicts what will survive."
 ],
@@ -627,7 +627,7 @@ null,
 "q": "A woman at 24 weeks' gestation received a brief shock from a household appliance. She feels well and her ECG is normal. What is recommended?",
 "o": [
 "Discharge without further assessment",
-"Obstetric consultation and fetal assessment, even though she is asymptomatic",
+"Obstetric review and fetal assessment",
 "Admit for 24 hours of cardiac monitoring",
 "Emergency caesarean section"
 ],
@@ -638,7 +638,7 @@ null,
 "An asymptomatic adult with a normal ECG after low-voltage exposure doesn't routinely need cardiac monitoring.",
 "There is no indication for delivery in a well woman with a normal assessment."
 ],
-"e": "Rosen's notes that low-voltage electrical injury in pregnancy has been associated with fetal demise. A prospective cohort suggested that shock usually poses little fetal risk. Even so, obstetric consultation is advised for all pregnant patients reporting electrical injury, regardless of symptoms. Fetal monitoring is appropriate when the fetus is viable.",
+"e": "Rosen's notes that low-voltage electrical injury in pregnancy has been associated with fetal demise. A prospective cohort suggested that shock usually poses little fetal risk. Even so, obstetric consultation is advised for all pregnant patients reporting electrical injury, regardless of symptoms. Fetal monitoring is appropriate when the fetus is viable. Key point: Obstetric consultation and fetal assessment, even though she is asymptomatic.",
 "p": [
 "Pregnant + electric shock: get obstetrics involved, even if she's fine."
 ],
@@ -659,7 +659,7 @@ null,
 "q": "A trekker with previous acute mountain sickness plans a rapid ascent to 3,800 m. What is the most appropriate prevention?",
 "o": [
 "Nifedipine for everyone",
-"Gradual ascent where possible, plus acetazolamide prophylaxis (e.g. 125 mg twice daily), started the day before ascent",
+"Gradual ascent plus acetazolamide",
 "Alcohol at night to aid sleep",
 "No prophylaxis is effective"
 ],
@@ -670,7 +670,7 @@ null,
 "Alcohol and sedatives depress ventilation at altitude and worsen hypoxaemia.",
 "Acetazolamide and graded ascent are effective preventive measures."
 ],
-"e": "Rosen's recommends graded ascent to allow acclimatisation, a high-carbohydrate diet and avoiding alcohol. Acetazolamide is used if ascent is rapid or there is a history of recurrent AMS. It enhances the hypoxic ventilatory response by causing a mild metabolic acidosis. Dexamethasone is an alternative (e.g. sulfonamide allergy). Treatment of established moderate AMS is to stop ascending and use acetazolamide; descend if it worsens.",
+"e": "Rosen's recommends graded ascent to allow acclimatisation, a high-carbohydrate diet and avoiding alcohol. Acetazolamide is used if ascent is rapid or there is a history of recurrent AMS. It enhances the hypoxic ventilatory response by causing a mild metabolic acidosis. Dexamethasone is an alternative (e.g. sulfonamide allergy). Treatment of established moderate AMS is to stop ascending and use acetazolamide; descend if it worsens. Key point: Gradual ascent where possible, plus acetazolamide prophylaxis (e.g. 125 mg twice daily), started the day before ascent.",
 "p": [
 "Rapid ascent or prior AMS: acetazolamide and climb slowly."
 ],
@@ -691,9 +691,9 @@ null,
 "q": "A climber at altitude has ataxia, confusion and headache. What is the treatment?",
 "o": [
 "Rest at the same altitude for 24 hours",
-"High-altitude cerebral oedema: immediate descent, oxygen, dexamethasone 8 mg then 4 mg 6-hourly, hyperbaric bag if descent impossible",
-"Ibuprofen only",
-"Stay and acclimatise"
+"HACE: descend, oxygen, dexamethasone",
+"Oral ibuprofen only",
+"Stay and acclimatise for 48 hours"
 ],
 "a": 1,
 "w": [
@@ -702,7 +702,7 @@ null,
 "Ibuprofen alone doesn't treat HACE.",
 "Staying at altitude with HACE is dangerous."
 ],
-"e": "Rosen's describes HACE. Ataxia is a key sign.",
+"e": "Rosen's describes HACE. Ataxia is a key sign. Key point: High-altitude cerebral oedema: immediate descent, oxygen, dexamethasone 8 mg then 4 mg 6-hourly, hyperbaric bag if descent impossible.",
 "p": [
 "Ataxia at altitude = HACE. Go down and give dexamethasone."
 ],
@@ -723,10 +723,10 @@ null,
 ],
 "q": "A child is pulled from icy water after 20 minutes' submersion, in cardiac arrest, temperature 26 °C. What is the approach?",
 "o": [
-"Pronounce death",
-"Continue resuscitation with active rewarming (consider ECMO); 'not dead until warm and dead', though prolonged submersion is still associated with poor outcome",
-"Stop after 10 minutes",
-"Give surfactant"
+"Pronounce death now",
+"Continue CPR with active rewarming",
+"Stop CPR after 10 minutes",
+"Give surfactant via the ETT"
 ],
 "a": 1,
 "w": [
@@ -735,7 +735,7 @@ null,
 "Premature. Continue resuscitation while rewarming.",
 "Surfactant has no established role in drowning resuscitation."
 ],
-"e": "Rosen's describes drowning prognosis, which is better in cold water.",
+"e": "Rosen's describes drowning prognosis, which is better in cold water. Key point: Continue resuscitation with active rewarming (consider ECMO); 'not dead until warm and dead', though prolonged submersion is still associated with poor outcome.",
 "p": [
 "Cold drowning: rewarm before deciding."
 ],
@@ -757,7 +757,7 @@ null,
 "q": "After a radiation accident, which test best estimates absorbed dose in the first 48 hours?",
 "o": [
 "CT whole body",
-"Absolute lymphocyte count kinetics (a fall to <1.0 ×10⁹/L within 48 h suggests significant dose), time to onset of vomiting (earlier means higher dose), and cytogenetic dosimetry",
+"Lymphocyte count kinetics",
 "Thyroid function tests",
 "Serum electrolytes"
 ],
@@ -768,7 +768,7 @@ null,
 "TFTs don't estimate acute radiation dose.",
 "Electrolytes aren't specific."
 ],
-"e": "Rosen's describes acute radiation syndrome and dose estimation. Vomiting within 1 hour suggests a high dose.",
+"e": "Rosen's describes acute radiation syndrome and dose estimation. Vomiting within 1 hour suggests a high dose. Key point: Absolute lymphocyte count kinetics (a fall to <1.0 ×10⁹/L within 48 h suggests significant dose), time to onset of vomiting (earlier means higher dose), and cytogenetic dosimetry.",
 "p": [
 "Early vomiting + falling lymphocytes = high radiation dose."
 ],
@@ -788,8 +788,8 @@ null,
 ],
 "q": "A contaminated, injured patient arrives from a radiation incident. What is the priority?",
 "o": [
-"Decontamination before any treatment",
-"Treat life threats first (radiation contamination rarely poses immediate danger to staff); remove clothing (removes ~90% of contamination), use standard PPE, then decontaminate skin and wounds with water",
+"Decontaminate before any treatment",
+"Treat life threats first, then decontaminate",
 "Leave the patient outside",
 "Give potassium iodide to all"
 ],
@@ -800,7 +800,7 @@ null,
 "Leaving a patient outside delays life-saving care.",
 "Only for radioiodine exposure."
 ],
-"e": "Rosen's describes radiation decontamination.",
+"e": "Rosen's describes radiation decontamination. Key point: Treat life threats first (radiation contamination rarely poses immediate danger to staff); remove clothing (removes ~90% of contamination), use standard PPE, then decontaminate skin and wounds with water.",
 "p": [
 "Radiation: treat the trauma first and strip the clothes."
 ],
@@ -821,9 +821,9 @@ null,
 "q": "In a nuclear reactor accident with release of radioactive iodine, what is the role of potassium iodide?",
 "o": [
 "It protects all organs from radiation",
-"It blocks thyroid uptake of radioactive iodine; most effective given before or within hours of exposure; highest priority for children and pregnant women",
+"It blocks thyroid uptake of radioiodine",
 "It treats acute radiation syndrome",
-"It removes caesium"
+"It removes radioactive caesium"
 ],
 "a": 1,
 "w": [
@@ -832,7 +832,7 @@ null,
 "It has no role in ARS.",
 "That is Prussian blue."
 ],
-"e": "Rosen's describes radiation countermeasures: KI for iodine, Prussian blue for caesium and thallium, DTPA for plutonium and americium.",
+"e": "Rosen's describes radiation countermeasures: KI for iodine, Prussian blue for caesium and thallium, DTPA for plutonium and americium. Key point: It blocks thyroid uptake of radioactive iodine; most effective given before or within hours of exposure; highest priority for children and pregnant women.",
 "p": [
 "KI protects only the thyroid."
 ],
@@ -852,10 +852,10 @@ null,
 ],
 "q": "Which principles reduce radiation exposure to staff?",
 "o": [
-"Standard PPE alone eliminates radiation exposure",
-"Minimise time near the source, maximise distance (inverse square law), use shielding; standard PPE and dosimetry",
-"Only lead aprons",
-"Only distance"
+"Standard PPE alone eliminates exposure",
+"Time, distance and shielding",
+"Lead aprons only",
+"Distance only"
 ],
 "a": 1,
 "w": [
@@ -864,7 +864,7 @@ null,
 "Lead aprons alone are incomplete.",
 "Distance alone is incomplete. Time and shielding matter too."
 ],
-"e": "Rosen's describes the principles of radiation protection.",
+"e": "Rosen's describes the principles of radiation protection. Key point: Minimise time near the source, maximise distance (inverse square law), use shielding; standard PPE and dosimetry.",
 "p": [
 "Time, distance, shielding."
 ],
@@ -884,8 +884,8 @@ null,
 ],
 "q": "What does a dose of 4 Gy whole-body radiation imply?",
 "o": [
-"Minimal effect, with only transient nausea",
-"Around the LD50/60 without treatment (haematopoietic syndrome); supportive care with growth factors and possibly stem cell transplant improves survival",
+"Minimal effect, with transient nausea",
+"Around the LD50 without treatment",
 "Certain death",
 "Cutaneous injury only"
 ],
@@ -896,7 +896,7 @@ null,
 "Not certain death. 4 Gy is around the LD50/60, and treatment improves survival.",
 "Whole-body exposure causes haematopoietic syndrome."
 ],
-"e": "Rosen's describes dose–response in acute radiation syndrome.",
+"e": "Rosen's describes dose–response in acute radiation syndrome. Key point: Around the LD50/60 without treatment (haematopoietic syndrome); supportive care with growth factors and possibly stem cell transplant improves survival.",
 "p": [
 "4 Gy ≈ LD50."
 ],

@@ -12,10 +12,10 @@
 ],
 "q": "A 2-week-old boy has vomiting, poor feeding and shock. Na⁺ 121 mmol/L, K⁺ 7.4 mmol/L, glucose 2.4 mmol/L. Genitalia appear normal. Which is the most important specific treatment after fluids and dextrose?",
 "o": [
-"Prostaglandin E1",
-"Stress-dose IV hydrocortisone (after a blood sample for 17-OH progesterone, cortisol and renin if it doesn't delay treatment), plus treat hyperkalaemia",
-"Pyloromyotomy",
-"Oral rehydration"
+"Prostaglandin E1 infusion",
+"Stress-dose IV hydrocortisone",
+"Urgent pyloromyotomy",
+"Oral rehydration solution"
 ],
 "a": 1,
 "w": [
@@ -24,7 +24,7 @@ null,
 "Pyloric stenosis causes hypochloraemic alkalosis and hypokalaemia, not hyperkalaemia.",
 "Inadequate for shock."
 ],
-"e": "Salt-wasting 21-hydroxylase deficiency presents in the second week with vomiting, dehydration, hyponatraemia, hyperkalaemia and hypoglycaemia. Boys are missed because their genitalia look normal. Rosen's lists CAH in the differential of the shocked or vomiting infant. Give a 10–20 mL/kg saline bolus, dextrose and IV hydrocortisone, and involve paediatric endocrinology. The newborn screening result may already be available.",
+"e": "Salt-wasting 21-hydroxylase deficiency presents in the second week with vomiting, dehydration, hyponatraemia, hyperkalaemia and hypoglycaemia. Boys are missed because their genitalia look normal. Rosen's lists CAH in the differential of the shocked or vomiting infant. Give a 10–20 mL/kg saline bolus, dextrose and IV hydrocortisone, and involve paediatric endocrinology. The newborn screening result may already be available. Key point: Stress-dose IV hydrocortisone (after a blood sample for 17-OH progesterone, cortisol and renin if it doesn't delay treatment), plus treat hyperkalaemia.",
 "p": [
 "Low Na, high K and low glucose in a vomiting newborn boy = CAH until proven otherwise."
 ],
@@ -47,10 +47,10 @@ null,
 ],
 "q": "A 3-year-old with septic shock in an Australian tertiary ED has received 40 mL/kg of crystalloid with persistent tachycardia, prolonged capillary refill and new hepatomegaly. What is the next step?",
 "o": [
-"Another 20 mL/kg bolus",
-"Stop fluid boluses and start adrenaline (via peripheral IV/IO if no central access), with PICU involvement",
+"Another 20 mL/kg crystalloid bolus",
+"Stop boluses; start peripheral adrenaline",
 "Wait 1 hour and reassess",
-"Give albumin 4% 40 mL/kg"
+"Albumin 4% 40 mL/kg"
 ],
 "a": 1,
 "w": [
@@ -59,7 +59,7 @@ null,
 "Delaying inotropes in fluid-refractory shock worsens outcome.",
 "Not superior, and still fluid."
 ],
-"e": "The paediatric Surviving Sepsis guideline suggests 10–20 mL/kg boluses up to 40–60 mL/kg in the first hour where intensive care is available, stopping if fluid overload develops. In FEAST, boluses increased mortality in African children without ICU access. Adrenaline or noradrenaline can be started peripherally. Rosen's discusses fluid resuscitation in febrile shocked children.",
+"e": "The paediatric Surviving Sepsis guideline suggests 10–20 mL/kg boluses up to 40–60 mL/kg in the first hour where intensive care is available, stopping if fluid overload develops. In FEAST, boluses increased mortality in African children without ICU access. Adrenaline or noradrenaline can be started peripherally. Rosen's discusses fluid resuscitation in febrile shocked children. Key point: Stop fluid boluses and start adrenaline (via peripheral IV/IO if no central access), with PICU involvement.",
 "p": [
 "Liver edge creeping down = stop the fluid and start adrenaline."
 ],
@@ -82,10 +82,10 @@ null,
 ],
 "q": "A 4-day-old, previously well, is lethargic, feeding poorly and tachypnoeic. VBG shows respiratory alkalosis; glucose is normal; sepsis workup is under way. Which test is most urgent, and what is the key initial treatment if abnormal?",
 "o": [
-"Repeat glucose; give formula feeds",
-"Plasma ammonia (free-flowing sample on ice); if markedly raised, stop protein feeds, give IV 10% dextrose at high rate (with insulin if needed) to stop catabolism, and contact a metabolic team urgently about ammonia scavengers and dialysis",
-"Thyroid function",
-"EEG"
+"Repeat glucose and give formula feeds",
+"Plasma ammonia; stop protein feeds",
+"Thyroid function tests",
+"An urgent EEG"
 ],
 "a": 1,
 "w": [
@@ -94,7 +94,7 @@ null,
 "Not the acute priority.",
 "Ammonia testing comes first. EEG doesn't diagnose a urea cycle disorder."
 ],
-"e": "Urea cycle disorders present after a few days of protein feeding with encephalopathy and central hyperventilation (respiratory alkalosis). Ammonia above about 200 µmol/L is an emergency. Rosen's lists inborn errors of metabolism in the differential of the sick neonate. Neurological outcome depends on how long ammonia stays high, so haemodialysis may be needed.",
+"e": "Urea cycle disorders present after a few days of protein feeding with encephalopathy and central hyperventilation (respiratory alkalosis). Ammonia above about 200 µmol/L is an emergency. Rosen's lists inborn errors of metabolism in the differential of the sick neonate. Neurological outcome depends on how long ammonia stays high, so haemodialysis may be needed. Key point: Plasma ammonia (free-flowing sample on ice); if markedly raised, stop protein feeds, give IV 10% dextrose at high rate (with insulin if needed) to stop catabolism, and contact a metabolic team urgently about ammonia scavengers and dialysis.",
 "p": [
 "Septic-looking neonate with respiratory alkalosis: check the ammonia."
 ],
@@ -116,10 +116,10 @@ null,
 ],
 "q": "Which statement about high-flow nasal cannula (HFNC) in infants with bronchiolitis best reflects Australian and New Zealand RCT evidence?",
 "o": [
-"HFNC should be first-line in all infants with bronchiolitis",
-"In hypoxaemic infants on the ward, HFNC reduced treatment failure/escalation compared with standard oxygen, but did not shorten oxygen duration or length of stay; it is reasonable as rescue when standard oxygen fails",
-"HFNC prevents bronchiolitis progression in non-hypoxic infants",
-"HFNC increases mortality"
+"It should be first-line in all infants",
+"It reduced escalation in hypoxaemic infants",
+"It prevents progression in non-hypoxic infants",
+"It increases mortality"
 ],
 "a": 1,
 "w": [
@@ -128,7 +128,7 @@ null,
 "No evidence of benefit without hypoxaemia.",
 "PARIS showed no mortality difference. HFNC reduced treatment failure."
 ],
-"e": "PARIS (Franklin et al., NEJM 2018, n=1,472) found less escalation of care with HFNC in hypoxaemic infants on the ward. Kepreotes et al. (Lancet 2017) supported using HFNC as rescue therapy. Australian bronchiolitis guidelines recommend standard oxygen to keep SpO2 ≥90% and HFNC for those who fail it. Avoid salbutamol, steroids, adrenaline and routine chest X-rays.",
+"e": "PARIS (Franklin et al., NEJM 2018, n=1,472) found less escalation of care with HFNC in hypoxaemic infants on the ward. Kepreotes et al. (Lancet 2017) supported using HFNC as rescue therapy. Australian bronchiolitis guidelines recommend standard oxygen to keep SpO2 ≥90% and HFNC for those who fail it. Avoid salbutamol, steroids, adrenaline and routine chest X-rays. Key point: In hypoxaemic infants on the ward, HFNC reduced treatment failure/escalation compared with standard oxygen, but did not shorten oxygen duration or length of stay; it is reasonable as rescue when standard oxygen fails.",
 "p": [
 "Bronchiolitis: use oxygen when SpO2 is under 90%, and keep high flow for when standard oxygen fails."
 ],
@@ -152,7 +152,7 @@ null,
 "q": "A colleague worries that standard rehydration in paediatric DKA causes cerebral oedema and wants to use very slow fluids. What did the PECARN FLUID trial show?",
 "o": [
 "Fast fluids doubled cerebral oedema",
-"Neither the rate (faster vs slower) nor sodium content (0.45% vs 0.9% saline) of fluids significantly affected neurological outcomes; cerebral injury is driven mainly by DKA severity",
+"Neither rate nor sodium content affected outcomes",
 "Hypotonic fluids are preferred",
 "Fluid boluses should be avoided entirely"
 ],
@@ -163,7 +163,7 @@ null,
 "Not shown. Most protocols use isotonic fluids.",
 "Shocked children still need boluses."
 ],
-"e": "FLUID (Kuppermann et al., NEJM 2018, n=1,255 episodes) found no significant difference in GCS decline or clinically apparent brain injury across the four fluid arms. Risk factors for cerebral oedema include young age, new-onset diabetes, severe acidosis, low PaCO2, high urea and bicarbonate use. Treat suspected cerebral oedema with mannitol or hypertonic saline. Rosen's discusses cerebral oedema in DKA.",
+"e": "FLUID (Kuppermann et al., NEJM 2018, n=1,255 episodes) found no significant difference in GCS decline or clinically apparent brain injury across the four fluid arms. Risk factors for cerebral oedema include young age, new-onset diabetes, severe acidosis, low PaCO2, high urea and bicarbonate use. Treat suspected cerebral oedema with mannitol or hypertonic saline. Rosen's discusses cerebral oedema in DKA. Key point: Neither the rate (faster vs slower) nor sodium content (0.45% vs 0.9% saline) of fluids significantly affected neurological outcomes; cerebral injury is driven mainly by DKA severity.",
 "p": [
 "Cerebral oedema in DKA comes from the DKA, not from the fluid rate."
 ],
@@ -348,8 +348,8 @@ null,
 "q": "A woman has ongoing PPH (1,800 mL) 90 minutes after vaginal birth despite uterotonics. Fibrinogen is 1.6 g/L. Which adjunct management is most evidence-based?",
 "o": [
 "TXA is only useful within 15 minutes",
-"Tranexamic acid 1 g IV now (within 3 hours of birth; repeat once if bleeding continues), and replace fibrinogen (cryoprecipitate or concentrate) to keep it >2 g/L, alongside source control",
-"FFP 4 units alone",
+"TXA 1 g IV now and replace fibrinogen",
+"FFP 4 units as the only product",
 "Wait for TEG before any product"
 ],
 "a": 1,
@@ -359,7 +359,7 @@ null,
 "Inadequate fibrinogen replacement.",
 "Do not delay. Point-of-care testing can guide, but must not stall treatment."
 ],
-"e": "The WOMAN trial (n=20,060) found TXA reduced death from bleeding when given within 3 hours. In obstetric haemorrhage, fibrinogen falls early, and a level below 2 g/L predicts progression to severe PPH. Rosen's discusses fibrinogen in PPH. Use the 4 Ts (tone, trauma, tissue, thrombin), and consider balloon tamponade, interventional radiology or surgery.",
+"e": "The WOMAN trial (n=20,060) found TXA reduced death from bleeding when given within 3 hours. In obstetric haemorrhage, fibrinogen falls early, and a level below 2 g/L predicts progression to severe PPH. Rosen's discusses fibrinogen in PPH. Use the 4 Ts (tone, trauma, tissue, thrombin), and consider balloon tamponade, interventional radiology or surgery. Key point: Tranexamic acid 1 g IV now (within 3 hours of birth; repeat once if bleeding continues), and replace fibrinogen (cryoprecipitate or concentrate) to keep it >2 g/L, alongside source control.",
 "p": [
 "PPH: TXA early, and keep fibrinogen above 2."
 ],
@@ -382,10 +382,10 @@ null,
 ],
 "q": "A woman at 32 weeks is a restrained driver in a low-speed collision. She has no injuries and no pain; vital signs are normal. What is the minimum appropriate obstetric assessment?",
 "o": [
-"Discharge — no injury",
-"Continuous cardiotocographic (CTG) monitoring for at least 4 hours in a setting with obstetric support (longer if contractions, tenderness, bleeding or abnormal CTG); Kleihauer and anti-D if Rh-negative",
-"Pelvic X-ray",
-"Single fetal heart auscultation"
+"Discharge, as there is no injury",
+"CTG monitoring for at least 4 hours",
+"A pelvic X-ray",
+"A single fetal heart auscultation"
 ],
 "a": 1,
 "w": [
@@ -394,7 +394,7 @@ null,
 "Pelvic X-ray adds radiation and doesn't detect abruption. CTG monitoring is needed.",
 "Inadequate. Intermittent auscultation misses abruption."
 ],
-"e": "Rosen's describes placental abruption occurring even after minor trauma, with fetal monitoring as the most sensitive early indicator. Viable gestations (about ≥20–24 weeks) need a minimum period of CTG monitoring. Abnormal uterine activity, tenderness or bleeding prolong it. Rh-negative women need anti-D, with a Kleihauer test to quantify fetomaternal haemorrhage.",
+"e": "Rosen's describes placental abruption occurring even after minor trauma, with fetal monitoring as the most sensitive early indicator. Viable gestations (about ≥20–24 weeks) need a minimum period of CTG monitoring. Abnormal uterine activity, tenderness or bleeding prolong it. Rh-negative women need anti-D, with a Kleihauer test to quantify fetomaternal haemorrhage. Key point: Continuous cardiotocographic (CTG) monitoring for at least 4 hours in a setting with obstetric support (longer if contractions, tenderness, bleeding or abnormal CTG); Kleihauer and anti-D if Rh-negative.",
 "p": [
 "Pregnant at 20+ weeks after a crash: 4 hours of CTG, even if she's fine."
 ],
@@ -415,10 +415,10 @@ null,
 ],
 "q": "Six days after an epidural-assisted birth, a woman has a severe headache, BP 168/108, visual blurring and brisk reflexes. The headache is not positional. Which is the most appropriate approach?",
 "o": [
-"Treat as post-dural puncture headache with an epidural blood patch",
-"Treat as postpartum pre-eclampsia (antihypertensive, magnesium sulfate, obstetric review) and image the brain (CT/MRI ± venography) to exclude PRES, CVST, RCVS or haemorrhage",
-"Discharge with simple analgesia",
-"Triptans"
+"Post-dural puncture headache: epidural blood patch",
+"Postpartum pre-eclampsia: BP control and magnesium",
+"Discharge with simple analgesia and review",
+"A triptan for presumed migraine"
 ],
 "a": 1,
 "w": [
@@ -427,7 +427,7 @@ null,
 "Postpartum pre-eclampsia can progress to eclampsia and stroke.",
 "Vasoconstrictors are dangerous if RCVS or pre-eclampsia is present."
 ],
-"e": "Pre-eclampsia and eclampsia can present up to 6 weeks postpartum. The postpartum period also raises the risk of CVST, RCVS, PRES and stroke. A non-positional headache with hypertension and neurological symptoms needs treatment of the BP, seizure prophylaxis and imaging. Rosen's discusses headache in pregnancy-related hypertensive disorders.",
+"e": "Pre-eclampsia and eclampsia can present up to 6 weeks postpartum. The postpartum period also raises the risk of CVST, RCVS, PRES and stroke. A non-positional headache with hypertension and neurological symptoms needs treatment of the BP, seizure prophylaxis and imaging. Rosen's discusses headache in pregnancy-related hypertensive disorders. Key point: Treat as postpartum pre-eclampsia (antihypertensive, magnesium sulfate, obstetric review) and image the brain (CT/MRI ± venography) to exclude PRES, CVST, RCVS or haemorrhage.",
 "p": [
 "Postpartum headache + high BP = pre-eclampsia until proven otherwise."
 ],
@@ -450,7 +450,7 @@ null,
 "q": "Two days postpartum, a woman has fever, severe abdominal pain, diarrhoea, tachycardia and hypotension with minimal uterine findings. Blood cultures grow Streptococcus pyogenes. Which is correct?",
 "o": [
 "Oral amoxicillin and discharge",
-"Treat as invasive GAS with septic shock: IV benzylpenicillin + clindamycin, source control (consider imaging/surgery), ± IVIG for toxic shock; notify public health — household contacts and the neonate may need prophylaxis",
+"Invasive GAS: IV penicillin plus clindamycin",
 "No public health action is needed",
 "Antibiotics only after imaging"
 ],
@@ -461,7 +461,7 @@ null,
 "Maternal and neonatal iGAS triggers contact management.",
 "Antibiotics come first."
 ],
-"e": "Puerperal iGAS sepsis can progress within hours, and symptoms (abdominal pain, diarrhoea, fever) are often non-specific. Clindamycin suppresses toxin production. Australian national guidelines recommend antibiotic prophylaxis for household contacts when a mother or neonate has iGAS in the peripartum period. Rosen's discusses postpartum infection.",
+"e": "Puerperal iGAS sepsis can progress within hours, and symptoms (abdominal pain, diarrhoea, fever) are often non-specific. Clindamycin suppresses toxin production. Australian national guidelines recommend antibiotic prophylaxis for household contacts when a mother or neonate has iGAS in the peripartum period. Rosen's discusses postpartum infection. Key point: Treat as invasive GAS with septic shock: IV benzylpenicillin + clindamycin, source control (consider imaging/surgery), ± IVIG for toxic shock; notify public health — household contacts and the neonate may need prophylaxis.",
 "p": [
 "Postpartum + diarrhoea + shock: think GAS and give clindamycin."
 ],
@@ -634,10 +634,10 @@ null,
 ],
 "q": "Your hospital is switching from alteplase to tenecteplase for acute ischaemic stroke. Which statement is supported by evidence and Australian guidelines?",
 "o": [
-"Tenecteplase is given as a 1-hour infusion of 0.9 mg/kg",
-"Tenecteplase 0.25 mg/kg (max 25 mg) as a single bolus is non-inferior to alteplase and, before thrombectomy for large vessel occlusion, achieved higher early reperfusion (EXTEND-IA TNK)",
-"Tenecteplase has a higher ICH rate",
-"Tenecteplase removes the need for thrombectomy"
+"It is given as a 0.9 mg/kg 1-hour infusion",
+"A single 0.25 mg/kg bolus is non-inferior",
+"It has a higher ICH rate",
+"It removes the need for thrombectomy"
 ],
 "a": 1,
 "w": [
@@ -646,7 +646,7 @@ null,
 "ICH rates were similar.",
 "Thrombectomy is still indicated for LVO."
 ],
-"e": "EXTEND-IA TNK (Australian and NZ, Campbell et al., NEJM 2018) showed better reperfusion before thrombectomy. AcT (Menon et al., Lancet 2022) showed non-inferiority overall. The single bolus also makes drip-and-ship transfers easier. The Australian Living Guidelines recommend tenecteplase. Rosen's (2014) predates this.",
+"e": "EXTEND-IA TNK (Australian and NZ, Campbell et al., NEJM 2018) showed better reperfusion before thrombectomy. AcT (Menon et al., Lancet 2022) showed non-inferiority overall. The single bolus also makes drip-and-ship transfers easier. The Australian Living Guidelines recommend tenecteplase. Rosen's (2014) predates this. Key point: Tenecteplase 0.25 mg/kg (max 25 mg) as a single bolus is non-inferior to alteplase and, before thrombectomy for large vessel occlusion, achieved higher early reperfusion (EXTEND-IA TNK).",
 "p": [
 "Tenecteplase 0.25 mg/kg as one bolus, then go to thrombectomy."
 ],
@@ -670,9 +670,9 @@ null,
 ],
 "q": "A 65-year-old wakes with right hemiparesis and aphasia; last known well 9 hours ago at bedtime. CT shows no haemorrhage. Which pathway may still allow thrombolysis?",
 "o": [
-"No thrombolysis: unknown onset time always excludes it",
-"Advanced imaging selection: MRI DWI–FLAIR mismatch (WAKE-UP) or CT perfusion/MRI penumbral mismatch within 9 hours of the midpoint of sleep (EXTEND)",
-"Thrombolysis without imaging",
+"No: unknown onset always excludes it",
+"Select with DWI–FLAIR or perfusion mismatch",
+"Thrombolyse without further imaging",
 "Aspirin only"
 ],
 "a": 1,
@@ -682,7 +682,7 @@ null,
 "Imaging is mandatory.",
 "Misses a reperfusion opportunity."
 ],
-"e": "WAKE-UP (Thomalla et al., NEJM 2018) used DWI–FLAIR mismatch to identify strokes under about 4.5 hours old. EXTEND (Ma et al., NEJM 2019, Australian-led) used perfusion mismatch out to 9 hours and in wake-up strokes. Also assess for thrombectomy: LVO with salvageable tissue up to 24 hours (DAWN/DEFUSE-3). Rosen's notes that time of onset is defined as last known well.",
+"e": "WAKE-UP (Thomalla et al., NEJM 2018) used DWI–FLAIR mismatch to identify strokes under about 4.5 hours old. EXTEND (Ma et al., NEJM 2019, Australian-led) used perfusion mismatch out to 9 hours and in wake-up strokes. Also assess for thrombectomy: LVO with salvageable tissue up to 24 hours (DAWN/DEFUSE-3). Rosen's notes that time of onset is defined as last known well. Key point: Advanced imaging selection: MRI DWI–FLAIR mismatch (WAKE-UP) or CT perfusion/MRI penumbral mismatch within 9 hours of the midpoint of sleep (EXTEND).",
 "p": [
 "Wake-up stroke? Perfusion imaging may still allow lysis."
 ],
@@ -705,10 +705,10 @@ null,
 ],
 "q": "A patient with an M1 occlusion has ASPECTS 4 on non-contrast CT, 5 hours from onset. Previously independent. What does current trial evidence support?",
 "o": [
-"No thrombectomy — the core is too large",
-"Thrombectomy improved functional outcomes versus medical management in large-core strokes (e.g. SELECT2, ANGEL-ASPECT), despite more ICH",
-"Thrombolysis only",
-"Craniectomy first"
+"No thrombectomy: the core is too large",
+"Thrombectomy improves large-core outcomes",
+"Thrombolysis only, without thrombectomy",
+"Decompressive craniectomy first"
 ],
 "a": 1,
 "w": [
@@ -717,7 +717,7 @@ null,
 "Reasonable if eligible, but thrombectomy adds benefit.",
 "Craniectomy is for malignant oedema later, not a substitute for reperfusion."
 ],
-"e": "Several RCTs (SELECT2, ANGEL-ASPECT, RESCUE-Japan LIMIT, TENSION) showed benefit from thrombectomy for large ischaemic cores (ASPECTS 3–5). Discuss with the comprehensive stroke centre rather than excluding these patients locally.",
+"e": "Several RCTs (SELECT2, ANGEL-ASPECT, RESCUE-Japan LIMIT, TENSION) showed benefit from thrombectomy for large ischaemic cores (ASPECTS 3–5). Discuss with the comprehensive stroke centre rather than excluding these patients locally. Key point: Thrombectomy improved functional outcomes versus medical management in large-core strokes (e.g. SELECT2, ANGEL-ASPECT), despite more ICH.",
 "p": [
 "A large core doesn't rule out thrombectomy. Make the call."
 ],
@@ -742,9 +742,9 @@ null,
 "q": "A patient on apixaban (last dose 4 hours ago) has a 20 mL intracerebral haemorrhage, GCS 14. Which statement about reversal is correct?",
 "o": [
 "Vitamin K and FFP are first-line",
-"Four-factor PCC (e.g. 50 IU/kg) is widely used; andexanet alfa (where available) improved haemostatic efficacy versus usual care in ANNEXA-I but increased thrombotic events, without improving functional outcome; also control SBP (~140 mmHg)",
-"No reversal is needed",
-"Idarucizumab"
+"Four-factor PCC, 50 IU/kg",
+"No reversal is needed at GCS 14",
+"Idarucizumab 5 g IV"
 ],
 "a": 1,
 "w": [
@@ -753,7 +753,7 @@ null,
 "Haematoma expansion worsens outcome.",
 "Only reverses dabigatran."
 ],
-"e": "ICH management bundles (INTERACT3) include early BP control, reversal of anticoagulation, glucose and temperature control, and neurosurgical review. Rosen's discusses reversal of anticoagulants in ICH. Follow local haematology protocols, because andexanet availability in Australia is limited.",
+"e": "ICH management bundles (INTERACT3) include early BP control, reversal of anticoagulation, glucose and temperature control, and neurosurgical review. Rosen's discusses reversal of anticoagulants in ICH. Follow local haematology protocols, because andexanet availability in Australia is limited. Key point: Four-factor PCC (e.g. 50 IU/kg) is widely used; andexanet alfa (where available) improved haemostatic efficacy versus usual care in ANNEXA-I but increased thrombotic events, without improving functional outcome; also control SBP (~140 mmHg).",
 "p": [
 "ICH on a DOAC: PCC (or andexanet), BP to 140, call neurosurgery."
 ],
@@ -775,10 +775,10 @@ null,
 ],
 "q": "A patient has aneurysmal SAH (WFNS 2) awaiting coiling the next day. Which statement is correct?",
 "o": [
-"Routine tranexamic acid improves outcome",
-"Oral nimodipine 60 mg 4-hourly reduces poor outcome from delayed cerebral ischaemia; short-course TXA reduced rebleeding in some studies but did not improve functional outcome (ULTRA); control BP (e.g. SBP <160) until the aneurysm is secured",
-"Nimodipine IV bolus is first-line",
-"Hypotension to SBP 90 is the goal"
+"Routine tranexamic acid until coiling",
+"Oral nimodipine 60 mg 4-hourly",
+"An IV nimodipine bolus",
+"Lower the SBP to 90 mmHg"
 ],
 "a": 1,
 "w": [
@@ -787,7 +787,7 @@ null,
 "Oral or NG route. IV causes hypotension.",
 "Harmful to cerebral perfusion."
 ],
-"e": "Rebleeding peaks in the first 24 hours, so early aneurysm securing is the main prevention. Rosen's discusses nimodipine and antifibrinolytics. Treat pain and nausea, reverse anticoagulation and monitor for hydrocephalus.",
+"e": "Rebleeding peaks in the first 24 hours, so early aneurysm securing is the main prevention. Rosen's discusses nimodipine and antifibrinolytics. Treat pain and nausea, reverse anticoagulation and monitor for hydrocephalus. Key point: Oral nimodipine 60 mg 4-hourly reduces poor outcome from delayed cerebral ischaemia; short-course TXA reduced rebleeding in some studies but did not improve functional outcome (ULTRA); control BP (e.g. SBP <160) until the aneurysm is secured.",
 "p": [
 "SAH: nimodipine, BP control, early coiling. TXA doesn't change outcome."
 ],
@@ -955,10 +955,10 @@ null,
 ],
 "q": "A septic patient with hypotension has had 2 L of crystalloid. Which statement reflects recent large RCT evidence?",
 "o": [
-"Mandatory 30 mL/kg then 6 L more",
-"A restrictive strategy (prioritising earlier vasopressors) produced similar mortality to a liberal fluid strategy (CLOVERS, CLASSIC); individualise fluid by responsiveness and harms",
-"Vasopressors are harmful peripherally",
-"Albumin is first-line"
+"A mandatory 30 mL/kg, then 6 L more",
+"Restrictive fluids gave similar mortality",
+"Peripheral vasopressors are harmful",
+"Albumin is the first-line fluid"
 ],
 "a": 1,
 "w": [
@@ -967,7 +967,7 @@ null,
 "Peripheral noradrenaline is used safely for short periods.",
 "Not first-line. Albumin may be considered after large crystalloid volumes."
 ],
-"e": "CLOVERS (NEJM 2023) and CLASSIC (NEJM 2022) found no mortality difference between restrictive and liberal fluids. SSC 2021 suggests 30 mL/kg within 3 hours as a guide, with reassessment. Rosen's discusses fluid resuscitation in sepsis. Starting noradrenaline early is reasonable when MAP stays low.",
+"e": "CLOVERS (NEJM 2023) and CLASSIC (NEJM 2022) found no mortality difference between restrictive and liberal fluids. SSC 2021 suggests 30 mL/kg within 3 hours as a guide, with reassessment. Rosen's discusses fluid resuscitation in sepsis. Starting noradrenaline early is reasonable when MAP stays low. Key point: A restrictive strategy (prioritising earlier vasopressors) produced similar mortality to a liberal fluid strategy (CLOVERS, CLASSIC); individualise fluid by responsiveness and harms.",
 "p": [
 "Sepsis: give fluids to response, and start noradrenaline early."
 ],
@@ -991,10 +991,10 @@ null,
 ],
 "q": "A patient in septic shock needs noradrenaline 0.3 µg/kg/min for 5 hours despite fluids. What is the evidence-based role of hydrocortisone?",
 "o": [
-"No steroids, as they increase mortality in septic shock",
-"Hydrocortisone (e.g. 200 mg/day) is suggested for ongoing vasopressor need: ADRENAL showed faster shock resolution but no 90-day mortality benefit; APROCCHSS (with fludrocortisone) showed reduced mortality",
-"Dexamethasone 20 mg",
-"Only if random cortisol <100"
+"No steroids: they increase mortality",
+"Hydrocortisone 200 mg/day",
+"Dexamethasone 20 mg IV",
+"Only if random cortisol < 100"
 ],
 "a": 1,
 "w": [
@@ -1003,7 +1003,7 @@ null,
 "Not the regimen studied.",
 "Cortisol testing is not required before starting."
 ],
-"e": "ADRENAL (Venkatesh et al., NEJM 2018, an Australian and NZ trial with 3,800 patients) found faster shock reversal and less transfusion, without a 90-day mortality difference. APROCCHSS (Annane et al., NEJM 2018) used hydrocortisone with fludrocortisone and found lower 90-day mortality. Rosen's mentions corticosteroids in vasopressor-refractory shock.",
+"e": "ADRENAL (Venkatesh et al., NEJM 2018, an Australian and NZ trial with 3,800 patients) found faster shock reversal and less transfusion, without a 90-day mortality difference. APROCCHSS (Annane et al., NEJM 2018) used hydrocortisone with fludrocortisone and found lower 90-day mortality. Rosen's mentions corticosteroids in vasopressor-refractory shock. Key point: Hydrocortisone (e.g. 200 mg/day) is suggested for ongoing vasopressor need: ADRENAL showed faster shock resolution but no 90-day mortality benefit; APROCCHSS (with fludrocortisone) showed reduced mortality.",
 "p": [
 "Rising norad? Add hydrocortisone."
 ],
@@ -1027,10 +1027,10 @@ null,
 ],
 "q": "A febrile patient is tachycardic with a normal BP and lactate; the source is unclear and sepsis is possible but not certain. What does the Surviving Sepsis Campaign 2021 suggest?",
 "o": [
-"Antibiotics within 1 hour for everyone with fever",
-"For possible sepsis without shock, rapid assessment of infectious vs non-infectious causes, with antimicrobials within 3 hours if concern for infection persists; within 1 hour for probable sepsis or septic shock",
+"Antibiotics within 1 hour for every fever",
+"Rapid assessment; antibiotics within 3 hours",
 "No antibiotics until cultures are positive",
-"Antibiotics at 6 hours"
+"Antibiotics at 6 hours if still febrile"
 ],
 "a": 1,
 "w": [
@@ -1039,7 +1039,7 @@ null,
 "Unsafe in true sepsis.",
 "Too slow if sepsis is likely."
 ],
-"e": "SSC 2021 tiers antibiotic timing by the likelihood of sepsis and the presence of shock. Mortality rises with each hour of delay in septic shock. Rosen's emphasises early antibiotics in sepsis. Take cultures before antibiotics where this does not cause delay.",
+"e": "SSC 2021 tiers antibiotic timing by the likelihood of sepsis and the presence of shock. Mortality rises with each hour of delay in septic shock. Rosen's emphasises early antibiotics in sepsis. Take cultures before antibiotics where this does not cause delay. Key point: For possible sepsis without shock, rapid assessment of infectious vs non-infectious causes, with antimicrobials within 3 hours if concern for infection persists; within 1 hour for probable sepsis or septic shock.",
 "p": [
 "Shock: antibiotics within 1 hour. Possible sepsis: within 3 hours, after a proper look."
 ],
@@ -1061,9 +1061,9 @@ null,
 "q": "A patient with cellulitis has a 'penicillin allergy' label from a non-urticarial rash 20 years ago that resolved without treatment. Which approach is most appropriate?",
 "o": [
 "Avoid all beta-lactams; give vancomycin",
-"Assess with a validated tool (e.g. PEN-FAST): this is low risk; a beta-lactam such as cefazolin or cefalexin (dissimilar side chain) is appropriate, and refer for delabelling or direct oral penicillin challenge",
-"Give a full-dose penicillin without discussion",
-"Give ciprofloxacin"
+"Low risk on PEN-FAST: give cefazolin",
+"Full-dose penicillin without discussion",
+"Oral ciprofloxacin"
 ],
 "a": 1,
 "w": [
@@ -1072,7 +1072,7 @@ null,
 "Shared decision-making and documentation are still needed.",
 "Poor streptococcal cover."
 ],
-"e": "About 90% of penicillin allergy labels are inaccurate. PEN-FAST (Trubiano et al., Australian) identifies low-risk patients. The PALACE trial showed direct oral challenge was safe in low-risk patients. Cross-reactivity between penicillin and cefazolin is negligible because their side chains differ. Severe cutaneous reactions (SJS, DRESS) are absolute contraindications to rechallenge.",
+"e": "About 90% of penicillin allergy labels are inaccurate. PEN-FAST (Trubiano et al., Australian) identifies low-risk patients. The PALACE trial showed direct oral challenge was safe in low-risk patients. Cross-reactivity between penicillin and cefazolin is negligible because their side chains differ. Severe cutaneous reactions (SJS, DRESS) are absolute contraindications to rechallenge. Key point: Assess with a validated tool (e.g. PEN-FAST): this is low risk; a beta-lactam such as cefazolin or cefalexin (dissimilar side chain) is appropriate, and refer for delabelling or direct oral penicillin challenge.",
 "p": [
 "Low-risk penicillin allergy label: cefazolin is fine."
 ],
@@ -1170,7 +1170,7 @@ null,
 "q": "A ventilated patient with ARDS has PaO2/FiO2 of 110 mmHg on FiO2 0.7 and PEEP 12, despite lung-protective ventilation. Which intervention has shown a mortality benefit?",
 "o": [
 "High-frequency oscillation",
-"Prone positioning for ≥16 hours per day (PROSEVA)",
+"Prone positioning ≥ 16 hours a day",
 "Inhaled nitric oxide",
 "Routine recruitment manoeuvres"
 ],
@@ -1203,9 +1203,9 @@ null,
 ],
 "q": "Which oxygen saturation targets are recommended by the Thoracic Society of Australia and New Zealand for acutely unwell adults?",
 "o": [
-"98–100% for everyone",
-"92–96% for most patients; 88–92% for those at risk of hypercapnic respiratory failure (e.g. COPD, obesity hypoventilation, neuromuscular disease); avoid oxygen in non-hypoxaemic AMI/stroke",
-"94–98% for COPD",
+"98–100% for every patient",
+"92–96%, or 88–92% if hypercapnia risk",
+"94–98% for patients with COPD",
 "No target; titrate to comfort"
 ],
 "a": 1,
@@ -1215,7 +1215,7 @@ null,
 "Too high for those at risk of hypercapnia.",
 "Targets reduce harm."
 ],
-"e": "Austin et al. (BMJ 2010, Tasmania) showed titrated oxygen reduced mortality in COPD exacerbations compared with high-flow oxygen. AVOID (Stub et al., Australian) found oxygen in non-hypoxic STEMI increased infarct size. Rosen's discusses oxygen saturation goals.",
+"e": "Austin et al. (BMJ 2010, Tasmania) showed titrated oxygen reduced mortality in COPD exacerbations compared with high-flow oxygen. AVOID (Stub et al., Australian) found oxygen in non-hypoxic STEMI increased infarct size. Rosen's discusses oxygen saturation goals. Key point: 92–96% for most patients; 88–92% for those at risk of hypercapnic respiratory failure (e.g. COPD, obesity hypoventilation, neuromuscular disease); avoid oxygen in non-hypoxaemic AMI/stroke.",
 "p": [
 "Swap the oxygen mask for a target saturation: 92–96%, or 88–92% if at risk of CO2 retention."
 ],
@@ -1239,9 +1239,9 @@ null,
 ],
 "q": "A patient with severe community-acquired pneumonia has RR 34 and SpO2 89% on 15 L non-rebreather, with a normal PaCO2. Which is the best-supported initial non-invasive strategy?",
 "o": [
-"Facemask NIV with high tidal volumes",
-"High-flow nasal oxygen (FLORALI: similar intubation rates to NIV/standard oxygen but lower 90-day mortality); monitor closely and avoid delayed intubation",
-"Venturi mask only",
+"NIV with high tidal volumes",
+"High-flow nasal oxygen",
+"A Venturi mask only",
 "Immediate tracheostomy"
 ],
 "a": 1,
@@ -1251,7 +1251,7 @@ null,
 "A venturi mask delivers lower FiO2 than his current support.",
 "Tracheostomy isn't an emergency airway strategy for hypoxaemic respiratory failure."
 ],
-"e": "In FLORALI (Frat et al., NEJM 2015), HFNO was associated with lower mortality in acute hypoxaemic, non-hypercapnic respiratory failure. NIV remains first-line for hypercapnic COPD and cardiogenic pulmonary oedema. The ROX index can help predict HFNO failure. Rosen's discusses high-flow oxygen.",
+"e": "In FLORALI (Frat et al., NEJM 2015), HFNO was associated with lower mortality in acute hypoxaemic, non-hypercapnic respiratory failure. NIV remains first-line for hypercapnic COPD and cardiogenic pulmonary oedema. The ROX index can help predict HFNO failure. Rosen's discusses high-flow oxygen. Key point: High-flow nasal oxygen (FLORALI: similar intubation rates to NIV/standard oxygen but lower 90-day mortality); monitor closely and avoid delayed intubation.",
 "p": [
 "Hypoxic but not hypercapnic: high flow first."
 ],
@@ -1343,9 +1343,9 @@ null,
 "q": "A 58-year-old has ongoing chest pain despite GTN, with transient ST depression in V2–V4 and troponin rising. He is haemodynamically stable. Which strategy is recommended?",
 "o": [
 "Invasive angiography within 72 hours",
-"Immediate invasive strategy (<2 hours) for very-high-risk features such as refractory pain, haemodynamic instability, life-threatening arrhythmia, acute heart failure or recurrent dynamic ST changes",
-"Discharge with outpatient stress test",
-"Thrombolysis"
+"Immediate angiography within 2 hours",
+"Discharge with an outpatient stress test",
+"Systemic thrombolysis"
 ],
 "a": 1,
 "w": [
@@ -1354,7 +1354,7 @@ null,
 "Ongoing pain with dynamic ST changes and a rising troponin is very-high-risk NSTEACS.",
 "Not indicated without ST elevation (or a posterior STEMI equivalent)."
 ],
-"e": "Refractory ischaemia often indicates an occlusion MI without diagnostic ST elevation, for example circumflex occlusion. The 2023 ESC guidelines recommend immediate angiography for very-high-risk patients. Look for posterior STEMI with posterior leads. Rosen's describes risk-stratified invasive strategies.",
+"e": "Refractory ischaemia often indicates an occlusion MI without diagnostic ST elevation, for example circumflex occlusion. The 2023 ESC guidelines recommend immediate angiography for very-high-risk patients. Look for posterior STEMI with posterior leads. Rosen's describes risk-stratified invasive strategies. Key point: Immediate invasive strategy (<2 hours) for very-high-risk features such as refractory pain, haemodynamic instability, life-threatening arrhythmia, acute heart failure or recurrent dynamic ST changes.",
 "p": [
 "Refractory chest pain = cath lab now, whatever the ST segments show."
 ],
@@ -1376,10 +1376,10 @@ null,
 ],
 "q": "A patient with anterior STEMI and cardiogenic shock has multivessel disease. Which strategy is best supported by RCT evidence?",
 "o": [
-"Routine intra-aortic balloon pump",
-"Culprit-lesion-only PCI at the index procedure (CULPRIT-SHOCK), with mechanical support decided by an expert team (VA-ECMO did not improve mortality in ECLS-SHOCK)",
+"A routine intra-aortic balloon pump",
+"Culprit-lesion-only PCI",
 "Immediate multivessel PCI",
-"Thrombolysis rather than PCI if PCI is available"
+"Thrombolysis even if PCI is available"
 ],
 "a": 1,
 "w": [
@@ -1388,7 +1388,7 @@ null,
 "More death or renal replacement therapy than culprit-only in CULPRIT-SHOCK.",
 "PCI is superior when timely."
 ],
-"e": "Cardiogenic shock after STEMI carries high mortality. Early revascularisation (SHOCK trial) and culprit-only PCI improve outcomes. DanGer Shock (2024) showed a microaxial flow pump reduced mortality in selected STEMI-related cardiogenic shock. Rosen's discusses cardiogenic shock in ACS.",
+"e": "Cardiogenic shock after STEMI carries high mortality. Early revascularisation (SHOCK trial) and culprit-only PCI improve outcomes. DanGer Shock (2024) showed a microaxial flow pump reduced mortality in selected STEMI-related cardiogenic shock. Rosen's discusses cardiogenic shock in ACS. Key point: Culprit-lesion-only PCI at the index procedure (CULPRIT-SHOCK), with mechanical support decided by an expert team (VA-ECMO did not improve mortality in ECLS-SHOCK).",
 "p": [
 "Shock and STEMI: open the culprit artery first, nothing more."
 ],
@@ -1412,9 +1412,9 @@ null,
 "q": "A 55-year-old has palpitations from AF that started 6 hours ago. She is haemodynamically stable. CHA2DS2-VA score 0. Which approach is supported by RCT evidence?",
 "o": [
 "Immediate DC cardioversion is mandatory",
-"Rate control with delayed cardioversion only if needed (wait-and-see) was non-inferior to early cardioversion for sinus rhythm at 4 weeks (RACE 7 ACWAS); many convert spontaneously",
-"Amiodarone loading and admit",
-"Anticoagulate for 3 weeks before any cardioversion"
+"Rate control, with delayed cardioversion if needed",
+"Amiodarone loading and admission",
+"Anticoagulate for 3 weeks before cardioversion"
 ],
 "a": 1,
 "w": [
@@ -1423,7 +1423,7 @@ null,
 "Not required for stable recent-onset AF.",
 "Not required under 48 hours with a low stroke risk."
 ],
-"e": "About 70% of recent-onset AF converts spontaneously within 48 hours. Both early cardioversion and wait-and-see are acceptable, so involve the patient in the choice. Assess stroke risk with CHA2DS2-VA (Australian guideline) for long-term anticoagulation. Rosen's covers cardioversion timing and anticoagulation.",
+"e": "About 70% of recent-onset AF converts spontaneously within 48 hours. Both early cardioversion and wait-and-see are acceptable, so involve the patient in the choice. Assess stroke risk with CHA2DS2-VA (Australian guideline) for long-term anticoagulation. Rosen's covers cardioversion timing and anticoagulation. Key point: Rate control with delayed cardioversion only if needed (wait-and-see) was non-inferior to early cardioversion for sinus rhythm at 4 weeks (RACE 7 ACWAS); many convert spontaneously.",
 "p": [
 "New AF in a stable patient: rate control and wait is a valid choice."
 ],
@@ -1446,10 +1446,10 @@ null,
 ],
 "q": "A patient with a continuous-flow LVAD presents confused. No pulse is palpable and the automated BP cuff reads 'error'. What is the correct initial assessment?",
 "o": [
-"Start CPR immediately because there is no pulse",
-"Assess perfusion (mentation, skin, capnography), auscultate for the pump hum, check controller alarms/power, measure MAP by Doppler (target ~70–90 mmHg); contact the VAD team. Begin CPR only if unresponsive with no evidence of pump function or perfusion",
-"Defibrillate",
-"Disconnect the controller"
+"Start CPR immediately, as there is no pulse",
+"Assess perfusion, listen for the pump and check alarms",
+"Defibrillate at 200 J",
+"Disconnect the controller and restart it"
 ],
 "a": 1,
 "w": [
@@ -1458,7 +1458,7 @@ null,
 "Only for shockable rhythms, after assessment.",
 "Disconnecting the controller stops the pump and can be fatal."
 ],
-"e": "LVAD complications include pump thrombosis (haemolysis, high power), bleeding (GI or AVMs on anticoagulation), driveline infection, arrhythmias, RV failure and suction events. Rosen's discusses LVAD assessment. AHA guidance supports compressions only if the patient is unresponsive and both flow and perfusion are absent.",
+"e": "LVAD complications include pump thrombosis (haemolysis, high power), bleeding (GI or AVMs on anticoagulation), driveline infection, arrhythmias, RV failure and suction events. Rosen's discusses LVAD assessment. AHA guidance supports compressions only if the patient is unresponsive and both flow and perfusion are absent. Key point: Assess perfusion (mentation, skin, capnography), auscultate for the pump hum, check controller alarms/power, measure MAP by Doppler (target ~70–90 mmHg); contact the VAD team. Begin CPR only if unresponsive with no evidence of pump function or perfusion.",
 "p": [
 "No pulse is normal with an LVAD. No hum and no perfusion is not."
 ],

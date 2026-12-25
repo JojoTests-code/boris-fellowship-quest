@@ -10,10 +10,10 @@
 ],
 "q": "Which set of results meets the diagnostic criteria for diabetic ketoacidosis?",
 "o": [
-"Glucose 25, ketones 0.4, pH 7.38",
-"Glucose 18, blood ketones 4.2 mmol/L, pH 7.22, HCO3 12",
+"Glucose 25, ketones 0.4, pH 7.38, HCO3 23",
+"Glucose 18, ketones 4.2, pH 7.22, HCO3 12",
 "Glucose 40, osmolality 340, pH 7.35, ketones 0.8",
-"Glucose 6, pH 7.40"
+"Glucose 6, ketones 0.2, pH 7.40, HCO3 24"
 ],
 "a": 1,
 "w": [
@@ -42,10 +42,10 @@ null,
 ],
 "q": "Why can urine ketone dipsticks underestimate how severe DKA is?",
 "o": [
-"They over-read acetone",
-"The nitroprusside reaction detects acetoacetate but not β-hydroxybutyrate, which is the main ketone in DKA",
-"They detect glucose",
-"They're more sensitive than blood ketones"
+"They over-read acetone in dehydrated patients",
+"They detect acetoacetate, not β-hydroxybutyrate",
+"They cross-react with glucose in the urine",
+"They are more sensitive than blood ketones"
 ],
 "a": 1,
 "w": [
@@ -54,7 +54,7 @@ null,
 "Urine dipstick ketone pads don't detect glucose.",
 "Blood β-hydroxybutyrate is more accurate."
 ],
-"e": "Rosen's says nitroprusside reacts with acetoacetate but not β-hydroxybutyrate. In DKA, β-hydroxybutyrate dominates, at about 3:1 or higher. As treatment works, β-hydroxybutyrate is converted back to acetoacetate, so urine ketones can look worse while the patient is improving. Measure blood β-hydroxybutyrate to diagnose and monitor.",
+"e": "Rosen's says nitroprusside reacts with acetoacetate but not β-hydroxybutyrate. In DKA, β-hydroxybutyrate dominates, at about 3:1 or higher. As treatment works, β-hydroxybutyrate is converted back to acetoacetate, so urine ketones can look worse while the patient is improving. Measure blood β-hydroxybutyrate to diagnose and monitor. Key point: The nitroprusside reaction detects acetoacetate but not β-hydroxybutyrate, which is the main ketone in DKA.",
 "p": [
 "Rising urine ketones during treatment don't mean failure."
 ],
@@ -73,10 +73,10 @@ null,
 ],
 "q": "What is the recommended insulin regimen in adult DKA, once potassium is 3.5 mmol/L or more?",
 "o": [
-"10-unit IV bolus then a sliding scale",
-"Fixed-rate IV insulin infusion at 0.1 units/kg/h, with no bolus required, and continue long-acting basal insulin",
-"Subcutaneous rapid-acting insulin only",
-"Wait until glucose is normal"
+"A 10-unit IV bolus, then a sliding scale",
+"Fixed-rate IV insulin 0.1 units/kg/h, no bolus",
+"Subcutaneous rapid-acting insulin hourly",
+"No insulin until the glucose has normalised"
 ],
 "a": 1,
 "w": [
@@ -85,7 +85,7 @@ null,
 "Only for mild DKA in selected protocols.",
 "Insulin is needed to clear ketones. Glucose falls before ketones resolve."
 ],
-"e": "Rosen's gives 0.1 units/kg/h and calls an IV bolus controversial. Fixed-rate infusions clear ketones reliably. Aim for blood ketones to fall by at least 0.5 mmol/L/h and bicarbonate to rise by 3 mmol/L/h. Continuing the patient's usual basal insulin prevents rebound ketosis when the infusion stops.",
+"e": "Rosen's gives 0.1 units/kg/h and calls an IV bolus controversial. Fixed-rate infusions clear ketones reliably. Aim for blood ketones to fall by at least 0.5 mmol/L/h and bicarbonate to rise by 3 mmol/L/h. Continuing the patient's usual basal insulin prevents rebound ketosis when the infusion stops. Key point: Fixed-rate IV insulin infusion at 0.1 units/kg/h, with no bolus required, and continue long-acting basal insulin.",
 "p": [
 "Treat the ketones, not just the glucose."
 ],
@@ -105,10 +105,10 @@ null,
 ],
 "q": "In DKA, glucose has fallen to 13 mmol/L but ketones are still 3.5. What should be done?",
 "o": [
-"Stop the insulin infusion",
-"Add 5–10% dextrose and continue fixed-rate insulin until ketones clear and acidosis resolves",
+"Stop the insulin infusion now",
+"Add 5–10% dextrose; continue insulin",
 "Switch to subcutaneous insulin",
-"Give bicarbonate"
+"Give IV sodium bicarbonate"
 ],
 "a": 1,
 "w": [
@@ -117,7 +117,7 @@ null,
 "Premature while still acidotic.",
 "Bicarbonate doesn't clear ketones. Keep the insulin running and add dextrose to prevent hypoglycaemia."
 ],
-"e": "Rosen's says to add dextrose at about 14–17 mmol/L (250–300 mg/dL), so that hypoglycaemia doesn't occur while insulin keeps suppressing ketogenesis. DKA has resolved when ketones are under 0.6 mmol/L and pH is over 7.3 (or bicarbonate over 15–18). Then transition to subcutaneous insulin, overlapping by 1–2 hours.",
+"e": "Rosen's says to add dextrose at about 14–17 mmol/L (250–300 mg/dL), so that hypoglycaemia doesn't occur while insulin keeps suppressing ketogenesis. DKA has resolved when ketones are under 0.6 mmol/L and pH is over 7.3 (or bicarbonate over 15–18). Then transition to subcutaneous insulin, overlapping by 1–2 hours. Key point: Add 5–10% dextrose and continue fixed-rate insulin until ketones clear and acidosis resolves.",
 "p": [
 "Insulin stops ketogenesis; glucose stops hypoglycaemia."
 ],
@@ -137,10 +137,10 @@ null,
 ],
 "q": "Why is potassium replacement almost always needed in DKA even if the initial serum potassium is normal or high?",
 "o": [
-"Insulin raises potassium",
-"Total body potassium is depleted (urinary losses); insulin and correction of acidosis shift potassium into cells",
-"Fluids raise potassium",
-"Only if the initial potassium is below 3.5"
+"Insulin raises the serum potassium over the first hours",
+"Total body K+ is depleted; insulin drives it into cells",
+"IV fluids raise serum potassium by redistribution",
+"It is only needed if the initial K+ is below 3.5"
 ],
 "a": 1,
 "w": [
@@ -149,7 +149,7 @@ null,
 "Fluids dilute potassium. Insulin drives it into cells.",
 "Total body potassium is depleted even when serum K is normal or high. Insulin will drive it into cells."
 ],
-"e": "Rosen's: despite a normal or high initial potassium, there is a total deficit of several hundred millimoles. Potassium falls quickly with insulin. Start replacement when potassium is in the upper half of normal, and delay insulin if potassium is under 3.3–3.5.",
+"e": "Rosen's: despite a normal or high initial potassium, there is a total deficit of several hundred millimoles. Potassium falls quickly with insulin. Start replacement when potassium is in the upper half of normal, and delay insulin if potassium is under 3.3–3.5. Key point: Total body potassium is depleted (urinary losses); insulin and correction of acidosis shift potassium into cells.",
 "p": [
 "Check potassium 1–2 hourly early in treatment."
 ],
@@ -169,10 +169,10 @@ null,
 ],
 "q": "When is IV bicarbonate considered in adult DKA?",
 "o": [
-"For all patients",
-"Only in severe acidaemia (pH under about 6.9–7.0), particularly with haemodynamic compromise or hyperkalaemia",
-"When glucose is above 30",
-"Routinely, whenever pH is below 7.2"
+"For all patients, to speed ketone clearance",
+"Only in severe acidaemia (pH under about 6.9–7.0)",
+"Whenever the glucose is above 30 mmol/L",
+"Routinely, whenever the pH is below 7.2"
 ],
 "a": 1,
 "w": [
@@ -181,7 +181,7 @@ null,
 "Glucose isn't the criterion.",
 "Routine bicarbonate doesn't speed recovery and may cause hypokalaemia and paradoxical CSF acidosis."
 ],
-"e": "Rosen's says bicarbonate may be indicated at pH 7.0 or below. It lists the risks: impaired oxygen release, paradoxical CSF acidosis, and hypokalaemia. Fluids and insulin correct the acidosis.",
+"e": "Rosen's says bicarbonate may be indicated at pH 7.0 or below. It lists the risks: impaired oxygen release, paradoxical CSF acidosis, and hypokalaemia. Fluids and insulin correct the acidosis. Key point: Only in severe acidaemia (pH under about 6.9–7.0), particularly with haemodynamic compromise or hyperkalaemia.",
 "p": [
 "Bicarbonate makes hypokalaemia worse."
 ],
@@ -201,9 +201,9 @@ null,
 "q": "Which statement about phosphate in DKA is correct?",
 "o": [
 "Routine phosphate replacement improves outcome",
-"Phosphate falls with treatment, but routine replacement isn't beneficial; replace if it is very low or there's weakness, respiratory or cardiac compromise",
-"Phosphate rises during treatment",
-"Phosphate is irrelevant"
+"It falls with treatment; replace only if very low",
+"Phosphate rises steadily during treatment",
+"Phosphate is irrelevant in DKA"
 ],
 "a": 1,
 "w": [
@@ -212,7 +212,7 @@ null,
 "Phosphate shifts into cells with insulin and falls during treatment.",
 "Severe hypophosphataemia matters."
 ],
-"e": "Rosen's notes there is no scientific evidence supporting routine phosphate replacement; if the level is low, replace it as potassium phosphate. Check magnesium as well, because depletion is common and promotes hypokalaemia and arrhythmias.",
+"e": "Rosen's notes there is no scientific evidence supporting routine phosphate replacement; if the level is low, replace it as potassium phosphate. Check magnesium as well, because depletion is common and promotes hypokalaemia and arrhythmias. Key point: Phosphate falls with treatment, but routine replacement isn't beneficial; replace if it is very low or there's weakness, respiratory or cardiac compromise.",
 "p": [
 "Very low phosphate can cause respiratory muscle weakness."
 ],
@@ -231,10 +231,10 @@ null,
 ],
 "q": "Which feature distinguishes HHS from DKA?",
 "o": [
-"Profound ketoacidosis",
-"Marked hyperglycaemia (often over 30 mmol/L) and hyperosmolality (over 320 mOsm/kg) with severe dehydration, without significant ketoacidosis",
-"Younger age",
-"Rapid onset over hours"
+"Profound ketoacidosis with a very high anion gap",
+"Severe hyperglycaemia and hyperosmolality, no ketoacidosis",
+"A younger age at presentation, usually under 30",
+"A rapid onset over a few hours rather than over days"
 ],
 "a": 1,
 "w": [
@@ -243,7 +243,7 @@ null,
 "HHS is more common in older patients.",
 "HHS develops over days."
 ],
-"e": "HHS has a higher mortality than DKA. Rosen's says glucose is often over 700 mg/dL (about 39 mmol/L). The fluid deficit is large, often 8–12 L. Consciousness tracks osmolality. Precipitants include infection, MI, stroke and drugs (steroids, thiazides). There is a high risk of thrombosis: give prophylactic anticoagulation.",
+"e": "HHS has a higher mortality than DKA. Rosen's says glucose is often over 700 mg/dL (about 39 mmol/L). The fluid deficit is large, often 8–12 L. Consciousness tracks osmolality. Precipitants include infection, MI, stroke and drugs (steroids, thiazides). There is a high risk of thrombosis: give prophylactic anticoagulation. Key point: Marked hyperglycaemia (often over 30 mmol/L) and hyperosmolality (over 320 mOsm/kg) with severe dehydration, without significant ketoacidosis.",
 "p": [
 "Effective osmolality = 2Na + glucose."
 ],
@@ -263,10 +263,10 @@ null,
 ],
 "q": "How should HHS treatment differ from DKA treatment?",
 "o": [
-"Start high-dose insulin immediately",
-"Begin with IV 0.9% saline alone; add low-dose insulin (0.05 units/kg/h) only when glucose stops falling with fluids (or if ketotic); aim for a gradual fall in osmolality",
-"Use hypotonic fluids first",
-"Start insulin at 0.1 units/kg/h immediately, before fluids"
+"Start high-dose insulin immediately with the fluids",
+"Saline first; low-dose insulin once glucose plateaus",
+"Use hypotonic fluids first to lower the osmolality",
+"Insulin at 0.1 units/kg/h before any IV fluids"
 ],
 "a": 1,
 "w": [
@@ -275,7 +275,7 @@ null,
 "May cause too rapid an osmolality drop.",
 "In HHS, early insulin before fluids drops glucose and osmolality too fast. Fluids alone lower glucose first."
 ],
-"e": "The JBDS HHS guideline: saline alone lowers glucose. Aim for glucose to fall 4–6 mmol/L/h and sodium by no more than 10 mmol/L in 24 hours. Rapid correction risks cerebral oedema and osmotic demyelination. Sodium may rise initially as glucose falls; that's acceptable if osmolality falls.",
+"e": "The JBDS HHS guideline: saline alone lowers glucose. Aim for glucose to fall 4–6 mmol/L/h and sodium by no more than 10 mmol/L in 24 hours. Rapid correction risks cerebral oedema and osmotic demyelination. Sodium may rise initially as glucose falls; that's acceptable if osmolality falls. Key point: Begin with IV 0.9% saline alone; add low-dose insulin (0.05 units/kg/h) only when glucose stops falling with fluids (or if ketotic); aim for a gradual fall in osmolality.",
 "p": [
 "HHS treatment is slow and steady."
 ],
@@ -295,10 +295,10 @@ null,
 ],
 "q": "In which patient is IM glucagon least likely to correct hypoglycaemia?",
 "o": [
-"Type 1 diabetic after insulin",
-"Chronic alcoholic or malnourished patient with depleted glycogen stores",
-"Insulin-treated type 2 diabetic",
-"Child with type 1 diabetes"
+"A type 1 diabetic after an insulin dose",
+"A malnourished patient with depleted glycogen",
+"An insulin-treated type 2 diabetic",
+"A child with type 1 diabetes"
 ],
 "a": 1,
 "w": [
@@ -307,7 +307,7 @@ null,
 "Insulin-treated type 2 patients usually have glycogen stores and respond.",
 "Children with T1DM usually have glycogen stores and respond."
 ],
-"e": "Rosen's: glucagon works by mobilising hepatic glycogen. It's ineffective when glycogen is depleted (alcohol, starvation, liver disease). IM dose 1 mg; onset 10–20 minutes. Give IV dextrose: 50 mL of 50% (or 100–150 mL of 10%, which causes less extravasation injury). Feed once awake.",
+"e": "Rosen's: glucagon works by mobilising hepatic glycogen. It's ineffective when glycogen is depleted (alcohol, starvation, liver disease). IM dose 1 mg; onset 10–20 minutes. Give IV dextrose: 50 mL of 50% (or 100–150 mL of 10%, which causes less extravasation injury). Feed once awake. Key point: Chronic alcoholic or malnourished patient with depleted glycogen stores.",
 "p": [
 "Feed the patient after correcting hypoglycaemia to replenish glycogen."
 ],
@@ -327,10 +327,10 @@ null,
 ],
 "q": "A patient injected 300 units of insulin glargine. What is key in management?",
 "o": [
-"Discharge after one normal glucose",
-"Prolonged admission with continuous dextrose infusion (often concentrated via central line), frequent glucose and potassium checks; hypoglycaemia may last days",
-"Octreotide",
-"Glucagon only"
+"Discharge after one normal glucose reading",
+"Prolonged admission with a dextrose infusion",
+"Octreotide 50 mcg SC 6-hourly for 24 hours",
+"Repeated IM glucagon doses only"
 ],
 "a": 1,
 "w": [
@@ -339,7 +339,7 @@ null,
 "Not effective for exogenous insulin.",
 "Glucagon's effect is brief. Long-acting insulin overdose needs prolonged dextrose infusion."
 ],
-"e": "Large insulin overdoses cause prolonged hypoglycaemia, hypokalaemia and hypophosphataemia. Glucose requirements can be very large. Surgical excision of the injection depot has been described in extreme cases. Feed the patient if conscious. Do a psychiatric assessment.",
+"e": "Large insulin overdoses cause prolonged hypoglycaemia, hypokalaemia and hypophosphataemia. Glucose requirements can be very large. Surgical excision of the injection depot has been described in extreme cases. Feed the patient if conscious. Do a psychiatric assessment. Key point: Prolonged admission with continuous dextrose infusion (often concentrated via central line), frequent glucose and potassium checks; hypoglycaemia may last days.",
 "p": [
 "Monitor glucose hourly; potassium often falls."
 ],
@@ -359,10 +359,10 @@ null,
 ],
 "q": "A type 1 diabetic had hypoglycaemia after skipping lunch, now recovered with a clear cause. What is appropriate?",
 "o": [
-"Admit for 24 hours",
-"Feed, observe for a short period, educate, and discharge with a responsible adult and follow-up",
-"Stop insulin",
-"Start a sulfonylurea"
+"Admit for 24 hours of glucose monitoring",
+"Feed, observe briefly, educate and discharge",
+"Stop insulin until review by the GP",
+"Start a sulfonylurea and reduce insulin"
 ],
 "a": 1,
 "w": [
@@ -371,7 +371,7 @@ null,
 "Dangerous: risk of DKA.",
 "Sulfonylureas cause hypoglycaemia and aren't used in type 1 diabetes."
 ],
-"e": "Rosen's: type 1 patients with brief episodes uncomplicated by other disease can be discharged if a cause is identified and corrected. Give a meal before discharge. Sulfonylurea-induced hypoglycaemia needs longer observation (Rosen's suggests at least 24 hours if it recurs).",
+"e": "Rosen's: type 1 patients with brief episodes uncomplicated by other disease can be discharged if a cause is identified and corrected. Give a meal before discharge. Sulfonylurea-induced hypoglycaemia needs longer observation (Rosen's suggests at least 24 hours if it recurs). Key point: Feed, observe for a short period, educate, and discharge with a responsible adult and follow-up.",
 "p": [
 "No driving after a severe hypoglycaemic episode until reviewed."
 ],
@@ -391,10 +391,10 @@ null,
 ],
 "q": "A non-diabetic patient has fasting hypoglycaemia. Which cause should be considered?",
 "o": [
-"Only diet",
-"Insulinoma, adrenal insufficiency, liver failure, sepsis, alcohol, drugs (including surreptitious insulin or sulfonylureas)",
-"Hyperthyroidism",
-"Hypertension"
+"Dietary causes only; reassure and advise",
+"Insulinoma, adrenal insufficiency or drugs",
+"Hyperthyroidism from a toxic nodule",
+"Essential hypertension on beta-blockers"
 ],
 "a": 1,
 "w": [
@@ -403,7 +403,7 @@ null,
 "Hyperthyroidism doesn't typically cause hypoglycaemia.",
 "Hypertension isn't a cause."
 ],
-"e": "Rosen's lists causes of fasting hypoglycaemia: hormone deficiencies, liver disease, drugs, insulinoma, exogenous insulin, sulfonylureas and sepsis. Collect a 'critical sample' (glucose, insulin, C-peptide, sulfonylurea screen, cortisol, ketones) during hypoglycaemia if possible. High insulin with low C-peptide indicates exogenous insulin.",
+"e": "Rosen's lists causes of fasting hypoglycaemia: hormone deficiencies, liver disease, drugs, insulinoma, exogenous insulin, sulfonylureas and sepsis. Collect a 'critical sample' (glucose, insulin, C-peptide, sulfonylurea screen, cortisol, ketones) during hypoglycaemia if possible. High insulin with low C-peptide indicates exogenous insulin. Key point: Insulinoma, adrenal insufficiency, liver failure, sepsis, alcohol, drugs (including surreptitious insulin or sulfonylureas).",
 "p": [
 "Sepsis can cause hypoglycaemia: look for infection."
 ],
@@ -423,10 +423,10 @@ null,
 ],
 "q": "A type 1 diabetic on an insulin pump has glucose 22 and ketones 2.5 after the cannula dislodged overnight. What is the key point?",
 "o": [
-"Increase pump rate only",
-"Pump users have no long-acting insulin depot, so ketoacidosis develops within hours of interruption; give subcutaneous rapid-acting insulin by injection (pen) and change the cannula, or treat as DKA if acidotic",
-"Correction bolus via the same pump and review in 4 hours",
-"Oral fluids only"
+"Increase the basal rate on the same pump",
+"There's no basal depot; give insulin by pen or syringe now",
+"A correction bolus via the same pump; review in 4 hours",
+"Oral fluids only, then recheck ketones"
 ],
 "a": 1,
 "w": [
@@ -435,7 +435,7 @@ null,
 "If the cannula has failed, pump boluses won't be delivered. Give SC insulin by pen and replace the set.",
 "Rising ketones need insulin. Fluids alone won't stop ketogenesis."
 ],
-"e": "Insulin pumps deliver only rapid-acting insulin. Any interruption leads quickly to DKA. In ED, if a pump user is unwell or can't manage the pump, remove it and use a fixed-rate infusion. Involve the diabetes team.",
+"e": "Insulin pumps deliver only rapid-acting insulin. Any interruption leads quickly to DKA. In ED, if a pump user is unwell or can't manage the pump, remove it and use a fixed-rate infusion. Involve the diabetes team. Key point: Pump users have no long-acting insulin depot, so ketoacidosis develops within hours of interruption; give subcutaneous rapid-acting insulin by injection (pen) and change the cannula, or treat as DKA if acidotic.",
 "p": [
 "Ask: 'When did you last change the site?'"
 ],
@@ -456,10 +456,10 @@ null,
 ],
 "q": "What advice should be given to a patient on empagliflozin who is unwell with vomiting or having surgery?",
 "o": [
-"Double the dose",
-"Stop the SGLT2 inhibitor during acute illness, fasting or surgery (usually 3 days before surgery), check ketones",
-"Continue as usual",
-"Stop metformin only"
+"Double the dose while unwell to control glucose",
+"Stop it during illness or before surgery; check ketones",
+"Continue it as usual throughout the illness",
+"Stop metformin only and keep the SGLT2 inhibitor"
 ],
 "a": 1,
 "w": [
@@ -468,7 +468,7 @@ null,
 "Risk of euglycaemic DKA.",
 "SGLT2 inhibitors also need sick-day withholding because of the DKA risk."
 ],
-"e": "SGLT2 inhibitors cause euglycaemic DKA, especially with fasting, illness, surgery, low-carbohydrate diets and reduced insulin. The ADS recommends stopping them 3 days before procedures and during acute illness. Check blood ketones even if glucose is normal.",
+"e": "SGLT2 inhibitors cause euglycaemic DKA, especially with fasting, illness, surgery, low-carbohydrate diets and reduced insulin. The ADS recommends stopping them 3 days before procedures and during acute illness. Check blood ketones even if glucose is normal. Key point: Stop the SGLT2 inhibitor during acute illness, fasting or surgery (usually 3 days before surgery), check ketones.",
 "p": [
 "Normal glucose doesn't exclude DKA on SGLT2 inhibitors."
 ],
@@ -488,10 +488,10 @@ null,
 ],
 "q": "How is thyroid storm diagnosed?",
 "o": [
-"By free T4 level alone",
-"Clinical diagnosis supported by scoring (e.g. Burch–Wartofsky) using temperature, CNS effects, GI/hepatic dysfunction, heart rate, heart failure, AF and a precipitant",
-"TSH alone",
-"Thyroid ultrasound"
+"By the free T4 level alone, if over 50",
+"Clinically, supported by a scoring system",
+"By a suppressed TSH level alone",
+"By thyroid ultrasound"
 ],
 "a": 1,
 "w": [
@@ -500,7 +500,7 @@ null,
 "TSH is suppressed in both.",
 "Ultrasound doesn't diagnose thyroid storm. It is a clinical diagnosis."
 ],
-"e": "Rosen's describes the Burch–Wartofsky score: a score of 45 or more is highly suggestive of storm. Precipitants: infection, surgery, trauma, iodine load, stopping antithyroid drugs, pregnancy (Rosen's lists them). Mortality is significant.",
+"e": "Rosen's describes the Burch–Wartofsky score: a score of 45 or more is highly suggestive of storm. Precipitants: infection, surgery, trauma, iodine load, stopping antithyroid drugs, pregnancy (Rosen's lists them). Mortality is significant. Key point: Clinical diagnosis supported by scoring (e.g. Burch–Wartofsky) using temperature, CNS effects, GI/hepatic dysfunction, heart rate, heart failure, AF and a precipitant.",
 "p": [
 "Hyperthermia + tachycardia + altered mental state + thyroid history = storm until proven otherwise."
 ],
@@ -520,9 +520,9 @@ null,
 "q": "Which antipyretic should be avoided in thyroid storm?",
 "o": [
 "Paracetamol",
-"Aspirin (salicylates displace thyroid hormone from binding proteins)",
-"External cooling",
-"Ice packs"
+"Aspirin",
+"External fan cooling",
+"Ice packs to the axillae"
 ],
 "a": 1,
 "w": [
@@ -531,7 +531,7 @@ null,
 "External cooling is recommended.",
 "Ice packs are part of active cooling."
 ],
-"e": "Rosen's notes salicylates and NSAIDs affect thyroid hormone binding, increasing free hormone. Use paracetamol and active cooling.",
+"e": "Rosen's notes salicylates and NSAIDs affect thyroid hormone binding, increasing free hormone. Use paracetamol and active cooling. Key point: Aspirin (salicylates displace thyroid hormone from binding proteins).",
 "p": [
 "Treat the fever: hyperthermia worsens outcomes."
 ],
@@ -551,10 +551,10 @@ null,
 ],
 "q": "An 82-year-old has weight loss, lethargy, depression and new atrial fibrillation, but no tremor or anxiety. What should be checked?",
 "o": [
-"No testing; attribute it to ageing and depression",
-"Thyroid function (apathetic hyperthyroidism)",
-"Vitamin D",
-"Lipids"
+"No tests; it's ageing and depression",
+"Thyroid function tests",
+"Vitamin D level",
+"Fasting lipid profile"
 ],
 "a": 1,
 "w": [
@@ -583,10 +583,10 @@ null,
 ],
 "q": "In suspected myxoedema coma, why is hydrocortisone given before thyroid hormone?",
 "o": [
-"It raises T4",
-"Coexisting adrenal insufficiency is possible, and thyroid hormone increases cortisol metabolism, which can precipitate adrenal crisis",
-"It's an antipyretic",
-"It treats hypoglycaemia"
+"Hydrocortisone raises the serum T4 level",
+"Thyroid hormone can precipitate an adrenal crisis",
+"It acts as an antipyretic in myxoedema",
+"It is the main treatment for hypoglycaemia"
 ],
 "a": 1,
 "w": [
@@ -595,7 +595,7 @@ null,
 "Not given as an antipyretic. Myxoedema coma causes hypothermia.",
 "Not the main reason. It prevents precipitating adrenal crisis."
 ],
-"e": "Rosen's: hydrocortisone 50–100 mg IV is the drug of choice because it has both glucocorticoid and mineralocorticoid effects. Then IV levothyroxine (loading dose 200–400 µg, lower in older or cardiac patients) ± liothyronine. Supportive care: passive rewarming, ventilation, treat hyponatraemia and hypoglycaemia, look for the precipitant.",
+"e": "Rosen's: hydrocortisone 50–100 mg IV is the drug of choice because it has both glucocorticoid and mineralocorticoid effects. Then IV levothyroxine (loading dose 200–400 µg, lower in older or cardiac patients) ± liothyronine. Supportive care: passive rewarming, ventilation, treat hyponatraemia and hypoglycaemia, look for the precipitant. Key point: Coexisting adrenal insufficiency is possible, and thyroid hormone increases cortisol metabolism, which can precipitate adrenal crisis.",
 "p": [
 "Hypothermia + hyponatraemia + hypoventilation + altered state = myxoedema coma."
 ],
@@ -615,9 +615,9 @@ null,
 "q": "Which is a typical feature of myxoedema coma?",
 "o": [
 "Tachycardia and hyperthermia",
-"Hypothermia, bradycardia, hypoventilation (hypercapnia), hyponatraemia and hypoglycaemia",
-"Hypertension",
-"Diarrhoea"
+"Hypothermia, bradycardia, hypoventilation",
+"Severe systolic hypertension and tremor",
+"Profuse diarrhoea and weight loss"
 ],
 "a": 1,
 "w": [
@@ -645,10 +645,10 @@ null,
 ],
 "q": "Which feature points to primary (Addison's) rather than secondary adrenal insufficiency?",
 "o": [
-"Hypoglycaemia",
+"Hypoglycaemia on fasting",
 "Hyperkalaemia and hyperpigmentation",
-"Hyponatraemia",
-"Fatigue"
+"Hyponatraemia with euvolaemia",
+"Marked fatigue and weight loss"
 ],
 "a": 1,
 "w": [
@@ -678,9 +678,9 @@ null,
 "q": "What adrenal effect does etomidate have?",
 "o": [
 "No adrenal effect at induction doses",
-"Inhibits 11β-hydroxylase, causing transient adrenal suppression after a single dose",
-"Increases cortisol",
-"Causes hyperkalaemia"
+"Transient adrenal suppression after one dose",
+"It increases cortisol production",
+"It causes hyperkalaemia"
 ],
 "a": 1,
 "w": [
@@ -708,9 +708,9 @@ null,
 ],
 "q": "A patient on long-term prednisolone 10 mg daily needs emergency surgery. What is appropriate?",
 "o": [
-"Stop the prednisolone",
-"Give stress-dose hydrocortisone (e.g. 100 mg IV at induction, then 50 mg 6-hourly or an infusion) and continue until recovered",
-"Halve the dose",
+"Stop the prednisolone before surgery",
+"Stress-dose IV hydrocortisone until recovered",
+"Halve the prednisolone dose",
 "Continue the usual 10 mg oral dose only"
 ],
 "a": 1,
@@ -720,7 +720,7 @@ null,
 "Reducing steroids during surgical stress risks adrenal crisis.",
 "The usual dose doesn't cover the stress of surgery. Suppressed adrenals can't mount a cortisol response."
 ],
-"e": "Long-term steroids (5 mg or more prednisolone for over 3–4 weeks) suppress the HPA axis. Stress dosing prevents adrenal crisis. Educate the patient on sick-day rules (double doses with fever) and emergency injection kits.",
+"e": "Long-term steroids (5 mg or more prednisolone for over 3–4 weeks) suppress the HPA axis. Stress dosing prevents adrenal crisis. Educate the patient on sick-day rules (double doses with fever) and emergency injection kits. Key point: Give stress-dose hydrocortisone (e.g. 100 mg IV at induction, then 50 mg 6-hourly or an infusion) and continue until recovered.",
 "p": [
 "Unexplained hypotension in a steroid user: give hydrocortisone."
 ],
@@ -740,9 +740,9 @@ null,
 ],
 "q": "A patient with a known pituitary macroadenoma has a sudden severe headache, bitemporal visual loss and ophthalmoplegia. What is the immediate treatment?",
 "o": [
-"Triptan",
-"IV hydrocortisone (risk of acute ACTH deficiency), urgent MRI, neurosurgical review",
-"LP",
+"Subcutaneous sumatriptan and observe",
+"IV hydrocortisone, urgent MRI and neurosurgery",
+"Lumbar puncture to exclude SAH",
 "IV ceftriaxone for presumed meningitis"
 ],
 "a": 1,
@@ -752,7 +752,7 @@ null,
 "LP doesn't diagnose apoplexy and delays imaging.",
 "Pituitary apoplexy needs steroid replacement and imaging."
 ],
-"e": "Pituitary apoplexy is haemorrhage or infarction of a pituitary tumour. Rosen's lists it as a cause of thunderclap headache and acute adrenal insufficiency. Give hydrocortisone 100 mg IV. MRI is more sensitive than CT. Surgery may be needed for visual loss.",
+"e": "Pituitary apoplexy is haemorrhage or infarction of a pituitary tumour. Rosen's lists it as a cause of thunderclap headache and acute adrenal insufficiency. Give hydrocortisone 100 mg IV. MRI is more sensitive than CT. Surgery may be needed for visual loss. Key point: IV hydrocortisone (risk of acute ACTH deficiency), urgent MRI, neurosurgical review.",
 "p": [
 "Thunderclap headache with visual signs: image the pituitary."
 ],
@@ -773,8 +773,8 @@ null,
 "q": "After a massive postpartum haemorrhage, a woman fails to lactate and later develops fatigue and hypoglycaemia. What is the diagnosis?",
 "o": [
 "Postnatal depression",
-"Sheehan's syndrome (postpartum pituitary necrosis)",
-"Hypothyroidism alone",
+"Sheehan's syndrome",
+"Isolated hypothyroidism",
 "Iron deficiency"
 ],
 "a": 1,
@@ -805,9 +805,9 @@ null,
 "q": "A patient with suspected phaeochromocytoma has a hypertensive crisis. Which drug should NOT be given first?",
 "o": [
 "Phentolamine",
-"A beta-blocker alone (e.g. metoprolol)",
+"A beta-blocker alone",
 "Sodium nitroprusside",
-"Magnesium"
+"Magnesium sulfate"
 ],
 "a": 1,
 "w": [
@@ -837,10 +837,10 @@ null,
 ],
 "q": "After a severe head injury, a patient produces 400 mL/h of dilute urine and sodium rises to 152. What is the likely diagnosis?",
 "o": [
-"SIADH",
+"SIADH from head injury",
 "Central diabetes insipidus",
 "Cerebral salt wasting",
-"Osmotic diuresis"
+"Osmotic diuresis from mannitol"
 ],
 "a": 1,
 "w": [
@@ -869,9 +869,9 @@ null,
 ],
 "q": "A young man of East Asian background wakes with flaccid paralysis after a carbohydrate-rich meal. Potassium is 1.8. What should be considered?",
 "o": [
-"Guillain-Barré",
-"Thyrotoxic periodic paralysis; check TFTs, cautious potassium replacement (rebound hyperkalaemia risk), non-selective beta-blocker",
-"Stroke",
+"Guillain–Barré syndrome",
+"Thyrotoxic periodic paralysis",
+"Brainstem stroke",
 "Myasthenia gravis"
 ],
 "a": 1,
@@ -881,7 +881,7 @@ null,
 "Symmetrical flaccid paralysis isn't a stroke.",
 "Myasthenia causes fatigable weakness and doesn't cause hypokalaemia."
 ],
-"e": "TPP causes potassium to shift into cells (Na/K-ATPase upregulation). Total body potassium is normal, so aggressive replacement can cause rebound hyperkalaemia. Propranolol helps. Treat the underlying hyperthyroidism.",
+"e": "TPP causes potassium to shift into cells (Na/K-ATPase upregulation). Total body potassium is normal, so aggressive replacement can cause rebound hyperkalaemia. Propranolol helps. Treat the underlying hyperthyroidism. Key point: Thyrotoxic periodic paralysis; check TFTs, cautious potassium replacement (rebound hyperkalaemia risk), non-selective beta-blocker.",
 "p": [
 "Use low-dose potassium replacement in TPP."
 ],
@@ -901,10 +901,10 @@ null,
 ],
 "q": "A patient in DKA has facial pain, a black eschar on the palate and proptosis. What is the likely diagnosis and management?",
 "o": [
-"Bacterial sinusitis; amoxicillin",
-"Rhino-orbital-cerebral mucormycosis; urgent surgical debridement (ENT), IV liposomal amphotericin B, correct the acidosis",
-"Herpes zoster; aciclovir",
-"Dental abscess"
+"Bacterial sinusitis: oral amoxicillin",
+"Mucormycosis: debridement and amphotericin",
+"Herpes zoster: oral aciclovir",
+"Dental abscess: drainage and penicillin"
 ],
 "a": 1,
 "w": [
@@ -913,7 +913,7 @@ null,
 "Zoster doesn't cause a palatal eschar.",
 "Dental abscess doesn't cause a black eschar with proptosis."
 ],
-"e": "Rosen's notes invasive fungal sinusitis (mucormycosis) affects immunocompromised hosts. DKA predisposes to it (acidosis and iron availability). It's rapidly fatal without early debridement and antifungal therapy.",
+"e": "Rosen's notes invasive fungal sinusitis (mucormycosis) affects immunocompromised hosts. DKA predisposes to it (acidosis and iron availability). It's rapidly fatal without early debridement and antifungal therapy. Key point: Rhino-orbital-cerebral mucormycosis; urgent surgical debridement (ENT), IV liposomal amphotericin B, correct the acidosis.",
 "p": [
 "Black eschar in the nose or palate in DKA: mucormycosis."
 ],
@@ -933,10 +933,10 @@ null,
 ],
 "q": "A poorly controlled diabetic has pyelonephritis and sepsis. CT shows gas in the renal parenchyma. What is the management?",
 "o": [
-"Oral antibiotics",
-"IV antibiotics, resuscitation, and urgent urology review (percutaneous drainage or nephrectomy)",
-"Observation",
-"Lithotripsy"
+"Oral antibiotics and outpatient review",
+"IV antibiotics and urgent drainage",
+"Observation with IV fluids and analgesia",
+"Extracorporeal shock-wave lithotripsy"
 ],
 "a": 1,
 "w": [
@@ -945,7 +945,7 @@ null,
 "High mortality without treatment.",
 "Inappropriate in emphysematous infection."
 ],
-"e": "Emphysematous pyelonephritis is a necrotising infection (E. coli, Klebsiella) almost exclusively in diabetics, sometimes with obstruction. Mortality is significant. Drainage and antibiotics are first-line; nephrectomy for extensive disease.",
+"e": "Emphysematous pyelonephritis is a necrotising infection (E. coli, Klebsiella) almost exclusively in diabetics, sometimes with obstruction. Mortality is significant. Drainage and antibiotics are first-line; nephrectomy for extensive disease. Key point: IV antibiotics, resuscitation, and urgent urology review (percutaneous drainage or nephrectomy).",
 "p": [
 "Diabetic + pyelonephritis not improving: CT for gas or abscess."
 ],
@@ -967,9 +967,9 @@ null,
 "q": "Which antithyroid drug is preferred in the first trimester of pregnancy?",
 "o": [
 "Carbimazole",
-"Propylthiouracil (lower teratogenicity in the first trimester), switching to carbimazole later",
+"Propylthiouracil",
 "Radioactive iodine",
-"Iodine"
+"Potassium iodide"
 ],
 "a": 1,
 "w": [
@@ -978,7 +978,7 @@ null,
 "Contraindicated in pregnancy.",
 "Not long-term therapy."
 ],
-"e": "PTU is preferred in the first trimester. Carbimazole or methimazole are preferred after that because of PTU's hepatotoxicity. Gestational transient thyrotoxicosis (hCG-mediated, e.g. hyperemesis) usually doesn't need treatment. Rosen's notes pregnancy-related precipitants of storm.",
+"e": "PTU is preferred in the first trimester. Carbimazole or methimazole are preferred after that because of PTU's hepatotoxicity. Gestational transient thyrotoxicosis (hCG-mediated, e.g. hyperemesis) usually doesn't need treatment. Rosen's notes pregnancy-related precipitants of storm. Key point: Propylthiouracil (lower teratogenicity in the first trimester), switching to carbimazole later.",
 "p": [
 "Postpartum thyroiditis can cause thyrotoxicosis then hypothyroidism."
 ],
@@ -999,9 +999,9 @@ null,
 "q": "An adult with type 1 diabetes presents in DKA with abdominal pain and fever of 38.6 °C. What is true?",
 "o": [
 "Fever is common in DKA alone",
-"Fever is rarely caused by DKA itself and suggests infection; abdominal pain in adults more often reflects true abdominal pathology",
-"Abdominal pain always resolves",
-"WCC confirms infection"
+"Fever is rarely due to DKA and suggests infection",
+"Abdominal pain always resolves with treatment",
+"A raised white cell count confirms infection"
 ],
 "a": 1,
 "w": [
@@ -1010,7 +1010,7 @@ null,
 "Rosen's notes abdominal pain in adults more often signifies true disease.",
 "WCC is raised in DKA without infection (Rosen's)."
 ],
-"e": "Common precipitants: infection, insulin omission, MI, pancreatitis, drugs (SGLT2i, steroids, antipsychotics), new diagnosis, cocaine. Rosen's notes children's abdominal pain is usually idiopathic and resolves with treatment, but adults need assessment.",
+"e": "Common precipitants: infection, insulin omission, MI, pancreatitis, drugs (SGLT2i, steroids, antipsychotics), new diagnosis, cocaine. Rosen's notes children's abdominal pain is usually idiopathic and resolves with treatment, but adults need assessment. Key point: Fever is rarely caused by DKA itself and suggests infection; abdominal pain in adults more often reflects true abdominal pathology.",
 "p": [
 "Look for the precipitant every time."
 ],
@@ -1313,10 +1313,10 @@ null,
 ],
 "q": "Why should 50% dextrose be avoided in young children?",
 "o": [
-"It is ineffective",
-"It's hyperosmolar and sclerosing to small veins; use 10% dextrose (2–5 mL/kg) instead",
-"It causes hyperkalaemia",
-"It's unavailable"
+"It is ineffective at raising glucose in children",
+"It is hyperosmolar and sclerosing to small veins",
+"It causes dangerous hyperkalaemia in children",
+"It isn't stocked in paediatric resuscitation areas"
 ],
 "a": 1,
 "w": [
@@ -1346,7 +1346,7 @@ null,
 "q": "In DKA, sodium is 128 and glucose 40 mmol/L. What is the approximate corrected sodium?",
 "o": [
 "128",
-"About 138 (adding about 1.6 per 5.6 mmol/L glucose above normal)",
+"About 138",
 "118",
 "150"
 ],
@@ -1376,10 +1376,10 @@ null,
 ],
 "q": "Which statement about cerebral oedema in DKA is correct?",
 "o": [
-"It is common in adults",
-"It's mainly a paediatric complication (young age, new diagnosis, severe acidosis); adults rarely develop it",
-"Bicarbonate prevents it",
-"Fluids always cause it"
+"It is common in adults with DKA",
+"It is mainly a paediatric complication",
+"Bicarbonate therapy prevents it",
+"IV fluids are proven to cause it"
 ],
 "a": 1,
 "w": [
@@ -1388,7 +1388,7 @@ null,
 "Bicarbonate is associated with it.",
 "Not proven (PECARN FLUID)."
 ],
-"e": "Rosen's discusses cerebral oedema concerns in children. Risk factors: young age, new-onset diabetes, severe acidosis, low PaCO2, high urea, bicarbonate use, falling sodium. Treat with mannitol 0.5–1 g/kg or 3% saline, head-up.",
+"e": "Rosen's discusses cerebral oedema concerns in children. Risk factors: young age, new-onset diabetes, severe acidosis, low PaCO2, high urea, bicarbonate use, falling sodium. Treat with mannitol 0.5–1 g/kg or 3% saline, head-up. Key point: It's mainly a paediatric complication (young age, new diagnosis, severe acidosis); adults rarely develop it.",
 "p": [
 "Headache, bradycardia, rising BP or falling GCS during DKA treatment: think cerebral oedema."
 ],
@@ -1407,10 +1407,10 @@ null,
 ],
 "q": "A known hypothyroid patient becomes drowsy and hypothermic after a moderate dose of morphine. Why?",
 "o": [
-"Allergy",
-"Hypothyroidism reduces drug metabolism and increases sensitivity to sedatives and opioids",
-"Stroke only",
-"Morphine causes hyperthyroidism"
+"An allergic reaction to morphine with hypotension and flushing",
+"Hypothyroidism reduces drug metabolism and raises sensitivity",
+"A coincidental brainstem stroke from hypothermia",
+"Morphine has precipitated acute hyperthyroidism"
 ],
 "a": 1,
 "w": [
@@ -1419,7 +1419,7 @@ null,
 "Possible but the mechanism is classic.",
 "Morphine doesn't cause hyperthyroidism."
 ],
-"e": "Rosen's notes sedatives and narcotics can precipitate myxoedema coma. Use lower doses and monitor. Check TFTs and cortisol.",
+"e": "Rosen's notes sedatives and narcotics can precipitate myxoedema coma. Use lower doses and monitor. Check TFTs and cortisol. Key point: Hypothyroidism reduces drug metabolism and increases sensitivity to sedatives and opioids.",
 "p": [
 "Unexplained hypothermia + drowsiness: check TSH."
 ],
@@ -1438,10 +1438,10 @@ null,
 ],
 "q": "What are the two most common causes of hypercalcaemia?",
 "o": [
-"Vitamin D and thiazides",
-"Primary hyperparathyroidism (outpatients) and malignancy (inpatients/ED)",
-"Sarcoidosis and TB",
-"Milk-alkali and lithium"
+"Vitamin D excess and thiazide diuretics",
+"Primary hyperparathyroidism and malignancy",
+"Sarcoidosis and tuberculosis",
+"Milk-alkali syndrome and lithium"
 ],
 "a": 1,
 "w": [
@@ -1450,7 +1450,7 @@ null,
 "Granulomatous disease is a rare cause.",
 "Uncommon causes, though worth asking about."
 ],
-"e": "Rosen's lists the five most common causes of hypercalcaemia, with malignancy first in ED populations. PTH is suppressed in malignancy (PTHrP-mediated) and high or normal in hyperparathyroidism. Severe symptomatic hypercalcaemia usually reflects malignancy.",
+"e": "Rosen's lists the five most common causes of hypercalcaemia, with malignancy first in ED populations. PTH is suppressed in malignancy (PTHrP-mediated) and high or normal in hyperparathyroidism. Severe symptomatic hypercalcaemia usually reflects malignancy. Key point: Primary hyperparathyroidism (outpatients) and malignancy (inpatients/ED).",
 "p": [
 "Calcium over 3.5 mmol/L is usually malignant."
 ],
@@ -1470,9 +1470,9 @@ null,
 "q": "In a haemodynamically unstable patient with suspected adrenal crisis, what is the correct sequence?",
 "o": [
 "Perform an ACTH stimulation test, then treat",
-"Draw a random cortisol (± ACTH) and immediately give hydrocortisone; formal testing later",
-"Wait for cortisol results",
-"Give dexamethasone only"
+"Draw a cortisol and give hydrocortisone at once",
+"Wait for the cortisol result before treating",
+"Give dexamethasone only, to avoid assay interference"
 ],
 "a": 1,
 "w": [
@@ -1481,7 +1481,7 @@ null,
 "Waiting for cortisol delays life-saving hydrocortisone.",
 "Dexamethasone doesn't interfere with cortisol assays (useful if testing is planned) but lacks mineralocorticoid effect; hydrocortisone is preferred."
 ],
-"e": "Rosen's notes the ACTH stimulation test is standard for diagnosis, but treatment shouldn't be delayed in crisis. Dexamethasone can be used if a stimulation test will follow shortly, but hydrocortisone is first-line in crisis.",
+"e": "Rosen's notes the ACTH stimulation test is standard for diagnosis, but treatment shouldn't be delayed in crisis. Dexamethasone can be used if a stimulation test will follow shortly, but hydrocortisone is first-line in crisis. Key point: Draw a random cortisol (± ACTH) and immediately give hydrocortisone; formal testing later.",
 "p": [
 "Treat first, test later."
 ],

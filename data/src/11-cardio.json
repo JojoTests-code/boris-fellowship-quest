@@ -11,10 +11,10 @@
 ],
 "q": "A 59-year-old has 40 minutes of crushing chest pain. The ECG shows horizontal ST depression of 2 mm in V1–V3 with tall R waves in V2 and upright T waves, and no ST elevation elsewhere. What is the best next step?",
 "o": [
-"Treat as NSTEMI and repeat troponin at 3 hours",
-"Record posterior leads V7–V9; ST elevation of 0.5 mm or more confirms posterior STEMI, so activate the reperfusion pathway",
-"Give GTN and discharge if pain settles",
-"Arrange CT pulmonary angiography"
+"Treat as NSTEMI with heparin and repeat the troponin at 3 hours",
+"Record V7–V9; ST elevation ≥ 0.5 mm confirms posterior STEMI",
+"Give sublingual GTN and discharge if the pain settles fully",
+"Arrange CT pulmonary angiography for possible pulmonary embolism"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Ongoing ischaemic pain with these changes needs urgent reperfusion assessment, not discharge.",
 "The ECG pattern points to an occluded circumflex or right coronary artery, not PE."
 ],
-"e": "Anterior leads see the posterior wall 'in a mirror': ST depression in V1–V3 with tall, broad R waves and upright T waves reflects posterior ST elevation and Q waves. Rosen's describes this mirror-image pattern. Posterior leads (V7–V9) with ST elevation of 0.5 mm or more (1 mm in men under 40) confirm it. Treat as STEMI with emergency PCI or lysis.",
+"e": "Anterior leads see the posterior wall 'in a mirror': ST depression in V1–V3 with tall, broad R waves and upright T waves reflects posterior ST elevation and Q waves. Rosen's describes this mirror-image pattern. Posterior leads (V7–V9) with ST elevation of 0.5 mm or more (1 mm in men under 40) confirm it. Treat as STEMI with emergency PCI or lysis. Key point: Record posterior leads V7–V9; ST elevation of 0.5 mm or more confirms posterior STEMI, so activate the reperfusion pathway.",
 "p": [
 "Posterior MI often occurs with inferior or lateral STEMI; isolated posterior MI is easily missed."
 ],
@@ -43,10 +43,10 @@ null,
 ],
 "q": "A man with inferior STEMI becomes hypotensive (BP 80/50) after sublingual GTN. His lungs are clear and the JVP is raised. ST elevation is greater in lead III than II, and V4R shows 1 mm ST elevation. What is the best immediate management?",
 "o": [
-"IV furosemide",
-"IV fluid bolus (e.g. 250–500 mL), stop nitrates and arrange urgent reperfusion",
-"IV morphine and further GTN",
-"IV metoprolol"
+"IV furosemide 40 mg for the raised jugular venous pressure",
+"IV fluid bolus, stop nitrates, and urgent reperfusion",
+"IV morphine and a further GTN dose for the ongoing pain",
+"IV metoprolol 5 mg to reduce myocardial oxygen demand"
 ],
 "a": 1,
 "w": [
@@ -108,10 +108,10 @@ null,
 ],
 "q": "A 48-year-old has had atypical chest pain for 6 hours. hs-troponin at presentation is below the assay's limit of detection, and the ECG is normal. Using an accelerated Australian pathway, what is the most appropriate disposition?",
 "o": [
-"Admit for stress testing",
-"Very low risk of MI: a single undetectable hs-troponin over 3 hours after symptom onset, with a normal ECG, allows discharge with outpatient follow-up",
-"Repeat troponin at 12 hours",
-"CT coronary angiography in ED for everyone"
+"Admit overnight for an inpatient exercise stress test",
+"Very low risk: discharge with outpatient follow-up",
+"Repeat the hs-troponin at 12 hours before deciding",
+"CT coronary angiography in the ED before discharge"
 ],
 "a": 1,
 "w": [
@@ -120,7 +120,7 @@ null,
 "A 12-hour repeat is from the older conventional-assay era.",
 "CTCA is an option for selected patients, not mandatory."
 ],
-"e": "With high-sensitivity assays, a single troponin below the limit of detection, taken 3 hours or more after symptom onset, with a non-ischaemic ECG, identifies very low risk (miss rate under 1%). Otherwise use 0/1-hour or 0/2-hour algorithms. The ADAPT/EDACS-type pathways developed in Australia and New Zealand are widely used. Troponin rise above the 99th centile with a rise or fall defines acute myocardial injury; MI needs ischaemic features.",
+"e": "With high-sensitivity assays, a single troponin below the limit of detection, taken 3 hours or more after symptom onset, with a non-ischaemic ECG, identifies very low risk (miss rate under 1%). Otherwise use 0/1-hour or 0/2-hour algorithms. The ADAPT/EDACS-type pathways developed in Australia and New Zealand are widely used. Troponin rise above the 99th centile with a rise or fall defines acute myocardial injury; MI needs ischaemic features. Key point: Very low risk of MI: a single undetectable hs-troponin over 3 hours after symptom onset, with a normal ECG, allows discharge with outpatient follow-up.",
 "p": [
 "Early presenters (under 3 hours) need a second troponin even if the first is undetectable."
 ],
@@ -143,9 +143,9 @@ null,
 "q": "A 68-year-old woman develops chest pain and anterior ST elevation a few hours after her husband's funeral. Coronary angiography shows unobstructed arteries and the LV shows apical ballooning with basal hyperkinesis. What is the diagnosis?",
 "o": [
 "Takotsubo (stress) cardiomyopathy",
-"Myocarditis",
-"Acute pericarditis",
-"Hypertrophic cardiomyopathy"
+"Acute viral myocarditis",
+"Acute pericarditis with myocardial involvement",
+"Hypertrophic obstructive cardiomyopathy"
 ],
 "a": 0,
 "w": [
@@ -173,10 +173,10 @@ null,
 ],
 "q": "Four days after an inferior MI, a man develops sudden pulmonary oedema and hypotension. There is a new soft apical pansystolic murmur radiating to the axilla. What is the most likely cause?",
 "o": [
-"Ventricular septal rupture",
-"Papillary muscle rupture causing acute mitral regurgitation",
-"Dressler syndrome",
-"LV aneurysm"
+"Ventricular septal rupture with a left-to-right shunt",
+"Papillary muscle rupture with acute mitral regurgitation",
+"Dressler syndrome with a pericardial effusion",
+"Left ventricular aneurysm with mural thrombus"
 ],
 "a": 1,
 "w": [
@@ -204,10 +204,10 @@ null,
 ],
 "q": "A 25-year-old with a regular narrow-complex tachycardia at 190/min is haemodynamically stable. Vagal manoeuvres (including a modified Valsalva) fail. What is the next step?",
 "o": [
-"Adenosine 6 mg rapid IV push into a large proximal vein with a saline flush; 12 mg if ineffective",
-"Adenosine 6 mg slowly over 2 minutes",
-"Amiodarone 300 mg IV",
-"Immediate synchronised cardioversion"
+"Adenosine 6 mg rapid IV push with a flush; 12 mg if needed",
+"Adenosine 6 mg IV slowly over 2 minutes; 12 mg if needed",
+"Amiodarone 300 mg IV over 20–60 minutes, then reassess",
+"Immediate synchronised DC cardioversion under sedation"
 ],
 "a": 0,
 "w": [
@@ -216,7 +216,7 @@ null,
 "Amiodarone isn't first-line for AVNRT and has slower onset.",
 "Cardioversion is for unstable patients."
 ],
-"e": "AVNRT and AVRT usually terminate with adenosine, which transiently blocks the AV node. Give 6 mg as a rapid push followed by a flush, then 12 mg (further 12–18 mg doses per local guidance). Rosen's gives the same first-line approach. Warn the patient about transient chest discomfort and a sense of doom. Use lower doses with central lines, dipyridamole or heart transplant; avoid in severe asthma. Verapamil is an alternative. The modified Valsalva (strain then legs raised) succeeds in about 40%.",
+"e": "AVNRT and AVRT usually terminate with adenosine, which transiently blocks the AV node. Give 6 mg as a rapid push followed by a flush, then 12 mg (further 12–18 mg doses per local guidance). Rosen's gives the same first-line approach. Warn the patient about transient chest discomfort and a sense of doom. Use lower doses with central lines, dipyridamole or heart transplant; avoid in severe asthma. Verapamil is an alternative. The modified Valsalva (strain then legs raised) succeeds in about 40%. Key point: Adenosine 6 mg rapid IV push into a large proximal vein with a saline flush; 12 mg if ineffective.",
 "p": [
 "Record a rhythm strip during adenosine: it may reveal flutter waves."
 ],
@@ -237,10 +237,10 @@ null,
 ],
 "q": "A patient on methadone and erythromycin has recurrent self-terminating polymorphic VT with a QTc of 620 ms. What is the first-line drug treatment?",
 "o": [
-"Amiodarone 300 mg IV",
-"Magnesium sulfate 2 g IV (about 8 mmol) over 2–5 minutes",
-"Procainamide",
-"Sotalol"
+"Amiodarone 300 mg IV over 20 minutes",
+"Magnesium sulfate 2 g IV over 2–5 minutes",
+"Procainamide 15 mg/kg IV over 30 minutes",
+"Sotalol 1.5 mg/kg IV over 5 minutes"
 ],
 "a": 1,
 "w": [
@@ -268,10 +268,10 @@ null,
 ],
 "q": "A 75-year-old has complete heart block with a broad escape rhythm at 32/min, BP 78/40 and confusion. Atropine has had no effect. What is the most appropriate next step?",
 "o": [
-"Repeat atropine every 3–5 minutes to 10 mg",
-"Transcutaneous pacing (with analgesia and sedation), or an adrenaline or isoprenaline infusion as a bridge to transvenous pacing",
-"Oral salbutamol",
-"Amiodarone"
+"Repeat atropine 0.6 mg every 3–5 minutes up to 10 mg",
+"Transcutaneous pacing, or an adrenaline infusion as a bridge",
+"Oral salbutamol 4 mg and observe the rate over 1 hour",
+"Amiodarone 150 mg IV to stabilise the escape rhythm"
 ],
 "a": 1,
 "w": [
@@ -280,7 +280,7 @@ null,
 "Oral agents are too slow for unstable bradycardia.",
 "Amiodarone suppresses the escape rhythm and could cause asystole."
 ],
-"e": "Atropine (0.5–0.6 mg IV, repeated to 3 mg) works on the AV node but is often ineffective in infranodal blocks (Mobitz II, complete heart block with broad escape). Rosen's notes this. Use transcutaneous pacing (confirm mechanical capture by a femoral pulse) or a chronotrope infusion, and arrange transvenous pacing. Look for reversible causes: hyperkalaemia, drugs (beta-blockers, calcium channel blockers, digoxin) and inferior MI.",
+"e": "Atropine (0.5–0.6 mg IV, repeated to 3 mg) works on the AV node but is often ineffective in infranodal blocks (Mobitz II, complete heart block with broad escape). Rosen's notes this. Use transcutaneous pacing (confirm mechanical capture by a femoral pulse) or a chronotrope infusion, and arrange transvenous pacing. Look for reversible causes: hyperkalaemia, drugs (beta-blockers, calcium channel blockers, digoxin) and inferior MI. Key point: Transcutaneous pacing (with analgesia and sedation), or an adrenaline or isoprenaline infusion as a bridge to transvenous pacing.",
 "p": [
 "Electrical capture on the monitor isn't enough; check for a pulse."
 ],
@@ -301,10 +301,10 @@ null,
 ],
 "q": "Which statement about second-degree AV block is correct?",
 "o": [
-"Mobitz I (Wenckebach) usually reflects disease below the AV node and needs a pacemaker",
-"Mobitz II has a constant PR interval before a dropped beat, usually reflects infranodal disease and carries a risk of sudden complete heart block",
-"Mobitz II responds reliably to atropine",
-"Mobitz I has a constant PR interval"
+"Mobitz I usually reflects disease below the AV node and needs a pacemaker",
+"Mobitz II has a constant PR before the dropped beat and is usually infranodal",
+"Mobitz II responds reliably to atropine, which is the first-line treatment",
+"Mobitz I has a constant PR interval with an occasional non-conducted P wave"
 ],
 "a": 1,
 "w": [
@@ -313,7 +313,7 @@ null,
 "Atropine may worsen Mobitz II by increasing atrial rate and conducted beats through diseased tissue.",
 "Mobitz I shows progressive PR prolongation before the dropped beat."
 ],
-"e": "Mobitz I: progressive PR prolongation then a dropped QRS; the block is in the AV node and rarely progresses. Mobitz II: constant PR with intermittent non-conducted P waves; the block is in the His–Purkinje system, often with a wide QRS, and can progress suddenly to complete heart block. Mobitz II needs monitoring with pacing pads and admission for a permanent pacemaker. Rosen's describes the anatomical difference.",
+"e": "Mobitz I: progressive PR prolongation then a dropped QRS; the block is in the AV node and rarely progresses. Mobitz II: constant PR with intermittent non-conducted P waves; the block is in the His–Purkinje system, often with a wide QRS, and can progress suddenly to complete heart block. Mobitz II needs monitoring with pacing pads and admission for a permanent pacemaker. Rosen's describes the anatomical difference. Key point: Mobitz II has a constant PR interval before a dropped beat, usually reflects infranodal disease and carries a risk of sudden complete heart block.",
 "p": [
 "2:1 block can't be classified from the strip alone: a wide QRS suggests infranodal."
 ],
@@ -333,10 +333,10 @@ null,
 ],
 "q": "A 66-year-old with prior MI has a regular broad-complex tachycardia at 170/min, BP 118/70 and no chest pain. What is the safest working diagnosis and treatment?",
 "o": [
-"SVT with aberrancy: give verapamil",
-"VT until proven otherwise: amiodarone (or procainamide where available) or elective synchronised cardioversion under sedation",
-"Sinus tachycardia: give fluids",
-"Atrial flutter: give digoxin"
+"SVT with aberrancy: give verapamil 5 mg IV slowly",
+"VT until proven otherwise: amiodarone or synchronised cardioversion",
+"Sinus tachycardia from dehydration: give IV fluid boluses",
+"Atrial flutter with 1:1 conduction: give IV digoxin loading"
 ],
 "a": 1,
 "w": [
@@ -345,7 +345,7 @@ null,
 "A regular broad rhythm at 170 in a man with ischaemic heart disease isn't sinus tachycardia.",
 "Digoxin is slow and inappropriate for an undifferentiated broad-complex tachycardia."
 ],
-"e": "In patients with structural heart disease, over 80% of regular broad-complex tachycardias are VT. Haemodynamic stability doesn't exclude VT. Features favouring VT: AV dissociation, fusion or capture beats, extreme axis, concordance across the precordial leads, and a QRS over 160 ms. Treat stable VT with amiodarone (300 mg over 20–60 minutes) or procainamide, or with synchronised cardioversion; treat unstable VT with immediate cardioversion.",
+"e": "In patients with structural heart disease, over 80% of regular broad-complex tachycardias are VT. Haemodynamic stability doesn't exclude VT. Features favouring VT: AV dissociation, fusion or capture beats, extreme axis, concordance across the precordial leads, and a QRS over 160 ms. Treat stable VT with amiodarone (300 mg over 20–60 minutes) or procainamide, or with synchronised cardioversion; treat unstable VT with immediate cardioversion. Key point: VT until proven otherwise: amiodarone (or procainamide where available) or elective synchronised cardioversion under sedation.",
 "p": [
 "Treat a regular broad tachycardia as VT: you'll rarely be wrong and never kill anyone that way."
 ],
@@ -438,9 +438,9 @@ null,
 ],
 "q": "A regular narrow-complex tachycardia runs at exactly 150/min. Adenosine briefly reveals sawtooth waves in II, III and aVF. What is the diagnosis?",
 "o": [
-"AVNRT",
+"AV nodal re-entrant tachycardia",
 "Atrial flutter with 2:1 block",
-"Sinus tachycardia",
+"Sinus tachycardia from sepsis",
 "Multifocal atrial tachycardia"
 ],
 "a": 1,
@@ -502,10 +502,10 @@ null,
 ],
 "q": "What happens when a magnet is placed over a modern permanent pacemaker (not an ICD)?",
 "o": [
-"It switches the pacemaker off",
-"It switches the device to asynchronous pacing at a fixed magnet rate (e.g. VOO/DOO), ignoring sensed activity",
-"It delivers a shock",
-"It increases the rate response sensor"
+"It switches the pacemaker off until the magnet is removed",
+"It switches to asynchronous pacing at a fixed rate",
+"It delivers a test shock to confirm lead integrity",
+"It increases the rate-response sensor's sensitivity"
 ],
 "a": 1,
 "w": [
@@ -514,7 +514,7 @@ null,
 "Pacemakers don't shock.",
 "Magnets disable sensing, not increase rate response."
 ],
-"e": "A magnet over a pacemaker usually triggers asynchronous pacing at a manufacturer-specific rate. This is useful when oversensing inhibits pacing, for pacemaker-mediated tachycardia, or during diathermy. Over an ICD, a magnet usually suspends tachyarrhythmia detection and shock delivery (it doesn't affect pacing), which helps with inappropriate shocks. Remove the magnet to restore programming. Interrogate the device afterwards.",
+"e": "A magnet over a pacemaker usually triggers asynchronous pacing at a manufacturer-specific rate. This is useful when oversensing inhibits pacing, for pacemaker-mediated tachycardia, or during diathermy. Over an ICD, a magnet usually suspends tachyarrhythmia detection and shock delivery (it doesn't affect pacing), which helps with inappropriate shocks. Remove the magnet to restore programming. Interrogate the device afterwards. Key point: It switches the device to asynchronous pacing at a fixed magnet rate (e.g. VOO/DOO), ignoring sensed activity.",
 "p": [
 "Pacemaker-mediated tachycardia (endless loop) terminates with a magnet."
 ],
@@ -534,10 +534,10 @@ null,
 ],
 "q": "A man with an ICD has had five shocks in an hour. The monitor shows recurrent monomorphic VT, with each episode terminated by a shock. He is conscious, distressed, BP 110/70. Which management is most appropriate?",
 "o": [
-"Place a magnet to stop all therapies",
-"Treat electrical storm: sedation and analgesia, correct electrolytes, IV amiodarone, consider beta-blockade (e.g. propranolol or esmolol), and urgent cardiology review for device interrogation and possible ablation",
-"Discharge after interrogation, as the device is working",
-"Give IV adrenaline"
+"Place a magnet over the device to stop all therapies, then observe",
+"Treat electrical storm: sedation, electrolytes, amiodarone, beta-blockade",
+"Discharge after device interrogation, as the ICD is working correctly",
+"Give IV adrenaline 1 mg to stabilise the rhythm between shocks"
 ],
 "a": 1,
 "w": [
@@ -546,7 +546,7 @@ null,
 "Electrical storm (three or more episodes in 24 hours) has high mortality and needs admission.",
 "Adrenaline increases sympathetic drive and worsens VT."
 ],
-"e": "Electrical storm is three or more separate VT/VF episodes in 24 hours. Catecholamine surge from shocks perpetuates it, so sedate (benzodiazepine, propofol), and use beta-blockade and amiodarone. Look for triggers: ischaemia, hypokalaemia, hypomagnesaemia, heart failure, drugs, thyrotoxicosis. Refractory cases need deep sedation, intubation, stellate ganglion block or catheter ablation. Inappropriate shocks (for AF or lead fracture) are managed differently, with a magnet.",
+"e": "Electrical storm is three or more separate VT/VF episodes in 24 hours. Catecholamine surge from shocks perpetuates it, so sedate (benzodiazepine, propofol), and use beta-blockade and amiodarone. Look for triggers: ischaemia, hypokalaemia, hypomagnesaemia, heart failure, drugs, thyrotoxicosis. Refractory cases need deep sedation, intubation, stellate ganglion block or catheter ablation. Inappropriate shocks (for AF or lead fracture) are managed differently, with a magnet. Key point: Treat electrical storm: sedation and analgesia, correct electrolytes, IV amiodarone, consider beta-blockade (e.g. propranolol or esmolol), and urgent cardiology review for device interrogation and possible ablation.",
 "p": [
 "Rosen's: interrogation is essential for multiple shocks."
 ],
@@ -565,10 +565,10 @@ null,
 ],
 "q": "A 70-year-old woman has severe dyspnoea, SpO2 84%, BP 210/120, and frothy sputum. What is the most effective initial combination?",
 "o": [
-"IV furosemide 40 mg alone",
-"CPAP/NIV plus high-dose nitrates (sublingual then IV GTN titrated rapidly)",
-"IV morphine 10 mg",
-"IV fluids and dobutamine"
+"IV furosemide 40 mg alone, repeated after 30 minutes",
+"CPAP or NIV plus high-dose nitrates titrated rapidly",
+"IV morphine 10 mg for preload reduction and distress",
+"IV fluid bolus followed by a dobutamine infusion"
 ],
 "a": 1,
 "w": [
@@ -577,7 +577,7 @@ null,
 "Morphine is associated with worse outcomes in observational data and causes respiratory depression.",
 "Fluids worsen pulmonary oedema; inotropes are for low-output states."
 ],
-"e": "Sympathetic crashing acute pulmonary oedema (SCAPE) is driven by afterload. NIV reduces work of breathing and preload, and lowers intubation rates. High-dose GTN reduces preload and, at high doses, afterload. Rosen's starts IV GTN at 5–10 microgram/min and titrates rapidly; many EDs use higher boluses or rapid escalation to 100 microgram/min or more. Add loop diuretics once BP and oxygenation improve, if there is volume overload.",
+"e": "Sympathetic crashing acute pulmonary oedema (SCAPE) is driven by afterload. NIV reduces work of breathing and preload, and lowers intubation rates. High-dose GTN reduces preload and, at high doses, afterload. Rosen's starts IV GTN at 5–10 microgram/min and titrates rapidly; many EDs use higher boluses or rapid escalation to 100 microgram/min or more. Add loop diuretics once BP and oxygenation improve, if there is volume overload. Key point: CPAP/NIV plus high-dose nitrates (sublingual then IV GTN titrated rapidly).",
 "p": [
 "Avoid nitrates with PDE-5 inhibitors (within 24–48 h), severe aortic stenosis or RV infarction."
 ],
@@ -596,10 +596,10 @@ null,
 ],
 "q": "A 55-year-old has BP 230/135 with papilloedema, confusion and AKI. What is the appropriate initial BP target?",
 "o": [
-"Normalise BP to 120/80 within 1 hour",
-"Reduce MAP by no more than 20–25% in the first hour with a titratable IV agent, then towards 160/100 over 2–6 hours",
-"No treatment; only treat symptoms",
-"Oral amlodipine and discharge"
+"Normalise the BP to 120/80 mmHg within the first hour",
+"Lower MAP by no more than 20–25% in the first hour with an IV agent",
+"No antihypertensive treatment; treat the symptoms only",
+"Oral amlodipine 10 mg and discharge with GP review tomorrow"
 ],
 "a": 1,
 "w": [
@@ -608,7 +608,7 @@ null,
 "End-organ damage defines an emergency: it needs controlled lowering.",
 "Oral agents and discharge are appropriate for asymptomatic severe hypertension, not emergencies."
 ],
-"e": "Hypertensive emergency means severe hypertension with acute end-organ damage (encephalopathy, retinopathy, AKI, pulmonary oedema, ACS, dissection, eclampsia). Rosen's recommends reducing MAP by 20–25% within the first hour, and to about 160/100 by 2–6 hours, using titratable IV agents (GTN, labetalol, clevidipine, nitroprusside). Exceptions: aortic dissection (rapid target SBP 100–120 within minutes), and ischaemic stroke (permissive unless lysis is planned).",
+"e": "Hypertensive emergency means severe hypertension with acute end-organ damage (encephalopathy, retinopathy, AKI, pulmonary oedema, ACS, dissection, eclampsia). Rosen's recommends reducing MAP by 20–25% within the first hour, and to about 160/100 by 2–6 hours, using titratable IV agents (GTN, labetalol, clevidipine, nitroprusside). Exceptions: aortic dissection (rapid target SBP 100–120 within minutes), and ischaemic stroke (permissive unless lysis is planned). Key point: Reduce MAP by no more than 20–25% in the first hour with a titratable IV agent, then towards 160/100 over 2–6 hours.",
 "p": [
 "Most severe hypertension in ED without end-organ damage doesn't need IV treatment."
 ],
@@ -627,10 +627,10 @@ null,
 ],
 "q": "A 62-year-old has CT-confirmed Stanford type A dissection, HR 105, BP 180/100. What is the correct order of drug therapy?",
 "o": [
-"GTN infusion first, then a beta-blocker",
-"Beta-blocker first (e.g. esmolol or labetalol) to HR under 60, then add a vasodilator if SBP stays above 100–120 mmHg; analgesia; urgent cardiothoracic surgery",
-"Hydralazine first",
-"Fluids to maintain MAP above 90"
+"GTN infusion first to lower BP quickly, then add a beta-blocker",
+"Beta-blocker first to HR under 60, then a vasodilator; urgent surgery",
+"IV hydralazine first, then a beta-blocker once BP is controlled",
+"IV fluids to maintain a MAP above 90 mmHg until theatre"
 ],
 "a": 1,
 "w": [
@@ -639,7 +639,7 @@ null,
 "Hydralazine causes reflex tachycardia.",
 "Raising BP worsens propagation."
 ],
-"e": "Reduce shear forces: heart rate first, then BP. Rosen's targets SBP 100–120 mmHg and HR under 60/min, with beta-blockers as the cornerstone (esmolol bolus 500 microgram/kg then infusion, or labetalol). Add a vasodilator only after beta-blockade. Use opioids for pain. Type A dissection needs emergency surgery; uncomplicated type B is usually managed medically or endovascularly.",
+"e": "Reduce shear forces: heart rate first, then BP. Rosen's targets SBP 100–120 mmHg and HR under 60/min, with beta-blockers as the cornerstone (esmolol bolus 500 microgram/kg then infusion, or labetalol). Add a vasodilator only after beta-blockade. Use opioids for pain. Type A dissection needs emergency surgery; uncomplicated type B is usually managed medically or endovascularly. Key point: Beta-blocker first (e.g. esmolol or labetalol) to HR under 60, then add a vasodilator if SBP stays above 100–120 mmHg; analgesia; urgent cardiothoracic surgery.",
 "p": [
 "If hypotensive, think tamponade, aortic rupture or severe AR: echo now."
 ],
@@ -659,10 +659,10 @@ null,
 ],
 "q": "A 74-year-old smoker has sudden back pain, BP 85/50 and a pulsatile abdominal mass. Bedside ultrasound shows a 7-cm infrarenal aorta. What is the best management?",
 "o": [
-"CT angiography before calling the surgeon",
-"Immediate vascular surgical referral for theatre or EVAR, permissive hypotension (alert, SBP around 70–90), blood via MTP, avoiding large volumes of crystalloid",
-"Fluid bolus to SBP 120 then CT",
-"Admit to the ward for observation"
+"CT angiography first to confirm rupture, then call the surgeon",
+"Immediate vascular surgery, permissive hypotension and MTP blood",
+"Crystalloid boluses to a SBP of 120 mmHg, then arrange CT",
+"Admit to the surgical ward for observation and analgesia"
 ],
 "a": 1,
 "w": [
@@ -671,7 +671,7 @@ null,
 "Normalising BP worsens bleeding.",
 "Ruptured AAA is fatal without repair."
 ],
-"e": "The classic triad (pain, hypotension, pulsatile mass) is present in only about half; Rosen's notes that rupture can mimic renal colic. Bedside ultrasound reliably shows an aneurysm (aorta over 3 cm) but not rupture, since leaks are often retroperitoneal. Unstable patients with a known AAA need immediate surgery. Use hypotensive resuscitation with blood products. Haemodynamically stable patients may have CT angiography to plan EVAR.",
+"e": "The classic triad (pain, hypotension, pulsatile mass) is present in only about half; Rosen's notes that rupture can mimic renal colic. Bedside ultrasound reliably shows an aneurysm (aorta over 3 cm) but not rupture, since leaks are often retroperitoneal. Unstable patients with a known AAA need immediate surgery. Use hypotensive resuscitation with blood products. Haemodynamically stable patients may have CT angiography to plan EVAR. Key point: Immediate vascular surgical referral for theatre or EVAR, permissive hypotension (alert, SBP around 70–90), blood via MTP, avoiding large volumes of crystalloid.",
 "p": [
 "Over-60s with 'renal colic' and no prior stones: scan the aorta."
 ],
@@ -690,10 +690,10 @@ null,
 ],
 "q": "A 78-year-old in AF has a cold, pale, pulseless right leg with sensory loss in the foot and mild weakness of toe dorsiflexion, for 4 hours. What is the immediate management?",
 "o": [
-"Elevate the leg and review in the morning",
-"IV unfractionated heparin bolus and infusion, analgesia, and emergency vascular surgery referral for revascularisation",
-"Oral aspirin and an outpatient duplex",
-"Cool the limb with ice packs"
+"Elevate the leg and review with a duplex in the morning",
+"IV heparin, analgesia and emergency vascular referral",
+"Oral aspirin 300 mg and an outpatient arterial duplex",
+"Cool the limb with ice packs to reduce metabolic demand"
 ],
 "a": 1,
 "w": [
@@ -702,7 +702,7 @@ null,
 "Neurological deficit means an immediately threatened limb.",
 "Cooling worsens ischaemia; keep the limb dependent and at room temperature."
 ],
-"e": "Acute limb ischaemia from embolism (typically AF) presents with the 6 Ps: pain, pallor, pulselessness, perishing cold, paraesthesia, paralysis. Sensory loss and weakness mean the limb is immediately threatened (Rutherford IIb), needing urgent revascularisation (embolectomy or catheter-directed therapy). Give heparin immediately to prevent clot propagation, unless contraindicated. Rosen's describes immediate heparinisation as initial management. Watch for reperfusion injury: compartment syndrome and hyperkalaemia.",
+"e": "Acute limb ischaemia from embolism (typically AF) presents with the 6 Ps: pain, pallor, pulselessness, perishing cold, paraesthesia, paralysis. Sensory loss and weakness mean the limb is immediately threatened (Rutherford IIb), needing urgent revascularisation (embolectomy or catheter-directed therapy). Give heparin immediately to prevent clot propagation, unless contraindicated. Rosen's describes immediate heparinisation as initial management. Watch for reperfusion injury: compartment syndrome and hyperkalaemia. Key point: IV unfractionated heparin bolus and infusion, analgesia, and emergency vascular surgery referral for revascularisation.",
 "p": [
 "Paralysis and sensory loss mean urgency; fixed mottling or a rigid limb means it may be too late."
 ],
@@ -722,10 +722,10 @@ null,
 ],
 "q": "A 32-year-old woman with pleuritic chest pain has low clinical probability. She is 32, HR 88, SpO2 98%, with no haemoptysis, oestrogen use, prior VTE, recent surgery or trauma, or unilateral leg swelling. What is the most appropriate next step?",
 "o": [
-"CTPA",
-"D-dimer for everyone",
-"No further PE testing: she is PERC-negative with low pre-test probability",
-"V/Q scan"
+"CT pulmonary angiography to exclude a small PE",
+"An age-adjusted D-dimer, imaging only if raised",
+"No further PE testing, as she is PERC-negative",
+"A V/Q scan to avoid breast radiation from CTPA"
 ],
 "a": 2,
 "w": [
@@ -755,10 +755,10 @@ null,
 ],
 "q": "A 60-year-old with PE is normotensive (BP 118/76) but has RV dilatation on CT and an elevated troponin. What is the recommended initial treatment?",
 "o": [
-"Systemic full-dose thrombolysis now",
-"Anticoagulation with close monitoring in a high-dependency setting, with rescue reperfusion (thrombolysis or catheter therapy) if he deteriorates",
-"IVC filter",
-"Outpatient DOAC"
+"Systemic full-dose thrombolysis now, given the RV strain and troponin",
+"Anticoagulate and monitor closely, with rescue reperfusion if he worsens",
+"Insert an IVC filter now and start anticoagulation after 24 hours",
+"Discharge on a DOAC with early outpatient review in 48 hours"
 ],
 "a": 1,
 "w": [
@@ -767,7 +767,7 @@ null,
 "Filters are only for patients who can't be anticoagulated.",
 "Intermediate–high-risk PE needs admission and monitoring."
 ],
-"e": "PE risk tiers: high risk (massive: hypotension or shock) needs systemic thrombolysis unless contraindicated. Intermediate–high risk (RV dysfunction and raised troponin, normotensive) needs anticoagulation (often UFH, which allows rapid reversal or lysis) and monitoring, with rescue reperfusion on deterioration. Low risk (sPESI 0) may suit outpatient treatment.",
+"e": "PE risk tiers: high risk (massive: hypotension or shock) needs systemic thrombolysis unless contraindicated. Intermediate–high risk (RV dysfunction and raised troponin, normotensive) needs anticoagulation (often UFH, which allows rapid reversal or lysis) and monitoring, with rescue reperfusion on deterioration. Low risk (sPESI 0) may suit outpatient treatment. Key point: Anticoagulation with close monitoring in a high-dependency setting, with rescue reperfusion (thrombolysis or catheter therapy) if he deteriorates.",
 "p": [
 "sPESI: age over 80, cancer, chronic cardiopulmonary disease, HR 110 or more, SBP under 100, SpO2 under 90%."
 ],
@@ -789,10 +789,10 @@ null,
 ],
 "q": "A woman with metastatic cancer has a massively swollen, painful, cyanotic left leg with blistering and weak foot pulses. What is the diagnosis and priority?",
 "o": [
-"Cellulitis: IV antibiotics",
-"Phlegmasia cerulea dolens: massive iliofemoral DVT causing venous gangrene risk; anticoagulate, elevate, and urgent vascular review for catheter-directed thrombolysis or thrombectomy",
-"Acute arterial embolism",
-"Lymphoedema"
+"Cellulitis with lymphangitis: IV flucloxacillin and elevation of the leg",
+"Phlegmasia cerulea dolens: anticoagulate, elevate, urgent vascular review",
+"Acute arterial embolism: IV heparin and urgent embolectomy",
+"Malignant lymphoedema: compression bandaging and oncology review"
 ],
 "a": 1,
 "w": [
@@ -801,7 +801,7 @@ null,
 "Arterial embolism causes a pale, cold, flat limb, not massive swelling.",
 "Lymphoedema develops gradually without cyanosis."
 ],
-"e": "Phlegmasia alba dolens (white) and cerulea dolens (blue) represent massive iliofemoral venous occlusion. Venous outflow obstruction raises compartment pressure and can compromise arterial inflow, leading to venous gangrene, shock and death. Rosen's describes it as a limb-threatening emergency. Treat with heparin, elevation, fluids and urgent catheter-directed therapy or surgical thrombectomy. It is often associated with malignancy.",
+"e": "Phlegmasia alba dolens (white) and cerulea dolens (blue) represent massive iliofemoral venous occlusion. Venous outflow obstruction raises compartment pressure and can compromise arterial inflow, leading to venous gangrene, shock and death. Rosen's describes it as a limb-threatening emergency. Treat with heparin, elevation, fluids and urgent catheter-directed therapy or surgical thrombectomy. It is often associated with malignancy. Key point: Phlegmasia cerulea dolens: massive iliofemoral DVT causing venous gangrene risk; anticoagulate, elevate, and urgent vascular review for catheter-directed thrombolysis or thrombectomy.",
 "p": [
 "Swollen, blue, painful leg plus cancer: think phlegmasia."
 ],
@@ -820,10 +820,10 @@ null,
 ],
 "q": "A 30-year-old with a viral prodrome has typical acute pericarditis with no high-risk features. What is the recommended first-line treatment?",
 "o": [
-"Prednisolone 1 mg/kg",
-"High-dose NSAID (e.g. ibuprofen 600 mg three times daily) plus colchicine for 3 months, with gastric protection",
+"Prednisolone 1 mg/kg daily, tapered over 4 weeks",
+"High-dose NSAID plus colchicine for 3 months",
 "IV benzylpenicillin for presumed bacterial pericarditis",
-"Warfarin"
+"Warfarin to prevent intracardiac thrombus formation"
 ],
 "a": 1,
 "w": [
@@ -832,7 +832,7 @@ null,
 "Purulent pericarditis is rare, presents toxic with effusion, and needs drainage. A viral prodrome with typical pain needs NSAID plus colchicine.",
 "Anticoagulation risks haemopericardium."
 ],
-"e": "Colchicine plus an NSAID (or aspirin) reduces recurrence by about half (COPE, ICAP trials). Rosen's notes colchicine is effective for recurrence. High-risk features needing admission: fever over 38 °C, subacute onset, large effusion or tamponade, failure of NSAIDs at 1 week, myopericarditis, immunosuppression, trauma, or oral anticoagulation.",
+"e": "Colchicine plus an NSAID (or aspirin) reduces recurrence by about half (COPE, ICAP trials). Rosen's notes colchicine is effective for recurrence. High-risk features needing admission: fever over 38 °C, subacute onset, large effusion or tamponade, failure of NSAIDs at 1 week, myopericarditis, immunosuppression, trauma, or oral anticoagulation. Key point: High-dose NSAID (e.g. ibuprofen 600 mg three times daily) plus colchicine for 3 months, with gastric protection.",
 "p": [
 "ECG staging: diffuse concave ST elevation and PR depression, PR elevation in aVR."
 ],
@@ -948,8 +948,8 @@ null,
 ],
 "q": "A 19-year-old athlete faints during a game. He has a systolic murmur that gets louder on standing and during Valsalva and softer on squatting. What is the most likely diagnosis?",
 "o": [
-"Aortic stenosis",
-"Hypertrophic cardiomyopathy with LVOT obstruction",
+"Aortic stenosis (bicuspid valve)",
+"Hypertrophic cardiomyopathy",
 "Mitral valve prolapse",
 "Innocent flow murmur"
 ],
@@ -981,10 +981,10 @@ null,
 ],
 "q": "A woman with a mechanical mitral valve has missed warfarin doses (INR 1.3). She now has dyspnoea and the valve clicks are muffled. What is the most likely diagnosis and key investigation?",
 "o": [
-"Infective endocarditis: blood cultures only",
-"Prosthetic valve thrombosis: urgent echo (transthoracic then transoesophageal) or fluoroscopy to assess leaflet motion",
-"Heart failure from diet: diuretics only",
-"Pericarditis"
+"Infective endocarditis: take blood cultures, then observe",
+"Prosthetic valve thrombosis: urgent echo or fluoroscopy",
+"Heart failure from dietary salt excess: diuretics alone",
+"Post-pericardiotomy pericarditis: NSAIDs and colchicine"
 ],
 "a": 1,
 "w": [
@@ -993,7 +993,7 @@ null,
 "Muffled valve clicks suggest impaired leaflet motion, not simple volume overload.",
 "Pericarditis doesn't change valve sounds."
 ],
-"e": "Prosthetic valve thrombosis complicates about 2% of mechanical valves per year (Rosen's), especially mitral valves with subtherapeutic anticoagulation. It presents with heart failure, embolism, new murmurs or loss of crisp valve clicks. Treat with heparin, then surgery or thrombolysis depending on clot size, valve position and haemodynamics, in consultation with cardiothoracic surgery.",
+"e": "Prosthetic valve thrombosis complicates about 2% of mechanical valves per year (Rosen's), especially mitral valves with subtherapeutic anticoagulation. It presents with heart failure, embolism, new murmurs or loss of crisp valve clicks. Treat with heparin, then surgery or thrombolysis depending on clot size, valve position and haemodynamics, in consultation with cardiothoracic surgery. Key point: Prosthetic valve thrombosis: urgent echo (transthoracic then transoesophageal) or fluoroscopy to assess leaflet motion.",
 "p": [
 "Mechanical valve plus low INR plus new symptoms: assume thrombosis."
 ],
@@ -1013,10 +1013,10 @@ null,
 ],
 "q": "Which ECG sequence is typical as potassium rises progressively?",
 "o": [
-"Peaked T waves, then PR prolongation and P-wave flattening, then QRS widening, then sine-wave pattern, VF or asystole",
-"QT prolongation then U waves",
-"ST depression then T-wave inversion",
-"Delta waves then a short PR"
+"Peaked T waves, PR prolongation, then QRS widening and sine waves",
+"QT prolongation, then flattened T waves and prominent U waves",
+"ST depression, then deep T-wave inversion, then ST elevation",
+"Delta waves and a short PR, then a broad irregular tachycardia"
 ],
 "a": 0,
 "w": [
@@ -1025,7 +1025,7 @@ null,
 "These are non-specific ischaemic changes.",
 "Delta waves are pre-excitation (WPW)."
 ],
-"e": "Hyperkalaemia ECG progression is roughly dose-related, but the correlation with serum level is poor, and arrest can occur without warning. Treat significant ECG changes with IV calcium immediately. Bradycardia, junctional rhythm and bizarre wide-complex rhythms are also common.",
+"e": "Hyperkalaemia ECG progression is roughly dose-related, but the correlation with serum level is poor, and arrest can occur without warning. Treat significant ECG changes with IV calcium immediately. Bradycardia, junctional rhythm and bizarre wide-complex rhythms are also common. Key point: Peaked T waves, then PR prolongation and P-wave flattening, then QRS widening, then sine-wave pattern, VF or asystole.",
 "p": [
 "A 'normal' ECG doesn't exclude dangerous hyperkalaemia."
 ],
@@ -1319,10 +1319,10 @@ null,
 ],
 "q": "A patient with inferior STEMI has sinus bradycardia at 42/min, BP 85/55 and dizziness. What is the most appropriate immediate treatment?",
 "o": [
-"Atropine 0.6 mg IV (repeat to 3 mg), then urgent reperfusion",
-"Metoprolol",
-"Adenosine",
-"Defer treatment until after angiography"
+"Atropine 0.6 mg IV, then urgent reperfusion",
+"Metoprolol 5 mg IV to reduce oxygen demand",
+"Adenosine 6 mg IV to assess for heart block",
+"No treatment until after coronary angiography"
 ],
 "a": 0,
 "w": [
@@ -1350,10 +1350,10 @@ null,
 ],
 "q": "A 50-year-old presents with an ankle sprain and BP 186/108. He has no symptoms of end-organ damage. What is appropriate?",
 "o": [
-"IV labetalol to normalise BP before discharge",
-"Recheck after analgesia; if persistent, arrange GP follow-up within days, and consider starting oral therapy; no ED IV treatment",
-"Admit for investigation",
-"Sublingual nifedipine"
+"IV labetalol to bring the BP under 140/90 before discharge",
+"Recheck after analgesia; if persistent, GP follow-up within days",
+"Admit for investigation of secondary causes of hypertension",
+"Sublingual nifedipine 10 mg, then discharge once the BP falls"
 ],
 "a": 1,
 "w": [
@@ -1362,7 +1362,7 @@ null,
 "Admission isn't needed without end-organ damage.",
 "Short-acting nifedipine causes unpredictable hypotension and is contraindicated."
 ],
-"e": "Asymptomatic severe hypertension (sometimes called hypertensive urgency) in ED rarely needs immediate treatment. Pain and anxiety raise BP. Rosen's distinguishes it from hypertensive emergency, which requires end-organ damage. Ensure follow-up; oral therapy can be started for markedly raised BP with poor access to care.",
+"e": "Asymptomatic severe hypertension (sometimes called hypertensive urgency) in ED rarely needs immediate treatment. Pain and anxiety raise BP. Rosen's distinguishes it from hypertensive emergency, which requires end-organ damage. Ensure follow-up; oral therapy can be started for markedly raised BP with poor access to care. Key point: Recheck after analgesia; if persistent, arrange GP follow-up within days, and consider starting oral therapy; no ED IV treatment.",
 "p": [
 "Document the BP and arrange follow-up: ED is a valuable screening opportunity."
 ],

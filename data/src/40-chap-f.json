@@ -13,7 +13,7 @@
 "q": "A patient with an ICD is receiving repeated shocks for sinus tachycardia (inappropriate shocks) while awake and distressed. What is the effect of placing a magnet over the device?",
 "o": [
 "It converts the ICD to asynchronous pacing",
-"It suspends tachyarrhythmia detection and therapy (shocks) while in place, but usually does not affect bradycardia pacing; the patient must be monitored with external defibrillation available",
+"It suspends shocks but not bradycardia pacing",
 "It permanently disables the device",
 "It has no effect on a modern ICD"
 ],
@@ -24,7 +24,7 @@ null,
 "Removing the magnet restores function.",
 "Magnets suspend tachy-therapy on most ICDs."
 ],
-"e": "Rosen's describes magnet responses: on a pacemaker, asynchronous pacing; on an ICD, suspension of shock therapy. Arrange interrogation of the device and treat the cause of the tachycardia. Electrical storm needs antiarrhythmics and sedation.",
+"e": "Rosen's describes magnet responses: on a pacemaker, asynchronous pacing; on an ICD, suspension of shock therapy. Arrange interrogation of the device and treat the cause of the tachycardia. Electrical storm needs antiarrhythmics and sedation. Key point: It suspends tachyarrhythmia detection and therapy (shocks) while in place, but usually does not affect bradycardia pacing; the patient must be monitored with external defibrillation available.",
 "p": [
 "Magnet on an ICD = no shocks (pacing is unchanged)."
 ],
@@ -44,8 +44,8 @@ null,
 ],
 "q": "A patient with a permanent pacemaker has bradycardia and pacing spikes on the ECG that are not followed by QRS complexes. What does this show, and what are typical causes?",
 "o": [
-"Oversensing; caused by muscle activity only",
-"Failure to capture; causes include lead displacement or fracture, exit block (e.g. hyperkalaemia, ischaemia) and battery depletion",
+"Oversensing from muscle activity",
+"Failure to capture",
 "Normal pacemaker function",
 "Pacemaker-mediated tachycardia"
 ],
@@ -77,8 +77,8 @@ null,
 "q": "A 74-year-old with acute cardiogenic pulmonary oedema remains hypoxic (SpO2 86%) and tachypnoeic on high-flow mask oxygen, but is alert with BP 170/95. What respiratory support is most appropriate next?",
 "o": [
 "Immediate rapid sequence intubation",
-"Non-invasive ventilation (CPAP or bilevel), alongside nitrates",
-"Nasal prongs at 2 L/min to avoid CO2 retention",
+"Non-invasive ventilation and nitrates",
+"Nasal prongs at 2 L/min",
 "Nebulised salbutamol"
 ],
 "a": 1,
@@ -88,7 +88,7 @@ null,
 "Low-flow oxygen won't correct significant hypoxia; CO2 retention isn't the issue here.",
 "Bronchodilators don't treat cardiogenic pulmonary oedema and may cause tachycardia."
 ],
-"e": "Rosen's recommends a stepped approach to oxygenation in acute heart failure (nasal cannula, mask, NIV, intubation). NIV is effective in severely compromised patients: it reduces work of breathing, recruits alveoli and lowers preload and afterload. It reduces the need for intubation. Mortality benefit is inconsistent across trials (3CPO showed faster symptom relief but no mortality difference). Intubate if the patient tires, becomes obtunded or can't protect the airway.",
+"e": "Rosen's recommends a stepped approach to oxygenation in acute heart failure (nasal cannula, mask, NIV, intubation). NIV is effective in severely compromised patients: it reduces work of breathing, recruits alveoli and lowers preload and afterload. It reduces the need for intubation. Mortality benefit is inconsistent across trials (3CPO showed faster symptom relief but no mortality difference). Intubate if the patient tires, becomes obtunded or can't protect the airway. Key point: Non-invasive ventilation (CPAP or bilevel), alongside nitrates.",
 "p": [
 "Pulmonary oedema with hypoxia: CPAP/bilevel plus nitrates; intubate only if NIV fails."
 ],
@@ -111,9 +111,9 @@ null,
 "q": "A patient with acute MI has BP 75/45, cool peripheries, lactate 6, and pulmonary oedema. What is the initial management?",
 "o": [
 "Furosemide and GTN",
-"Urgent revascularisation (PCI) plus vasopressor (noradrenaline) to restore MAP, with inotrope (e.g. dobutamine/milrinone) for low output; cautious ventilation; consider mechanical circulatory support",
-"Fluid boluses 2 L",
-"Beta-blocker"
+"Urgent PCI plus noradrenaline",
+"2 L of IV fluid boluses",
+"An IV beta-blocker"
 ],
 "a": 1,
 "w": [
@@ -122,7 +122,7 @@ null,
 "Worsens pulmonary oedema, unless there is RV infarction with low filling pressures.",
 "Beta-blockers worsen cardiogenic shock by reducing contractility."
 ],
-"e": "Rosen's discusses inotropes and vasopressors in cardiogenic shock. Early revascularisation improves survival (SHOCK trial).",
+"e": "Rosen's discusses inotropes and vasopressors in cardiogenic shock. Early revascularisation improves survival (SHOCK trial). Key point: Urgent revascularisation (PCI) plus vasopressor (noradrenaline) to restore MAP, with inotrope (e.g. dobutamine/milrinone) for low output; cautious ventilation; consider mechanical circulatory support.",
 "p": [
 "Cardiogenic shock: open the artery and support the pressure."
 ],
@@ -143,10 +143,10 @@ null,
 ],
 "q": "A patient on furosemide 80 mg orally daily presents with decompensated heart failure and fluid overload (not shocked). What is a reasonable initial IV furosemide dose?",
 "o": [
-"10 mg IV once",
-"About 1–2.5 times the usual daily oral dose given IV (e.g. 80–200 mg), adjusted to urine output",
-"Withhold diuretics until an echo is done",
-"500 mg IV bolus"
+"10 mg IV once, then review",
+"80–200 mg IV, adjusted to response",
+"Withhold until an echo is done",
+"500 mg IV as a single bolus"
 ],
 "a": 1,
 "w": [
@@ -155,7 +155,7 @@ null,
 "Delaying decongestion prolongs symptoms; echo isn't needed before diuresis.",
 "Very large boluses risk ototoxicity and aren't needed initially."
 ],
-"e": "Rosen's lists furosemide 0.5–1 mg/kg IV as a starting dose and notes that diuretic-naive patients respond to lower doses. Patients already on loop diuretics need more. DOSE trial data support an IV dose of 1–2.5 times the oral daily dose, with bolus and infusion being similar. Higher doses gave faster decongestion with transient creatinine rises. Monitor urine output, potassium and renal function.",
+"e": "Rosen's lists furosemide 0.5–1 mg/kg IV as a starting dose and notes that diuretic-naive patients respond to lower doses. Patients already on loop diuretics need more. DOSE trial data support an IV dose of 1–2.5 times the oral daily dose, with bolus and infusion being similar. Higher doses gave faster decongestion with transient creatinine rises. Monitor urine output, potassium and renal function. Key point: About 1–2.5 times the usual daily oral dose given IV (e.g. 80–200 mg), adjusted to urine output.",
 "p": [
 "On oral furosemide already? Give at least that dose IV, and up to 2.5×."
 ],
@@ -176,10 +176,10 @@ null,
 ],
 "q": "A 52-year-old has BP 210/125 with headache. Which statement about deciding whether this is a hypertensive emergency is correct?",
 "o": [
-"The BP level alone defines a hypertensive emergency",
-"Look for acute target-organ injury (fundoscopy, neurological exam, ECG, troponin, creatinine and urinalysis); headache alone is not evidence of end-organ damage",
-"All patients need IV labetalol to reach a normal BP within an hour",
-"Fundoscopy is unhelpful and should be skipped"
+"The BP level alone defines an emergency",
+"Look for acute target-organ injury",
+"IV labetalol to normal BP within an hour",
+"Skip fundoscopy, as it is unhelpful"
 ],
 "a": 1,
 "w": [
@@ -188,7 +188,7 @@ null,
 "Rapid normalisation can cause cerebral, coronary or renal ischaemia; most patients without end-organ injury need no IV therapy.",
 "Fundoscopy findings (haemorrhages, exudates, papilloedema) are diagnostic evidence of target-organ damage."
 ],
-"e": "Rosen's stresses that headache, epistaxis and dizziness are not, in isolation, evidence of end-organ injury. A hypertensive emergency requires acute target-organ damage: encephalopathy, stroke, ACS, acute pulmonary oedema, dissection, AKI or eclampsia. Assess with fundoscopy, neurological examination, ECG, troponin, creatinine and urinalysis, and CT if neurological signs are present. Fundoscopy is often skipped, but it gives useful evidence.",
+"e": "Rosen's stresses that headache, epistaxis and dizziness are not, in isolation, evidence of end-organ injury. A hypertensive emergency requires acute target-organ damage: encephalopathy, stroke, ACS, acute pulmonary oedema, dissection, AKI or eclampsia. Assess with fundoscopy, neurological examination, ECG, troponin, creatinine and urinalysis, and CT if neurological signs are present. Fundoscopy is often skipped, but it gives useful evidence. Key point: Look for acute target-organ injury (fundoscopy, neurological exam, ECG, troponin, creatinine and urinalysis); headache alone is not evidence of end-organ damage.",
 "p": [
 "High number plus headache ≠ emergency; look for target-organ damage."
 ],
@@ -209,9 +209,9 @@ null,
 "q": "An asymptomatic patient has BP 190/110 on repeated measurement, with normal examination and urinalysis. What is appropriate?",
 "o": [
 "IV labetalol to normalise BP",
-"No acute IV lowering; start or adjust oral therapy and arrange GP follow-up within days; rapid lowering offers no benefit and may cause harm",
-"Admit to ICU",
-"CT brain"
+"Oral therapy and GP review within days",
+"Admit to ICU for monitoring",
+"An urgent CT brain"
 ],
 "a": 1,
 "w": [
@@ -220,7 +220,7 @@ null,
 "There's no end-organ damage, so ICU isn't needed.",
 "There are no neurological symptoms to justify CT."
 ],
-"e": "Rosen's notes that 'hypertensive urgency' without end-organ damage does not need emergent treatment.",
+"e": "Rosen's notes that 'hypertensive urgency' without end-organ damage does not need emergent treatment. Key point: No acute IV lowering; start or adjust oral therapy and arrange GP follow-up within days; rapid lowering offers no benefit and may cause harm.",
 "p": [
 "High BP without end-organ damage: oral treatment and follow-up."
 ],
@@ -241,9 +241,9 @@ null,
 ],
 "q": "A patient with cocaine toxicity has BP 220/120, HR 140 and chest pain. What is first-line treatment?",
 "o": [
-"Unopposed beta-blocker (e.g. metoprolol)",
-"Benzodiazepines, then vasodilators (GTN, phentolamine, calcium channel blocker) if hypertension persists; avoid pure beta-blockers",
-"Haloperidol",
+"Metoprolol 5 mg IV, repeated",
+"Benzodiazepines, then vasodilators",
+"Haloperidol 5 mg IM",
 "Physical restraint alone"
 ],
 "a": 1,
@@ -253,7 +253,7 @@ null,
 "Lowers the seizure threshold and worsens hyperthermia.",
 "Increases hyperthermia and death."
 ],
-"e": "Rosen's describes treating sympathomimetic hypertension and phaeochromocytoma with alpha-blockade and benzodiazepines.",
+"e": "Rosen's describes treating sympathomimetic hypertension and phaeochromocytoma with alpha-blockade and benzodiazepines. Key point: Benzodiazepines, then vasodilators (GTN, phentolamine, calcium channel blocker) if hypertension persists; avoid pure beta-blockers.",
 "p": [
 "Cocaine hypertension: benzos first, then vasodilators."
 ],
@@ -274,10 +274,10 @@ null,
 ],
 "q": "A patient with acute type B aortic dissection develops abdominal pain, rising lactate and a cold leg despite good BP and heart rate control. What is the most appropriate management?",
 "o": [
-"Continue medical therapy alone and reassess in 24 hours",
-"Urgent vascular/cardiothoracic referral for endovascular repair (TEVAR/fenestration): this is a complicated dissection with malperfusion",
+"Continue medical therapy; reassess in 24 h",
+"Urgent referral for endovascular repair",
 "Thrombolysis for the limb ischaemia",
-"Increase the BP target to improve perfusion"
+"Raise the BP target to improve perfusion"
 ],
 "a": 1,
 "w": [
@@ -286,7 +286,7 @@ null,
 "Thrombolysis is contraindicated in aortic dissection and may cause rupture.",
 "Raising BP increases shear stress and the risk of propagation or rupture."
 ],
-"e": "Uncomplicated type B dissections are usually managed medically with impulse control. Rosen's notes that endovascular stent-graft and fenestration techniques are replacing surgery for complicated type B dissections, especially those with renal or mesenteric malperfusion. Other complications that need intervention include rupture, rapid expansion and refractory pain or hypertension.",
+"e": "Uncomplicated type B dissections are usually managed medically with impulse control. Rosen's notes that endovascular stent-graft and fenestration techniques are replacing surgery for complicated type B dissections, especially those with renal or mesenteric malperfusion. Other complications that need intervention include rupture, rapid expansion and refractory pain or hypertension. Key point: Urgent vascular/cardiothoracic referral for endovascular repair (TEVAR/fenestration): this is a complicated dissection with malperfusion.",
 "p": [
 "Type B plus malperfusion = complicated: needs TEVAR, not just beta-blockers."
 ],
@@ -306,10 +306,10 @@ null,
 ],
 "q": "Which dissection requires emergency cardiothoracic surgery?",
 "o": [
-"Isolated descending aorta (type B) without complications",
-"Stanford type A (ascending aorta involvement), due to risks of rupture, tamponade, coronary involvement and aortic regurgitation",
+"Uncomplicated type B",
+"Stanford type A",
 "All dissections",
-"Only dissections with malperfusion"
+"Only those with malperfusion"
 ],
 "a": 1,
 "w": [
@@ -318,7 +318,7 @@ null,
 "Uncomplicated type B is managed medically.",
 "Complicated type B may need intervention, but every type A needs surgery."
 ],
-"e": "Rosen's describes the Stanford and DeBakey classifications. Untreated type A dissection has a mortality of roughly 1–2% per hour early on.",
+"e": "Rosen's describes the Stanford and DeBakey classifications. Untreated type A dissection has a mortality of roughly 1–2% per hour early on. Key point: Stanford type A (ascending aorta involvement), due to risks of rupture, tamponade, coronary involvement and aortic regurgitation.",
 "p": [
 "Type A goes to theatre. Type B is usually medical."
 ],
@@ -339,8 +339,8 @@ null,
 "q": "An unstable patient with suspected dissection cannot leave the resuscitation bay. Which bedside imaging is most useful?",
 "o": [
 "Chest X-ray",
-"Bedside transthoracic echo (pericardial effusion, aortic root dilatation, intimal flap, AR) with transoesophageal echo in theatre/ICU; CT angiography when stable",
-"MRI",
+"Bedside echo, then TOE",
+"MRI aorta",
 "D-dimer"
 ],
 "a": 1,
@@ -350,7 +350,7 @@ null,
 "Not appropriate for an unstable patient.",
 "D-dimer doesn't image the aorta."
 ],
-"e": "Rosen's discusses the sensitivity of CT, TEE and MRI. TTE can detect complications, but a negative TTE does not exclude dissection.",
+"e": "Rosen's discusses the sensitivity of CT, TEE and MRI. TTE can detect complications, but a negative TTE does not exclude dissection. Key point: Bedside transthoracic echo (pericardial effusion, aortic root dilatation, intimal flap, AR) with transoesophageal echo in theatre/ICU; CT angiography when stable.",
 "p": [
 "Unstable: bedside echo. Stable: CTA."
 ],
@@ -371,10 +371,10 @@ null,
 ],
 "q": "A patient with chest pain has inferior ST elevation, a new diastolic murmur and a 30 mmHg arm BP difference. What should be considered before antithrombotic therapy?",
 "o": [
-"Inferior STEMI; give fibrinolysis",
-"Type A dissection involving the right coronary artery: urgent CT angiography/echo before anticoagulation, antiplatelets or fibrinolysis",
-"Pericarditis",
-"PE"
+"Inferior STEMI: give fibrinolysis",
+"Type A dissection involving the RCA",
+"Acute pericarditis",
+"Pulmonary embolism"
 ],
 "a": 1,
 "w": [
@@ -383,7 +383,7 @@ null,
 "Does not explain the murmur and BP difference.",
 "PE doesn't cause a new diastolic murmur or arm BP difference."
 ],
-"e": "Rosen's notes that dissection can cause ACS (usually inferior, through RCA involvement), stroke, limb ischaemia or paraplegia. Look for features of dissection in every STEMI.",
+"e": "Rosen's notes that dissection can cause ACS (usually inferior, through RCA involvement), stroke, limb ischaemia or paraplegia. Look for features of dissection in every STEMI. Key point: Type A dissection involving the right coronary artery: urgent CT angiography/echo before anticoagulation, antiplatelets or fibrinolysis.",
 "p": [
 "STEMI + AR murmur + BP difference = dissection. No lysis."
 ],
@@ -405,9 +405,9 @@ null,
 "q": "A patient with ruptured AAA has BP 85/50, is alert. What is the appropriate resuscitation strategy?",
 "o": [
 "Aggressive crystalloid to SBP 120",
-"Permissive hypotension (e.g. SBP 70–90 mmHg if mentating) with blood products rather than crystalloid, and immediate transfer to theatre/endovascular suite",
-"Wait for CT",
-"Vasopressors"
+"Permissive hypotension with blood products",
+"Wait for a CT before theatre",
+"Start vasopressors first"
 ],
 "a": 1,
 "w": [
@@ -416,7 +416,7 @@ null,
 "Unstable patients go to theatre. CT only if stable.",
 "Vasopressors aren't first-line. Blood and theatre are."
 ],
-"e": "Rosen's describes permissive hypotension in ruptured AAA. EVAR is increasingly used. Mortality is high.",
+"e": "Rosen's describes permissive hypotension in ruptured AAA. EVAR is increasingly used. Mortality is high. Key point: Permissive hypotension (e.g. SBP 70–90 mmHg if mentating) with blood products rather than crystalloid, and immediate transfer to theatre/endovascular suite.",
 "p": [
 "Ruptured AAA: low BP is OK. Get them to theatre."
 ],
@@ -437,9 +437,9 @@ null,
 "q": "In a hypotensive 72-year-old with back pain, bedside ultrasound shows a 6 cm AAA but no free fluid. What is correct?",
 "o": [
 "No free fluid excludes rupture",
-"Ultrasound confirms the aneurysm but is insensitive for retroperitoneal rupture; with this clinical picture, treat as ruptured and call vascular surgery",
-"Repeat ultrasound in 6 hours before referral",
-"Diagnose renal colic"
+"Rupture isn't excluded: urgent vascular surgery",
+"Repeat ultrasound in 6 hours, then refer",
+"Diagnose renal colic and give analgesia"
 ],
 "a": 1,
 "w": [
@@ -448,7 +448,7 @@ null,
 "Delay in a hypotensive patient with an AAA risks death; immediate vascular involvement is needed.",
 "Assuming renal colic is a classic and fatal misdiagnosis in older patients with an AAA."
 ],
-"e": "Rosen's notes that ultrasound is virtually 100% sensitive for detecting an AAA when technically adequate. Free intra- or retroperitoneal blood with an AAA confirms rupture, but sensitivity for extraluminal blood is very low. The purpose of ED ultrasound is to confirm or exclude the aneurysm. The likelihood of rupture must be judged clinically, or by CT in a stable patient. An unstable patient with an AAA and compatible symptoms goes to theatre.",
+"e": "Rosen's notes that ultrasound is virtually 100% sensitive for detecting an AAA when technically adequate. Free intra- or retroperitoneal blood with an AAA confirms rupture, but sensitivity for extraluminal blood is very low. The purpose of ED ultrasound is to confirm or exclude the aneurysm. The likelihood of rupture must be judged clinically, or by CT in a stable patient. An unstable patient with an AAA and compatible symptoms goes to theatre. Key point: Ultrasound confirms the aneurysm but is insensitive for retroperitoneal rupture; with this clinical picture, treat as ruptured and call vascular surgery.",
 "p": [
 "AAA on ultrasound + shock = rupture until proven otherwise; no free fluid doesn't help."
 ],
@@ -500,10 +500,10 @@ null,
 ],
 "q": "A 70-year-old smoker has a painful, punched-out ulcer on the tip of a toe with absent foot pulses. What is the most likely cause?",
 "o": [
-"Venous insufficiency",
-"Fixed distal arterial occlusive disease (ischaemic ulcer); needs ABI and vascular referral",
-"Vasospasm (Raynaud's phenomenon) alone",
-"Pressure ulcer from footwear with normal circulation"
+"Venous insufficiency ulcer",
+"Arterial (ischaemic) ulcer",
+"Vasospasm (Raynaud's) alone",
+"Pressure ulcer from footwear"
 ],
 "a": 1,
 "w": [
@@ -512,7 +512,7 @@ null,
 "Rosen's notes that pure vasospasm doesn't cause tissue loss; digital ulceration means fixed occlusion.",
 "Absent pulses make arterial insufficiency the key problem even if footwear contributed."
 ],
-"e": "Rosen's notes that true organic arterial wall changes are absent in vasospastic disorders, whereas digital ulceration and gangrene always mean fixed arterial occlusion of distal vessels. Ischaemic ulcers are painful, punched-out and on toes or pressure points, with absent pulses. Venous ulcers sit in the gaiter area with oedema and stasis dermatitis. Assess with ABI and refer urgently for vascular review because of critical limb ischaemia.",
+"e": "Rosen's notes that true organic arterial wall changes are absent in vasospastic disorders, whereas digital ulceration and gangrene always mean fixed arterial occlusion of distal vessels. Ischaemic ulcers are painful, punched-out and on toes or pressure points, with absent pulses. Venous ulcers sit in the gaiter area with oedema and stasis dermatitis. Assess with ABI and refer urgently for vascular review because of critical limb ischaemia. Key point: Fixed distal arterial occlusive disease (ischaemic ulcer); needs ABI and vascular referral.",
 "p": [
 "Painful punched-out toe ulcer + no pulses = critical limb ischaemia."
 ],
@@ -532,10 +532,10 @@ null,
 ],
 "q": "A young swimmer has acute arm swelling, cyanosis and venous distension of the dominant arm after vigorous training. What is the likely diagnosis?",
 "o": [
-"Cellulitis",
-"Effort thrombosis (Paget–Schroetter syndrome, venous thoracic outlet): Doppler ultrasound, anticoagulation, and vascular referral for thrombolysis/decompression",
-"Raynaud phenomenon",
-"Lymphangitis"
+"Cellulitis of the forearm",
+"Effort thrombosis (Paget–Schroetter)",
+"Raynaud phenomenon of the hand",
+"Acute ascending lymphangitis"
 ],
 "a": 1,
 "w": [
@@ -544,7 +544,7 @@ null,
 "Episodic colour change, not persistent swelling.",
 "Lymphangitis causes red streaks and fever."
 ],
-"e": "Rosen's describes thoracic outlet syndromes. Venous TOS presents with acute DVT of the subclavian or axillary vein.",
+"e": "Rosen's describes thoracic outlet syndromes. Venous TOS presents with acute DVT of the subclavian or axillary vein. Key point: Effort thrombosis (Paget–Schroetter syndrome, venous thoracic outlet): Doppler ultrasound, anticoagulation, and vascular referral for thrombolysis/decompression.",
 "p": [
 "Young athlete + swollen arm = effort thrombosis."
 ],
@@ -564,9 +564,9 @@ null,
 ],
 "q": "Which finding indicates chronic limb-threatening ischaemia rather than stable claudication?",
 "o": [
-"Calf pain after 200 m walking, relieved by rest",
-"Rest pain (often at night, relieved by dependency), non-healing ulcers, or gangrene; ABI typically <0.4",
-"Normal ABI",
+"Calf pain at 200 m, relieved by rest",
+"Rest pain, ulcers or gangrene",
+"A normal ABI",
 "Bilateral ankle swelling"
 ],
 "a": 1,
@@ -576,7 +576,7 @@ null,
 "Excludes it, unless the vessels are non-compressible.",
 "Suggests venous or cardiac causes."
 ],
-"e": "Rosen's discusses the ABI and the spectrum of peripheral arterial disease. Critical ischaemia needs urgent vascular referral.",
+"e": "Rosen's discusses the ABI and the spectrum of peripheral arterial disease. Critical ischaemia needs urgent vascular referral. Key point: Rest pain (often at night, relieved by dependency), non-healing ulcers, or gangrene; ABI typically <0.4.",
 "p": [
 "Rest pain or ulcers = limb at risk."
 ],
@@ -598,9 +598,9 @@ null,
 "q": "A woman at 26 weeks' gestation has right-sided abdominal pain and fever. Ultrasound is non-diagnostic. What is the best next imaging?",
 "o": [
 "CT with contrast without hesitation",
-"MRI abdomen without gadolinium (high sensitivity/specificity, no radiation); CT may be used if MRI unavailable and the diagnosis is uncertain",
+"MRI without gadolinium",
 "Observe for 48 hours",
-"Plain X-ray"
+"Plain abdominal X-ray"
 ],
 "a": 1,
 "w": [
@@ -609,7 +609,7 @@ null,
 "Perforation increases fetal loss.",
 "Plain films have no role in appendicitis."
 ],
-"e": "Rosen's notes that the appendix moves upwards in later pregnancy and that perforation markedly increases fetal loss. Have a low threshold for surgical consultation.",
+"e": "Rosen's notes that the appendix moves upwards in later pregnancy and that perforation markedly increases fetal loss. Have a low threshold for surgical consultation. Key point: MRI abdomen without gadolinium (high sensitivity/specificity, no radiation); CT may be used if MRI unavailable and the diagnosis is uncertain.",
 "p": [
 "Pregnant with possible appendicitis: MRI."
 ],
@@ -630,7 +630,7 @@ null,
 "q": "What did the CODA trial show about antibiotic treatment of uncomplicated appendicitis?",
 "o": [
 "Antibiotics were inferior on quality of life",
-"Antibiotics were non-inferior to appendicectomy on 30-day health status; about 3 in 10 patients had appendicectomy by 90 days, with higher risk if an appendicolith was present",
+"Antibiotics were non-inferior at 30 days",
 "Antibiotics should be first-line for all",
 "Antibiotics increased mortality"
 ],
@@ -641,7 +641,7 @@ null,
 "Shared decision-making is needed.",
 "No mortality difference was seen."
 ],
-"e": "CODA (NEJM 2020) supports antibiotics as an option for uncomplicated appendicitis. Rosen's discusses non-operative management.",
+"e": "CODA (NEJM 2020) supports antibiotics as an option for uncomplicated appendicitis. Rosen's discusses non-operative management. Key point: Antibiotics were non-inferior to appendicectomy on 30-day health status; about 3 in 10 patients had appendicectomy by 90 days, with higher risk if an appendicolith was present.",
 "p": [
 "Uncomplicated appendicitis: antibiotics are an option. An appendicolith makes failure more likely."
 ],
@@ -662,9 +662,9 @@ null,
 ],
 "q": "Why is appendicitis in older patients particularly dangerous?",
 "o": [
-"It is rare",
-"Atypical presentations (less fever, less localised tenderness, normal WCC) lead to delayed diagnosis and high perforation rates; have a low threshold for CT",
-"It never perforates",
+"It is rare in older people",
+"Atypical presentation delays diagnosis",
+"It never perforates in older people",
 "It responds to antibiotics only"
 ],
 "a": 1,
@@ -674,7 +674,7 @@ null,
 "Perforation rates are high.",
 "Antibiotic-only treatment isn't standard in older patients."
 ],
-"e": "Rosen's notes higher perforation rates and mortality in elderly patients.",
+"e": "Rosen's notes higher perforation rates and mortality in elderly patients. Key point: Atypical presentations (less fever, less localised tenderness, normal WCC) lead to delayed diagnosis and high perforation rates; have a low threshold for CT.",
 "p": [
 "Old + right iliac fossa pain = CT early."
 ],
@@ -694,9 +694,9 @@ null,
 ],
 "q": "A healthy 30-year-old has 3 days of fever and diarrhoea, and stool culture grows non-typhoidal Salmonella. He is improving. What is correct?",
 "o": [
-"Start ciprofloxacin to shorten the illness",
-"Antibiotics aren't routinely indicated: they don't shorten illness and may prolong carriage; treat if severe, bacteraemic or high risk",
-"Give loperamide plus azithromycin",
+"Ciprofloxacin to shorten illness",
+"No routine antibiotics",
+"Loperamide plus azithromycin",
 "Admit for IV ceftriaxone"
 ],
 "a": 1,
@@ -706,7 +706,7 @@ null,
 "Neither antimotility agents nor routine antibiotics are needed in an improving patient.",
 "IV therapy is for severe illness, bacteraemia or immunocompromise."
 ],
-"e": "Rosen's states that empirical antibiotics aren't recommended for otherwise healthy patients with suspected Salmonella enteritis. They don't shorten the illness and may prolong carriage. Treat those with severe illness, bacteraemia, extremes of age, immunocompromise, vascular grafts or prosthetic material, sickle cell disease, or occupations needing clearance (e.g. food handlers). Choose agents by sensitivity (e.g. ciprofloxacin or azithromycin).",
+"e": "Rosen's states that empirical antibiotics aren't recommended for otherwise healthy patients with suspected Salmonella enteritis. They don't shorten the illness and may prolong carriage. Treat those with severe illness, bacteraemia, extremes of age, immunocompromise, vascular grafts or prosthetic material, sickle cell disease, or occupations needing clearance (e.g. food handlers). Choose agents by sensitivity (e.g. ciprofloxacin or azithromycin). Key point: Antibiotics aren't routinely indicated: they don't shorten illness and may prolong carriage; treat if severe, bacteraemic or high risk.",
 "p": [
 "Uncomplicated Salmonella in a healthy adult: no antibiotics."
 ],
@@ -726,9 +726,9 @@ null,
 ],
 "q": "A patient on antibiotics for pneumonia develops profuse diarrhoea, WCC 22, creatinine rise. C. difficile toxin positive. What is first-line therapy?",
 "o": [
-"Metronidazole",
-"Oral vancomycin (or fidaxomicin) for severe infection; stop the inciting antibiotic if possible; fulminant disease (hypotension, ileus, megacolon) needs high-dose oral/NG vancomycin + IV metronidazole and surgical review",
-"Loperamide",
+"Oral metronidazole 400 mg",
+"Oral vancomycin or fidaxomicin",
+"Loperamide for symptom control",
 "Probiotics alone"
 ],
 "a": 1,
@@ -738,7 +738,7 @@ null,
 "Antimotility agents risk toxic megacolon in C. difficile.",
 "Probiotics don't treat severe CDI."
 ],
-"e": "Rosen's describes C. difficile infection. WCC over 15 or creatinine over 133 µmol/L defines severe disease. Use contact precautions and soap-and-water hand hygiene, because alcohol does not kill spores.",
+"e": "Rosen's describes C. difficile infection. WCC over 15 or creatinine over 133 µmol/L defines severe disease. Use contact precautions and soap-and-water hand hygiene, because alcohol does not kill spores. Key point: Oral vancomycin (or fidaxomicin) for severe infection; stop the inciting antibiotic if possible; fulminant disease (hypotension, ileus, megacolon) needs high-dose oral/NG vancomycin + IV metronidazole and surgical review.",
 "p": [
 "Severe C. diff: oral vancomycin. Wash hands with soap."
 ],
@@ -760,8 +760,8 @@ null,
 ],
 "q": "After eating reef fish in Queensland, a patient has diarrhoea followed by perioral paraesthesia and temperature reversal (cold feels hot). What is the diagnosis?",
 "o": [
-"Scombroid",
-"Ciguatera poisoning (ciguatoxin): supportive care; symptoms may persist for weeks; avoid alcohol and fish; mannitol has unproven benefit",
+"Scombroid poisoning",
+"Ciguatera poisoning",
 "Botulism",
 "Norovirus"
 ],
@@ -772,7 +772,7 @@ null,
 "Descending paralysis.",
 "No neurological features."
 ],
-"e": "Rosen's describes seafood-related illnesses: ciguatera, scombroid, and shellfish poisoning (paralytic, neurotoxic, amnesic). Ciguatera is endemic in Queensland.",
+"e": "Rosen's describes seafood-related illnesses: ciguatera, scombroid, and shellfish poisoning (paralytic, neurotoxic, amnesic). Ciguatera is endemic in Queensland. Key point: Ciguatera poisoning (ciguatoxin): supportive care; symptoms may persist for weeks; avoid alcohol and fish; mannitol has unproven benefit.",
 "p": [
 "Hot feels cold after reef fish = ciguatera."
 ],
@@ -793,7 +793,7 @@ null,
 "q": "An outbreak of vomiting and diarrhoea occurs among aged care residents, with onset 12–48 hours after exposure. What is most likely?",
 "o": [
 "Salmonella",
-"Norovirus: highly contagious, environmentally hardy; contact and droplet precautions, cohorting, soap-and-water hand hygiene and bleach cleaning; notify public health",
+"Norovirus",
 "Giardia",
 "Cholera"
 ],
@@ -804,7 +804,7 @@ null,
 "Incubation period of 1–2 weeks, with a subacute illness.",
 "Not endemic in Australian aged care."
 ],
-"e": "Rosen's describes norovirus as the most common cause of epidemic gastroenteritis.",
+"e": "Rosen's describes norovirus as the most common cause of epidemic gastroenteritis. Key point: Norovirus: highly contagious, environmentally hardy; contact and droplet precautions, cohorting, soap-and-water hand hygiene and bleach cleaning; notify public health.",
 "p": [
 "Aged care outbreak = norovirus. Bleach and soap."
 ],
@@ -824,9 +824,9 @@ null,
 ],
 "q": "A diabetic patient has severe perianal pain and fever with minimal external swelling, but tenderness on DRE. What is likely and what is the management?",
 "o": [
-"Haemorrhoids; topical cream",
-"Deep (ischiorectal/intersphincteric/supralevator) abscess: CT/MRI if unclear, surgical drainage in theatre, antibiotics if systemic illness/diabetes/immunocompromise; watch for Fournier gangrene",
-"Fissure; GTN ointment",
+"Haemorrhoids: topical cream",
+"Deep perianal abscess: drain in theatre",
+"Anal fissure: GTN ointment",
 "Oral antibiotics and outpatient review"
 ],
 "a": 1,
@@ -836,7 +836,7 @@ null,
 "Fissures cause pain on defecation, without fever.",
 "Deep abscesses need surgical drainage."
 ],
-"e": "Rosen's describes perirectal abscesses. Deep abscesses may have few external signs. Diabetes increases the risk of necrotising infection.",
+"e": "Rosen's describes perirectal abscesses. Deep abscesses may have few external signs. Diabetes increases the risk of necrotising infection. Key point: Deep (ischiorectal/intersphincteric/supralevator) abscess: CT/MRI if unclear, surgical drainage in theatre, antibiotics if systemic illness/diabetes/immunocompromise; watch for Fournier gangrene.",
 "p": [
 "Severe anal pain + fever + not much to see = deep abscess."
 ],
@@ -856,10 +856,10 @@ null,
 ],
 "q": "A few hours after benzathine penicillin for secondary syphilis, a patient develops fever, rigors, myalgia and a flare of the rash. What is this, and how is it managed?",
 "o": [
-"Penicillin anaphylaxis: give adrenaline and avoid penicillin lifelong",
-"Jarisch–Herxheimer reaction: self-limiting (within 24 hours), treat symptomatically with antipyretics; it is not allergy",
-"Treatment failure: double the penicillin dose",
-"Neurosyphilis: perform urgent LP"
+"Penicillin anaphylaxis: adrenaline",
+"Jarisch–Herxheimer reaction: symptomatic care",
+"Treatment failure: double the dose",
+"Neurosyphilis: urgent LP"
 ],
 "a": 1,
 "w": [
@@ -868,7 +868,7 @@ null,
 "The reaction reflects spirochaete lysis and indicates the treatment is working.",
 "Fever and myalgia after treatment don't indicate neurosyphilis."
 ],
-"e": "Rosen's lists benzathine penicillin 2.4 million units IM as a single dose for primary, secondary and early latent syphilis. The Jarisch–Herxheimer reaction is an acute febrile reaction within 24 hours of treatment, from cytokine release as spirochaetes die. It is most common in secondary syphilis. Warn patients beforehand. It is managed with antipyretics; in pregnancy it can trigger contractions, so obstetric advice is needed.",
+"e": "Rosen's lists benzathine penicillin 2.4 million units IM as a single dose for primary, secondary and early latent syphilis. The Jarisch–Herxheimer reaction is an acute febrile reaction within 24 hours of treatment, from cytokine release as spirochaetes die. It is most common in secondary syphilis. Warn patients beforehand. It is managed with antipyretics; in pregnancy it can trigger contractions, so obstetric advice is needed. Key point: Jarisch–Herxheimer reaction: self-limiting (within 24 hours), treat symptomatically with antipyretics; it is not allergy.",
 "p": [
 "Fever hours after syphilis treatment = Jarisch–Herxheimer, not allergy."
 ],
@@ -889,10 +889,10 @@ null,
 ],
 "q": "A young woman has fever, migratory polyarthralgia, tenosynovitis of the wrist and a few pustular skin lesions on the extremities. What is the diagnosis?",
 "o": [
-"Reactive arthritis",
-"Disseminated gonococcal infection: blood cultures, NAATs from genital/pharyngeal/rectal sites, joint aspiration if effusion; IV ceftriaxone",
-"Rheumatoid arthritis",
-"Lyme disease"
+"Reactive arthritis after chlamydia",
+"Disseminated gonococcal infection",
+"Early rheumatoid arthritis",
+"Lyme disease (borreliosis)"
 ],
 "a": 1,
 "w": [
@@ -901,7 +901,7 @@ null,
 "Not acute with pustules and tenosynovitis.",
 "Lyme disease isn't acquired in Australia."
 ],
-"e": "Rosen's describes the arthritis–dermatitis syndrome of gonococcal infection.",
+"e": "Rosen's describes the arthritis–dermatitis syndrome of gonococcal infection. Key point: Disseminated gonococcal infection: blood cultures, NAATs from genital/pharyngeal/rectal sites, joint aspiration if effusion; IV ceftriaxone.",
 "p": [
 "Tenosynovitis + pustules + polyarthralgia = DGI."
 ],
@@ -922,10 +922,10 @@ null,
 ],
 "q": "A woman undergoing IVF has abdominal distension, nausea, dyspnoea and oliguria. Ultrasound shows enlarged ovaries and ascites. Hct 0.48. What is the diagnosis and key management?",
 "o": [
-"Ovarian torsion; laparoscopy",
-"Severe ovarian hyperstimulation syndrome: admit, fluid balance, thromboprophylaxis (high VTE risk), paracentesis for tense ascites, avoid pelvic examination; contact fertility unit",
-"PID; antibiotics",
-"Ectopic pregnancy"
+"Ovarian torsion: urgent laparoscopy",
+"Severe OHSS: admit; thromboprophylaxis",
+"Pelvic inflammatory disease: IV antibiotics",
+"Ruptured ectopic pregnancy"
 ],
 "a": 1,
 "w": [
@@ -934,7 +934,7 @@ null,
 "PID doesn't explain the enlarged ovaries, haemoconcentration and IVF history.",
 "Possible, so check the hCG, but this is OHSS."
 ],
-"e": "Rosen's mentions OHSS. Haemoconcentration, AKI and thrombosis are the main dangers. Enlarged ovaries also raise the risk of torsion.",
+"e": "Rosen's mentions OHSS. Haemoconcentration, AKI and thrombosis are the main dangers. Enlarged ovaries also raise the risk of torsion. Key point: Severe ovarian hyperstimulation syndrome: admit, fluid balance, thromboprophylaxis (high VTE risk), paracentesis for tense ascites, avoid pelvic examination; contact fertility unit.",
 "p": [
 "IVF + ascites + haemoconcentration = OHSS. Give thromboprophylaxis."
 ],
@@ -956,9 +956,9 @@ null,
 "q": "A pregnant woman at 18 weeks with known fibroids has acute localised uterine pain, low-grade fever and a tender mass. Ultrasound shows a fibroid with cystic change. What is likely?",
 "o": [
 "Placental abruption",
-"Red (carneous) degeneration of a fibroid: analgesia (paracetamol, opioids; avoid NSAIDs in later pregnancy), obstetric review",
-"Appendicitis",
-"Ovarian torsion"
+"Red degeneration of a fibroid",
+"Acute appendicitis",
+"Ovarian cyst torsion"
 ],
 "a": 1,
 "w": [
@@ -967,7 +967,7 @@ null,
 "Appendicitis is a differential but less likely with a known fibroid and localised uterine pain.",
 "Ovarian torsion is a differential but less likely."
 ],
-"e": "Rosen's describes leiomyoma complications, including degeneration in pregnancy.",
+"e": "Rosen's describes leiomyoma complications, including degeneration in pregnancy. Key point: Red (carneous) degeneration of a fibroid: analgesia (paracetamol, opioids; avoid NSAIDs in later pregnancy), obstetric review.",
 "p": [
 "Pregnant with fibroids and focal pain = red degeneration."
 ],

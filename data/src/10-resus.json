@@ -11,10 +11,10 @@
 ],
 "q": "A 34-year-old man with 25% TBSA flame burns sustained 9 days ago deteriorates on the ward with hypoxia and needs intubation. Which neuromuscular blocker plan is safest?",
 "o": [
-"Suxamethonium 1.5 mg/kg: burns only matter in the first 24 hours",
-"Rocuronium 1.2 mg/kg, because the risk of suxamethonium-induced hyperkalaemia is now significant",
-"Suxamethonium 1 mg/kg with calcium pretreatment",
-"Vecuronium infusion without a bolus to avoid hyperkalaemia"
+"Suxamethonium 1.5 mg/kg, since burns only matter in the first 24 h",
+"Rocuronium 1.2 mg/kg, as suxamethonium now risks hyperkalaemia",
+"Suxamethonium 1 mg/kg after calcium pretreatment to blunt the K+ rise",
+"A vecuronium infusion without a bolus, to avoid potassium release"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Calcium pretreatment does not reliably prevent the potassium surge from upregulated receptors, and a lower dose does not remove the risk.",
 "An infusion without a bolus gives no reliable intubating conditions; rocuronium is the appropriate bolus agent."
 ],
-"e": "Burns, crush injury, denervation (stroke, spinal cord injury), prolonged immobilisation and some neuromuscular diseases cause proliferation of extrajunctional acetylcholine receptors. Suxamethonium then causes a large potassium efflux that can be fatal. Rosen's dates the period of concern for burns and crush from about 5 days after injury until healing. At day 9 this patient is in that window, so use rocuronium 1.2 mg/kg; sugammadex is available for reversal.",
+"e": "Burns, crush injury, denervation (stroke, spinal cord injury), prolonged immobilisation and some neuromuscular diseases cause proliferation of extrajunctional acetylcholine receptors. Suxamethonium then causes a large potassium efflux that can be fatal. Rosen's dates the period of concern for burns and crush from about 5 days after injury until healing. At day 9 this patient is in that window, so use rocuronium 1.2 mg/kg; sugammadex is available for reversal. Key point: Rocuronium 1.2 mg/kg, because the risk of suxamethonium-induced hyperkalaemia is now significant.",
 "p": [
 "Suxamethonium is fine in the first hours after a burn or crush: the risk comes later.",
 "Ask about neuromuscular disease, prolonged ICU stay and denervation before giving suxamethonium."
@@ -110,10 +110,10 @@ null,
 ],
 "q": "Which strategy most extends the safe apnoea time in an obese adult before RSI?",
 "o": [
-"Supine positioning with 15 L/min via a standard Hudson mask",
-"Head-up 20–30° positioning, high-flow oxygen with PEEP (e.g. NIV or a BVM with a PEEP valve), plus nasal oxygen during apnoea",
-"Bag-mask ventilation at 20 breaths/min throughout the paralysis phase",
-"Preoxygenation for 30 seconds with a non-rebreather"
+"Supine position with 15 L/min oxygen via a standard Hudson mask",
+"Head-up 20–30°, oxygen with PEEP, and nasal oxygen during apnoea",
+"Bag-mask ventilation at 20 breaths/min throughout paralysis",
+"Preoxygenation for 30 seconds with a non-rebreather mask"
 ],
 "a": 1,
 "w": [
@@ -122,7 +122,7 @@ null,
 "Vigorous BVM ventilation risks gastric insufflation; gentle ventilation is reserved for patients who desaturate or are acidotic.",
 "Thirty seconds is too short; aim for 3 minutes of tidal breathing or 8 vital-capacity breaths."
 ],
-"e": "Obese patients have a small FRC and desaturate rapidly. A head-up or ramped position, preoxygenation with PEEP to recruit alveoli, and nasal oxygen at 15 L/min or more during apnoea all extend safe apnoea time. Aim for an end-tidal O2 of 85–90% or more before induction.",
+"e": "Obese patients have a small FRC and desaturate rapidly. A head-up or ramped position, preoxygenation with PEEP to recruit alveoli, and nasal oxygen at 15 L/min or more during apnoea all extend safe apnoea time. Aim for an end-tidal O2 of 85–90% or more before induction. Key point: Head-up 20–30° positioning, high-flow oxygen with PEEP (e.g. NIV or a BVM with a PEEP valve), plus nasal oxygen during apnoea.",
 "p": [
 "Ear-to-sternal-notch positioning improves both the view and the oxygen reserve."
 ],
@@ -142,10 +142,10 @@ null,
 ],
 "q": "Which set of targets defines high-quality adult chest compressions under current ANZCOR guidance?",
 "o": [
-"Rate 80–100/min, depth 3–4 cm",
-"Rate 100–120/min, depth about 5 cm (one third of chest depth), full recoil, minimal interruptions",
-"Rate 120–140/min, depth 6–7 cm",
-"Rate 100/min with a pause every 15 compressions for a pulse check"
+"Rate 80–100/min, depth 3–4 cm, with recoil between compressions",
+"Rate 100–120/min, depth about 5 cm, full recoil, few pauses",
+"Rate 120–140/min, depth 6–7 cm, to maximise cardiac output",
+"Rate 100/min, pausing every 15 compressions for a pulse check"
 ],
 "a": 1,
 "w": [
@@ -175,10 +175,10 @@ null,
 ],
 "q": "During CPR for a PEA arrest, the end-tidal CO2 suddenly rises from 18 to 45 mmHg with no other change. What is the most likely explanation?",
 "o": [
-"Oesophageal intubation",
+"Unrecognised oesophageal intubation",
 "Return of spontaneous circulation",
-"Compressor fatigue",
-"Hyperventilation by the bagger"
+"Fatigue of the person compressing",
+"Hyperventilation by the person bagging"
 ],
 "a": 1,
 "w": [
@@ -304,10 +304,10 @@ null,
 ],
 "q": "A 61-year-old man has ROSC after out-of-hospital VF arrest and remains comatose. What does current ANZCOR guidance recommend for temperature?",
 "o": [
-"Cool to 32–34 °C for 12–24 hours for all comatose survivors",
-"Actively prevent fever (keep at or below 37.5–37.7 °C) for at least 72 hours; targeted cooling is an option but not mandatory",
-"No temperature management is needed unless he seizes",
-"Rapid infusion of 2 L cold saline in the field or ED"
+"Cool to 32–34 °C for 12–24 hours in all comatose survivors",
+"Actively prevent fever (≤ 37.5–37.7 °C) for at least 72 hours",
+"No temperature management is needed unless he has seizures",
+"Rapid infusion of 2 L of cold saline in the ED to induce cooling"
 ],
 "a": 1,
 "w": [
@@ -316,7 +316,7 @@ null,
 "Fever after arrest is associated with worse neurological outcome and should be prevented in all comatose survivors.",
 "Pre-hospital cold saline increased re-arrest and pulmonary oedema in RCTs and is not recommended."
 ],
-"e": "Rosen's 8th edition (2014) describes induced hypothermia at 32–34 °C for 12–24 hours as the key post-ROSC intervention, which was standard practice then. The TTM (Nielsen, 2013) and TTM2 (2021) trials found no outcome difference between hypothermia and controlled normothermia. ANZCOR and ILCOR now recommend actively preventing fever for at least 72 hours in comatose patients after ROSC. A target of 32–36 °C remains acceptable in some units.",
+"e": "Rosen's 8th edition (2014) describes induced hypothermia at 32–34 °C for 12–24 hours as the key post-ROSC intervention, which was standard practice then. The TTM (Nielsen, 2013) and TTM2 (2021) trials found no outcome difference between hypothermia and controlled normothermia. ANZCOR and ILCOR now recommend actively preventing fever for at least 72 hours in comatose patients after ROSC. A target of 32–36 °C remains acceptable in some units. Key point: Actively prevent fever (keep at or below 37.5–37.7 °C) for at least 72 hours; targeted cooling is an option but not mandatory.",
 "p": [
 "The exam answer follows current guidance; know why it changed (TTM, TTM2).",
 "Shivering control matters: it raises metabolic demand."
@@ -338,10 +338,10 @@ null,
 ],
 "q": "Ten minutes after ROSC, a ventilated patient has SpO2 100% on FiO2 1.0 and PaCO2 28 mmHg. What is the best adjustment?",
 "o": [
-"Keep FiO2 1.0 to maximise brain oxygen delivery",
-"Titrate FiO2 to SpO2 92–98% and reduce minute ventilation to target normocapnia (PaCO2 35–45 mmHg)",
+"Keep FiO2 at 1.0 to maximise oxygen delivery to the injured brain",
+"Titrate FiO2 to SpO2 92–98% and lower ventilation to normocapnia",
 "Increase the rate to lower PaCO2 further and reduce intracranial pressure",
-"Extubate as soon as he is breathing spontaneously"
+"Extubate once he is breathing spontaneously, to avoid ventilator injury"
 ],
 "a": 1,
 "w": [
@@ -350,7 +350,7 @@ null,
 "Hypocapnia causes cerebral vasoconstriction and can worsen cerebral ischaemia after arrest.",
 "Comatose post-arrest patients need airway protection and controlled ventilation."
 ],
-"e": "Post-ROSC care aims to avoid secondary brain injury. Titrate oxygen down once saturation can be measured reliably (ANZCOR: SpO2 92–98%), and target normocapnia, because both hypocapnia (vasoconstriction) and hypercapnia (raised ICP) are harmful. Rosen's notes that hyperoxia from 100% oxygen in the early post-arrest period may increase oxidative injury.",
+"e": "Post-ROSC care aims to avoid secondary brain injury. Titrate oxygen down once saturation can be measured reliably (ANZCOR: SpO2 92–98%), and target normocapnia, because both hypocapnia (vasoconstriction) and hypercapnia (raised ICP) are harmful. Rosen's notes that hyperoxia from 100% oxygen in the early post-arrest period may increase oxidative injury. Key point: Titrate FiO2 to SpO2 92–98% and reduce minute ventilation to target normocapnia (PaCO2 35–45 mmHg).",
 "p": [
 "Post-ROSC checklist: airway and ventilation, oxygen targets, BP (MAP 65 or more), 12-lead ECG for STEMI, glucose, temperature, seizures."
 ],
@@ -371,10 +371,10 @@ null,
 ],
 "q": "Which patient after out-of-hospital cardiac arrest most clearly warrants emergency coronary angiography?",
 "o": [
-"ROSC after asystole due to a heroin overdose",
-"ROSC after VF arrest with ST elevation in leads V1–V4 on the post-ROSC ECG",
-"ROSC after hanging",
-"ROSC after PEA with a large intracerebral haemorrhage on CT"
+"ROSC after asystolic arrest from a heroin overdose",
+"ROSC after VF arrest with ST elevation in V1–V4",
+"ROSC after hanging, with new ST depression in V4–V6",
+"ROSC after PEA with a large intracerebral haemorrhage"
 ],
 "a": 1,
 "w": [
@@ -406,9 +406,9 @@ null,
 "q": "A 4-year-old (estimated 16 kg) is in VF. Following ANZCOR paediatric ALS guidance, what energy should be used for the first shock?",
 "o": [
 "2 J/kg (about 30 J) for the first shock, then 4 J/kg",
-"4 J/kg (about 65 J) for all shocks",
-"10 J/kg",
-"200 J adult dose"
+"4 J/kg (about 65 J) for the first and all later shocks",
+"10 J/kg (about 160 J) for the first shock",
+"200 J, the standard adult biphasic dose"
 ],
 "a": 1,
 "w": [
@@ -439,10 +439,10 @@ null,
 ],
 "q": "A 20-kg child in shock-refractory VF needs adrenaline and amiodarone. Which doses are correct?",
 "o": [
-"Adrenaline 0.2 mg (10 microgram/kg) IV/IO and amiodarone 100 mg (5 mg/kg) IV/IO",
-"Adrenaline 2 mg IV/IO and amiodarone 300 mg",
-"Adrenaline 0.02 mg and amiodarone 20 mg",
-"Adrenaline 1 mg and amiodarone 150 mg"
+"Adrenaline 0.2 mg and amiodarone 100 mg IV/IO",
+"Adrenaline 2 mg and amiodarone 300 mg IV/IO",
+"Adrenaline 0.02 mg and amiodarone 20 mg IV/IO",
+"Adrenaline 1 mg and amiodarone 150 mg IV/IO"
 ],
 "a": 0,
 "w": [
@@ -506,10 +506,10 @@ null,
 ],
 "q": "A term baby is born in the ED, floppy and apnoeic, with a heart rate of 80/min after drying and stimulation. What is the next step?",
 "o": [
-"Start chest compressions at 3:1",
-"Give positive-pressure ventilation via a face mask with air, and reassess heart rate after 30 seconds of effective ventilation",
-"Intubate and give adrenaline via the tube",
-"Give 100% oxygen by free flow and wait"
+"Start chest compressions at a 3:1 ratio with ventilation breaths",
+"Mask ventilation with air, reassessing heart rate after 30 seconds",
+"Intubate and give adrenaline down the endotracheal tube",
+"Give 100% free-flow oxygen by the face and wait for breathing"
 ],
 "a": 1,
 "w": [
@@ -518,7 +518,7 @@ null,
 "Intubation and adrenaline are not first steps; most newborns respond to ventilation alone.",
 "Free-flow oxygen does not help an apnoeic baby; and term resuscitation starts in air."
 ],
-"e": "Newborn bradycardia is almost always due to hypoxia, so effective ventilation is the key intervention. For a heart rate under 100/min or apnoea, give positive-pressure ventilation (term babies: start in air) and check chest rise; correct with MR SOPA (mask, reposition, suction, open mouth, pressure up, airway alternative). Rosen's notes guidelines now begin resuscitation with room air and blend in oxygen as needed.",
+"e": "Newborn bradycardia is almost always due to hypoxia, so effective ventilation is the key intervention. For a heart rate under 100/min or apnoea, give positive-pressure ventilation (term babies: start in air) and check chest rise; correct with MR SOPA (mask, reposition, suction, open mouth, pressure up, airway alternative). Rosen's notes guidelines now begin resuscitation with room air and blend in oxygen as needed. Key point: Give positive-pressure ventilation via a face mask with air, and reassess heart rate after 30 seconds of effective ventilation.",
 "p": [
 "Rising heart rate is the best sign of effective ventilation."
 ],
@@ -538,10 +538,10 @@ null,
 ],
 "q": "After prolonged resuscitation, a term neonate has moderate encephalopathy at 1 hour of age. Which intervention improves outcome if started within 6 hours?",
 "o": [
-"Therapeutic hypothermia (33–34 °C for 72 hours) at a neonatal ICU",
-"Prophylactic phenobarbitone",
-"Hyperventilation to PaCO2 25 mmHg",
-"High-dose dexamethasone"
+"Therapeutic hypothermia (33–34 °C for 72 hours)",
+"Prophylactic phenobarbitone 20 mg/kg IV loading",
+"Hyperventilation to a PaCO2 of about 25 mmHg",
+"High-dose dexamethasone to reduce brain oedema"
 ],
 "a": 0,
 "w": [
@@ -605,10 +605,10 @@ null,
 ],
 "q": "A 72-year-old with an anterior STEMI has BP 92/60, cool peripheries, pulmonary oedema and lactate 3.8 mmol/L. Which statement is most appropriate?",
 "o": [
-"Give 2 L crystalloid then reassess",
-"He has cardiogenic shock; arrange emergency reperfusion, support with noradrenaline if hypotensive and consider an inotrope such as dobutamine once perfusion pressure is adequate",
-"Give IV metoprolol to reduce infarct size",
-"Give high-dose GTN infusion to treat pulmonary oedema"
+"Give 2 L of crystalloid rapidly to restore preload, then reassess perfusion",
+"Cardiogenic shock: emergency reperfusion, noradrenaline, then consider dobutamine",
+"Give IV metoprolol to reduce infarct size and myocardial oxygen demand",
+"Start a high-dose GTN infusion to treat the pulmonary oedema, then furosemide"
 ],
 "a": 1,
 "w": [
@@ -617,7 +617,7 @@ null,
 "Beta-blockers are contraindicated in cardiogenic shock.",
 "Nitrates cause hypotension; avoid them with SBP under 90–100 mmHg and signs of shock."
 ],
-"e": "Hypotension or hypoperfusion with pulmonary oedema after a large MI is cardiogenic shock. Emergency revascularisation is the only treatment shown to improve survival (SHOCK trial). Rosen's suggests noradrenaline for SBP under 100 mmHg with signs of shock, and dobutamine when SBP is 70–100 mmHg without shock signs. Consider mechanical support where available.",
+"e": "Hypotension or hypoperfusion with pulmonary oedema after a large MI is cardiogenic shock. Emergency revascularisation is the only treatment shown to improve survival (SHOCK trial). Rosen's suggests noradrenaline for SBP under 100 mmHg with signs of shock, and dobutamine when SBP is 70–100 mmHg without shock signs. Consider mechanical support where available. Key point: He has cardiogenic shock; arrange emergency reperfusion, support with noradrenaline if hypotensive and consider an inotrope such as dobutamine once perfusion pressure is adequate.",
 "p": [
 "Look for a mechanical complication (VSD, papillary muscle rupture, free wall rupture) on echo when shock follows MI."
 ],
@@ -638,10 +638,10 @@ null,
 ],
 "q": "A 25-year-old with a penetrating abdominal wound and no head injury has BP 82/50 and is awaiting theatre in 10 minutes. What is the best blood pressure strategy?",
 "o": [
-"Give crystalloid boluses to a SBP of 120 mmHg",
-"Permissive hypotension: target SBP about 80–90 mmHg (or a palpable radial pulse and normal mentation) using blood products, until haemorrhage control",
-"Start noradrenaline to a MAP of 80 mmHg",
-"Give no fluid until after surgery"
+"Crystalloid boluses to a systolic blood pressure of 120 mmHg before theatre",
+"Permissive hypotension (SBP about 80–90) with blood products until surgery",
+"Start noradrenaline to a MAP of 80 mmHg while awaiting the operating theatre",
+"Give no fluid or blood at all until haemorrhage is controlled in theatre"
 ],
 "a": 1,
 "w": [
@@ -650,7 +650,7 @@ null,
 "Vasopressors are not first-line in haemorrhagic shock; replace volume with blood.",
 "Some resuscitation is needed to maintain organ and cerebral perfusion; 'no fluid' is not the strategy."
 ],
-"e": "In penetrating torso trauma, delayed or hypotensive resuscitation reduces mortality (Bickell 1994). Use blood products in a balanced ratio, avoid large volumes of crystalloid, give TXA within 3 hours, and get to haemorrhage control quickly. Permissive hypotension is avoided in TBI, where cerebral perfusion needs SBP of 100–110 mmHg or more.",
+"e": "In penetrating torso trauma, delayed or hypotensive resuscitation reduces mortality (Bickell 1994). Use blood products in a balanced ratio, avoid large volumes of crystalloid, give TXA within 3 hours, and get to haemorrhage control quickly. Permissive hypotension is avoided in TBI, where cerebral perfusion needs SBP of 100–110 mmHg or more. Key point: Permissive hypotension: target SBP about 80–90 mmHg (or a palpable radial pulse and normal mentation) using blood products, until haemorrhage control.",
 "p": [
 "Permissive hypotension buys time: it doesn't replace surgery or angioembolisation."
 ],
@@ -778,10 +778,10 @@ null,
 ],
 "q": "Five minutes into a red cell transfusion, a patient develops fever, rigors, loin pain and hypotension. What is the first action?",
 "o": [
-"Slow the transfusion and give paracetamol",
-"Stop the transfusion immediately, keep the IV line open with saline, check patient and unit identity, and send the bag and fresh samples to the blood bank",
-"Give IV promethazine and continue",
-"Give furosemide 40 mg IV"
+"Slow the transfusion, give paracetamol and continue with close observation",
+"Stop the transfusion, keep the line open with saline, and check identity",
+"Give IV promethazine 12.5 mg and continue the transfusion more slowly",
+"Give furosemide 40 mg IV and continue, as this is likely fluid overload"
 ],
 "a": 1,
 "w": [
@@ -790,7 +790,7 @@ null,
 "Antihistamines treat mild allergic reactions; they don't treat haemolysis.",
 "Diuretics are not first-line; maintain urine output with fluids."
 ],
-"e": "Acute haemolytic reactions are usually ABO-incompatible transfusions from identification errors. Stop the transfusion, maintain access, resuscitate with fluid aiming for urine output above 1 mL/kg/h, recheck identity at the bedside, and send the unit, a new group and crossmatch, DAT, haemolysis screen and coagulation tests. Watch for DIC and AKI. Report it as a serious adverse event.",
+"e": "Acute haemolytic reactions are usually ABO-incompatible transfusions from identification errors. Stop the transfusion, maintain access, resuscitate with fluid aiming for urine output above 1 mL/kg/h, recheck identity at the bedside, and send the unit, a new group and crossmatch, DAT, haemolysis screen and coagulation tests. Watch for DIC and AKI. Report it as a serious adverse event. Key point: Stop the transfusion immediately, keep the IV line open with saline, check patient and unit identity, and send the bag and fresh samples to the blood bank.",
 "p": [
 "Most fatal ABO reactions are clerical: two-person bedside checks prevent them."
 ],
@@ -843,10 +843,10 @@ null,
 ],
 "q": "A ventilated patient's peak pressure rises from 24 to 48 cmH2O while the plateau pressure stays at 18 cmH2O. What is the most likely cause?",
 "o": [
-"Tension pneumothorax",
-"Right mainstem intubation",
-"Increased airway resistance, such as a kinked or blocked tube or bronchospasm",
-"ARDS progression"
+"Tension pneumothorax on the side of the central line insertion",
+"Right mainstem intubation after the patient was repositioned",
+"Raised airway resistance (kinked tube, secretions, bronchospasm)",
+"Progression of ARDS with worsening lung compliance"
 ],
 "a": 2,
 "w": [
@@ -874,10 +874,10 @@ null,
 ],
 "q": "A 180-cm tall man (ideal body weight about 75 kg, actual weight 120 kg) is intubated for pneumonia. What initial tidal volume is appropriate?",
 "o": [
-"720 mL (6 mL/kg actual weight)",
+"720 mL (6 mL/kg actual body weight)",
 "450 mL (6 mL/kg ideal body weight)",
-"1000 mL",
-"300 mL"
+"1000 mL (8 mL/kg actual body weight)",
+"300 mL (4 mL/kg ideal body weight)"
 ],
 "a": 1,
 "w": [
@@ -909,8 +909,8 @@ null,
 "o": [
 "Intubate for hypoxic respiratory failure",
 "Methylene blue 1–2 mg/kg IV over 5 minutes",
-"Hyperbaric oxygen",
-"Sodium bicarbonate"
+"Hyperbaric oxygen therapy at 2.8 atmospheres",
+"Sodium bicarbonate 1 mmol/kg IV bolus"
 ],
 "a": 1,
 "w": [
@@ -941,9 +941,9 @@ null,
 "q": "A man pulled from a house fire is confused. SpO2 is 99% on room air. Why is this reading unreliable?",
 "o": [
 "Peripheral vasoconstriction makes the probe over-read",
-"Standard two-wavelength oximeters read carboxyhaemoglobin as oxyhaemoglobin, so SpO2 overestimates true saturation",
-"Smoke soot on the finger causes false high readings",
-"Cyanide poisoning raises SpO2"
+"Standard oximeters read carboxyhaemoglobin as oxyhaemoglobin",
+"Soot on the finger causes falsely high absorbance readings",
+"Cyanide poisoning raises the venous and arterial saturation"
 ],
 "a": 1,
 "w": [
@@ -952,7 +952,7 @@ null,
 "Soot is not the mechanism.",
 "Cyanide impairs cellular oxygen use; it doesn't directly raise SpO2."
 ],
-"e": "Carboxyhaemoglobin absorbs at 660 nm like oxyhaemoglobin, so conventional pulse oximetry overestimates saturation. Use co-oximetry (blood gas) for the COHb level. Give 100% oxygen via a non-rebreather or intubate, and consider hyperbaric oxygen for severe cases following toxicology advice. In smoke inhalation with shock or a high lactate, also consider cyanide and give hydroxocobalamin.",
+"e": "Carboxyhaemoglobin absorbs at 660 nm like oxyhaemoglobin, so conventional pulse oximetry overestimates saturation. Use co-oximetry (blood gas) for the COHb level. Give 100% oxygen via a non-rebreather or intubate, and consider hyperbaric oxygen for severe cases following toxicology advice. In smoke inhalation with shock or a high lactate, also consider cyanide and give hydroxocobalamin. Key point: Standard two-wavelength oximeters read carboxyhaemoglobin as oxyhaemoglobin, so SpO2 overestimates true saturation.",
 "p": [
 "A normal SpO2 never excludes CO poisoning."
 ],
@@ -973,10 +973,10 @@ null,
 ],
 "q": "During procedural sedation the capnography waveform becomes 'shark-fin' shaped with a rising ETCO2. What does this most likely indicate?",
 "o": [
-"Apnoea",
-"Bronchospasm or airway obstruction slowing expiration",
-"Oesophageal placement of a tube",
-"Hyperventilation"
+"Apnoea from excessive depth of sedation",
+"Bronchospasm or obstruction slowing expiration",
+"Oesophageal placement of the sampling line",
+"Hyperventilation from pain or anxiety"
 ],
 "a": 1,
 "w": [
@@ -1005,10 +1005,10 @@ null,
 ],
 "q": "A 64-year-old on perindopril has rapidly progressing tongue and lip swelling without urticaria or itch. What is the most important principle?",
 "o": [
-"It is IgE-mediated anaphylaxis and will respond reliably to IM adrenaline and antihistamines",
-"It is bradykinin-mediated; it responds poorly to adrenaline, steroids and antihistamines, so airway assessment and early definitive airway planning are the priority",
-"Give IV furosemide",
-"Discharge with oral prednisolone, as it is self-limiting"
+"It is IgE-mediated anaphylaxis and will respond reliably to IM adrenaline",
+"It is bradykinin-mediated and responds poorly to adrenaline; plan the airway early",
+"IV furosemide 40 mg will reduce the swelling by removing interstitial fluid",
+"Discharge with oral prednisolone, because ACE inhibitor angioedema is self-limiting"
 ],
 "a": 1,
 "w": [
@@ -1017,7 +1017,7 @@ null,
 "Diuretics have no role.",
 "Tongue swelling can progress to complete obstruction within hours; observe and plan for a difficult airway."
 ],
-"e": "ACE inhibitors block bradykinin breakdown, causing non-allergic angioedema, often of the tongue and lips, without urticaria. Rosen's notes this bradykinin-mediated type responds poorly to standard anaphylaxis treatment. Manage the airway: nasendoscopy if stable, an awake fibreoptic intubation plan, and a front-of-neck access setup. Options with some evidence include icatibant (bradykinin B2 antagonist), C1-esterase inhibitor or FFP. Stop the ACE inhibitor permanently.",
+"e": "ACE inhibitors block bradykinin breakdown, causing non-allergic angioedema, often of the tongue and lips, without urticaria. Rosen's notes this bradykinin-mediated type responds poorly to standard anaphylaxis treatment. Manage the airway: nasendoscopy if stable, an awake fibreoptic intubation plan, and a front-of-neck access setup. Options with some evidence include icatibant (bradykinin B2 antagonist), C1-esterase inhibitor or FFP. Stop the ACE inhibitor permanently. Key point: It is bradykinin-mediated; it responds poorly to adrenaline, steroids and antihistamines, so airway assessment and early definitive airway planning are the priority.",
 "p": [
 "Angiotensin receptor blockers also cause this rarely; avoid them if possible after ACE inhibitor angioedema.",
 "It can happen years after starting the drug."
@@ -1039,10 +1039,10 @@ null,
 ],
 "q": "A 28-year-old woman has HR 118 and SBP 102 mmHg after a fall. What is her shock index and its significance?",
 "o": [
-"0.86: normal",
-"1.16: raised (above about 0.9–1.0), associated with occult hypoperfusion and need for transfusion despite a 'normal' BP",
-"0.5: raised",
-"2.0: normal for a young adult"
+"0.86: within the normal range for her age",
+"1.16: raised, suggesting occult hypoperfusion",
+"0.50: raised, suggesting early compensated shock",
+"2.00: normal for a fit young adult after a fall"
 ],
 "a": 1,
 "w": [
@@ -1104,10 +1104,10 @@ null,
 ],
 "q": "A 50-year-old remains in VF after five shocks, adrenaline and amiodarone 300 mg. Pads are anterolateral. Which change has RCT evidence of improved survival to discharge?",
 "o": [
-"Increase to three-stacked shocks",
-"Change to vector change (anterior–posterior pads) or double sequential external defibrillation",
-"Give magnesium 10 mmol routinely",
-"Stop CPR for 60 seconds to allow the myocardium to recover"
+"Three stacked shocks in a row, then resume compressions",
+"Vector change or double sequential external defibrillation",
+"Routine magnesium sulfate 10 mmol IV, then shock again",
+"Stop CPR for 60 seconds to let the myocardium recover"
 ],
 "a": 1,
 "w": [
@@ -1116,7 +1116,7 @@ null,
 "Magnesium is for torsades or suspected hypomagnesaemia.",
 "Pauses in CPR reduce coronary perfusion and the chance of successful defibrillation."
 ],
-"e": "In the DOSE-VF trial (2022), for refractory VF after three shocks, double sequential external defibrillation and vector change both improved survival to discharge compared with standard defibrillation. DSED did better. ILCOR (2023) now makes a weak recommendation to consider DSED or vector change for refractory VF. Also look for a reversible cause, think of an acute coronary occlusion (for ECPR/PCI where available), and consider an esmolol or lignocaine trial under expert guidance.",
+"e": "In the DOSE-VF trial (2022), for refractory VF after three shocks, double sequential external defibrillation and vector change both improved survival to discharge compared with standard defibrillation. DSED did better. ILCOR (2023) now makes a weak recommendation to consider DSED or vector change for refractory VF. Also look for a reversible cause, think of an acute coronary occlusion (for ECPR/PCI where available), and consider an esmolol or lignocaine trial under expert guidance. Key point: Change to vector change (anterior–posterior pads) or double sequential external defibrillation.",
 "p": [
 "After three failed shocks, think: pads, cause, and whether ECPR is an option."
 ],
@@ -1137,10 +1137,10 @@ null,
 ],
 "q": "In a centre offering extracorporeal CPR, which patient is the most appropriate candidate?",
 "o": [
-"An 82-year-old with unwitnessed asystole and no bystander CPR",
-"A 45-year-old with witnessed VF arrest, bystander CPR within 2 minutes, refractory to 3 shocks, arriving within 45 minutes of collapse",
-"A patient with metastatic cancer and a not-for-resuscitation order",
-"A patient with PEA from a large traumatic haemorrhage"
+"An 82-year-old with unwitnessed asystole and no bystander CPR, arriving at 40 minutes",
+"A 45-year-old with witnessed VF, early bystander CPR, arriving within 45 minutes",
+"A 50-year-old with metastatic cancer and a documented not-for-resuscitation order",
+"A 30-year-old in PEA from a large traumatic haemorrhage after a motorbike crash"
 ],
 "a": 1,
 "w": [
@@ -1170,10 +1170,10 @@ null,
 ],
 "q": "Which combination provides the strongest support for stopping resuscitation in an adult in-hospital arrest after 30 minutes of ALS?",
 "o": [
-"Fixed dilated pupils alone",
-"Asystole throughout, no reversible cause found, persistently low ETCO2 despite good CPR, no cardiac activity on ultrasound and team consensus",
-"Patient age over 80 alone",
-"A single ETCO2 reading of 12 mmHg at 10 minutes"
+"Fixed dilated pupils after 30 minutes of ALS, with no other findings considered",
+"Persistent asystole, no reversible cause, low ETCO2, no cardiac motion on ultrasound",
+"Patient age over 80 years, regardless of the rhythm or other findings",
+"A single end-tidal CO2 reading of 12 mmHg at 10 minutes into resuscitation"
 ],
 "a": 1,
 "w": [
@@ -1182,7 +1182,7 @@ null,
 "Age alone is not a reason to stop.",
 "A single, early reading is not reliable."
 ],
-"e": "No single factor reliably predicts futility. The decision rests on combined factors: unwitnessed arrest, non-shockable rhythm, prolonged no-flow or low-flow time, no reversible cause, persistently low ETCO2 (under about 10 mmHg after 20 minutes of good-quality CPR), absent cardiac motion on POCUS, and comorbidities and patient wishes. Make it as a team, and document the decision and the family discussion. Hypothermia, some toxins and pregnancy need prolonged efforts.",
+"e": "No single factor reliably predicts futility. The decision rests on combined factors: unwitnessed arrest, non-shockable rhythm, prolonged no-flow or low-flow time, no reversible cause, persistently low ETCO2 (under about 10 mmHg after 20 minutes of good-quality CPR), absent cardiac motion on POCUS, and comorbidities and patient wishes. Make it as a team, and document the decision and the family discussion. Hypothermia, some toxins and pregnancy need prolonged efforts. Key point: Asystole throughout, no reversible cause found, persistently low ETCO2 despite good CPR, no cardiac activity on ultrasound and team consensus.",
 "p": [
 "'Not dead until warm and dead' applies to hypothermia, but not to asphyxial avalanche burial with a potassium above 12."
 ],
@@ -1204,10 +1204,10 @@ null,
 ],
 "q": "A patient post-cardiac surgery has hypotension, raised JVP and quiet heart sounds. POCUS shows a large effusion with diastolic collapse of the right ventricle. What is the best immediate treatment while preparing for drainage?",
 "o": [
-"Intubate with propofol to reduce work of breathing",
-"A cautious fluid bolus to support preload, and urgent pericardiocentesis or surgical drainage",
-"GTN infusion",
-"IV furosemide"
+"Intubate with propofol to reduce the work of breathing, then drain",
+"Cautious fluid bolus and urgent pericardiocentesis or surgical drainage",
+"Start a GTN infusion to offload the heart, then repeat the echo",
+"Give IV furosemide 40 mg for the raised JVP, then reassess"
 ],
 "a": 1,
 "w": [
@@ -1236,10 +1236,10 @@ null,
 ],
 "q": "A normotensive patient with pneumonia has a lactate of 4.6 mmol/L. What is the significance?",
 "o": [
-"No significance while BP is normal",
-"It indicates tissue hypoperfusion ('cryptic shock') associated with high mortality, and warrants aggressive resuscitation and repeat measurement",
-"It is caused only by liver failure",
-"It always means mesenteric ischaemia"
+"It has no significance while the blood pressure remains normal",
+"It suggests cryptic shock with high mortality; resuscitate and repeat it",
+"It is caused by reduced hepatic clearance and needs no treatment",
+"It indicates mesenteric ischaemia and needs urgent CT angiography"
 ],
 "a": 1,
 "w": [
@@ -1248,7 +1248,7 @@ null,
 "Liver dysfunction reduces lactate clearance but is not the only cause.",
 "Mesenteric ischaemia is one cause, but lactate is non-specific."
 ],
-"e": "Rosen's uses lactate of 4 mmol/L or more as a marker for septic shock requiring early goal-directed therapy. EGDT itself was later not shown to beat usual care (ARISE, ProCESS, ProMISe), but lactate of 4 or more still identifies high-risk patients. Current sepsis guidance recommends fluid resuscitation, early antibiotics within 1 hour, and repeating lactate to guide resuscitation. Adrenaline, salbutamol, metformin and seizures also raise lactate.",
+"e": "Rosen's uses lactate of 4 mmol/L or more as a marker for septic shock requiring early goal-directed therapy. EGDT itself was later not shown to beat usual care (ARISE, ProCESS, ProMISe), but lactate of 4 or more still identifies high-risk patients. Current sepsis guidance recommends fluid resuscitation, early antibiotics within 1 hour, and repeating lactate to guide resuscitation. Adrenaline, salbutamol, metformin and seizures also raise lactate. Key point: It indicates tissue hypoperfusion ('cryptic shock') associated with high mortality, and warrants aggressive resuscitation and repeat measurement.",
 "p": [
 "Lactate clearance (a falling lactate) is a useful resuscitation marker."
 ],
@@ -1503,10 +1503,10 @@ null,
 ],
 "q": "You need a push-dose adrenaline syringe for transient peri-intubation hypotension. Which preparation gives 10 microgram/mL?",
 "o": [
-"Adrenaline 1 mg (1 mL of 1:1000) diluted to 10 mL",
-"Adrenaline 1 mg (10 mL of 1:10,000) added to 90 mL saline (100 mL total) and drawn into a syringe",
-"Adrenaline 0.1 mg in 100 mL",
-"Adrenaline 10 mg in 10 mL"
+"Adrenaline 1 mg (1 mL of 1:1000) diluted to 10 mL saline",
+"Adrenaline 1 mg (10 mL of 1:10,000) added to 90 mL saline",
+"Adrenaline 0.1 mg (1 mL of 1:10,000) added to 100 mL",
+"Adrenaline 10 mg (10 mL of 1:1000) drawn up undiluted"
 ],
 "a": 1,
 "w": [
@@ -1515,7 +1515,7 @@ null,
 "This gives 1 microgram/mL.",
 "This gives 1 mg/mL and would be dangerous."
 ],
-"e": "A common recipe is 1 mg adrenaline diluted to 100 mL, giving 10 microgram/mL, then 0.5–2 mL (5–20 microgram) boluses titrated to effect. Label it clearly. Push-dose pressors bridge transient hypotension but don't replace fluid resuscitation or an infusion for persistent shock. Dilution errors are a known cause of harm, so use pre-filled or pharmacy-prepared syringes where available.",
+"e": "A common recipe is 1 mg adrenaline diluted to 100 mL, giving 10 microgram/mL, then 0.5–2 mL (5–20 microgram) boluses titrated to effect. Label it clearly. Push-dose pressors bridge transient hypotension but don't replace fluid resuscitation or an infusion for persistent shock. Dilution errors are a known cause of harm, so use pre-filled or pharmacy-prepared syringes where available. Key point: Adrenaline 1 mg (10 mL of 1:10,000) added to 90 mL saline (100 mL total) and drawn into a syringe.",
 "p": [
 "Always label diluted adrenaline syringes with drug and concentration."
 ],

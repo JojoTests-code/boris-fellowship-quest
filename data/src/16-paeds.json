@@ -12,9 +12,9 @@
 "q": "A 2-year-old has a barking cough and stridor only when upset. What is the most appropriate treatment?",
 "o": [
 "Nebulised adrenaline and admission",
-"Oral dexamethasone 0.15 mg/kg (or prednisolone 1 mg/kg) and discharge if settled",
+"Oral dexamethasone 0.15 mg/kg, then discharge",
 "Oral amoxicillin for 5 days",
-"Supportive care only; steroids are reserved for stridor at rest"
+"Supportive care only, without steroids"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Croup is viral (usually parainfluenza).",
 "Steroids reduce symptoms, return visits and admissions even in mild croup."
 ],
-"e": "Mild croup (stridor only when agitated) benefits from a single dose of oral corticosteroid. Rosen's notes oral dexamethasone at doses as small as 0.15 mg/kg is as effective as higher doses. For moderate–severe croup (stridor at rest, recession), add nebulised adrenaline (0.5 mL/kg of 1:1000, max 5 mL) and observe for 3–4 hours afterwards.",
+"e": "Mild croup (stridor only when agitated) benefits from a single dose of oral corticosteroid. Rosen's notes oral dexamethasone at doses as small as 0.15 mg/kg is as effective as higher doses. For moderate–severe croup (stridor at rest, recession), add nebulised adrenaline (0.5 mL/kg of 1:1000, max 5 mL) and observe for 3–4 hours afterwards. Key point: Oral dexamethasone 0.15 mg/kg (or prednisolone 1 mg/kg) and discharge if settled.",
 "p": [
 "Keep the child calm on the parent's lap: agitation worsens obstruction."
 ],
@@ -74,10 +74,10 @@ null,
 ],
 "q": "An unvaccinated 3-year-old is sitting forward, drooling, toxic, with soft stridor. What is the priority?",
 "o": [
-"Examine the throat with a tongue depressor",
-"Keep calm, avoid distress; call senior anaesthetics and ENT for airway management in theatre; then IV antibiotics",
-"Lateral neck X-ray first",
-"Nebulised salbutamol"
+"Examine the throat with a tongue depressor to confirm the diagnosis",
+"Keep calm; senior anaesthetics and ENT to secure the airway in theatre",
+"A lateral neck X-ray in the radiology department first",
+"Nebulised salbutamol and adrenaline while awaiting review"
 ],
 "a": 1,
 "w": [
@@ -86,7 +86,7 @@ null,
 "Delays definitive airway; child must not leave a resuscitation setting.",
 "Salbutamol treats bronchospasm. In suspected epiglottitis, distressing the child with a nebuliser risks complete obstruction."
 ],
-"e": "Epiglottitis is now rare due to Hib vaccination but still occurs (unvaccinated, other organisms). Avoid upsetting the child. A gas induction by an experienced anaesthetist with ENT ready for surgical airway. Then ceftriaxone. Rosen's describes the classic 'thumb sign' on lateral neck X-ray.",
+"e": "Epiglottitis is now rare due to Hib vaccination but still occurs (unvaccinated, other organisms). Avoid upsetting the child. A gas induction by an experienced anaesthetist with ENT ready for surgical airway. Then ceftriaxone. Rosen's describes the classic 'thumb sign' on lateral neck X-ray. Key point: Keep calm, avoid distress; call senior anaesthetics and ENT for airway management in theatre; then IV antibiotics.",
 "p": [
 "Tripod posture and drooling: don't lie the child down."
 ],
@@ -105,9 +105,9 @@ null,
 ],
 "q": "An 18-month-old had a choking episode while eating peanuts, then developed persistent cough and unilateral wheeze. Chest X-ray is normal. What is next?",
 "o": [
-"Reassure, as the chest X-ray is normal",
-"Expiratory or decubitus films may show air trapping, but refer for rigid bronchoscopy given the history",
-"Treat for asthma",
+"Reassure, because the chest X-ray is normal",
+"Refer for rigid bronchoscopy given the history",
+"Treat as asthma with inhaled salbutamol",
 "Oral amoxicillin for presumed pneumonia"
 ],
 "a": 1,
@@ -117,7 +117,7 @@ null,
 "Unilateral wheeze after choking suggests a foreign body.",
 "Unilateral wheeze after choking is an inhaled foreign body until bronchoscopy excludes it. Antibiotics delay diagnosis."
 ],
-"e": "A witnessed choking episode is the most sensitive feature for airway foreign body. Most aspirated foods are radiolucent. Signs: unilateral wheeze, reduced breath sounds, air trapping (hyperinflation on expiration). Bronchoscopy is diagnostic and therapeutic. Rosen's covers airway foreign bodies.",
+"e": "A witnessed choking episode is the most sensitive feature for airway foreign body. Most aspirated foods are radiolucent. Signs: unilateral wheeze, reduced breath sounds, air trapping (hyperinflation on expiration). Bronchoscopy is diagnostic and therapeutic. Rosen's covers airway foreign bodies. Key point: Expiratory or decubitus films may show air trapping, but refer for rigid bronchoscopy given the history.",
 "p": [
 "Nuts are a classic cause: they don't show on X-ray."
 ],
@@ -168,10 +168,10 @@ null,
 ],
 "q": "A 6-week-old infant has paroxysmal cough with apnoeas and cyanotic episodes. What is the likely diagnosis and key management?",
 "o": [
-"Bronchiolitis; discharge",
-"Pertussis; admit (risk of apnoea), macrolide (azithromycin), notify public health, prophylaxis for contacts",
-"Croup; dexamethasone",
-"Viral-induced wheeze; trial of salbutamol"
+"Bronchiolitis: supportive care and discharge",
+"Pertussis: admit, azithromycin and notify",
+"Croup: oral dexamethasone and discharge",
+"Viral-induced wheeze: trial of salbutamol"
 ],
 "a": 1,
 "w": [
@@ -180,7 +180,7 @@ null,
 "Croup presents with barky cough and stridor.",
 "Paroxysms with apnoea and cyanosis in a young infant are pertussis. Infants this young don't get asthma, and salbutamol doesn't help."
 ],
-"e": "Pertussis in young infants can present with apnoea rather than a whoop. Rosen's notes Bordetella pertussis is a cause of pneumonia in infants. Infants under 6 months are at highest risk of death. Treat with azithromycin and give it to close contacts. Lymphocytosis is a clue. Maternal vaccination in pregnancy protects infants.",
+"e": "Pertussis in young infants can present with apnoea rather than a whoop. Rosen's notes Bordetella pertussis is a cause of pneumonia in infants. Infants under 6 months are at highest risk of death. Treat with azithromycin and give it to close contacts. Lymphocytosis is a clue. Maternal vaccination in pregnancy protects infants. Key point: Pertussis; admit (risk of apnoea), macrolide (azithromycin), notify public health, prophylaxis for contacts.",
 "p": [
 "Severe leucocytosis (especially lymphocytosis) predicts poor outcome."
 ],
@@ -201,10 +201,10 @@ null,
 ],
 "q": "A 3-week-old has a temperature of 38.3 °C and looks well. What is the appropriate management?",
 "o": [
-"Urine dipstick and discharge",
-"Full septic workup (blood cultures, urine, CSF) and empirical IV antibiotics (e.g. benzylpenicillin/ampicillin plus cefotaxime or gentamicin), admit",
+"Urine dipstick, and discharge if negative",
+"Full septic work-up, IV antibiotics, admit",
 "Observe at home with paracetamol",
-"Antibiotics without investigation"
+"Oral antibiotics without investigation"
 ],
 "a": 1,
 "w": [
@@ -213,7 +213,7 @@ null,
 "Any fever in an infant under 28 days needs a full septic workup and antibiotics. Serious bacterial infection can't be excluded clinically.",
 "Cultures are needed before antibiotics."
 ],
-"e": "Rosen's notes children younger than 28 days have the highest rate of serious bacterial infection. Neonates with fever need full workup, including LP, and IV antibiotics covering GBS, E. coli and Listeria. Consider aciclovir for HSV (seizures, vesicles, ill appearance, raised LFTs, CSF pleocytosis).",
+"e": "Rosen's notes children younger than 28 days have the highest rate of serious bacterial infection. Neonates with fever need full workup, including LP, and IV antibiotics covering GBS, E. coli and Listeria. Consider aciclovir for HSV (seizures, vesicles, ill appearance, raised LFTs, CSF pleocytosis). Key point: Full septic workup (blood cultures, urine, CSF) and empirical IV antibiotics (e.g. benzylpenicillin/ampicillin plus cefotaxime or gentamicin), admit.",
 "p": [
 "Hypothermia can also indicate sepsis in neonates."
 ],
@@ -234,10 +234,10 @@ null,
 ],
 "q": "How should urine be collected for culture in a febrile 6-month-old?",
 "o": [
-"Bag specimen",
-"Clean catch (where possible), or catheter or suprapubic aspiration",
-"Nappy pad",
-"Not needed"
+"Adhesive collection bag",
+"Clean catch or catheter specimen",
+"Cotton-wool nappy pad",
+"No urine sample is needed"
 ],
 "a": 1,
 "w": [
@@ -246,7 +246,7 @@ null,
 "Nappy pads and bags have high contamination rates, giving false positives and unnecessary treatment.",
 "UTI is the most common serious bacterial infection in febrile infants."
 ],
-"e": "Bag specimens are unsuitable for culture. Clean catch (with the 'quick-wee' stimulation technique), in-out catheter or SPA give reliable results. Febrile infants with UTI may need IV antibiotics if under 3 months or unwell. Renal ultrasound after first febrile UTI in young infants.",
+"e": "Bag specimens are unsuitable for culture. Clean catch (with the 'quick-wee' stimulation technique), in-out catheter or SPA give reliable results. Febrile infants with UTI may need IV antibiotics if under 3 months or unwell. Renal ultrasound after first febrile UTI in young infants. Key point: Clean catch (where possible), or catheter or suprapubic aspiration.",
 "p": [
 "UTI is the most common serious bacterial infection in febrile infants."
 ],
@@ -267,10 +267,10 @@ null,
 ],
 "q": "A 3-year-old has had fever for 6 days, conjunctival injection, cracked red lips, a rash, and swollen hands. What is the key treatment and why?",
 "o": [
-"Antibiotics; to treat infection",
-"IV immunoglobulin (2 g/kg) and aspirin; to reduce the risk of coronary artery aneurysms",
-"Steroids alone",
-"Supportive care; it is a self-limiting viral exanthem"
+"IV antibiotics, to treat streptococcal infection",
+"IVIG and aspirin, to prevent coronary aneurysms",
+"Oral prednisolone alone, to settle the vasculitis",
+"Supportive care, as it's a self-limiting exanthem"
 ],
 "a": 1,
 "w": [
@@ -279,7 +279,7 @@ null,
 "Steroids are adjunctive in high-risk cases only.",
 "Untreated, about 25% develop coronary aneurysms."
 ],
-"e": "Kawasaki disease: fever 5 or more days plus 4 of 5 (conjunctivitis, mucosal changes, rash, extremity changes, cervical lymphadenopathy). IVIG within 10 days of fever onset reduces coronary aneurysm risk from about 25% to about 4%. Echo at diagnosis and follow-up. Incomplete Kawasaki is common in infants. Rosen's lists it as an acquired cardiac disorder.",
+"e": "Kawasaki disease: fever 5 or more days plus 4 of 5 (conjunctivitis, mucosal changes, rash, extremity changes, cervical lymphadenopathy). IVIG within 10 days of fever onset reduces coronary aneurysm risk from about 25% to about 4%. Echo at diagnosis and follow-up. Incomplete Kawasaki is common in infants. Rosen's lists it as an acquired cardiac disorder. Key point: IV immunoglobulin (2 g/kg) and aspirin; to reduce the risk of coronary artery aneurysms.",
 "p": [
 "Infants under 6 months often have incomplete Kawasaki and are at highest risk."
 ],
@@ -300,10 +300,10 @@ null,
 ],
 "q": "A 2-month-old has HR 280, narrow QRS, no P waves, and is pale but has normal BP. What is the first intervention?",
 "o": [
-"Synchronised cardioversion",
-"Vagal manoeuvre (ice to face), then adenosine 0.1 mg/kg rapid IV push (increase to 0.2 mg/kg)",
-"Verapamil",
-"Amiodarone"
+"Synchronised DC cardioversion at 1 J/kg",
+"Vagal manoeuvre (ice to face), then adenosine",
+"Verapamil 0.1 mg/kg IV over 2 minutes",
+"Amiodarone 5 mg/kg IV over 30 minutes"
 ],
 "a": 1,
 "w": [
@@ -312,7 +312,7 @@ null,
 "Verapamil can cause cardiovascular collapse in infants.",
 "Amiodarone is a later option. A stable SVT first gets vagal manoeuvres, then adenosine."
 ],
-"e": "Infant SVT is often re-entrant (WPW or accessory pathway). Stable infants: vagal manoeuvres (ice-water bag to face), then adenosine. Rosen's: adenosine while preparing for cardioversion if unstable. Unstable: synchronised cardioversion 1 J/kg then 2 J/kg (ANZCOR).",
+"e": "Infant SVT is often re-entrant (WPW or accessory pathway). Stable infants: vagal manoeuvres (ice-water bag to face), then adenosine. Rosen's: adenosine while preparing for cardioversion if unstable. Unstable: synchronised cardioversion 1 J/kg then 2 J/kg (ANZCOR). Key point: Vagal manoeuvre (ice to face), then adenosine 0.1 mg/kg rapid IV push (increase to 0.2 mg/kg).",
 "p": [
 "Infant HR over 220 with no variability suggests SVT; sinus tachycardia varies."
 ],
@@ -333,10 +333,10 @@ null,
 ],
 "q": "A 7-day-old presents grey, tachypnoeic and shocked, with weak femoral pulses and hepatomegaly. What drug should be started?",
 "o": [
-"Furosemide",
-"Prostaglandin E1 (alprostadil) infusion",
-"Adenosine",
-"Digoxin"
+"Furosemide 1 mg/kg IV",
+"Prostaglandin E1 infusion",
+"Adenosine 0.1 mg/kg IV",
+"Digoxin loading dose"
 ],
 "a": 1,
 "w": [
@@ -364,10 +364,10 @@ null,
 ],
 "q": "A child with known tetralogy of Fallot becomes very cyanosed and irritable while crying. Which is the first step?",
 "o": [
-"Lay flat",
-"Knee-chest position (or squatting), calm the child, oxygen; then morphine, fluids, and phenylephrine if needed",
-"Furosemide",
-"Adrenaline"
+"Lay the child flat with legs straight",
+"Knee-chest position and calm the child",
+"Give IV furosemide 1 mg/kg",
+"Give an IV adrenaline bolus"
 ],
 "a": 1,
 "w": [
@@ -376,7 +376,7 @@ null,
 "Diuretics reduce preload and worsen the right-to-left shunt in a hypercyanotic spell.",
 "Inotropes worsen infundibular spasm."
 ],
-"e": "Hypercyanotic (tet) spells occur when systemic vascular resistance falls or right outflow obstruction increases, increasing right-to-left shunting (Rosen's). Knee-chest raises SVR. Morphine reduces agitation and hyperpnoea. Ketamine (raises SVR), phenylephrine, propranolol and sodium bicarbonate can be used (Rosen's lists these).",
+"e": "Hypercyanotic (tet) spells occur when systemic vascular resistance falls or right outflow obstruction increases, increasing right-to-left shunting (Rosen's). Knee-chest raises SVR. Morphine reduces agitation and hyperpnoea. Ketamine (raises SVR), phenylephrine, propranolol and sodium bicarbonate can be used (Rosen's lists these). Key point: Knee-chest position (or squatting), calm the child, oxygen; then morphine, fluids, and phenylephrine if needed.",
 "p": [
 "Avoid crying-induced spells: calm the child on a parent."
 ],
@@ -395,10 +395,10 @@ null,
 ],
 "q": "A 5-week-old boy has projectile non-bilious vomiting and is hungry after vomiting. What electrolyte pattern is expected?",
 "o": [
-"Hyperchloraemic metabolic acidosis",
+"Hyperchloraemic, normal anion gap metabolic acidosis",
 "Hypochloraemic, hypokalaemic metabolic alkalosis",
-"Hyperkalaemia",
-"Hypernatraemic acidosis"
+"Hyperkalaemia with a respiratory acidosis",
+"Hypernatraemia with a metabolic acidosis"
 ],
 "a": 1,
 "w": [
@@ -427,8 +427,8 @@ null,
 ],
 "q": "A 10-day-old has bilious vomiting but a soft abdomen and looks well. What is the next step?",
 "o": [
-"Trial of feeds",
-"Urgent surgical consultation and upper GI contrast study to exclude malrotation with midgut volvulus",
+"A trial of feeds and review in 2 hours",
+"Urgent surgical review and contrast study",
 "Discharge with review in 24 hours if feeding",
 "Ultrasound for pyloric stenosis"
 ],
@@ -491,10 +491,10 @@ null,
 ],
 "q": "A 3-year-old with gastroenteritis is mildly dehydrated and vomiting. What is the best approach?",
 "o": [
-"IV fluids for all",
-"Single dose of oral ondansetron followed by small, frequent oral rehydration solution; nasogastric rehydration if oral fails",
-"Metoclopramide",
-"Antidiarrhoeal (loperamide)"
+"IV fluid rehydration for all vomiting children",
+"Oral ondansetron, then small frequent oral rehydration",
+"Oral metoclopramide, then oral rehydration solution",
+"Oral loperamide to reduce stool losses"
 ],
 "a": 1,
 "w": [
@@ -503,7 +503,7 @@ null,
 "Risk of dystonic reactions.",
 "Loperamide is contraindicated in young children."
 ],
-"e": "Rosen's: ondansetron is a useful adjunct, reducing vomiting and need for IV fluids. Nasogastric rehydration is as effective as IV and less invasive. Severe dehydration or shock: IV bolus (10–20 mL/kg).",
+"e": "Rosen's: ondansetron is a useful adjunct, reducing vomiting and need for IV fluids. Nasogastric rehydration is as effective as IV and less invasive. Severe dehydration or shock: IV bolus (10–20 mL/kg). Key point: Single dose of oral ondansetron followed by small, frequent oral rehydration solution; nasogastric rehydration if oral fails.",
 "p": [
 "Small, frequent volumes: 5 mL every 1–2 minutes."
 ],
@@ -522,10 +522,10 @@ null,
 ],
 "q": "A 13-year-old boy has sudden severe left testicular pain with vomiting. The testis lies high with an absent cremasteric reflex. What is the next step?",
 "o": [
-"Ultrasound and wait",
-"Urgent urology referral for surgical exploration; don't delay for imaging if the diagnosis is clinically likely",
-"Antibiotics for epididymo-orchitis and review in 48 hours",
-"Analgesia and discharge"
+"Testicular ultrasound, then review the result",
+"Urgent surgical exploration without waiting for imaging",
+"Antibiotics for epididymo-orchitis, review in 48 hours",
+"Analgesia and discharge with GP follow-up"
 ],
 "a": 1,
 "w": [
@@ -534,7 +534,7 @@ null,
 "Sudden pain with a high-riding testis and an absent cremasteric reflex is torsion. Delay beyond 6 hours sharply reduces salvage.",
 "Torsion needs surgery. Discharge loses the testis."
 ],
-"e": "Testicular torsion is a surgical emergency. Rosen's notes distinguishing torsion from orchitis or epididymitis can be difficult. Clinical suspicion should lead to exploration; Doppler ultrasound helps in equivocal cases but shouldn't delay surgery. Manual detorsion ('open the book') can be attempted while awaiting theatre.",
+"e": "Testicular torsion is a surgical emergency. Rosen's notes distinguishing torsion from orchitis or epididymitis can be difficult. Clinical suspicion should lead to exploration; Doppler ultrasound helps in equivocal cases but shouldn't delay surgery. Manual detorsion ('open the book') can be attempted while awaiting theatre. Key point: Urgent urology referral for surgical exploration; don't delay for imaging if the diagnosis is clinically likely.",
 "p": [
 "Abdominal pain in boys: always examine the testes."
 ],
@@ -554,10 +554,10 @@ null,
 ],
 "q": "A 2-year-old had a 2-minute generalised seizure with fever. She's now alert and has otitis media. What is the appropriate management?",
 "o": [
-"LP and EEG",
-"Treat the source, reassure, educate parents and discharge",
-"CT brain",
-"Start anticonvulsants"
+"Lumbar puncture and EEG before discharge",
+"Treat the source, educate parents, discharge",
+"CT brain to exclude an intracranial cause",
+"Start regular anticonvulsant prophylaxis"
 ],
 "a": 1,
 "w": [
@@ -586,10 +586,10 @@ null,
 ],
 "q": "A 4-year-old (16 kg) has been seizing for 7 minutes with no IV access. What is the first-line treatment?",
 "o": [
-"Phenytoin IV",
-"Buccal or intranasal midazolam 0.3 mg/kg (max 10 mg), or IM midazolam 0.2 mg/kg",
-"Rectal paracetamol",
-"Wait for IV access"
+"Phenytoin 20 mg/kg IV via intraosseous",
+"Buccal or intranasal midazolam 0.3 mg/kg",
+"Rectal paracetamol 15 mg/kg",
+"Wait for IV access, then give lorazepam"
 ],
 "a": 1,
 "w": [
@@ -618,10 +618,10 @@ null,
 ],
 "q": "A child with a VP shunt has headache, vomiting and drowsiness. What is the initial investigation?",
 "o": [
-"LP",
-"CT (or rapid MRI) brain and shunt series X-ray; urgent neurosurgical review",
-"Discharge with antiemetics",
-"EEG"
+"Lumbar puncture to measure opening pressure",
+"CT brain and shunt series, then neurosurgery",
+"Discharge with oral antiemetics",
+"An urgent EEG for non-convulsive status"
 ],
 "a": 1,
 "w": [
@@ -630,7 +630,7 @@ null,
 "Headache, vomiting and drowsiness with a shunt suggest obstruction. Missing it risks herniation.",
 "EEG doesn't assess shunt function or hydrocephalus."
 ],
-"e": "Shunt malfunction presents with raised ICP: headache, vomiting, drowsiness, sunset eyes, bradycardia. Rosen's: patients with a VP shunt with fever or signs of raised ICP need prompt evaluation. Imaging compares ventricular size. A shunt tap by neurosurgery may be lifesaving.",
+"e": "Shunt malfunction presents with raised ICP: headache, vomiting, drowsiness, sunset eyes, bradycardia. Rosen's: patients with a VP shunt with fever or signs of raised ICP need prompt evaluation. Imaging compares ventricular size. A shunt tap by neurosurgery may be lifesaving. Key point: CT (or rapid MRI) brain and shunt series X-ray; urgent neurosurgical review.",
 "p": [
 "Shunt infection is most common in the first months after placement."
 ],
@@ -649,10 +649,10 @@ null,
 ],
 "q": "An overweight 12-year-old boy has knee pain and a limp. Hip internal rotation is reduced. What is the likely diagnosis?",
 "o": [
-"Osgood-Schlatter",
+"Osgood–Schlatter disease of the knee",
 "Slipped capital femoral epiphysis",
-"Perthes disease",
-"Growing pains"
+"Perthes disease of the hip",
+"Benign growing pains"
 ],
 "a": 1,
 "w": [
@@ -681,9 +681,9 @@ null,
 ],
 "q": "A 6-year-old has a displaced supracondylar fracture. He can't make an 'OK' sign. Which nerve is affected?",
 "o": [
-"Radial nerve",
-"Anterior interosseous nerve (median nerve branch)",
-"Ulnar nerve",
+"Radial nerve (posterior interosseous)",
+"Anterior interosseous nerve",
+"Ulnar nerve at the medial epicondyle",
 "Axillary nerve"
 ],
 "a": 1,
@@ -693,7 +693,7 @@ null,
 "Ulnar: finger abduction.",
 "The axillary nerve is at risk in shoulder injuries, not supracondylar fractures."
 ],
-"e": "The AIN is the most commonly injured nerve in extension-type supracondylar fractures. Test thumb IP and index DIP flexion (OK sign). Rosen's lists nerve tests. Also check the brachial artery (pulseless pink or white hand). Gartland III needs urgent reduction and pinning.",
+"e": "The AIN is the most commonly injured nerve in extension-type supracondylar fractures. Test thumb IP and index DIP flexion (OK sign). Rosen's lists nerve tests. Also check the brachial artery (pulseless pink or white hand). Gartland III needs urgent reduction and pinning. Key point: Anterior interosseous nerve (median nerve branch).",
 "p": [
 "Pulseless white hand: urgent reduction."
 ],
@@ -712,10 +712,10 @@ null,
 ],
 "q": "A 2-year-old won't use her arm after being lifted by the hand. No swelling or tenderness. What is the management?",
 "o": [
-"X-ray first",
-"Reduction by hyperpronation (or supination–flexion) without imaging",
-"Sling for 2 weeks",
-"Orthopaedic referral"
+"Elbow X-ray first to exclude a fracture",
+"Reduce by hyperpronation, without imaging",
+"Broad arm sling for 2 weeks",
+"Refer to orthopaedics for reduction"
 ],
 "a": 1,
 "w": [
@@ -774,10 +774,10 @@ null,
 ],
 "q": "What is the adrenaline dose for a child in cardiac arrest?",
 "o": [
-"1 mg",
-"10 micrograms/kg IV/IO (0.1 mL/kg of 1:10 000)",
-"0.1 mg/kg",
-"1 microgram/kg"
+"1 mg IV/IO, as in adults",
+"10 micrograms/kg IV/IO",
+"0.1 mg/kg IV/IO",
+"1 microgram/kg IV/IO"
 ],
 "a": 1,
 "w": [
@@ -806,10 +806,10 @@ null,
 ],
 "q": "A 20-kg child has anaphylaxis. What is the IM adrenaline dose?",
 "o": [
-"0.5 mg",
-"0.2 mg (0.01 mg/kg of 1 mg/mL)",
-"1 mg",
-"0.05 mg"
+"0.5 mg (adult dose)",
+"0.2 mg (0.01 mg/kg)",
+"1 mg (0.05 mg/kg)",
+"0.05 mg (2.5 µg/kg)"
 ],
 "a": 1,
 "w": [
@@ -838,10 +838,10 @@ null,
 ],
 "q": "A drowsy 2-year-old has glucose 1.8 mmol/L. What is the treatment?",
 "o": [
-"50% dextrose 1 mL/kg",
-"10% dextrose 2 mL/kg IV, then maintenance glucose infusion and investigation",
-"Oral juice",
-"Glucagon only"
+"50% dextrose 1 mL/kg IV as a bolus",
+"10% dextrose 2 mL/kg IV, then an infusion",
+"Oral juice, then recheck in 15 minutes",
+"IM glucagon alone, despite IV access"
 ],
 "a": 1,
 "w": [
@@ -850,7 +850,7 @@ null,
 "Not safe with altered consciousness.",
 "Glucagon is used if there's no IV access."
 ],
-"e": "Give 10% dextrose 2 mL/kg. Take a 'critical sample' (glucose, insulin, cortisol, GH, ketones, lactate, ammonia, etc.) before treatment if possible to identify the cause. Rosen's lists hypoglycaemia among causes of altered mental status in children.",
+"e": "Give 10% dextrose 2 mL/kg. Take a 'critical sample' (glucose, insulin, cortisol, GH, ketones, lactate, ammonia, etc.) before treatment if possible to identify the cause. Rosen's lists hypoglycaemia among causes of altered mental status in children. Key point: 10% dextrose 2 mL/kg IV, then maintenance glucose infusion and investigation.",
 "p": [
 "DEFG: Don't Ever Forget Glucose."
 ],
@@ -869,10 +869,10 @@ null,
 ],
 "q": "Why use a length-based resuscitation tape in a critically ill child?",
 "o": [
-"It's more accurate than a scale for all children",
-"It estimates weight and gives pre-calculated drug doses and equipment sizes rapidly, reducing errors",
-"It replaces clinical judgment",
-"It measures BP"
+"It is more accurate than a scale for every child",
+"It quickly gives weight-based doses and equipment sizes",
+"It replaces the need for clinical judgement in dosing",
+"It also estimates the normal blood pressure for age"
 ],
 "a": 1,
 "w": [
@@ -881,7 +881,7 @@ null,
 "The tape reduces dosing error under stress but doesn't replace clinical assessment.",
 "It estimates weight and equipment size, not vital signs."
 ],
-"e": "Rosen's: an accurate weight is often unavailable in critically ill children, and a length-based tape estimates weight and doses. It may underestimate in overweight children. Use cognitive aids and double-check doses.",
+"e": "Rosen's: an accurate weight is often unavailable in critically ill children, and a length-based tape estimates weight and doses. It may underestimate in overweight children. Use cognitive aids and double-check doses. Key point: It estimates weight and gives pre-calculated drug doses and equipment sizes rapidly, reducing errors.",
 "p": [
 "Drug errors are common in paediatric resuscitation."
 ],
@@ -900,9 +900,9 @@ null,
 ],
 "q": "Which treatment is recommended for a 4-month-old with moderate bronchiolitis and poor feeding?",
 "o": [
-"Salbutamol",
-"Nasogastric or IV hydration and oxygen if SpO2 is persistently below 90–92%",
-"Oral steroids",
+"Regular inhaled salbutamol via spacer, then review",
+"NG or IV hydration, with oxygen if SpO2 stays below 90–92%",
+"Oral prednisolone 1 mg/kg daily for 3 days",
 "Oral amoxicillin to prevent secondary pneumonia"
 ],
 "a": 1,
@@ -912,7 +912,7 @@ null,
 "Steroids don't reduce admission or length of stay in bronchiolitis.",
 "Bronchiolitis is viral. Antibiotics don't help and add harm."
 ],
-"e": "PREDICT bronchiolitis guideline: supportive care only. Avoid salbutamol, steroids, adrenaline, hypertonic saline, antibiotics, and chest X-ray. NG hydration is preferred to IV. High-flow nasal cannula is for treatment failure on standard oxygen. Rosen's notes bronchiolitis is a common lower airway condition.",
+"e": "PREDICT bronchiolitis guideline: supportive care only. Avoid salbutamol, steroids, adrenaline, hypertonic saline, antibiotics, and chest X-ray. NG hydration is preferred to IV. High-flow nasal cannula is for treatment failure on standard oxygen. Rosen's notes bronchiolitis is a common lower airway condition. Key point: Nasogastric or IV hydration and oxygen if SpO2 is persistently below 90–92%.",
 "p": [
 "Days 3–5 are often the worst."
 ],
@@ -965,10 +965,10 @@ null,
 ],
 "q": "A 3-month-old had a 20-second episode of colour change and limpness, now resolved. Born at term, first episode, no CPR needed, normal exam. What is the appropriate management?",
 "o": [
-"Admit for full workup",
-"This meets 'lower-risk BRUE': brief observation, ECG, education and follow-up",
-"CT brain",
-"Lumbar puncture"
+"Admit for a full work-up including EEG and imaging",
+"Lower-risk BRUE: brief observation, ECG and education",
+"CT brain to exclude non-accidental head injury",
+"Lumbar puncture and blood cultures before discharge"
 ],
 "a": 1,
 "w": [
@@ -977,7 +977,7 @@ null,
 "Lower-risk BRUE with a normal exam doesn't need neuroimaging.",
 "Not indicated in a lower-risk BRUE without fever or concerning features."
 ],
-"e": "A BRUE (brief resolved unexplained event) is lower-risk if: age over 60 days, born at 32 weeks or more (and corrected age over 45 weeks), first event, under 1 minute, no CPR by a trained provider, and normal history and examination. Lower-risk infants need minimal testing (ECG, brief observation). Higher-risk infants need admission. Rosen's 8th ed used the older term ALTE.",
+"e": "A BRUE (brief resolved unexplained event) is lower-risk if: age over 60 days, born at 32 weeks or more (and corrected age over 45 weeks), first event, under 1 minute, no CPR by a trained provider, and normal history and examination. Lower-risk infants need minimal testing (ECG, brief observation). Higher-risk infants need admission. Rosen's 8th ed used the older term ALTE. Key point: This meets 'lower-risk BRUE': brief observation, ECG, education and follow-up.",
 "p": [
 "Always consider NAI, cardiac and infection in higher-risk events."
 ],
@@ -997,10 +997,10 @@ null,
 ],
 "q": "Why should surgery be delayed in pyloric stenosis until the alkalosis is corrected?",
 "o": [
-"The infant may vomit",
-"Metabolic alkalosis increases the risk of postoperative apnoea",
-"The pylorus will relax",
-"Not necessary"
+"The infant is likely to vomit during induction",
+"Alkalosis increases the risk of postoperative apnoea",
+"The hypertrophied pylorus relaxes as pH normalises",
+"It isn't necessary; surgery should be immediate"
 ],
 "a": 1,
 "w": [
@@ -1028,10 +1028,10 @@ null,
 ],
 "q": "Why is appendicitis more often perforated at diagnosis in children under 5?",
 "o": [
-"Their appendix is larger",
-"Non-specific presentation (vomiting, irritability, diarrhoea), difficult examination, and a thinner appendix wall and smaller omentum",
-"They don't get fever",
-"It's always perforated"
+"Their appendix is larger and more prone to rupture",
+"Presentation is non-specific and examination is hard",
+"They rarely develop a fever with appendicitis",
+"Appendicitis in under-5s is always perforated"
 ],
 "a": 1,
 "w": [
@@ -1040,7 +1040,7 @@ null,
 "Fever is common. The problem is non-specific features that delay diagnosis.",
 "Perforation rates are high (often over 50% in under-5s) but not universal."
 ],
-"e": "Young children present atypically, can't localise pain, and have an underdeveloped omentum. Rosen's lists appendicitis in the differential for older children too. Ultrasound is first-line imaging. Pediatric appendicitis scores help but don't replace clinical judgment.",
+"e": "Young children present atypically, can't localise pain, and have an underdeveloped omentum. Rosen's lists appendicitis in the differential for older children too. Ultrasound is first-line imaging. Pediatric appendicitis scores help but don't replace clinical judgment. Key point: Non-specific presentation (vomiting, irritability, diarrhoea), difficult examination, and a thinner appendix wall and smaller omentum.",
 "p": [
 "Vomiting before pain suggests gastroenteritis; pain before vomiting suggests surgical cause."
 ],
@@ -1060,10 +1060,10 @@ null,
 ],
 "q": "What is the recommended fluid bolus for a child with septic shock?",
 "o": [
-"60 mL/kg rapidly in all children",
-"10–20 mL/kg of isotonic crystalloid, reassessing after each bolus (up to 40–60 mL/kg in the first hour if no fluid overload)",
-"5 mL/kg",
-"Albumin 4% 50 mL/kg"
+"60 mL/kg rapidly in all children in the first 15 minutes",
+"10–20 mL/kg isotonic crystalloid, reassessing after each",
+"5 mL/kg boluses only, to avoid fluid overload",
+"Albumin 4% 50 mL/kg as a single bolus"
 ],
 "a": 1,
 "w": [
@@ -1093,9 +1093,9 @@ null,
 ],
 "q": "A 2-year-old has fever and a rapidly spreading non-blanching rash and is tachycardic with cold peripheries. What is the immediate priority?",
 "o": [
-"Await blood cultures before antibiotics",
-"Immediate IV/IO ceftriaxone (100 mg/kg) after blood culture if it doesn't delay, fluid resuscitation and senior help",
-"LP first",
+"Await blood culture results before antibiotics",
+"Immediate IV/IO ceftriaxone, fluids and senior help",
+"Lumbar puncture first to confirm meningitis",
 "Oral antibiotics and review in 24 hours"
 ],
 "a": 1,
@@ -1105,7 +1105,7 @@ null,
 "LP is contraindicated in shock.",
 "A non-blanching rash with shock is meningococcal sepsis until proven otherwise. Delay to parenteral antibiotics increases mortality."
 ],
-"e": "Suspected meningococcal sepsis: give IV/IO ceftriaxone or cefotaxime immediately. Pre-hospital benzylpenicillin is also appropriate. Fluid bolus 10–20 mL/kg, early inotropes. Notify public health; prophylaxis for close contacts.",
+"e": "Suspected meningococcal sepsis: give IV/IO ceftriaxone or cefotaxime immediately. Pre-hospital benzylpenicillin is also appropriate. Fluid bolus 10–20 mL/kg, early inotropes. Notify public health; prophylaxis for close contacts. Key point: Immediate IV/IO ceftriaxone (100 mg/kg) after blood culture if it doesn't delay, fluid resuscitation and senior help.",
 "p": [
 "Shock in meningococcaemia can progress over hours."
 ],
@@ -1125,10 +1125,10 @@ null,
 ],
 "q": "In paediatric DKA, which statement about fluids is supported by the PECARN FLUID trial?",
 "o": [
-"Rapid fluids cause cerebral oedema",
-"Fluid rate and sodium content (0.45% vs 0.9%) didn't significantly change rates of clinically apparent brain injury",
-"Fluids should be withheld",
-"Hypotonic fluids are best"
+"Rapid fluid infusion clearly caused more cerebral oedema",
+"Neither fluid rate nor sodium content changed brain injury rates",
+"Fluids should be withheld for the first 2 hours",
+"Hypotonic 0.45% saline was superior to 0.9% saline"
 ],
 "a": 1,
 "w": [
@@ -1137,7 +1137,7 @@ null,
 "Fluids are required. The trial showed neither rate nor sodium content changed neurological outcome.",
 "0.45% and 0.9% had similar outcomes. Neither was superior."
 ],
-"e": "Kuppermann et al (NEJM 2018): no difference in neurological outcomes between faster or slower, 0.45% or 0.9% saline regimens. Cerebral oedema relates more to severity of DKA. Avoid insulin boluses, start insulin 0.05–0.1 units/kg/h after fluids start, and watch for cerebral oedema (headache, bradycardia, confusion) and treat with mannitol or hypertonic saline.",
+"e": "Kuppermann et al (NEJM 2018): no difference in neurological outcomes between faster or slower, 0.45% or 0.9% saline regimens. Cerebral oedema relates more to severity of DKA. Avoid insulin boluses, start insulin 0.05–0.1 units/kg/h after fluids start, and watch for cerebral oedema (headache, bradycardia, confusion) and treat with mannitol or hypertonic saline. Key point: Fluid rate and sodium content (0.45% vs 0.9%) didn't significantly change rates of clinically apparent brain injury.",
 "p": [
 "Cerebral oedema usually occurs 4–12 hours after starting treatment."
 ],

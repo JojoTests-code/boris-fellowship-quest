@@ -12,9 +12,9 @@
 "q": "In a vigorous term or preterm newborn, what is the current recommendation on cord clamping?",
 "o": [
 "Immediate clamping",
-"Delay cord clamping for at least 30–60 seconds in newborns not requiring resuscitation (improves haemoglobin and iron stores, and outcomes in preterm infants)",
+"Delay clamping for at least 30–60 seconds",
 "Clamp only after 10 minutes",
-"Milk the cord in all extremely preterm infants"
+"Milk the cord in all extreme preterms"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Delayed clamping means 30–60 seconds or more, not 10 minutes. Very long delays risk polycythaemia and hypothermia.",
 "Cord milking is not recommended below 28 weeks (risk of intraventricular haemorrhage)."
 ],
-"e": "Rosen's describes delivery-room care. ANZCOR guidelines recommend delayed clamping.",
+"e": "Rosen's describes delivery-room care. ANZCOR guidelines recommend delayed clamping. Key point: Delay cord clamping for at least 30–60 seconds in newborns not requiring resuscitation (improves haemoglobin and iron stores, and outcomes in preterm infants).",
 "p": [
 "Vigorous baby: wait at least 60 seconds before clamping."
 ],
@@ -46,7 +46,7 @@ null,
 "q": "A well-appearing 3-week-old has a temperature of 38.3 °C. What is the appropriate management?",
 "o": [
 "Discharge if well-appearing",
-"Full sepsis evaluation (blood culture, urine by catheter/SPA, LP, inflammatory markers ± procalcitonin) and empirical IV antibiotics; under 28 days, well appearance does not exclude serious bacterial infection",
+"Full sepsis work-up including LP; IV antibiotics",
 "Oral amoxicillin and GP review in 24 hours",
 "Observe overnight without tests"
 ],
@@ -57,7 +57,7 @@ null,
 "Inadequate for an infant under 28 days, who needs IV antibiotics after a full septic screen.",
 "Neonates under 28 days with fever need a full septic workup and antibiotics."
 ],
-"e": "Rosen's describes the febrile infant. Under 28 days, the risk of bacteraemia and meningitis is high. Rules such as PECARN febrile infant and Aussie Step-by-Step apply to older infants.",
+"e": "Rosen's describes the febrile infant. Under 28 days, the risk of bacteraemia and meningitis is high. Rules such as PECARN febrile infant and Aussie Step-by-Step apply to older infants. Key point: Full sepsis evaluation (blood culture, urine by catheter/SPA, LP, inflammatory markers ± procalcitonin) and empirical IV antibiotics; under 28 days, well appearance does not exclude serious bacterial infection.",
 "p": [
 "Febrile neonate = full septic screen and antibiotics."
 ],
@@ -78,8 +78,8 @@ null,
 ],
 "q": "Which treatment for bronchiolitis is supported by Australian (PREDICT) guidelines?",
 "o": [
-"Salbutamol, nebulised adrenaline, steroids, hypertonic saline",
-"Supportive care: oxygen if SpO2 <90%, NG or IV fluids if poor feeding, and high-flow nasal cannula as rescue for hypoxia/increased work of breathing failing standard oxygen; avoid bronchodilators, steroids, antibiotics and chest X-ray",
+"Salbutamol, adrenaline, steroids, hypertonic saline",
+"Supportive care: oxygen, feeding support",
 "Empirical azithromycin",
 "Chest physiotherapy"
 ],
@@ -90,7 +90,7 @@ null,
 "Bronchiolitis is viral. Antibiotics add harm without benefit.",
 "Chest physiotherapy isn't supported."
 ],
-"e": "Rosen's discusses bronchiolitis management. The PARIS trial (Franklin, NEJM 2018) showed fewer treatment escalations with HFNC.",
+"e": "Rosen's discusses bronchiolitis management. The PARIS trial (Franklin, NEJM 2018) showed fewer treatment escalations with HFNC. Key point: Supportive care: oxygen if SpO2 <90%, NG or IV fluids if poor feeding, and high-flow nasal cannula as rescue for hypoxia/increased work of breathing failing standard oxygen; avoid bronchodilators, steroids, antibiotics and chest X-ray.",
 "p": [
 "Bronchiolitis: oxygen and fluids only. HFNC as rescue."
 ],
@@ -111,10 +111,10 @@ null,
 ],
 "q": "A 6-year-old with life-threatening asthma has just been intubated. What ventilation strategy is most appropriate?",
 "o": [
-"High respiratory rate to normalise PaCO2 quickly",
-"Low rate, small tidal volumes and a long expiratory time, accepting permissive hypercapnia",
-"High PEEP and long inspiratory time to recruit lung",
-"Hand-bag rapidly to keep SpO2 100%"
+"High rate to normalise PaCO2 quickly",
+"Low rate and long expiratory time",
+"High PEEP and long inspiratory time",
+"Hand-bag rapidly for SpO2 100%"
 ],
 "a": 1,
 "w": [
@@ -123,7 +123,7 @@ null,
 "Long inspiratory time shortens expiration and worsens dynamic hyperinflation.",
 "Rapid bagging is a common cause of post-intubation hypotension and pneumothorax in asthma."
 ],
-"e": "Rosen's warns that air trapping with pneumothorax is a major concern when ventilating an asthmatic child. Use permissive hypercapnia with a low rate, modest tidal volumes and a prolonged expiratory phase to allow exhalation. Continue bronchodilators, and give adequate sedation and analgesia; ketamine is useful. If the child becomes hypotensive or desaturates, disconnect and allow full exhalation, and exclude pneumothorax.",
+"e": "Rosen's warns that air trapping with pneumothorax is a major concern when ventilating an asthmatic child. Use permissive hypercapnia with a low rate, modest tidal volumes and a prolonged expiratory phase to allow exhalation. Continue bronchodilators, and give adequate sedation and analgesia; ketamine is useful. If the child becomes hypotensive or desaturates, disconnect and allow full exhalation, and exclude pneumothorax. Key point: Low rate, small tidal volumes and a long expiratory time, accepting permissive hypercapnia.",
 "p": [
 "Intubated asthma: slow rate, long exhale, accept the CO2."
 ],
@@ -143,10 +143,10 @@ null,
 ],
 "q": "A 3-year-old, fully immunised, with mild pneumonia is well enough for outpatient treatment. What is the first-line antibiotic?",
 "o": [
-"Azithromycin",
-"High-dose oral amoxicillin (e.g. 25 mg/kg twice or three times daily) for 3–5 days (CAP-IT/SAFER trials support short courses)",
-"Ceftriaxone",
-"Ciprofloxacin"
+"Oral azithromycin",
+"High-dose oral amoxicillin",
+"IM ceftriaxone",
+"Oral ciprofloxacin"
 ],
 "a": 1,
 "w": [
@@ -155,7 +155,7 @@ null,
 "Not needed for mild disease.",
 "Fluoroquinolones are not first-line in children and have poor pneumococcal activity."
 ],
-"e": "Rosen's describes paediatric pneumonia. Short courses are non-inferior.",
+"e": "Rosen's describes paediatric pneumonia. Short courses are non-inferior. Key point: High-dose oral amoxicillin (e.g. 25 mg/kg twice or three times daily) for 3–5 days (CAP-IT/SAFER trials support short courses).",
 "p": [
 "Kid with pneumonia: amoxicillin, short course."
 ],
@@ -176,8 +176,8 @@ null,
 ],
 "q": "A child with pneumonia has persistent fever after 48 hours of IV antibiotics. X-ray shows a large effusion. What is the management?",
 "o": [
-"Continue oral antibiotics",
-"Ultrasound to characterise; drainage (chest drain with fibrinolytics or VATS) for large or loculated effusions/empyema, with ongoing IV antibiotics",
+"Continue the current antibiotics",
+"Ultrasound; drain if large or loculated",
 "Add oral prednisolone",
 "Switch to oral antibiotics and discharge"
 ],
@@ -188,7 +188,7 @@ null,
 "Steroids don't treat empyema.",
 "Unsafe while febrile with a large effusion."
 ],
-"e": "Rosen's describes empyema in children. S. pneumoniae and S. aureus are the common causes.",
+"e": "Rosen's describes empyema in children. S. pneumoniae and S. aureus are the common causes. Key point: Ultrasound to characterise; drainage (chest drain with fibrinolytics or VATS) for large or loculated effusions/empyema, with ongoing IV antibiotics.",
 "p": [
 "Persistent fever + effusion = drain it."
 ],
@@ -209,9 +209,9 @@ null,
 "q": "A 9-year-old has a week of low-grade fever, headache, sore throat and a hacking cough, with patchy bilateral changes on chest X-ray. He is well-perfused with SpO2 96%. What is the most appropriate antibiotic if one is given?",
 "o": [
 "IV ceftriaxone",
-"An oral macrolide (e.g. azithromycin or clarithromycin), to cover Mycoplasma pneumoniae",
+"An oral macrolide",
 "Oral flucloxacillin",
-"Oral amoxicillin alone, as it covers Mycoplasma"
+"Oral amoxicillin alone"
 ],
 "a": 1,
 "w": [
@@ -220,7 +220,7 @@ null,
 "Flucloxacillin targets staphylococci and has no activity against Mycoplasma.",
 "Mycoplasma lacks a cell wall, so beta-lactams like amoxicillin don't work against it."
 ],
-"e": "Rosen's notes that Mycoplasma pneumoniae is one of the most common causes of pneumonia in children older than 5, with a hacking cough, headache and gradual onset. Macrolides are used when atypical infection is suspected. In younger children, S. pneumoniae is the main bacterial target and amoxicillin is first line. Many mycoplasmal infections are self-limiting.",
+"e": "Rosen's notes that Mycoplasma pneumoniae is one of the most common causes of pneumonia in children older than 5, with a hacking cough, headache and gradual onset. Macrolides are used when atypical infection is suspected. In younger children, S. pneumoniae is the main bacterial target and amoxicillin is first line. Many mycoplasmal infections are self-limiting. Key point: An oral macrolide (e.g. azithromycin or clarithromycin), to cover Mycoplasma pneumoniae.",
 "p": [
 "School-age child, hacking cough, gradual onset: think Mycoplasma, give a macrolide."
 ],
@@ -241,9 +241,9 @@ null,
 "q": "A child with cystic fibrosis has worsening cough, sputum and falling FEV1. Which organism must antibiotic cover target?",
 "o": [
 "Strep pneumoniae alone",
-"Pseudomonas aeruginosa (and S. aureus), guided by prior sputum cultures; IV anti-pseudomonal combination therapy, airway clearance, CF team",
+"Pseudomonas aeruginosa",
 "Mycoplasma pneumoniae",
-"Viral pathogens, so antibiotics are not required"
+"Viruses only; no antibiotics"
 ],
 "a": 1,
 "w": [
@@ -252,7 +252,7 @@ null,
 "Not the typical CF pathogen.",
 "Bacterial exacerbations are common. Antibiotics are standard."
 ],
-"e": "Rosen's discusses CF. Also consider pneumothorax, haemoptysis and distal intestinal obstruction syndrome.",
+"e": "Rosen's discusses CF. Also consider pneumothorax, haemoptysis and distal intestinal obstruction syndrome. Key point: Pseudomonas aeruginosa (and S. aureus), guided by prior sputum cultures; IV anti-pseudomonal combination therapy, airway clearance, CF team.",
 "p": [
 "CF: cover Pseudomonas, guided by previous cultures."
 ],
@@ -273,7 +273,7 @@ null,
 "q": "Parents ask whether loperamide will help their 3-year-old with acute gastroenteritis. What is the correct advice?",
 "o": [
 "Give loperamide to shorten the illness",
-"Avoid antimotility agents in young children: they risk ileus, toxicity and worse outcomes in invasive infection; focus on oral rehydration",
+"Avoid antimotility agents in young children",
 "Loperamide is safe if the stool is bloody",
 "Give loperamide plus an antibiotic"
 ],
@@ -284,7 +284,7 @@ null,
 "Bloody diarrhoea is a specific contraindication, especially with STEC (HUS risk).",
 "Routine antibiotics aren't indicated in childhood gastroenteritis and some increase harm."
 ],
-"e": "Rosen's advises against antimotility agents such as loperamide in children with infectious diarrhoea. They can cause ileus, drowsiness and respiratory depression in young children, and may worsen invasive infections and increase HUS risk with STEC. Management centres on oral rehydration solution, early refeeding and ondansetron for vomiting when appropriate.",
+"e": "Rosen's advises against antimotility agents such as loperamide in children with infectious diarrhoea. They can cause ileus, drowsiness and respiratory depression in young children, and may worsen invasive infections and increase HUS risk with STEC. Management centres on oral rehydration solution, early refeeding and ondansetron for vomiting when appropriate. Key point: Avoid antimotility agents in young children: they risk ileus, toxicity and worse outcomes in invasive infection; focus on oral rehydration.",
 "p": [
 "Children with gastro: ORS, yes; loperamide, no."
 ],
@@ -305,7 +305,7 @@ null,
 "q": "An infant has gastroenteritis and doughy skin. Na⁺ 162 mmol/L. What is the rehydration approach?",
 "o": [
 "Rapid hypotonic fluid",
-"Slow correction over 48 hours (Na fall ≤10–12 mmol/L per day) with isotonic fluid (or NG ORS); rapid correction causes cerebral oedema and seizures",
+"Slow correction over 48 hours",
 "Fluid restriction",
 "Hypertonic saline"
 ],
@@ -316,7 +316,7 @@ null,
 "Fluid restriction worsens dehydration.",
 "Hypertonic saline raises the sodium further."
 ],
-"e": "Rosen's discusses hypernatraemic dehydration. Clinical signs of dehydration underestimate the deficit.",
+"e": "Rosen's discusses hypernatraemic dehydration. Clinical signs of dehydration underestimate the deficit. Key point: Slow correction over 48 hours (Na fall ≤10–12 mmol/L per day) with isotonic fluid (or NG ORS); rapid correction causes cerebral oedema and seizures.",
 "p": [
 "Hypernatraemia: correct it slowly."
 ],
@@ -336,10 +336,10 @@ null,
 ],
 "q": "Which clinical signs best predict significant dehydration in children?",
 "o": [
-"Sunken fontanelle alone",
-"Prolonged capillary refill, abnormal skin turgor, and abnormal respiratory pattern (deep/acidotic)",
-"Absent tears alone",
-"Dry mouth"
+"A sunken fontanelle alone",
+"Cap refill, skin turgor, breathing",
+"Absent tears on crying alone",
+"A dry mouth and tongue alone"
 ],
 "a": 1,
 "w": [
@@ -348,7 +348,7 @@ null,
 "Less reliable as a single sign.",
 "A dry mouth is affected by mouth breathing and recent drinking, so it is a poor single predictor."
 ],
-"e": "Rosen's describes dehydration assessment (Steiner, JAMA 2004).",
+"e": "Rosen's describes dehydration assessment (Steiner, JAMA 2004). Key point: Prolonged capillary refill, abnormal skin turgor, and abnormal respiratory pattern (deep/acidotic).",
 "p": [
 "Cap refill, turgor and breathing are the best signs of dehydration."
 ],
@@ -369,8 +369,8 @@ null,
 ],
 "q": "A 4-year-old has periorbital oedema, heavy proteinuria and low albumin. What complications must be considered?",
 "o": [
-"No significant complications in children",
-"Infection (spontaneous bacterial peritonitis, cellulitis, pneumococcal), thrombosis, hypovolaemia despite oedema, and AKI; treat with prednisolone",
+"None in children",
+"Infection and thrombosis",
 "Hypertension only",
 "Anaphylaxis"
 ],
@@ -381,7 +381,7 @@ null,
 "Infection and thrombosis are major risks too, not hypertension alone.",
 "Periorbital oedema here is due to low albumin, not allergy."
 ],
-"e": "Rosen's describes nephrotic syndrome. Minimal change disease is the most common cause and responds to steroids.",
+"e": "Rosen's describes nephrotic syndrome. Minimal change disease is the most common cause and responds to steroids. Key point: Infection (spontaneous bacterial peritonitis, cellulitis, pneumococcal), thrombosis, hypovolaemia despite oedema, and AKI; treat with prednisolone.",
 "p": [
 "Nephrotic child with abdominal pain = SBP until proven otherwise."
 ],
@@ -401,9 +401,9 @@ null,
 ],
 "q": "A previously well 3-year-old has had an unsteady, wide-based gait for 1 day, 2 weeks after chickenpox. He is alert with normal fundi and no focal weakness. What is the most likely diagnosis, and what must still be excluded?",
 "o": [
-"Guillain–Barré syndrome; no other diagnosis needs exclusion",
-"Acute post-infectious cerebellar ataxia; exclude toxic ingestion and posterior fossa lesions (with neuroimaging if there are atypical or progressive features)",
-"Migraine; give a triptan",
+"Guillain–Barré syndrome only",
+"Post-infectious cerebellar ataxia",
+"Migraine: give a triptan",
 "Conversion disorder"
 ],
 "a": 1,
@@ -413,7 +413,7 @@ null,
 "Migraine variants are possible but don't explain an acute ataxia after chickenpox, and triptans aren't first line in toddlers.",
 "Conversion disorder is rare in toddlers and a diagnosis of exclusion."
 ],
-"e": "Rosen's notes that acute cerebellar ataxia accounts for about 40% of childhood ataxia, peaking at 2–4 years and often following a viral illness such as varicella. Recovery is usually complete over weeks. Always consider ingestion (alcohol, anticonvulsants, benzodiazepines, antihistamines) and posterior fossa tumour, haemorrhage or abscess. Neuroimaging is indicated with altered consciousness, focal signs, raised ICP or a progressive course.",
+"e": "Rosen's notes that acute cerebellar ataxia accounts for about 40% of childhood ataxia, peaking at 2–4 years and often following a viral illness such as varicella. Recovery is usually complete over weeks. Always consider ingestion (alcohol, anticonvulsants, benzodiazepines, antihistamines) and posterior fossa tumour, haemorrhage or abscess. Neuroimaging is indicated with altered consciousness, focal signs, raised ICP or a progressive course. Key point: Acute post-infectious cerebellar ataxia; exclude toxic ingestion and posterior fossa lesions (with neuroimaging if there are atypical or progressive features).",
 "p": [
 "Toddler ataxia after varicella: probably cerebellitis, but think drugs and posterior fossa."
 ],
@@ -434,7 +434,7 @@ null,
 "q": "A pregnant woman needs CT pulmonary angiography for suspected PE. What is the fetal radiation dose implication?",
 "o": [
 "Terminate the pregnancy",
-"Fetal dose from CTPA is very low (<1 mGy), well below the ~50–100 mGy threshold for deterministic effects; imaging should not be withheld when indicated",
+"It is very low (< 1 mGy)",
 "Avoid all imaging",
 "Use MRI only"
 ],
@@ -445,7 +445,7 @@ null,
 "Avoiding imaging when PE is suspected is dangerous.",
 "Not practical for PE."
 ],
-"e": "Rosen's describes radiation risk in pregnancy. Abdominal CT doses are higher but still usually under 50 mGy.",
+"e": "Rosen's describes radiation risk in pregnancy. Abdominal CT doses are higher but still usually under 50 mGy. Key point: Fetal dose from CTPA is very low (<1 mGy), well below the ~50–100 mGy threshold for deterministic effects; imaging should not be withheld when indicated.",
 "p": [
 "Don't withhold needed imaging in pregnancy."
 ],
@@ -465,8 +465,8 @@ null,
 ],
 "q": "A Rh-negative woman at 10 weeks has vaginal bleeding. What is required?",
 "o": [
-"No treatment needed in the first trimester",
-"Anti-D immunoglobulin (250 IU in first trimester) for sensitising events, per Australian guidelines; check blood group and antibody screen",
+"No treatment in the first trimester",
+"Anti-D 250 IU",
 "Iron supplements",
 "Prophylactic antibiotics"
 ],
@@ -477,7 +477,7 @@ null,
 "Not relevant to alloimmunisation.",
 "Antibiotics aren't indicated for threatened miscarriage."
 ],
-"e": "Rosen's describes Rh immunisation. The National Blood Authority anti-D guidelines specify doses.",
+"e": "Rosen's describes Rh immunisation. The National Blood Authority anti-D guidelines specify doses. Key point: Anti-D immunoglobulin (250 IU in first trimester) for sensitising events, per Australian guidelines; check blood group and antibody screen.",
 "p": [
 "Rh-negative + bleeding = anti-D."
 ],
@@ -498,10 +498,10 @@ null,
 ],
 "q": "A pregnant woman has a severe asthma exacerbation. Which treatment is correct?",
 "o": [
-"Avoid steroids",
-"Treat as in non-pregnant patients (salbutamol, ipratropium, systemic steroids, magnesium); hypoxia is the greater risk to the fetus; target SpO2 ≥95%",
+"Avoid systemic steroids",
+"Treat as for non-pregnant patients",
 "Avoid salbutamol",
-"Wait for obstetrician"
+"Wait for the obstetrician"
 ],
 "a": 1,
 "w": [
@@ -510,7 +510,7 @@ null,
 "Salbutamol is safe and first-line in pregnancy.",
 "Delays treatment. Hypoxia harms the fetus."
 ],
-"e": "Rosen's describes asthma in pregnancy. Undertreatment is a common error.",
+"e": "Rosen's describes asthma in pregnancy. Undertreatment is a common error. Key point: Treat as in non-pregnant patients (salbutamol, ipratropium, systemic steroids, magnesium); hypoxia is the greater risk to the fetus; target SpO2 ≥95%.",
 "p": [
 "Treat asthma in pregnancy fully."
 ],
@@ -531,8 +531,8 @@ null,
 "q": "A pregnant woman at 12 weeks has thyroid storm. What is the preferred thionamide?",
 "o": [
 "Carbimazole",
-"Propylthiouracil in the first trimester (carbimazole/methimazole teratogenic), then switch; plus beta-blocker, steroids, iodine after thionamide",
-"Delay treatment until second trimester",
+"Propylthiouracil",
+"Delay until the second trimester",
 "Radioactive iodine"
 ],
 "a": 1,
@@ -542,7 +542,7 @@ null,
 "Untreated thyroid storm is life-threatening to mother and fetus.",
 "Radioactive iodine is contraindicated in pregnancy."
 ],
-"e": "Rosen's describes thyroid disease in pregnancy.",
+"e": "Rosen's describes thyroid disease in pregnancy. Key point: Propylthiouracil in the first trimester (carbimazole/methimazole teratogenic), then switch; plus beta-blocker, steroids, iodine after thionamide.",
 "p": [
 "First trimester: PTU."
 ],
@@ -563,7 +563,7 @@ null,
 "q": "Which medication should be avoided throughout pregnancy because of fetal renal toxicity?",
 "o": [
 "Labetalol",
-"ACE inhibitors and ARBs (fetal renal dysgenesis, oligohydramnios, especially in 2nd and 3rd trimesters)",
+"ACE inhibitors and ARBs",
 "Nifedipine",
 "Methyldopa"
 ],
@@ -574,7 +574,7 @@ null,
 "Nifedipine is safe in pregnancy.",
 "Methyldopa is safe in pregnancy."
 ],
-"e": "Rosen's describes teratogenic drugs. Other examples include warfarin, valproate, isotretinoin and tetracyclines.",
+"e": "Rosen's describes teratogenic drugs. Other examples include warfarin, valproate, isotretinoin and tetracyclines. Key point: ACE inhibitors and ARBs (fetal renal dysgenesis, oligohydramnios, especially in 2nd and 3rd trimesters).",
 "p": [
 "No ACE inhibitors in pregnancy."
 ],
@@ -594,10 +594,10 @@ null,
 ],
 "q": "A breastfeeding mother needs analgesia. Which opioid is preferred to avoid infant toxicity?",
 "o": [
-"Codeine",
-"Short courses of oxycodone or morphine with monitoring (codeine avoided due to ultra-rapid metabolisers and infant deaths)",
-"Tramadol long term",
-"Pethidine"
+"Codeine–paracetamol",
+"Short courses of oxycodone",
+"Long-term tramadol",
+"IM pethidine"
 ],
 "a": 1,
 "w": [
@@ -606,7 +606,7 @@ null,
 "Long-term tramadol needs caution.",
 "Pethidine should be avoided."
 ],
-"e": "Rosen's describes drug therapy in lactation. Most drugs are compatible with breastfeeding.",
+"e": "Rosen's describes drug therapy in lactation. Most drugs are compatible with breastfeeding. Key point: Short courses of oxycodone or morphine with monitoring (codeine avoided due to ultra-rapid metabolisers and infant deaths).",
 "p": [
 "No codeine for breastfeeding mothers."
 ],

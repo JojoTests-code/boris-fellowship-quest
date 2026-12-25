@@ -12,9 +12,9 @@
 "q": "Which feature most suggests an organic (medical) cause of new psychosis?",
 "o": [
 "Auditory hallucinations in a 20-year-old",
-"New onset after age 40, visual hallucinations, fluctuating consciousness or abnormal vital signs",
-"Family history of schizophrenia",
-"Paranoid delusions"
+"Onset after 40 with visual hallucinations",
+"A family history of schizophrenia",
+"Fixed paranoid persecutory delusions"
 ],
 "a": 1,
 "w": [
@@ -42,10 +42,10 @@ null,
 ],
 "q": "A 30-year-old with known schizophrenia presents with relapse. History, vital signs and examination are normal. What is true about routine laboratory screening?",
 "o": [
-"Full panel including drug screen is mandatory",
-"Routine labs have low yield; investigations should be guided by history and examination",
-"CT brain for all",
-"Lumbar puncture"
+"A full panel including a drug screen is always mandatory",
+"Routine tests have low yield; be guided by findings",
+"CT brain for every relapse presentation",
+"A lumbar puncture to exclude encephalitis"
 ],
 "a": 1,
 "w": [
@@ -54,7 +54,7 @@ null,
 "Routine CT has very low yield without focal signs or atypical features.",
 "LP isn't indicated without features of CNS infection."
 ],
-"e": "ACEP clinical policy and multiple studies show low yield for routine labs in alert patients with known psychiatric illness and normal findings. A focused medical assessment is still required. Rosen's emphasises excluding medical causes clinically.",
+"e": "ACEP clinical policy and multiple studies show low yield for routine labs in alert patients with known psychiatric illness and normal findings. A focused medical assessment is still required. Rosen's emphasises excluding medical causes clinically. Key point: Routine labs have low yield; investigations should be guided by history and examination.",
 "p": [
 "'Medical clearance' is a clinical assessment, not a blood test."
 ],
@@ -74,10 +74,10 @@ null,
 ],
 "q": "Which feature is characteristic of acute mania?",
 "o": [
-"Psychomotor retardation",
-"Decreased need for sleep, pressured speech, grandiosity and risky behaviour",
-"Anhedonia",
-"Visual hallucinations only"
+"Psychomotor retardation and slowed speech",
+"Reduced need for sleep and pressured speech",
+"Anhedonia with early morning waking",
+"Visual hallucinations as the only feature"
 ],
 "a": 1,
 "w": [
@@ -86,7 +86,7 @@ null,
 "Anhedonia is a depressive feature.",
 "Suggests organic cause."
 ],
-"e": "Rosen's describes mania and its treatment (antipsychotics, mood stabilisers such as lithium or valproate). Exclude organic causes: stimulants, steroids, hyperthyroidism. Check lithium levels and renal function in known bipolar patients.",
+"e": "Rosen's describes mania and its treatment (antipsychotics, mood stabilisers such as lithium or valproate). Exclude organic causes: stimulants, steroids, hyperthyroidism. Check lithium levels and renal function in known bipolar patients. Key point: Decreased need for sleep, pressured speech, grandiosity and risky behaviour.",
 "p": [
 "Mania can be precipitated by antidepressants or steroids."
 ],
@@ -107,9 +107,9 @@ null,
 "q": "What is the key safety point when antidepressants are started in people under 25?",
 "o": [
 "Routine review at 3 months is sufficient",
-"Increased risk of suicidal thoughts early in treatment: close follow-up and safety planning",
-"They work within 24 hours",
-"Always combine with benzodiazepines"
+"Early increase in suicidal thoughts: close follow-up",
+"They work within 24 hours, so review tomorrow",
+"Always co-prescribe a benzodiazepine at first"
 ],
 "a": 1,
 "w": [
@@ -118,7 +118,7 @@ null,
 "Antidepressants take weeks to work.",
 "Routine benzodiazepine co-prescription isn't recommended."
 ],
-"e": "The TGA and FDA warn about increased suicidality in young people starting antidepressants. Close follow-up is required. Rosen's discusses suicide risk in mood disorders.",
+"e": "The TGA and FDA warn about increased suicidality in young people starting antidepressants. Close follow-up is required. Rosen's discusses suicide risk in mood disorders. Key point: Increased risk of suicidal thoughts early in treatment: close follow-up and safety planning.",
 "p": [
 "Energy may return before mood improves."
 ],
@@ -139,9 +139,9 @@ null,
 "q": "A 55-year-old presents with first-ever 'panic attack': chest tightness, dyspnoea and sweating. What is the approach?",
 "o": [
 "Diagnose panic disorder and discharge",
-"Exclude medical causes first: ACS, PE, arrhythmia, thyrotoxicosis, hypoglycaemia, drugs",
-"Give benzodiazepines and discharge",
-"Psychiatry referral only"
+"Exclude medical causes such as ACS and PE",
+"Give a benzodiazepine and discharge home",
+"Refer to psychiatry as the only step"
 ],
 "a": 1,
 "w": [
@@ -150,7 +150,7 @@ null,
 "Masking serious illness.",
 "A first 'panic attack' at 55 needs medical causes excluded first."
 ],
-"e": "Rosen's notes panic attacks mimic cardiac and respiratory disease. Panic disorder usually begins in young adulthood; late onset suggests a medical cause.",
+"e": "Rosen's notes panic attacks mimic cardiac and respiratory disease. Panic disorder usually begins in young adulthood; late onset suggests a medical cause. Key point: Exclude medical causes first: ACS, PE, arrhythmia, thyrotoxicosis, hypoglycaemia, drugs.",
 "p": [
 "First panic attack over 40: look for a medical cause."
 ],
@@ -169,10 +169,10 @@ null,
 ],
 "q": "Why shouldn't you use paper bag rebreathing for apparent hyperventilation?",
 "o": [
-"It's too slow",
-"It can cause hypoxia, and hyperventilation may be compensating for a serious problem (DKA, PE, salicylate toxicity, sepsis)",
-"It's uncomfortable",
-"It causes hypercapnia only"
+"It works too slowly to relieve symptoms",
+"It risks hypoxia and may mask a serious cause",
+"Patients find it uncomfortable and distressing",
+"It causes dangerous hypercapnia only"
 ],
 "a": 1,
 "w": [
@@ -181,7 +181,7 @@ null,
 "Discomfort isn't the main concern. Hypoxia and missed acidosis are.",
 "Hypoxia is the danger."
 ],
-"e": "Rosen's notes hyperventilation can be secondary to organic disease. Check SpO2 and a blood gas and look for metabolic acidosis before attributing symptoms to anxiety.",
+"e": "Rosen's notes hyperventilation can be secondary to organic disease. Check SpO2 and a blood gas and look for metabolic acidosis before attributing symptoms to anxiety. Key point: It can cause hypoxia, and hyperventilation may be compensating for a serious problem (DKA, PE, salicylate toxicity, sepsis).",
 "p": [
 "Tachypnoea is a compensation until proven otherwise."
 ],
@@ -200,10 +200,10 @@ null,
 ],
 "q": "A 25-year-old with recurrent panic attacks (medical causes excluded) asks for ongoing treatment. What is first-line?",
 "o": [
-"Long-term alprazolam",
-"Cognitive behavioural therapy and/or an SSRI, with GP follow-up",
-"Beta-blockers alone",
-"Antipsychotics"
+"Long-term regular alprazolam",
+"CBT and/or an SSRI, with GP follow-up",
+"A beta-blocker alone",
+"A low-dose antipsychotic"
 ],
 "a": 1,
 "w": [
@@ -233,10 +233,10 @@ null,
 ],
 "q": "A child has recurrent unexplained presentations with symptoms only witnessed by one parent. Investigations are normal. What is the concern?",
 "o": [
-"Normal parental anxiety",
-"Factitious disorder imposed on another (medical child abuse): child protection referral and paediatric input",
-"Rare disease",
-"Malingering"
+"Normal parental anxiety; reassure them",
+"Factitious disorder imposed on another",
+"An undiagnosed rare disease; test further",
+"Malingering by the child to avoid school"
 ],
 "a": 1,
 "w": [
@@ -245,7 +245,7 @@ null,
 "Consider, but don't miss abuse.",
 "Malingering is for external gain by the patient."
 ],
-"e": "Rosen's describes Munchausen syndrome by proxy. Australian clinicians have mandatory reporting obligations for suspected child abuse (state-based).",
+"e": "Rosen's describes Munchausen syndrome by proxy. Australian clinicians have mandatory reporting obligations for suspected child abuse (state-based). Key point: Factitious disorder imposed on another (medical child abuse): child protection referral and paediatric input.",
 "p": [
 "Symptoms that occur only when one carer is present: think abuse."
 ],
@@ -264,10 +264,10 @@ null,
 ],
 "q": "What distinguishes malingering from factitious disorder?",
 "o": [
-"Malingering is unconscious",
-"Malingering is intentional symptom production for external gain (money, drugs, avoiding duties); factitious disorder is intentional but for the sick role",
-"They're the same",
-"Factitious disorder is always for money"
+"Malingering is unconscious, whereas factitious disorder is intentional",
+"Malingering is for external gain; factitious disorder is to adopt the sick role",
+"They are the same condition under different names",
+"Factitious disorder is always motivated by financial gain"
 ],
 "a": 1,
 "w": [
@@ -276,7 +276,7 @@ null,
 "They differ in motivation. Malingering is for external gain, factitious disorder for the sick role.",
 "Not for external gain."
 ],
-"e": "Somatic symptom disorders are not intentional. Rosen's discusses all three. Avoid confrontation; document objectively.",
+"e": "Somatic symptom disorders are not intentional. Rosen's discusses all three. Avoid confrontation; document objectively. Key point: Malingering is intentional symptom production for external gain (money, drugs, avoiding duties); factitious disorder is intentional but for the sick role.",
 "p": [
 "Intentional + external gain = malingering."
 ],
@@ -295,10 +295,10 @@ null,
 ],
 "q": "Which intervention has evidence for reducing suicide after ED discharge?",
 "o": [
-"No-suicide contracts",
-"Collaborative safety planning, lethal means counselling, and rapid follow-up (e.g. aftercare within 7 days)",
-"Benzodiazepines",
-"Discharge without follow-up"
+"A written no-suicide contract",
+"Safety planning and rapid follow-up",
+"A short benzodiazepine prescription",
+"Discharge without follow-up if calm"
 ],
 "a": 1,
 "w": [
@@ -307,7 +307,7 @@ null,
 "Benzodiazepines may increase disinhibition and overdose risk.",
 "The period after discharge is high risk. Follow-up is essential."
 ],
-"e": "The period after ED discharge is high risk. Australian aftercare services (e.g. The Way Back Support Service) follow up after a suicide attempt. Rosen's discusses disposition and follow-up.",
+"e": "The period after ED discharge is high risk. Australian aftercare services (e.g. The Way Back Support Service) follow up after a suicide attempt. Rosen's discusses disposition and follow-up. Key point: Collaborative safety planning, lethal means counselling, and rapid follow-up (e.g. aftercare within 7 days).",
 "p": [
 "The week after discharge is the highest risk."
 ],
@@ -327,10 +327,10 @@ null,
 ],
 "q": "Which is a recognised risk factor for completed suicide?",
 "o": [
-"Female sex",
-"Male sex, previous attempt, access to lethal means, substance use, chronic illness, recent loss",
-"Young age alone",
-"Married status"
+"Female sex and young age",
+"Male sex and a previous attempt",
+"Young age as a single factor",
+"Being married with children"
 ],
 "a": 1,
 "w": [
@@ -339,7 +339,7 @@ null,
 "Young age alone isn't a strong independent risk factor.",
 "Being married is protective."
 ],
-"e": "Rosen's describes risk factors for suicide. In Australia, Aboriginal and Torres Strait Islander people, men, LGBTIQ+ people and rural residents have higher rates. A previous attempt is the strongest predictor.",
+"e": "Rosen's describes risk factors for suicide. In Australia, Aboriginal and Torres Strait Islander people, men, LGBTIQ+ people and rural residents have higher rates. A previous attempt is the strongest predictor. Key point: Male sex, previous attempt, access to lethal means, substance use, chronic illness, recent loss.",
 "p": [
 "Previous attempt is the strongest predictor."
 ],
@@ -361,7 +361,7 @@ null,
 "q": "Which tool structures a psychosocial assessment of an adolescent?",
 "o": [
 "CURB-65",
-"HEEADSSS (Home, Education/employment, Eating, Activities, Drugs, Sexuality, Suicide/depression, Safety)",
+"HEEADSSS",
 "GCS",
 "PERC"
 ],
@@ -372,7 +372,7 @@ null,
 "GCS measures consciousness.",
 "PERC is a PE rule-out tool."
 ],
-"e": "HEEADSSS helps engage young people and identify risk. Interview the adolescent alone for part of the consultation; explain confidentiality and its limits. Rosen's notes suicide risk in adolescents.",
+"e": "HEEADSSS helps engage young people and identify risk. Interview the adolescent alone for part of the consultation; explain confidentiality and its limits. Rosen's notes suicide risk in adolescents. Key point: HEEADSSS (Home, Education/employment, Eating, Activities, Drugs, Sexuality, Suicide/depression, Safety).",
 "p": [
 "See the adolescent alone."
 ],
@@ -393,10 +393,10 @@ null,
 ],
 "q": "Under Australian state Mental Health Acts, which is a core requirement for involuntary treatment?",
 "o": [
-"Patient disagrees with the doctor",
-"The person appears to have a mental illness, needs treatment to prevent serious harm (to self or others) or deterioration, and there's no less restrictive alternative",
-"Intoxication alone",
-"Patient lacks insurance"
+"The patient disagrees with the doctor's treatment advice",
+"Mental illness, serious risk, no less restrictive option",
+"Intoxication alone with alcohol or other drugs",
+"The patient lacks private health insurance cover"
 ],
 "a": 1,
 "w": [
@@ -405,7 +405,7 @@ null,
 "Intoxication alone isn't a mental illness.",
 "Insurance status is irrelevant."
 ],
-"e": "Each state's Act (e.g. NSW Mental Health Act 2007; Victoria's Mental Health and Wellbeing Act 2022) sets its own criteria, forms and timeframes. Principles: least restrictive option, review by psychiatrist, patient rights. Medical treatment for physical illness in someone lacking capacity uses guardianship or common law emergency principles, not the Mental Health Act.",
+"e": "Each state's Act (e.g. NSW Mental Health Act 2007; Victoria's Mental Health and Wellbeing Act 2022) sets its own criteria, forms and timeframes. Principles: least restrictive option, review by psychiatrist, patient rights. Medical treatment for physical illness in someone lacking capacity uses guardianship or common law emergency principles, not the Mental Health Act. Key point: The person appears to have a mental illness, needs treatment to prevent serious harm (to self or others) or deterioration, and there's no less restrictive alternative.",
 "p": [
 "Know your state's Act and forms."
 ],
@@ -426,10 +426,10 @@ null,
 ],
 "q": "What did the DORM II study show about droperidol for acute severe behavioural disturbance in ED?",
 "o": [
-"It caused frequent torsades",
-"IM droperidol (10 mg) was effective and safe, with QT prolongation rare and no torsades in the study",
-"It was ineffective",
-"It required ECG before every dose"
+"It caused frequent torsades de pointes",
+"IM droperidol 10 mg was effective and safe",
+"It was ineffective in most patients",
+"An ECG was needed before every dose"
 ],
 "a": 1,
 "w": [
@@ -438,7 +438,7 @@ null,
 "Most patients were sedated by 10 mg IM within about 10–20 minutes, with few needing extra doses.",
 "Not required before sedation."
 ],
-"e": "Calver et al. (Ann Emerg Med 2015) found droperidol effective and safe. Combinations with midazolam are faster (DORM). Monitor airway, SpO2 and ECG after sedation. Rosen's lists butyrophenones as agents for the combative patient.",
+"e": "Calver et al. (Ann Emerg Med 2015) found droperidol effective and safe. Combinations with midazolam are faster (DORM). Monitor airway, SpO2 and ECG after sedation. Rosen's lists butyrophenones as agents for the combative patient. Key point: IM droperidol (10 mg) was effective and safe, with QT prolongation rare and no torsades in the study.",
 "p": [
 "Sedated patients need continuous monitoring."
 ],
@@ -459,10 +459,10 @@ null,
 ],
 "q": "When is ketamine used for acute severe behavioural disturbance?",
 "o": [
-"First line for all",
-"For extreme agitation where rapid control is needed, especially prehospital or failed initial sedation, with airway monitoring and readiness for intubation",
-"Only after benzodiazepines and droperidol have both failed",
-"Oral only"
+"First-line for all patients with agitation",
+"Extreme agitation needing rapid control, with airway monitoring",
+"Only after benzodiazepines and droperidol both fail",
+"Orally, for moderate agitation"
 ],
 "a": 1,
 "w": [
@@ -471,7 +471,7 @@ null,
 "Ketamine can be first-line for extreme agitation where rapid control is needed.",
 "It is given IM or IV, not orally."
 ],
-"e": "Ketamine (e.g. 4–5 mg/kg IM) acts quickly but can cause laryngospasm, hypersalivation and emergence reactions. Monitoring is essential.",
+"e": "Ketamine (e.g. 4–5 mg/kg IM) acts quickly but can cause laryngospasm, hypersalivation and emergence reactions. Monitoring is essential. Key point: For extreme agitation where rapid control is needed, especially prehospital or failed initial sedation, with airway monitoring and readiness for intubation.",
 "p": [
 "Have airway equipment ready."
 ],
@@ -491,10 +491,10 @@ null,
 ],
 "q": "After IM haloperidol, a young man has painful neck twisting and an upward eye deviation. What is the treatment?",
 "o": [
-"More haloperidol",
-"Benztropine 1–2 mg IV/IM (or diphenhydramine)",
-"Flumazenil",
-"Dantrolene"
+"A further dose of haloperidol",
+"Benztropine 1–2 mg IV or IM",
+"Flumazenil 0.2 mg IV",
+"Dantrolene 1 mg/kg IV"
 ],
 "a": 1,
 "w": [
@@ -522,9 +522,9 @@ null,
 ],
 "q": "A patient on a new antipsychotic is pacing, restless and distressed. What is a key risk?",
 "o": [
-"Mistaking akathisia for worsening psychosis and giving more antipsychotic",
-"Malignant hyperthermia",
-"Hypoglycaemia",
+"Mistaking akathisia for worse psychosis",
+"Malignant hyperthermia from the drug",
+"Drug-induced hypoglycaemia",
 "Tardive dyskinesia within days"
 ],
 "a": 0,
@@ -534,7 +534,7 @@ null,
 "Hypoglycaemia isn't related.",
 "Tardive dyskinesia develops after months to years."
 ],
-"e": "Akathisia is an extrapyramidal side effect (Rosen's). Treat with a dose reduction, propranolol, a benzodiazepine or benztropine.",
+"e": "Akathisia is an extrapyramidal side effect (Rosen's). Treat with a dose reduction, propranolol, a benzodiazepine or benztropine. Key point: Mistaking akathisia for worsening psychosis and giving more antipsychotic.",
 "p": [
 "Restless after an antipsychotic? Think akathisia."
 ],
@@ -554,10 +554,10 @@ null,
 ],
 "q": "A methamphetamine user is paranoid, agitated, tachycardic and hyperthermic (39.5 °C). What is the first-line sedation?",
 "o": [
-"Haloperidol alone",
-"Benzodiazepines (e.g. diazepam or midazolam) titrated; add antipsychotic for persistent psychosis; active cooling",
+"Haloperidol alone, repeated as needed",
+"Titrated benzodiazepines, with active cooling",
 "Physical restraint only",
-"Beta-blocker"
+"IV metoprolol for the tachycardia"
 ],
 "a": 1,
 "w": [
@@ -566,7 +566,7 @@ null,
 "Worsens hyperthermia and acidosis.",
 "Unopposed alpha stimulation."
 ],
-"e": "Rosen's describes amphetamine toxicity. Check CK, creatinine, temperature and ECG. Psychosis may persist for days. Australia has high rates of methamphetamine-related ED presentations.",
+"e": "Rosen's describes amphetamine toxicity. Check CK, creatinine, temperature and ECG. Psychosis may persist for days. Australia has high rates of methamphetamine-related ED presentations. Key point: Benzodiazepines (e.g. diazepam or midazolam) titrated; add antipsychotic for persistent psychosis; active cooling.",
 "p": [
 "Treat the toxicity, then the psychosis."
 ],
@@ -585,10 +585,10 @@ null,
 ],
 "q": "What is the recommended approach to alcohol withdrawal?",
 "o": [
-"Fixed high-dose diazepam for all",
-"Symptom-triggered benzodiazepine dosing using a validated scale (e.g. CIWA-Ar or AWS), plus thiamine",
-"Antipsychotic monotherapy",
-"Alcohol infusion"
+"Fixed high-dose diazepam for all patients",
+"Symptom-triggered benzodiazepines and thiamine",
+"Antipsychotic monotherapy with haloperidol",
+"An IV alcohol infusion to prevent withdrawal"
 ],
 "a": 1,
 "w": [
@@ -597,7 +597,7 @@ null,
 "Lowers seizure threshold; not sufficient alone.",
 "Alcohol infusion isn't recommended."
 ],
-"e": "Rosen's describes alcohol withdrawal and benzodiazepine treatment. In severe liver disease, consider oxazepam or lorazepam (shorter acting, no active metabolites). Watch for seizures (6–48 h) and delirium tremens (48–96 h).",
+"e": "Rosen's describes alcohol withdrawal and benzodiazepine treatment. In severe liver disease, consider oxazepam or lorazepam (shorter acting, no active metabolites). Watch for seizures (6–48 h) and delirium tremens (48–96 h). Key point: Symptom-triggered benzodiazepine dosing using a validated scale (e.g. CIWA-Ar or AWS), plus thiamine.",
 "p": [
 "Thiamine for all."
 ],
@@ -647,10 +647,10 @@ null,
 ],
 "q": "A patient started on clozapine 3 weeks ago has fever, chest pain and tachycardia. What must be excluded?",
 "o": [
-"Anxiety",
-"Clozapine-induced myocarditis (troponin, CRP, ECG, echo); also check neutrophils",
-"Panic attack",
-"Dental abscess"
+"Generalised anxiety disorder",
+"Clozapine-induced myocarditis",
+"A panic attack with hyperventilation",
+"A dental abscess with bacteraemia"
 ],
 "a": 1,
 "w": [
@@ -659,7 +659,7 @@ null,
 "Panic doesn't explain fever.",
 "Doesn't explain chest pain and tachycardia."
 ],
-"e": "Clozapine risks (Rosen's):\n- Agranulocytosis\n- Myocarditis (often in the first 1–2 months)\n- Seizures\n- Severe constipation and ileus (can be fatal)\n- Hypersalivation\nDon't stop it abruptly without psychiatric input.",
+"e": "Clozapine risks (Rosen's):\n- Agranulocytosis\n- Myocarditis (often in the first 1–2 months)\n- Seizures\n- Severe constipation and ileus (can be fatal)\n- Hypersalivation\nDon't stop it abruptly without psychiatric input. Key point: Clozapine-induced myocarditis (troponin, CRP, ECG, echo); also check neutrophils.",
 "p": [
 "Clozapine + fever = check neutrophils and troponin."
 ],
@@ -678,10 +678,10 @@ null,
 ],
 "q": "A patient is mute, immobile and holds odd postures. What is a diagnostic and therapeutic test?",
 "o": [
-"Haloperidol IM",
-"Lorazepam challenge (e.g. 1–2 mg IV)",
-"Naloxone",
-"Physostigmine"
+"IM haloperidol",
+"A lorazepam challenge",
+"IV naloxone",
+"IV physostigmine"
 ],
 "a": 1,
 "w": [
@@ -709,10 +709,10 @@ null,
 ],
 "q": "Which finding in a patient with anorexia nervosa suggests medical instability needing admission?",
 "o": [
-"BMI 18",
-"Heart rate under 40 (adults) or under 50 (adolescents), postural hypotension, hypothermia, hypokalaemia or hypophosphataemia",
-"Mild anaemia",
-"Amenorrhoea alone"
+"A BMI of 18 kg/m²",
+"Heart rate under 40/min",
+"Mild normocytic anaemia",
+"Amenorrhoea for 6 months"
 ],
 "a": 1,
 "w": [
@@ -721,7 +721,7 @@ null,
 "Mild anaemia alone doesn't indicate instability.",
 "Common, not an admission criterion."
 ],
-"e": "RANZCP eating disorders guidelines list criteria for medical admission. Risk of refeeding syndrome: replace phosphate, monitor electrolytes. Consider involuntary treatment if life-threatening.",
+"e": "RANZCP eating disorders guidelines list criteria for medical admission. Risk of refeeding syndrome: replace phosphate, monitor electrolytes. Consider involuntary treatment if life-threatening. Key point: Heart rate under 40 (adults) or under 50 (adolescents), postural hypotension, hypothermia, hypokalaemia or hypophosphataemia.",
 "p": [
 "Normal bloods don't mean medical stability."
 ],
@@ -741,10 +741,10 @@ null,
 ],
 "q": "An elderly person with dementia is more agitated in the nursing home. What is the first step?",
 "o": [
-"Antipsychotic",
-"Look for delirium and causes: pain, infection, constipation, urinary retention, medications, environmental change",
-"Benzodiazepine",
-"Restraint"
+"Start a regular antipsychotic",
+"Look for delirium and treatable causes",
+"Give a benzodiazepine at night",
+"Use physical restraint"
 ],
 "a": 1,
 "w": [
@@ -753,7 +753,7 @@ null,
 "Worsens confusion and falls.",
 "Restraint is a last resort. Look for treatable causes first."
 ],
-"e": "Rosen's describes delirium superimposed on dementia. Non-pharmacological measures first. Antipsychotics are dangerous in Lewy body dementia and Parkinson's disease.",
+"e": "Rosen's describes delirium superimposed on dementia. Non-pharmacological measures first. Antipsychotics are dangerous in Lewy body dementia and Parkinson's disease. Key point: Look for delirium and causes: pain, infection, constipation, urinary retention, medications, environmental change.",
 "p": [
 "Agitation in dementia = look for pain and delirium."
 ],
@@ -774,7 +774,7 @@ null,
 "q": "Which type of delirium is most often missed?",
 "o": [
 "Hyperactive",
-"Hypoactive (quiet, withdrawn, drowsy)",
+"Hypoactive",
 "Mixed",
 "Alcohol withdrawal"
 ],
@@ -785,7 +785,7 @@ null,
 "Mixed delirium is less often missed.",
 "Alcohol withdrawal is usually obvious."
 ],
-"e": "Hypoactive delirium is common and carries a worse prognosis (Rosen's). Use a screening tool such as the 4AT or CAM.",
+"e": "Hypoactive delirium is common and carries a worse prognosis (Rosen's). Use a screening tool such as the 4AT or CAM. Key point: Hypoactive (quiet, withdrawn, drowsy).",
 "p": [
 "The quiet confused patient is at risk."
 ],
@@ -805,10 +805,10 @@ null,
 ],
 "q": "A woman 10 days postpartum has confusion, insomnia, and delusions about her baby. What is the management?",
 "o": [
-"Reassure: 'baby blues'",
-"Psychiatric emergency: ensure safety of mother and baby, exclude organic causes, urgent psychiatry (mother-baby unit)",
-"Outpatient GP review",
-"Discharge with partner"
+"Reassure: these are 'baby blues'",
+"Treat as a psychiatric emergency",
+"Outpatient GP review this week",
+"Discharge home with her partner"
 ],
 "a": 1,
 "w": [
@@ -817,7 +817,7 @@ null,
 "Postpartum psychosis is an emergency.",
 "Unsafe for mother and baby."
 ],
-"e": "Postpartum psychosis (Rosen's) has a high risk of suicide and infanticide. It's associated with bipolar disorder. Exclude thyroid disease, infection, eclampsia and sleep deprivation.",
+"e": "Postpartum psychosis (Rosen's) has a high risk of suicide and infanticide. It's associated with bipolar disorder. Exclude thyroid disease, infection, eclampsia and sleep deprivation. Key point: Psychiatric emergency: ensure safety of mother and baby, exclude organic causes, urgent psychiatry (mother-baby unit).",
 "p": [
 "Postpartum psychosis is an emergency."
 ],
@@ -836,10 +836,10 @@ null,
 ],
 "q": "A patient with borderline personality disorder presents in crisis after superficial self-harm. What is helpful?",
 "o": [
-"Long benzodiazepine prescription",
-"Calm, validating approach; brief psychosocial assessment; safety plan; link to their treating team or psychological therapy; brief admission only if specifically needed",
-"Punitive attitudes",
-"Discharge immediately without assessment as the injury is superficial"
+"A long benzodiazepine prescription",
+"A calm, validating approach with a safety plan",
+"A firm, punitive approach to deter repeat visits",
+"Discharge without assessment, as it's superficial"
 ],
 "a": 1,
 "w": [
@@ -848,7 +848,7 @@ null,
 "Punitive attitudes worsen outcomes.",
 "Self-harm needs psychosocial assessment."
 ],
-"e": "NHMRC Clinical Practice Guideline for the Management of BPD (2012). Psychological therapies (e.g. DBT) are effective. Use crisis plans if available.",
+"e": "NHMRC Clinical Practice Guideline for the Management of BPD (2012). Psychological therapies (e.g. DBT) are effective. Use crisis plans if available. Key point: Calm, validating approach; brief psychosocial assessment; safety plan; link to their treating team or psychological therapy; brief admission only if specifically needed.",
 "p": [
 "Validate distress; don't argue."
 ],
@@ -868,8 +868,8 @@ null,
 "q": "Which electrolyte pattern suggests recurrent self-induced vomiting?",
 "o": [
 "Hyperkalaemic metabolic acidosis",
-"Hypokalaemic, hypochloraemic metabolic alkalosis",
-"Hypercalcaemia",
+"Hypokalaemic, hypochloraemic alkalosis",
+"Isolated hypercalcaemia",
 "Hypernatraemia with acidosis"
 ],
 "a": 1,
@@ -899,10 +899,10 @@ null,
 ],
 "q": "What is a major risk of prone physical restraint?",
 "o": [
-"Hypoglycaemia",
-"Positional asphyxia and sudden death, especially with stimulant use and exertion",
-"Pressure areas only",
-"Prone restraint is safe if under 10 minutes"
+"Hypoglycaemia from exertion",
+"Positional asphyxia and sudden death",
+"Pressure injuries only",
+"None, if under 10 minutes"
 ],
 "a": 1,
 "w": [
@@ -911,7 +911,7 @@ null,
 "Pressure injury occurs but isn't what kills people. Restricted chest wall movement does.",
 "Sudden death can occur rapidly."
 ],
-"e": "Rosen's notes deaths during restraint. Minimise restraint time, avoid pressure on the chest or back, monitor continuously, and sedate early if needed.",
+"e": "Rosen's notes deaths during restraint. Minimise restraint time, avoid pressure on the chest or back, monitor continuously, and sedate early if needed. Key point: Positional asphyxia and sudden death, especially with stimulant use and exertion.",
 "p": [
 "Restraint is a bridge to sedation, not treatment."
 ],
@@ -931,10 +931,10 @@ null,
 ],
 "q": "Why should haloperidol be avoided in a patient with Lewy body dementia?",
 "o": [
-"It's ineffective",
-"Severe neuroleptic sensitivity reactions (rigidity, falls, NMS-like reactions) and increased mortality",
-"It causes hypoglycaemia",
-"It's too expensive"
+"It is ineffective for agitation",
+"Severe neuroleptic sensitivity reactions",
+"It causes severe hypoglycaemia",
+"It is too expensive to use"
 ],
 "a": 1,
 "w": [
@@ -943,7 +943,7 @@ null,
 "Haloperidol doesn't cause hypoglycaemia. The risk is a severe sensitivity reaction.",
 "Cost isn't the issue. It can cause irreversible deterioration or death in DLB."
 ],
-"e": "Patients with Lewy body dementia and Parkinson's disease are highly sensitive to dopamine antagonists. If essential, use low-dose quetiapine or a benzodiazepine with caution.",
+"e": "Patients with Lewy body dementia and Parkinson's disease are highly sensitive to dopamine antagonists. If essential, use low-dose quetiapine or a benzodiazepine with caution. Key point: Severe neuroleptic sensitivity reactions (rigidity, falls, NMS-like reactions) and increased mortality.",
 "p": [
 "Visual hallucinations + parkinsonism + fluctuations = Lewy body."
 ],
@@ -964,9 +964,9 @@ null,
 "q": "After a traumatic event, what is recommended for exposed people with acute distress?",
 "o": [
 "Mandatory single-session critical incident debriefing",
-"Psychological first aid: safety, comfort, practical support, connection, information; watchful waiting and referral if symptoms persist",
-"Benzodiazepines for all",
-"Mandatory formal psychological debriefing for all"
+"Psychological first aid and watchful waiting",
+"Benzodiazepines for all exposed people",
+"Mandatory formal debriefing for everyone"
 ],
 "a": 1,
 "w": [
@@ -975,7 +975,7 @@ null,
 "May impair recovery.",
 "Single-session debriefing may increase PTSD."
 ],
-"e": "Phoenix Australia Guidelines (2020) for PTSD recommend psychological first aid early and trauma-focused therapy for persistent symptoms.",
+"e": "Phoenix Australia Guidelines (2020) for PTSD recommend psychological first aid early and trauma-focused therapy for persistent symptoms. Key point: Psychological first aid: safety, comfort, practical support, connection, information; watchful waiting and referral if symptoms persist.",
 "p": [
 "Don't force people to tell their story immediately."
 ],
@@ -1025,10 +1025,10 @@ null,
 ],
 "q": "A patient has multiple ED visits for medically unexplained symptoms. What is the best approach?",
 "o": [
-"Extensive testing at each visit",
-"Acknowledge symptoms, focused assessment for new features, avoid unnecessary tests, coordinate care with a single GP and care plan",
+"Extensive testing at each visit to be thorough",
+"Acknowledge symptoms; one GP and a care plan",
 "Tell them it's all in their head",
-"Refuse treatment"
+"Refuse treatment to discourage visits"
 ],
 "a": 1,
 "w": [
@@ -1037,7 +1037,7 @@ null,
 "Dismissing symptoms damages rapport.",
 "Refusing treatment is unethical."
 ],
-"e": "Rosen's describes somatoform disorders. Remain vigilant: these patients still develop organic illness.",
+"e": "Rosen's describes somatoform disorders. Remain vigilant: these patients still develop organic illness. Key point: Acknowledge symptoms, focused assessment for new features, avoid unnecessary tests, coordinate care with a single GP and care plan.",
 "p": [
 "Frequent attenders still get sick."
 ],
@@ -1056,10 +1056,10 @@ null,
 ],
 "q": "An adolescent collapses while inhaling butane. What is the mechanism of 'sudden sniffing death'?",
 "o": [
-"Hypoglycaemia",
-"Myocardial sensitisation to catecholamines causing VF, often triggered by sudden exertion or fright",
-"Anaphylaxis",
-"Stroke"
+"Profound hypoglycaemia",
+"Catecholamine-sensitised VF",
+"Anaphylaxis to the propellant",
+"Haemorrhagic stroke"
 ],
 "a": 1,
 "w": [
@@ -1068,7 +1068,7 @@ null,
 "Not an allergic mechanism. Hydrocarbons sensitise the myocardium.",
 "Sudden sniffing death is an arrhythmia, not a cerebrovascular event."
 ],
-"e": "Rosen's describes hydrocarbon inhalants and arrhythmias. Avoid startling and catecholamines where possible; beta-blockers may be considered for refractory VF.",
+"e": "Rosen's describes hydrocarbon inhalants and arrhythmias. Avoid startling and catecholamines where possible; beta-blockers may be considered for refractory VF. Key point: Myocardial sensitisation to catecholamines causing VF, often triggered by sudden exertion or fright.",
 "p": [
 "Keep the patient calm."
 ],
@@ -1266,10 +1266,10 @@ null,
 ],
 "q": "A regular (every few hours) GHB user stops abruptly and becomes agitated and delirious. Why is this dangerous?",
 "o": [
-"It's mild",
-"GHB withdrawal resembles severe alcohol withdrawal: delirium, autonomic instability and seizures; treat with high-dose benzodiazepines (or baclofen)",
-"No withdrawal syndrome exists",
-"Treat with naloxone"
+"It is mild and resolves within hours",
+"It resembles severe alcohol withdrawal",
+"No withdrawal syndrome exists for GHB",
+"It should be treated with naloxone"
 ],
 "a": 1,
 "w": [
@@ -1278,7 +1278,7 @@ null,
 "There is a withdrawal syndrome.",
 "Naloxone is not effective."
 ],
-"e": "GHB acts on GABA-B receptors. Withdrawal can be rapid in onset and severe. Rosen's describes GHB as a drug of abuse.",
+"e": "GHB acts on GABA-B receptors. Withdrawal can be rapid in onset and severe. Rosen's describes GHB as a drug of abuse. Key point: GHB withdrawal resembles severe alcohol withdrawal: delirium, autonomic instability and seizures; treat with high-dose benzodiazepines (or baclofen).",
 "p": [
 "Ask about dosing frequency."
 ],
@@ -1300,9 +1300,9 @@ null,
 "q": "A patient expresses suicidal thoughts while intoxicated with alcohol. What is appropriate?",
 "o": [
 "Discharge once they say they're no longer suicidal",
-"Keep them safe, re-assess suicidality once clinically sober (not by an arbitrary breath alcohol level), and arrange mental health review",
-"Admit to psychiatry immediately",
-"Ignore while drunk"
+"Keep them safe and reassess once clinically sober",
+"Admit to psychiatry immediately while intoxicated",
+"Ignore the statements while they are drunk"
 ],
 "a": 1,
 "w": [
@@ -1311,7 +1311,7 @@ null,
 "Premature. Reassess once sober.",
 "Statements while intoxicated must be taken seriously. Keep them safe and reassess when sober."
 ],
-"e": "Intoxication increases impulsivity. Use a clinical sobriety assessment rather than a specific BAC level. Use duty of care or Mental Health Act powers as appropriate.",
+"e": "Intoxication increases impulsivity. Use a clinical sobriety assessment rather than a specific BAC level. Use duty of care or Mental Health Act powers as appropriate. Key point: Keep them safe, re-assess suicidality once clinically sober (not by an arbitrary breath alcohol level), and arrange mental health review.",
 "p": [
 "Reassess when sober."
 ],
@@ -1332,9 +1332,9 @@ null,
 "q": "A patient revived with naloxone after a heroin overdose wants to leave after 1 hour of observation. They're alert with normal vitals. What harm reduction measure should be offered?",
 "o": [
 "Discharge with no further intervention",
-"Take-home naloxone, overdose education, and referral to opioid treatment (e.g. buprenorphine)",
-"Prescription for codeine",
-"Benzodiazepines"
+"Take-home naloxone, education and treatment referral",
+"A prescription for codeine for withdrawal",
+"A benzodiazepine for withdrawal symptoms"
 ],
 "a": 1,
 "w": [
@@ -1364,10 +1364,10 @@ null,
 ],
 "q": "A patient with suspected meningitis wants to leave. They have capacity. What is appropriate?",
 "o": [
-"Restrain them",
-"Respect their decision after explaining risks, offer alternatives (oral antibiotics, return precautions), document capacity assessment and discussion",
-"Call police",
-"Sedate them"
+"Restrain them and start IV antibiotics now",
+"Respect the decision, explain risks, document",
+"Call the police to keep them in the ED",
+"Sedate them so treatment can be given"
 ],
 "a": 1,
 "w": [
@@ -1376,7 +1376,7 @@ null,
 "Police involvement is not appropriate.",
 "Sedating a patient with capacity is unlawful."
 ],
-"e": "Patients with capacity can refuse treatment. Capacity is decision-specific: understand, retain, weigh, communicate. If lacking capacity and at serious risk, use duty of care, guardianship or emergency principles.",
+"e": "Patients with capacity can refuse treatment. Capacity is decision-specific: understand, retain, weigh, communicate. If lacking capacity and at serious risk, use duty of care, guardianship or emergency principles. Key point: Respect their decision after explaining risks, offer alternatives (oral antibiotics, return precautions), document capacity assessment and discussion.",
 "p": [
 "Harm reduction applies to discharge against advice too."
 ],

@@ -12,9 +12,9 @@
 "q": "A frail aged-care resident has massive abdominal distension and a 'coffee bean' sign on X-ray. No peritonism. What is the management?",
 "o": [
 "Immediate laparotomy",
-"Endoscopic (flexible sigmoidoscopic) decompression with a rectal tube, then planned discussion of elective sigmoid resection (high recurrence); surgery if ischaemia/perforation",
-"Oral laxatives",
-"Barium enema"
+"Endoscopic decompression",
+"Oral laxatives and fluids",
+"A barium enema"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Dangerous with obstruction.",
 "Not therapeutic and risks perforation."
 ],
-"e": "Rosen's describes sigmoid volvulus, which is most common in older, institutionalised and constipated patients.",
+"e": "Rosen's describes sigmoid volvulus, which is most common in older, institutionalised and constipated patients. Key point: Endoscopic (flexible sigmoidoscopic) decompression with a rectal tube, then planned discussion of elective sigmoid resection (high recurrence); surgery if ischaemia/perforation.",
 "p": [
 "Coffee bean in an aged-care resident = scope and decompress."
 ],
@@ -44,8 +44,8 @@ null,
 "q": "A patient with ulcerative colitis has fever, tachycardia, abdominal distension and a transverse colon of 7 cm on X-ray. What is the management?",
 "o": [
 "Loperamide and discharge",
-"Toxic megacolon: resuscitation, IV corticosteroids, stop antimotility/anticholinergic/opioid drugs, exclude C. difficile and CMV, broad-spectrum antibiotics, early colorectal surgery (colectomy if no improvement within 24–72 hours or perforation)",
-"Colonoscopy",
+"Toxic megacolon: IV steroids",
+"Urgent full colonoscopy",
 "Oral mesalazine only"
 ],
 "a": 1,
@@ -55,7 +55,7 @@ null,
 "Risk of perforation.",
 "Toxic megacolon needs IV steroids and surgical review."
 ],
-"e": "Rosen's describes toxic megacolon as a complication of colitis.",
+"e": "Rosen's describes toxic megacolon as a complication of colitis. Key point: Toxic megacolon: resuscitation, IV corticosteroids, stop antimotility/anticholinergic/opioid drugs, exclude C. difficile and CMV, broad-spectrum antibiotics, early colorectal surgery (colectomy if no improvement within 24–72 hours or perforation).",
 "p": [
 "Colitis + colon over 6 cm + toxic = surgeons early."
 ],
@@ -75,10 +75,10 @@ null,
 ],
 "q": "A diabetic man has perineal pain out of proportion, scrotal swelling, crepitus and fever. What is the management?",
 "o": [
-"Oral antibiotics",
-"Fournier gangrene (necrotising fasciitis): resuscitation, IV broad-spectrum antibiotics (e.g. meropenem/piperacillin–tazobactam + clindamycin ± vancomycin), and emergency surgical debridement",
+"Oral antibiotics and review",
+"Fournier gangrene: debridement",
 "Ultrasound and outpatient review",
-"Analgesia only"
+"Analgesia and sitz baths only"
 ],
 "a": 1,
 "w": [
@@ -87,7 +87,7 @@ null,
 "Delay increases mortality.",
 "Fournier gangrene progresses rapidly. Mortality rises with every hour of delay."
 ],
-"e": "Rosen's describes Fournier gangrene. Surgical debridement is the definitive treatment.",
+"e": "Rosen's describes Fournier gangrene. Surgical debridement is the definitive treatment. Key point: Fournier gangrene (necrotising fasciitis): resuscitation, IV broad-spectrum antibiotics (e.g. meropenem/piperacillin–tazobactam + clindamycin ± vancomycin), and emergency surgical debridement.",
 "p": [
 "Perineal pain out of proportion + crepitus = debride now."
 ],
@@ -107,9 +107,9 @@ null,
 ],
 "q": "A patient has a very painful thrombosed external haemorrhoid for 36 hours. What is the best management?",
 "o": [
-"Topical steroid only",
-"Within about 72 hours: excision of the thrombosed haemorrhoid under local anaesthetic (better pain relief and lower recurrence than incision alone); after 72 hours conservative care",
-"Rubber band ligation",
+"Topical steroid cream only",
+"Excision under local anaesthetic",
+"Rubber band ligation in ED",
 "Incision and drainage only"
 ],
 "a": 1,
@@ -119,7 +119,7 @@ null,
 "For internal haemorrhoids only. Banding an external one is very painful.",
 "Higher recurrence than excision."
 ],
-"e": "Rosen's describes thrombosed external haemorrhoids.",
+"e": "Rosen's describes thrombosed external haemorrhoids. Key point: Within about 72 hours: excision of the thrombosed haemorrhoid under local anaesthetic (better pain relief and lower recurrence than incision alone); after 72 hours conservative care.",
 "p": [
 "Under 72 hours: excise. After that: conservative care."
 ],
@@ -140,9 +140,9 @@ null,
 "q": "After catheterisation for chronic retention (residual 2.2 L), a patient passes 400 mL/h of urine with rising creatinine. What is the concern and management?",
 "o": [
 "Normal; discharge",
-"Post-obstructive diuresis: admit, monitor urine output, electrolytes and volume status; replace a fraction of losses (e.g. half) with isotonic fluid to avoid perpetuating diuresis; watch Na, K, Mg",
+"Post-obstructive diuresis",
 "Clamp the catheter",
-"Furosemide"
+"Give IV furosemide"
 ],
 "a": 1,
 "w": [
@@ -151,7 +151,7 @@ null,
 "Intermittent clamping is not supported.",
 "Worsens volume loss."
 ],
-"e": "Rosen's describes urinary retention and post-obstructive diuresis.",
+"e": "Rosen's describes urinary retention and post-obstructive diuresis. Key point: Post-obstructive diuresis: admit, monitor urine output, electrolytes and volume status; replace a fraction of losses (e.g. half) with isotonic fluid to avoid perpetuating diuresis; watch Na, K, Mg.",
 "p": [
 "Big residual + polyuria after the catheter = admit and replace part of the losses."
 ],
@@ -171,10 +171,10 @@ null,
 ],
 "q": "A 30-year-old has 3 days of gradually increasing testicular pain, dysuria and a tender epididymis. Doppler shows increased flow. What is the management?",
 "o": [
-"Urgent exploration",
-"Epididymo-orchitis: in sexually active men under 35, ceftriaxone plus doxycycline (STI cover); older men or insertive anal sex: cover enteric organisms; NAAT, urine culture; review if not improving",
+"Urgent scrotal exploration",
+"Epididymo-orchitis: treat for STI",
 "Discharge without antibiotics",
-"IV vancomycin"
+"IV vancomycin and admit"
 ],
 "a": 1,
 "w": [
@@ -183,7 +183,7 @@ null,
 "Untreated epididymitis risks abscess and infertility, and partners need treatment.",
 "Vancomycin doesn't cover chlamydia or gonorrhoea."
 ],
-"e": "Rosen's describes epididymitis and distinguishes it from torsion.",
+"e": "Rosen's describes epididymitis and distinguishes it from torsion. Key point: Epididymo-orchitis: in sexually active men under 35, ceftriaxone plus doxycycline (STI cover); older men or insertive anal sex: cover enteric organisms; NAAT, urine culture; review if not improving.",
 "p": [
 "Gradual pain + increased flow = epididymitis. Cover STIs."
 ],
@@ -205,7 +205,7 @@ null,
 "q": "Seizures persist after two doses of benzodiazepine. What did the ESETT and ConSEPT/EcLiPSE trials show about second-line agents?",
 "o": [
 "Phenytoin is clearly superior",
-"Levetiracetam, fosphenytoin/phenytoin and valproate have similar efficacy (about 50% seizure cessation); choose by patient factors (e.g. avoid valproate in pregnancy/liver disease, phenytoin in cardiac conduction disease)",
+"The three agents have similar efficacy",
 "Valproate is harmful in all",
 "Propofol should be second-line"
 ],
@@ -216,7 +216,7 @@ null,
 "Not for all patients.",
 "Third-line, with intubation."
 ],
-"e": "Rosen's describes status epilepticus management. ConSEPT (ANZ paediatric) and ESETT support these choices.",
+"e": "Rosen's describes status epilepticus management. ConSEPT (ANZ paediatric) and ESETT support these choices. Key point: Levetiracetam, fosphenytoin/phenytoin and valproate have similar efficacy (about 50% seizure cessation); choose by patient factors (e.g. avoid valproate in pregnancy/liver disease, phenytoin in cardiac conduction disease).",
 "p": [
 "Second-line agents are equivalent. Choose by the patient."
 ],
@@ -238,7 +238,7 @@ null,
 "q": "After repair of a thoracoabdominal aortic aneurysm, a patient has paraplegia and loss of pain and temperature sensation below T10, but preserved vibration and proprioception. What is the likely diagnosis?",
 "o": [
 "Central cord syndrome",
-"Anterior cord syndrome (anterior spinal artery territory infarction)",
+"Anterior cord syndrome",
 "Brown-Séquard syndrome",
 "Cauda equina syndrome"
 ],
@@ -269,8 +269,8 @@ null,
 ],
 "q": "A patient has 2 days of bilateral leg weakness, a sensory level at T8 and urinary retention. MRI excludes compression. What is the next step?",
 "o": [
-"Discharge with outpatient neurology review",
-"Consider transverse myelitis: LP, MRI brain (MS, NMO), aquaporin-4/MOG antibodies, high-dose IV methylprednisolone with neurology input; plasma exchange if refractory",
+"Discharge with outpatient neurology",
+"Consider transverse myelitis: MRI and LP",
 "Oral prednisolone 5 mg",
 "Physiotherapy only"
 ],
@@ -281,7 +281,7 @@ null,
 "Low-dose oral steroids are inadequate. High-dose IV methylprednisolone is used.",
 "Rehabilitation matters, but acute myelitis needs diagnosis and immunotherapy first."
 ],
-"e": "Rosen's describes transverse myelitis. Compression must be excluded first.",
+"e": "Rosen's describes transverse myelitis. Compression must be excluded first. Key point: Consider transverse myelitis: LP, MRI brain (MS, NMO), aquaporin-4/MOG antibodies, high-dose IV methylprednisolone with neurology input; plasma exchange if refractory.",
 "p": [
 "Sensory level + normal compression imaging = myelitis."
 ],
@@ -301,9 +301,9 @@ null,
 ],
 "q": "When should dexamethasone be given in suspected bacterial meningitis in adults?",
 "o": [
-"After antibiotics, only if pneumococcus is confirmed",
-"Before or with the first antibiotic dose (0.15 mg/kg IV 6-hourly for 4 days), reducing mortality and hearing loss in pneumococcal meningitis; stop if non-pneumococcal/not bacterial",
-"Never; steroids worsen bacterial infection",
+"After antibiotics, if pneumococcus confirmed",
+"Before or with the first antibiotic dose",
+"Never; steroids worsen infection",
 "Only in children"
 ],
 "a": 1,
@@ -313,7 +313,7 @@ null,
 "Supported by de Gans (NEJM 2002).",
 "Also used in adults."
 ],
-"e": "Rosen's describes adjunctive steroids.",
+"e": "Rosen's describes adjunctive steroids. Key point: Before or with the first antibiotic dose (0.15 mg/kg IV 6-hourly for 4 days), reducing mortality and hearing loss in pneumococcal meningitis; stop if non-pneumococcal/not bacterial.",
 "p": [
 "Dexamethasone with or before the first antibiotic dose."
 ],
@@ -334,9 +334,9 @@ null,
 ],
 "q": "A 28-year-old on the oral contraceptive pill has acute dyspnoea, tachycardia and paraesthesia, labelled 'panic attack' by triage. SpO2 95%. What is the approach?",
 "o": [
-"Breathing into a paper bag",
-"Do not attribute to anxiety until PE and other causes are considered: risk assessment (Wells/PERC), D-dimer or CTPA as indicated, ECG; hyperventilation can mask hypoxaemia",
-"Benzodiazepine and discharge",
+"Breathe into a paper bag",
+"Consider PE and other causes first",
+"A benzodiazepine and discharge",
 "Psychiatry referral"
 ],
 "a": 1,
@@ -346,7 +346,7 @@ null,
 "Sedating and discharging a possible PE is dangerous.",
 "Psychiatric referral is premature before medical causes are excluded."
 ],
-"e": "Rosen's warns against diagnosing anxiety before organic causes are excluded.",
+"e": "Rosen's warns against diagnosing anxiety before organic causes are excluded. Key point: Do not attribute to anxiety until PE and other causes are considered: risk assessment (Wells/PERC), D-dimer or CTPA as indicated, ECG; hyperventilation can mask hypoxaemia.",
 "p": [
 "Panic on the pill? Rule out PE first."
 ],
@@ -366,8 +366,8 @@ null,
 ],
 "q": "What is the appropriate role of benzodiazepines for acute anxiety in the ED?",
 "o": [
-"Long-term prescription on discharge",
-"Short-term use for severe distress only, avoiding discharge prescriptions where possible; refer for CBT and SSRI treatment",
+"A long-term discharge prescription",
+"Short-term, for severe distress only",
 "Never, in any situation",
 "High-dose IV"
 ],
@@ -378,7 +378,7 @@ null,
 "Occasionally appropriate.",
 "High-dose IV benzodiazepines aren't needed for anxiety and risk respiratory depression."
 ],
-"e": "Rosen's describes anxiety treatment.",
+"e": "Rosen's describes anxiety treatment. Key point: Short-term use for severe distress only, avoiding discharge prescriptions where possible; refer for CBT and SSRI treatment.",
 "p": [
 "Benzos short-term only. CBT and an SSRI for the long term."
 ],
@@ -399,9 +399,9 @@ null,
 "q": "How is septic bursitis distinguished from non-infectious bursitis?",
 "o": [
 "By the size of the swelling",
-"Bursal aspirate Gram stain/culture, WBC count (often >5,000–20,000 cells/µL suggests infection), and crystals; clinical warmth, erythema, cellulitis and fever favour infection",
-"By X-ray",
-"By CRP alone"
+"Bursal aspirate Gram stain and culture",
+"By a plain X-ray of the elbow",
+"By the CRP level alone"
 ],
 "a": 1,
 "w": [
@@ -410,7 +410,7 @@ null,
 "X-ray doesn't differentiate septic from aseptic bursitis.",
 "CRP is non-specific and may be normal."
 ],
-"e": "Rosen's describes the aspiration of bursitis.",
+"e": "Rosen's describes the aspiration of bursitis. Key point: Bursal aspirate Gram stain/culture, WBC count (often >5,000–20,000 cells/µL suggests infection), and crystals; clinical warmth, erythema, cellulitis and fever favour infection.",
 "p": [
 "Aspirate the bursa to decide."
 ],
@@ -430,10 +430,10 @@ null,
 ],
 "q": "What does evidence show about corticosteroid injection for lateral epicondylalgia?",
 "o": [
-"Long-term cure",
-"Short-term pain relief but worse outcomes and higher recurrence at 1 year than physiotherapy or wait-and-see (Coombes, JAMA 2013)",
+"A long-term cure in most",
+"Short-term relief, worse long-term",
 "No effect at any time point",
-"Better than surgery"
+"Better results than surgery"
 ],
 "a": 1,
 "w": [
@@ -442,7 +442,7 @@ null,
 "There is a short-term effect.",
 "Surgery wasn't compared in the trial."
 ],
-"e": "Rosen's describes tendinopathy. The Australian RCT (Coombes) showed long-term harm from steroid injection.",
+"e": "Rosen's describes tendinopathy. The Australian RCT (Coombes) showed long-term harm from steroid injection. Key point: Short-term pain relief but worse outcomes and higher recurrence at 1 year than physiotherapy or wait-and-see (Coombes, JAMA 2013).",
 "p": [
 "Tennis elbow: steroids help now and hurt later."
 ],
@@ -463,8 +463,8 @@ null,
 ],
 "q": "A patient with fever, cough, conjunctivitis and a maculopapular rash starting on the face attended a crowded ED waiting room. What is required?",
 "o": [
-"Standard precautions and routine discharge",
-"Airborne isolation, notify public health immediately, PCR testing; contact tracing with post-exposure MMR within 72 hours or normal immunoglobulin within 6 days for susceptible contacts (infants, pregnant, immunocompromised)",
+"Standard precautions and discharge",
+"Airborne isolation and notify public health",
 "Droplet precautions only",
 "Empirical antibiotics for scarlet fever"
 ],
@@ -475,7 +475,7 @@ null,
 "Insufficient, as measles is airborne.",
 "The coryzal prodrome with a rash starting on the face is measles. Antibiotics don't help, and the airborne risk remains."
 ],
-"e": "Rosen's describes measles. Koplik spots are pathognomonic.",
+"e": "Rosen's describes measles. Koplik spots are pathognomonic. Key point: Airborne isolation, notify public health immediately, PCR testing; contact tracing with post-exposure MMR within 72 hours or normal immunoglobulin within 6 days for susceptible contacts (infants, pregnant, immunocompromised).",
 "p": [
 "Measles: airborne isolation and notify now."
 ],
@@ -497,9 +497,9 @@ null,
 "q": "A non-immune pregnant woman at 20 weeks had close contact with chickenpox 3 days ago. What is the management?",
 "o": [
 "No action unless she develops a rash",
-"Zoster immunoglobulin (or post-exposure valaciclovir as an alternative where VZIG unavailable) within 10 days of exposure; if varicella develops, oral aciclovir/valaciclovir within 24 hours of rash, and IV if pneumonia",
-"Live vaccine",
-"Oral aciclovir started immediately for 7 days, without VZIG"
+"Zoster immunoglobulin (or valaciclovir)",
+"A live varicella vaccine",
+"Oral aciclovir for 7 days, without VZIG"
 ],
 "a": 1,
 "w": [
@@ -508,7 +508,7 @@ null,
 "Contraindicated in pregnancy.",
 "Post-exposure antivirals are an alternative only when VZIG is unavailable, and are usually started at day 7–10."
 ],
-"e": "Rosen's describes varicella. The Australian Immunisation Handbook guides use of VZIG.",
+"e": "Rosen's describes varicella. The Australian Immunisation Handbook guides use of VZIG. Key point: Zoster immunoglobulin (or post-exposure valaciclovir as an alternative where VZIG unavailable) within 10 days of exposure; if varicella develops, oral aciclovir/valaciclovir within 24 hours of rash, and IV if pneumonia.",
 "p": [
 "Non-immune pregnant contact: VZIG within 10 days."
 ],
@@ -529,10 +529,10 @@ null,
 ],
 "q": "A patient with a hip replacement 18 months ago has new pain and fever. What should be avoided in the ED?",
 "o": [
-"Blood cultures",
-"Empirical antibiotics before joint aspiration (unless septic), and aspirating the prosthetic joint in the ED; refer to orthopaedics for aspiration in sterile conditions",
-"Inflammatory markers",
-"Analgesia"
+"Taking blood cultures",
+"Antibiotics before aspiration",
+"Checking inflammatory markers",
+"Giving analgesia"
 ],
 "a": 1,
 "w": [
@@ -541,7 +541,7 @@ null,
 "Inflammatory markers help assessment.",
 "Analgesia is appropriate."
 ],
-"e": "Rosen's describes prosthetic joint infection. Culture yield drops after antibiotics.",
+"e": "Rosen's describes prosthetic joint infection. Culture yield drops after antibiotics. Key point: Empirical antibiotics before joint aspiration (unless septic), and aspirating the prosthetic joint in the ED; refer to orthopaedics for aspiration in sterile conditions.",
 "p": [
 "Prosthetic joint infection: no antibiotics before orthopaedic aspiration unless septic."
 ],
@@ -562,8 +562,8 @@ null,
 "q": "What is the central principle of the Australian approach to the poisoned patient?",
 "o": [
 "Universal antidotes for all",
-"Structured risk assessment (agent, dose, time, clinical features, patient factors) to predict course and guide decontamination, enhanced elimination, antidotes and disposition; plus resuscitation, screening tests (ECG, paracetamol level, BGL)",
-"Comprehensive urine drug screen for all",
+"A structured risk assessment",
+"Urine drug screen for all",
 "Gastric lavage for all"
 ],
 "a": 1,
@@ -573,7 +573,7 @@ null,
 "Rarely changes management.",
 "Lavage is rarely indicated and has risks."
 ],
-"e": "Rosen's describes the general approach to poisoning. Australian toxicology services emphasise risk assessment.",
+"e": "Rosen's describes the general approach to poisoning. Australian toxicology services emphasise risk assessment. Key point: Structured risk assessment (agent, dose, time, clinical features, patient factors) to predict course and guide decontamination, enhanced elimination, antidotes and disposition; plus resuscitation, screening tests (ECG, paracetamol level, BGL).",
 "p": [
 "Toxicology: risk-assess, then act."
 ],
@@ -595,9 +595,9 @@ null,
 "q": "When is single-dose activated charcoal most appropriate?",
 "o": [
 "All overdoses at any time",
-"Within 1–2 hours (longer for sustained-release or anticholinergic agents) of a potentially toxic ingestion of a charcoal-adsorbed agent, in a patient with a protected or intact airway",
+"Within 1–2 hours of a toxic ingestion",
 "For iron, lithium, alcohol or caustics",
-"For drowsy patients without airway protection"
+"For drowsy patients with unprotected airways"
 ],
 "a": 1,
 "w": [
@@ -606,7 +606,7 @@ null,
 "Iron, lithium, alcohols and caustics aren't adsorbed by charcoal.",
 "Charcoal without airway protection risks aspiration pneumonitis."
 ],
-"e": "Rosen's describes charcoal and its limitations.",
+"e": "Rosen's describes charcoal and its limitations. Key point: Within 1–2 hours (longer for sustained-release or anticholinergic agents) of a potentially toxic ingestion of a charcoal-adsorbed agent, in a patient with a protected or intact airway.",
 "p": [
 "Charcoal: early, for something that binds, with a safe airway."
 ],
@@ -627,8 +627,8 @@ null,
 "q": "A fire victim has GCS 8, hypotension and lactate 12 mmol/L. COHb is 15%. What treatment should be considered?",
 "o": [
 "Hyperbaric oxygen only",
-"Empirical hydroxocobalamin (5 g IV) for suspected cyanide toxicity (lactate >8–10 in smoke inhalation is suggestive), plus 100% oxygen and airway protection",
-"Sodium nitrite in all",
+"Hydroxocobalamin 5 g IV",
+"Sodium nitrite for all",
 "Methylene blue"
 ],
 "a": 1,
@@ -638,7 +638,7 @@ null,
 "Nitrites cause methaemoglobinaemia, which worsens oxygen delivery in CO poisoning.",
 "Methylene blue treats methaemoglobinaemia, not cyanide."
 ],
-"e": "Rosen's describes cyanide in smoke inhalation. Hydroxocobalamin is safe and turns urine red.",
+"e": "Rosen's describes cyanide in smoke inhalation. Hydroxocobalamin is safe and turns urine red. Key point: Empirical hydroxocobalamin (5 g IV) for suspected cyanide toxicity (lactate >8–10 in smoke inhalation is suggestive), plus 100% oxygen and airway protection.",
 "p": [
 "Smoke + high lactate + shock = hydroxocobalamin."
 ],
@@ -659,9 +659,9 @@ null,
 "q": "Which patient with CO poisoning is most often considered for hyperbaric oxygen?",
 "o": [
 "Mild headache with COHb 8%",
-"Loss of consciousness, neurological deficits, COHb >25%, pregnancy (COHb >15% or fetal distress), or cardiac ischaemia; evidence is mixed (Weaver 2002 positive, others negative); discuss with hyperbaric unit",
-"All patients",
-"No patients; HBOT is never indicated"
+"Loss of consciousness or pregnancy",
+"Every exposed patient",
+"None; it is never indicated"
 ],
 "a": 1,
 "w": [
@@ -670,7 +670,7 @@ null,
 "HBOT for all is not justified, and transfer carries risks.",
 "Some benefit is suggested."
 ],
-"e": "Rosen's describes hyperbaric oxygen in CO poisoning.",
+"e": "Rosen's describes hyperbaric oxygen in CO poisoning. Key point: Loss of consciousness, neurological deficits, COHb >25%, pregnancy (COHb >15% or fetal distress), or cardiac ischaemia; evidence is mixed (Weaver 2002 positive, others negative); discuss with hyperbaric unit.",
 "p": [
 "Severe CO: discuss HBOT."
 ],
@@ -693,9 +693,9 @@ null,
 "q": "A child with croup-like illness becomes toxic with high fever and stridor, and doesn't respond to adrenaline. What is suspected?",
 "o": [
 "Viral croup",
-"Bacterial tracheitis (often S. aureus): airway management in theatre (intubation, bronchoscopy), IV antibiotics",
-"Asthma",
-"Foreign body only"
+"Bacterial tracheitis",
+"Acute asthma",
+"An inhaled foreign body"
 ],
 "a": 1,
 "w": [
@@ -704,7 +704,7 @@ null,
 "Asthma causes wheeze, not stridor with toxicity.",
 "Possible, but toxicity suggests tracheitis."
 ],
-"e": "Rosen's describes bacterial tracheitis.",
+"e": "Rosen's describes bacterial tracheitis. Key point: Bacterial tracheitis (often S. aureus): airway management in theatre (intubation, bronchoscopy), IV antibiotics.",
 "p": [
 "Toxic croup that doesn't respond = bacterial tracheitis."
 ],
@@ -724,9 +724,9 @@ null,
 ],
 "q": "A child had bloody diarrhoea a week ago and is now pale, oliguric and drowsy. What is likely and what is the management?",
 "o": [
-"Dehydration; IV fluids and discharge",
-"HUS: FBC, blood film (schistocytes), platelets, creatinine, LDH; careful fluid management, avoid antibiotics/antimotility drugs, transfuse cautiously, early nephrology (dialysis)",
-"ITP",
+"Dehydration: IV fluids and discharge",
+"HUS: FBC, film, platelets, creatinine",
+"Immune thrombocytopenia",
 "Sepsis only"
 ],
 "a": 1,
@@ -736,7 +736,7 @@ null,
 "Doesn't explain the renal failure.",
 "Sepsis alone doesn't explain the triad after bloody diarrhoea."
 ],
-"e": "Rosen's describes HUS in children.",
+"e": "Rosen's describes HUS in children. Key point: HUS: FBC, blood film (schistocytes), platelets, creatinine, LDH; careful fluid management, avoid antibiotics/antimotility drugs, transfuse cautiously, early nephrology (dialysis).",
 "p": [
 "Bloody diarrhoea, then pale and oliguric = HUS."
 ],
@@ -756,10 +756,10 @@ null,
 ],
 "q": "A male neonate has poor urinary stream, a palpable bladder and rising creatinine. What is the likely diagnosis?",
 "o": [
-"UTI only",
-"Posterior urethral valves: bladder catheterisation (feeding tube), renal ultrasound, paediatric urology",
-"Hydrocele",
-"Phimosis"
+"A simple urinary tract infection",
+"Posterior urethral valves",
+"A large communicating hydrocele",
+"Physiological phimosis"
 ],
 "a": 1,
 "w": [
@@ -768,7 +768,7 @@ null,
 "A hydrocele causes scrotal swelling, not obstruction or renal impairment.",
 "Physiological in neonates."
 ],
-"e": "Rosen's describes PUV.",
+"e": "Rosen's describes PUV. Key point: Posterior urethral valves: bladder catheterisation (feeding tube), renal ultrasound, paediatric urology.",
 "p": [
 "Male baby + poor stream + big bladder = PUV."
 ],
@@ -789,9 +789,9 @@ null,
 "q": "Which normal physiological change in late pregnancy affects interpretation of an ABG?",
 "o": [
 "Compensated metabolic acidosis",
-"Compensated respiratory alkalosis (PaCO2 ~28–32 mmHg, HCO3 ~18–21), so a 'normal' PaCO2 of 40 indicates respiratory failure",
+"Compensated respiratory alkalosis",
 "Hypercapnia",
-"ABG values are unchanged from non-pregnant adults"
+"Unchanged from non-pregnant adults"
 ],
 "a": 1,
 "w": [
@@ -800,7 +800,7 @@ null,
 "PaCO2 falls in pregnancy.",
 "PaCO2 and bicarbonate are lower in pregnancy."
 ],
-"e": "Rosen's describes the physiology of pregnancy: increased minute ventilation from progesterone.",
+"e": "Rosen's describes the physiology of pregnancy: increased minute ventilation from progesterone. Key point: Compensated respiratory alkalosis (PaCO2 ~28–32 mmHg, HCO3 ~18–21), so a 'normal' PaCO2 of 40 indicates respiratory failure.",
 "p": [
 "A normal CO2 in late pregnancy is abnormal."
 ],
@@ -821,10 +821,10 @@ null,
 ],
 "q": "A pregnant woman is diagnosed with PE. Which anticoagulant is preferred?",
 "o": [
-"Warfarin",
-"Weight-adjusted LMWH (e.g. enoxaparin 1 mg/kg twice daily) throughout pregnancy and postpartum; DOACs and warfarin avoided (warfarin embryopathy, DOAC safety data lacking)",
-"Rivaroxaban",
-"Aspirin"
+"Warfarin (INR 2–3)",
+"Weight-adjusted LMWH",
+"Rivaroxaban 20 mg daily",
+"Aspirin 100 mg daily"
 ],
 "a": 1,
 "w": [
@@ -833,7 +833,7 @@ null,
 "DOACs cross the placenta and lack pregnancy safety data.",
 "Aspirin doesn't treat VTE."
 ],
-"e": "Rosen's describes anticoagulation in pregnancy.",
+"e": "Rosen's describes anticoagulation in pregnancy. Key point: Weight-adjusted LMWH (e.g. enoxaparin 1 mg/kg twice daily) throughout pregnancy and postpartum; DOACs and warfarin avoided (warfarin embryopathy, DOAC safety data lacking).",
 "p": [
 "Pregnant VTE: LMWH."
 ],
@@ -854,10 +854,10 @@ null,
 ],
 "q": "A woman of childbearing age with epilepsy is on sodium valproate. What advice is correct?",
 "o": [
-"Valproate is safe in pregnancy at low doses",
-"Valproate carries the highest teratogenic risk (neural tube defects, neurodevelopmental impairment); specialist review to switch to lamotrigine or levetiracetam where possible, high-dose folic acid, effective contraception; do not stop abruptly",
-"Stop all antiepileptics immediately when pregnant",
-"Folic acid is unnecessary if the dose is stable"
+"Valproate is safe at low doses",
+"Valproate has the highest teratogenic risk",
+"Stop all antiepileptics in pregnancy",
+"Folic acid is unnecessary if stable"
 ],
 "a": 1,
 "w": [
@@ -866,7 +866,7 @@ null,
 "Risks status epilepticus.",
 "High-dose folic acid is recommended before conception."
 ],
-"e": "Rosen's describes antiepileptic drugs in pregnancy. The TGA restricts valproate in women of childbearing potential.",
+"e": "Rosen's describes antiepileptic drugs in pregnancy. The TGA restricts valproate in women of childbearing potential. Key point: Valproate carries the highest teratogenic risk (neural tube defects, neurodevelopmental impairment); specialist review to switch to lamotrigine or levetiracetam where possible, high-dose folic acid, effective contraception; do not stop abruptly.",
 "p": [
 "Valproate + childbearing age = specialist review."
 ],
@@ -888,7 +888,7 @@ null,
 "q": "A patient after a binge has vomiting, abdominal pain, high anion gap acidosis, normal/low glucose and modest ketones on urine dip. What is the treatment?",
 "o": [
 "Insulin infusion",
-"Alcoholic ketoacidosis: IV dextrose-containing fluids, thiamine, electrolytes (K, Mg, PO4); urine dip may underestimate ketosis (β-hydroxybutyrate predominates); exclude toxic alcohols and pancreatitis",
+"Alcoholic ketoacidosis",
 "Bicarbonate infusion",
 "Fomepizole for all"
 ],
@@ -899,7 +899,7 @@ null,
 "Bicarbonate is rarely needed. Dextrose and fluids clear the ketoacidosis.",
 "Only if toxic alcohols are suspected."
 ],
-"e": "Rosen's describes alcoholic ketoacidosis.",
+"e": "Rosen's describes alcoholic ketoacidosis. Key point: Alcoholic ketoacidosis: IV dextrose-containing fluids, thiamine, electrolytes (K, Mg, PO4); urine dip may underestimate ketosis (β-hydroxybutyrate predominates); exclude toxic alcohols and pancreatitis.",
 "p": [
 "AKA: dextrose, fluids and thiamine."
 ],
@@ -920,9 +920,9 @@ null,
 "q": "A patient with alcohol withdrawal has hallucinations, tremor and HR 130. What is first-line treatment?",
 "o": [
 "Haloperidol alone",
-"Benzodiazepines titrated to symptoms (e.g. diazepam 10–20 mg, symptom-triggered using a scale), thiamine, electrolytes; escalate to ICU for delirium tremens/refractory cases (phenobarbital adjunct)",
+"Titrated benzodiazepines",
 "Beta-blockers alone",
-"Oral ethanol to prevent withdrawal"
+"Oral ethanol"
 ],
 "a": 1,
 "w": [
@@ -931,7 +931,7 @@ null,
 "Beta-blockers mask signs and don't prevent seizures or DTs.",
 "Ethanol isn't an appropriate treatment for withdrawal."
 ],
-"e": "Rosen's describes alcohol withdrawal and delirium tremens.",
+"e": "Rosen's describes alcohol withdrawal and delirium tremens. Key point: Benzodiazepines titrated to symptoms (e.g. diazepam 10–20 mg, symptom-triggered using a scale), thiamine, electrolytes; escalate to ICU for delirium tremens/refractory cases (phenobarbital adjunct).",
 "p": [
 "Withdrawal: benzos and thiamine."
 ],
@@ -952,9 +952,9 @@ null,
 "q": "A patient with intermediate-risk chest pain has two negative hs-troponins and a non-ischaemic ECG. What is appropriate?",
 "o": [
 "Admit to cardiology",
-"Discharge with early outpatient follow-up or functional/anatomical testing as indicated, or brief observation if the clinical picture is concerning; routine provocative testing before discharge is not required in all",
+"Discharge with early outpatient testing",
 "Repeat troponin in 24 hours",
-"Empirical dual antiplatelet therapy for 12 months"
+"Dual antiplatelets for 12 months"
 ],
 "a": 1,
 "w": [
@@ -963,7 +963,7 @@ null,
 "Two negative hs-troponins with a non-ischaemic ECG rule out MI. Delayed testing adds no value.",
 "Without evidence of ACS, DAPT adds bleeding risk without benefit."
 ],
-"e": "Rosen's describes chest pain observation units. hs-troponin pathways have reduced the need for them.",
+"e": "Rosen's describes chest pain observation units. hs-troponin pathways have reduced the need for them. Key point: Discharge with early outpatient follow-up or functional/anatomical testing as indicated, or brief observation if the clinical picture is concerning; routine provocative testing before discharge is not required in all.",
 "p": [
 "Two negative hs-troponins: outpatient follow-up."
 ],
@@ -984,9 +984,9 @@ null,
 "q": "In a supine trauma patient, which ultrasound finding confirms pneumothorax?",
 "o": [
 "Presence of lung sliding",
-"Absence of lung sliding and B-lines, with a lung point (which is specific); eFAST is more sensitive than supine CXR",
-"Comet tails",
-"Pleural effusion"
+"No lung sliding and a lung point",
+"Comet-tail artefacts",
+"A pleural effusion"
 ],
 "a": 1,
 "w": [
@@ -995,7 +995,7 @@ null,
 "Comet tails exclude pneumothorax at that site.",
 "Different diagnosis."
 ],
-"e": "Rosen's describes eFAST.",
+"e": "Rosen's describes eFAST. Key point: Absence of lung sliding and B-lines, with a lung point (which is specific); eFAST is more sensitive than supine CXR.",
 "p": [
 "A lung point confirms pneumothorax."
 ],
@@ -1015,9 +1015,9 @@ null,
 ],
 "q": "Which bedside ultrasound findings suggest obstructive shock from PE?",
 "o": [
-"Small hyperdynamic LV, collapsed IVC",
-"Dilated RV (RV:LV >1), septal flattening (D-sign), McConnell sign, plethoric IVC, and possibly DVT on compression ultrasound",
-"Pericardial effusion with RV diastolic collapse",
+"A small hyperdynamic LV, collapsed IVC",
+"A dilated RV with septal flattening",
+"Pericardial effusion with RV collapse",
 "Poor LV function with B-lines"
 ],
 "a": 1,
@@ -1027,7 +1027,7 @@ null,
 "This describes tamponade.",
 "This describes cardiogenic shock."
 ],
-"e": "Rosen's describes point-of-care ultrasound in shock (the RUSH protocol).",
+"e": "Rosen's describes point-of-care ultrasound in shock (the RUSH protocol). Key point: Dilated RV (RV:LV >1), septal flattening (D-sign), McConnell sign, plethoric IVC, and possibly DVT on compression ultrasound.",
 "p": [
 "Big RV + D-sign = think PE."
 ],

@@ -42,10 +42,10 @@ null,
 ],
 "q": "A well patient with normal renal function has K 6.8 mmol/L on a haemolysed sample and a normal ECG. What is the best next step?",
 "o": [
-"Give calcium and insulin immediately",
-"Repeat the sample (ideally non-haemolysed, venous or blood gas) while monitoring",
-"Dialysis",
-"No action, as haemolysis explains the result"
+"Give calcium and insulin–dextrose immediately",
+"Repeat a non-haemolysed sample while monitoring",
+"Arrange urgent haemodialysis",
+"No action, as haemolysis explains it"
 ],
 "a": 1,
 "w": [
@@ -54,7 +54,7 @@ null,
 "Dialysis isn't indicated for an unconfirmed result in a well patient with a normal ECG.",
 "Haemolysis is a likely explanation, but true hyperkalaemia must be excluded with a repeat sample."
 ],
-"e": "Rosen's says the most common cause of hyperkalaemia is spurious elevation from haemolysis. Other causes of pseudohyperkalaemia are thrombocytosis, leucocytosis, and fist clenching or a prolonged tourniquet. A blood gas potassium is quick. If the patient is at risk (renal failure, crush injury, interacting drugs), treat according to the ECG while waiting for the repeat.",
+"e": "Rosen's says the most common cause of hyperkalaemia is spurious elevation from haemolysis. Other causes of pseudohyperkalaemia are thrombocytosis, leucocytosis, and fist clenching or a prolonged tourniquet. A blood gas potassium is quick. If the patient is at risk (renal failure, crush injury, interacting drugs), treat according to the ECG while waiting for the repeat. Key point: Repeat the sample (ideally non-haemolysed, venous or blood gas) while monitoring.",
 "p": [
 "Check the potassium on the blood gas if the lab sample is haemolysed."
 ],
@@ -74,9 +74,9 @@ null,
 "q": "What dose of nebulised salbutamol is needed to lower potassium effectively?",
 "o": [
 "2.5 mg",
-"10–20 mg (high dose), alongside insulin–dextrose",
+"10–20 mg",
 "0.5 mg",
-"Salbutamol is ineffective"
+"None; it doesn't work"
 ],
 "a": 1,
 "w": [
@@ -85,7 +85,7 @@ null,
 "0.5 mg is far below the effective dose. 10–20 mg nebulised is needed to shift potassium.",
 "It's effective, though about a third of patients respond poorly."
 ],
-"e": "Rosen's quotes 15–25 mg of continuous nebulised albuterol (salbutamol). Australian practice usually gives 10–20 mg. It lowers potassium by about 0.5–1 mmol/L, and adds to the effect of insulin. Side effects are tachycardia and tremor. Patients on beta-blockers or with ESKD may respond less.",
+"e": "Rosen's quotes 15–25 mg of continuous nebulised albuterol (salbutamol). Australian practice usually gives 10–20 mg. It lowers potassium by about 0.5–1 mmol/L, and adds to the effect of insulin. Side effects are tachycardia and tremor. Patients on beta-blockers or with ESKD may respond less. Key point: 10–20 mg (high dose), alongside insulin–dextrose.",
 "p": [
 "Salbutamol and insulin together lower potassium more than either alone."
 ],
@@ -104,10 +104,10 @@ null,
 ],
 "q": "What does IV calcium do in hyperkalaemia?",
 "o": [
-"Lowers serum potassium",
-"Stabilises the cardiac membrane quickly but briefly (30–60 min); it doesn't lower potassium",
-"Increases potassium excretion",
-"Shifts potassium into cells"
+"Lowers the serum potassium within minutes",
+"Briefly stabilises the myocardium; K+ is unchanged",
+"Increases renal and gut potassium excretion",
+"Shifts potassium into cells like insulin"
 ],
 "a": 1,
 "w": [
@@ -116,7 +116,7 @@ null,
 "Calcium doesn't change total-body potassium. It only stabilises the myocardium.",
 "Insulin and salbutamol do that."
 ],
-"e": "Rosen's: calcium restores the gap between resting membrane potential and threshold, and narrows the QRS. Dose: 10 mL of 10% calcium chloride (central line preferred) or 30 mL of 10% calcium gluconate. Repeat if ECG changes persist. Give it for ECG changes or a very high potassium.",
+"e": "Rosen's: calcium restores the gap between resting membrane potential and threshold, and narrows the QRS. Dose: 10 mL of 10% calcium chloride (central line preferred) or 30 mL of 10% calcium gluconate. Repeat if ECG changes persist. Give it for ECG changes or a very high potassium. Key point: Stabilises the cardiac membrane quickly but briefly (30–60 min); it doesn't lower potassium.",
 "p": [
 "Be cautious with calcium in digoxin toxicity: Fab is the treatment there."
 ],
@@ -167,10 +167,10 @@ null,
 ],
 "q": "A chronically hyponatraemic (Na 112) alcoholic patient is being treated. What is the safe correction limit?",
 "o": [
-"Correct to normal (135) within 24 hours",
-"No more than 8 mmol/L in 24 hours in high-risk patients (malnutrition, alcohol, hypokalaemia, liver disease)",
-"20 mmol/L in 24 h",
-"Correct fully in 6 hours"
+"Correct to 135 mmol/L within 24 hours",
+"No more than 8 mmol/L in 24 hours",
+"Up to 20 mmol/L in 24 hours",
+"Correct fully within 6 hours"
 ],
 "a": 1,
 "w": [
@@ -179,7 +179,7 @@ null,
 "Exceeds safe limits. It risks osmotic demyelination in a malnourished patient.",
 "Rapid full correction risks osmotic demyelination."
 ],
-"e": "Rosen's advises no more than 0.5 mmol/L/h or 10–12 mmol/L per day. Current guidance is stricter for high-risk patients: a maximum of 8 in 24 hours. Watch for a brisk water diuresis once the cause is corrected (for example volume repletion, or stopping thiazides). This can make sodium rise very fast. Re-lower it with DDAVP or dextrose if needed.",
+"e": "Rosen's advises no more than 0.5 mmol/L/h or 10–12 mmol/L per day. Current guidance is stricter for high-risk patients: a maximum of 8 in 24 hours. Watch for a brisk water diuresis once the cause is corrected (for example volume repletion, or stopping thiazides). This can make sodium rise very fast. Re-lower it with DDAVP or dextrose if needed. Key point: No more than 8 mmol/L in 24 hours in high-risk patients (malnutrition, alcohol, hypokalaemia, liver disease).",
 "p": [
 "Check sodium every 2–4 hours during correction."
 ],
@@ -201,9 +201,9 @@ null,
 "q": "A patient has glucose 50 mmol/L and Na 125. What does the low sodium mainly reflect?",
 "o": [
 "True hypotonic hyponatraemia",
-"Translocational (hypertonic) hyponatraemia from glucose drawing water out of cells; the corrected sodium is higher",
-"Pseudohyponatraemia from lipids",
-"SIADH"
+"Translocational shift from the glucose",
+"Pseudohyponatraemia from lipaemia",
+"SIADH from the osmotic stress"
 ],
 "a": 1,
 "w": [
@@ -212,7 +212,7 @@ null,
 "Lipid or protein artefacts are different.",
 "Not the main cause here."
 ],
-"e": "Rosen's: add 1.6 mmol/L to sodium for every 100 mg/dL (5.6 mmol/L) of glucose above normal; some use 2.4. Here the corrected sodium is about 125 + (44/5.6 × 1.6) ≈ 138 (higher with 2.4). Watch for the sodium rising as glucose falls in DKA and HHS.",
+"e": "Rosen's: add 1.6 mmol/L to sodium for every 100 mg/dL (5.6 mmol/L) of glucose above normal; some use 2.4. Here the corrected sodium is about 125 + (44/5.6 × 1.6) ≈ 138 (higher with 2.4). Watch for the sodium rising as glucose falls in DKA and HHS. Key point: Translocational (hypertonic) hyponatraemia from glucose drawing water out of cells; the corrected sodium is higher.",
 "p": [
 "A normal measured sodium in severe hyperglycaemia means true hypernatraemia (free water deficit)."
 ],
@@ -232,9 +232,9 @@ null,
 "q": "Which set of results is consistent with SIADH?",
 "o": [
 "Low serum osm, urine osm 80, urine Na 5",
-"Low serum osm, urine osm over 100 (inappropriately concentrated), urine Na over 30, euvolaemic",
-"High serum osm",
-"Hypovolaemic with urine Na under 20"
+"Low serum osm, urine osm > 100, urine Na > 30",
+"High serum osm, urine osm 600, urine Na 40",
+"Low serum osm, dry, urine Na under 20"
 ],
 "a": 1,
 "w": [
@@ -262,10 +262,10 @@ null,
 ],
 "q": "An elderly nursing-home resident has Na 165, is confused and dry. How should this be corrected?",
 "o": [
-"Rapidly with 5% dextrose",
-"Replace volume first if shocked, then free water (oral or 5% dextrose) to lower sodium by no more than about 10 mmol/L per 24 h",
-"Hypertonic saline",
-"Furosemide"
+"Rapid 5% dextrose to normalise the sodium today",
+"Volume if shocked, then free water slowly",
+"Hypertonic saline 3% to restore volume",
+"IV furosemide to remove the excess sodium"
 ],
 "a": 1,
 "w": [
@@ -274,7 +274,7 @@ null,
 "Adds more sodium to a hypernatraemic patient. Free water is needed.",
 "Worsens free water loss."
 ],
-"e": "Rosen's describes three types of hypernatraemia. Chronic hypernatraemia should be corrected over 48–72 hours. Free water deficit = TBW × (Na/140 − 1). Investigate the cause: inadequate intake, diabetes insipidus (lithium), osmotic diuresis. Look for sepsis.",
+"e": "Rosen's describes three types of hypernatraemia. Chronic hypernatraemia should be corrected over 48–72 hours. Free water deficit = TBW × (Na/140 − 1). Investigate the cause: inadequate intake, diabetes insipidus (lithium), osmotic diuresis. Look for sepsis. Key point: Replace volume first if shocked, then free water (oral or 5% dextrose) to lower sodium by no more than about 10 mmol/L per 24 h.",
 "p": [
 "Hypernatraemia in the elderly usually means they can't access water."
 ],
@@ -293,10 +293,10 @@ null,
 ],
 "q": "After thyroidectomy, a patient has perioral tingling, carpopedal spasm and a prolonged QT. What is the treatment?",
 "o": [
-"Oral calcium only",
-"IV calcium gluconate 10% (10–20 mL slowly), then infusion; check magnesium",
-"Bicarbonate",
-"Potassium"
+"Oral calcium carbonate",
+"IV calcium gluconate 10%",
+"IV sodium bicarbonate",
+"IV potassium chloride"
 ],
 "a": 1,
 "w": [
@@ -305,7 +305,7 @@ null,
 "Alkalosis worsens hypocalcaemia.",
 "The symptoms are from hypocalcaemia after parathyroid injury. Potassium won't correct them."
 ],
-"e": "Hypocalcaemia after parathyroid injury causes tetany, seizures, laryngospasm and QT prolongation. Signs: Chvostek's and Trousseau's. Correct magnesium too. Rosen's covers hypocalcaemia and its management.",
+"e": "Hypocalcaemia after parathyroid injury causes tetany, seizures, laryngospasm and QT prolongation. Signs: Chvostek's and Trousseau's. Correct magnesium too. Rosen's covers hypocalcaemia and its management. Key point: IV calcium gluconate 10% (10–20 mL slowly), then infusion; check magnesium.",
 "p": [
 "Hyperventilation (alkalosis) lowers ionised calcium."
 ],
@@ -325,7 +325,7 @@ null,
 "q": "A severely malnourished patient with anorexia nervosa starts feeding and develops weakness, heart failure and confusion on day 3. What is the key electrolyte problem?",
 "o": [
 "Hypernatraemia",
-"Hypophosphataemia (with low potassium and magnesium)",
+"Hypophosphataemia",
 "Hypercalcaemia",
 "Hyperkalaemia"
 ],
@@ -356,10 +356,10 @@ null,
 ],
 "q": "Na 140, Cl 100, HCO3 10. What is the anion gap and what does it suggest?",
 "o": [
-"10: normal",
-"30: high anion gap metabolic acidosis",
-"20: normal",
-"40: lab error"
+"10: normal anion gap",
+"30: high anion gap acidosis",
+"20: normal anion gap",
+"40: probable lab error"
 ],
 "a": 1,
 "w": [
@@ -387,10 +387,10 @@ null,
 ],
 "q": "A patient has metabolic acidosis with HCO3 12 and PaCO2 40 mmHg. What does this indicate?",
 "o": [
-"Appropriate compensation",
-"A concurrent respiratory acidosis (expected PaCO2 by Winter's formula is 26 ± 2)",
-"Respiratory alkalosis",
-"Metabolic alkalosis"
+"Appropriate respiratory compensation",
+"A concurrent respiratory acidosis",
+"A concurrent respiratory alkalosis",
+"A concurrent metabolic alkalosis"
 ],
 "a": 1,
 "w": [
@@ -418,10 +418,10 @@ null,
 ],
 "q": "A vomiting patient with DKA has AG 30 (normal 12) and HCO3 20. What does the delta ratio suggest?",
 "o": [
-"Pure HAGMA",
-"A coexisting metabolic alkalosis (from vomiting)",
-"A coexisting NAGMA",
-"Normal"
+"A pure high anion gap acidosis",
+"A coexisting metabolic alkalosis",
+"A coexisting normal-gap acidosis",
+"A normal, expected delta ratio"
 ],
 "a": 1,
 "w": [
@@ -430,7 +430,7 @@ null,
 "That would make bicarbonate lower than expected.",
 "Delta ratio = (30 − 12)/(24 − 20) = 4.5, well above 2. This indicates a concurrent metabolic alkalosis."
 ],
-"e": "ΔAG = 18, ΔHCO3 = 4 (24 − 20). Ratio = 18/4 = 4.5 (over 2) means a coexisting metabolic alkalosis. A ratio under 1 suggests an added NAGMA. Rosen's: a delta gap over +6 suggests an underlying metabolic alkalosis.",
+"e": "ΔAG = 18, ΔHCO3 = 4 (24 − 20). Ratio = 18/4 = 4.5 (over 2) means a coexisting metabolic alkalosis. A ratio under 1 suggests an added NAGMA. Rosen's: a delta gap over +6 suggests an underlying metabolic alkalosis. Key point: A coexisting metabolic alkalosis (from vomiting).",
 "p": [
 "Vomiting plus DKA: the bicarbonate may look reassuringly normal."
 ],
@@ -449,10 +449,10 @@ null,
 ],
 "q": "Which of these causes a normal anion gap (hyperchloraemic) metabolic acidosis?",
 "o": [
-"Methanol",
-"Large-volume normal saline resuscitation",
-"DKA",
-"Lactic acidosis"
+"Methanol poisoning",
+"Large-volume 0.9% saline",
+"Diabetic ketoacidosis",
+"Septic lactic acidosis"
 ],
 "a": 1,
 "w": [
@@ -461,7 +461,7 @@ null,
 "Ketoacids raise the anion gap.",
 "Lactate is an unmeasured anion that raises the AG."
 ],
-"e": "Causes of NAGMA (Rosen's):\n- GI bicarbonate loss: diarrhoea, fistulas, ureteric diversion\n- Renal tubular acidosis\n- Acetazolamide\n- Saline\n- Recovery phase of DKA\nUrine anion gap helps separate GI from renal causes.",
+"e": "Causes of NAGMA (Rosen's):\n- GI bicarbonate loss: diarrhoea, fistulas, ureteric diversion\n- Renal tubular acidosis\n- Acetazolamide\n- Saline\n- Recovery phase of DKA\nUrine anion gap helps separate GI from renal causes. Key point: Large-volume normal saline resuscitation.",
 "p": [
 "Use balanced crystalloids for large-volume resuscitation."
 ],
@@ -481,9 +481,9 @@ null,
 ],
 "q": "A patient on metformin with AKI has lactate 15 mmol/L, pH 6.95 and is hypotensive. Which treatment is most effective?",
 "o": [
-"Bicarbonate only",
-"Haemodialysis (removes metformin and corrects acidosis), plus supportive care",
-"Insulin",
+"Sodium bicarbonate alone",
+"Haemodialysis",
+"High-dose insulin",
 "Activated charcoal"
 ],
 "a": 1,
@@ -493,7 +493,7 @@ null,
 "Insulin doesn't clear metformin or correct lactic acidosis.",
 "Charcoal doesn't help after absorption, and dialysis is the treatment for MALA."
 ],
-"e": "Rosen's lists metformin as a cause of type B lactic acidosis (impaired lactate clearance), especially with AKI. EXTRIP recommends dialysis for lactate over 20, pH 7.0 or lower, shock, decreased consciousness, or failure of standard therapy.",
+"e": "Rosen's lists metformin as a cause of type B lactic acidosis (impaired lactate clearance), especially with AKI. EXTRIP recommends dialysis for lactate over 20, pH 7.0 or lower, shock, decreased consciousness, or failure of standard therapy. Key point: Haemodialysis (removes metformin and corrects acidosis), plus supportive care.",
 "p": [
 "Stop metformin in sick patients ('sick day rules')."
 ],
@@ -513,10 +513,10 @@ null,
 ],
 "q": "A 75-year-old man has new AKI. What early test identifies a reversible cause?",
 "o": [
-"Renal biopsy",
-"Bladder scan or renal ultrasound to exclude obstruction",
-"CT with contrast",
-"Nuclear scan"
+"Percutaneous renal biopsy",
+"Bladder scan or renal ultrasound",
+"CT abdomen with contrast",
+"Nuclear renography"
 ],
 "a": 1,
 "w": [
@@ -545,10 +545,10 @@ null,
 ],
 "q": "A patient with eGFR 45 needs urgent CT angiography for suspected aortic dissection. What is appropriate?",
 "o": [
-"Withhold CT",
-"Proceed with contrast CT; the risk of contrast-associated AKI is small and outweighed by the diagnostic need; ensure euvolaemia",
-"Give N-acetylcysteine and delay",
-"MRI only"
+"Withhold CT because of the renal impairment",
+"Proceed with contrast CT, keeping her euvolaemic",
+"Give N-acetylcysteine and delay CT for 12 hours",
+"Arrange MRI angiography instead of CT"
 ],
 "a": 1,
 "w": [
@@ -557,7 +557,7 @@ null,
 "NAC has no proven benefit (PRESERVE trial); don't delay.",
 "Too slow and not always available."
 ],
-"e": "Recent evidence suggests IV contrast causes less AKI than previously thought, especially with eGFR over 30. Hydrate at-risk patients when practical, but never delay a time-critical scan. Rosen's prefers non-contrast imaging in renal failure when possible.",
+"e": "Recent evidence suggests IV contrast causes less AKI than previously thought, especially with eGFR over 30. Hydrate at-risk patients when practical, but never delay a time-critical scan. Rosen's prefers non-contrast imaging in renal failure when possible. Key point: Proceed with contrast CT; the risk of contrast-associated AKI is small and outweighed by the diagnostic need; ensure euvolaemia.",
 "p": [
 "Risk of missing a dissection far outweighs the contrast risk."
 ],
@@ -578,9 +578,9 @@ null,
 ],
 "q": "Which of these is NOT a usual indication for emergency dialysis?",
 "o": [
-"Refractory hyperkalaemia",
-"Creatinine of 600 µmol/L alone in a well patient",
-"Uraemic pericarditis",
+"Hyperkalaemia refractory to medical therapy",
+"A creatinine of 600 alone in a well patient",
+"Uraemic pericarditis with a friction rub",
 "Fluid overload unresponsive to diuretics"
 ],
 "a": 1,
@@ -609,10 +609,10 @@ null,
 ],
 "q": "An anuric haemodialysis patient who missed dialysis has pulmonary oedema, BP 190/100 and K 6.2. What is the best temporising management?",
 "o": [
-"Large-dose furosemide",
-"NIV (CPAP/BiPAP), high-dose GTN, treat hyperkalaemia, and arrange urgent dialysis",
-"IV fluids",
-"Morphine alone"
+"Furosemide 250 mg IV infusion and observe",
+"NIV, high-dose GTN, treat the K+ and urgent dialysis",
+"A cautious 250 mL fluid bolus for renal perfusion",
+"IV morphine alone for dyspnoea and anxiety"
 ],
 "a": 1,
 "w": [
@@ -621,7 +621,7 @@ null,
 "Fluid in an anuric patient with pulmonary oedema worsens overload.",
 "Morphine alone doesn't treat pulmonary oedema or hyperkalaemia, and NIV/GTN are more effective."
 ],
-"e": "Rosen's lists treatments for dialysis patients with fluid overload: NIV, nitrates, and dialysis or haemofiltration. Diuretics are ineffective in anuric patients. Treat hyperkalaemia while arranging dialysis.",
+"e": "Rosen's lists treatments for dialysis patients with fluid overload: NIV, nitrates, and dialysis or haemofiltration. Diuretics are ineffective in anuric patients. Treat hyperkalaemia while arranging dialysis. Key point: NIV (CPAP/BiPAP), high-dose GTN, treat hyperkalaemia, and arrange urgent dialysis.",
 "p": [
 "Avoid cannulating or taking BP on the fistula arm."
 ],
@@ -641,10 +641,10 @@ null,
 ],
 "q": "A peritoneal dialysis patient has abdominal pain and cloudy effluent. What confirms peritonitis?",
 "o": [
-"Abdominal X-ray",
-"Effluent WCC over 100/µL with over 50% neutrophils; send for culture",
-"Serum CRP",
-"Blood cultures alone"
+"Free gas under the diaphragm on X-ray",
+"Effluent WCC > 100/µL with > 50% neutrophils",
+"A serum CRP above 100 mg/L",
+"Positive blood cultures taken from a peripheral vein"
 ],
 "a": 1,
 "w": [
@@ -653,7 +653,7 @@ null,
 "CRP is non-specific and can't confirm peritonitis.",
 "Blood cultures are usually negative in PD peritonitis. The effluent cell count is diagnostic."
 ],
-"e": "PD peritonitis is diagnosed by cloudy effluent, pain and effluent WCC. Treatment: intraperitoneal antibiotics covering gram-positives (vancomycin or cefazolin) and gram-negatives (ceftazidime or aminoglycoside), per ISPD and local protocols. Contact the renal unit. Fungal peritonitis requires catheter removal.",
+"e": "PD peritonitis is diagnosed by cloudy effluent, pain and effluent WCC. Treatment: intraperitoneal antibiotics covering gram-positives (vancomycin or cefazolin) and gram-negatives (ceftazidime or aminoglycoside), per ISPD and local protocols. Contact the renal unit. Fungal peritonitis requires catheter removal. Key point: Effluent WCC over 100/µL with over 50% neutrophils; send for culture.",
 "p": [
 "Cloudy bag = peritonitis until proven otherwise."
 ],
@@ -673,10 +673,10 @@ null,
 ],
 "q": "A dialysis patient has persistent bleeding from the needle site of their AV fistula after dialysis. What is the first measure?",
 "o": [
-"Tourniquet above the fistula",
-"Firm direct pressure over the puncture site (without occluding flow) for 10–15 minutes; consider topical haemostatic agents; check for heparin effect",
-"Suture the fistula closed",
-"Ice"
+"A tourniquet above the fistula",
+"Firm direct pressure without occluding flow",
+"Suture the puncture site with a figure-of-eight",
+"Ice packs over the puncture site for 20 minutes"
 ],
 "a": 1,
 "w": [
@@ -685,7 +685,7 @@ null,
 "Risks losing the fistula.",
 "Ice is ineffective. Direct digital pressure without occluding flow is the treatment."
 ],
-"e": "Fistula bleeding is usually from heparin used during dialysis or from a stenosis raising pressure. Use direct pressure, haemostatic dressings, protamine if heparin effect is significant, and a figure-of-eight suture if needed. Uncontrolled bleeding can be fatal: involve vascular surgery.",
+"e": "Fistula bleeding is usually from heparin used during dialysis or from a stenosis raising pressure. Use direct pressure, haemostatic dressings, protamine if heparin effect is significant, and a figure-of-eight suture if needed. Uncontrolled bleeding can be fatal: involve vascular surgery. Key point: Firm direct pressure over the puncture site (without occluding flow) for 10–15 minutes; consider topical haemostatic agents; check for heparin effect.",
 "p": [
 "Feel for the thrill afterwards to confirm patency."
 ],
@@ -705,10 +705,10 @@ null,
 ],
 "q": "A patient found down for 12 hours has CK 80 000 and dark urine. What is the key treatment?",
 "o": [
-"Furosemide",
-"Early aggressive IV crystalloid to maintain urine output about 200–300 mL/h (adjusted for heart and renal function)",
-"Routine bicarbonate and mannitol",
-"Fluid restriction"
+"IV furosemide to flush the tubules",
+"Early aggressive IV crystalloid",
+"Routine bicarbonate and mannitol infusions",
+"Fluid restriction to protect the kidneys"
 ],
 "a": 1,
 "w": [
@@ -717,7 +717,7 @@ null,
 "Rosen's notes no clear evidence that bicarbonate or mannitol improves outcomes.",
 "Fluid restriction worsens pigment nephropathy. Early aggressive fluids prevent AKI."
 ],
-"e": "Rosen's: early fluids prevent pigment nephropathy. Watch for hyperkalaemia, hyperphosphataemia, early hypocalcaemia (don't treat unless symptomatic or hyperkalaemic, because of rebound hypercalcaemia later), compartment syndrome and DIC. Dialysis may be needed.",
+"e": "Rosen's: early fluids prevent pigment nephropathy. Watch for hyperkalaemia, hyperphosphataemia, early hypocalcaemia (don't treat unless symptomatic or hyperkalaemic, because of rebound hypercalcaemia later), compartment syndrome and DIC. Dialysis may be needed. Key point: Early aggressive IV crystalloid to maintain urine output about 200–300 mL/h (adjusted for heart and renal function).",
 "p": [
 "Urine dipstick positive for blood with no RBCs on microscopy = myoglobin."
 ],
@@ -736,10 +736,10 @@ null,
 ],
 "q": "What is first-line analgesia for renal colic in a patient with normal renal function?",
 "o": [
-"Morphine only",
-"NSAID (e.g. IV/PR/IM ketorolac, diclofenac or parecoxib), with opioid if needed",
-"Paracetamol only",
-"Hyoscine"
+"IV morphine as the sole agent",
+"An NSAID, with an opioid if needed",
+"Regular paracetamol only",
+"IV hyoscine butylbromide"
 ],
 "a": 1,
 "w": [
@@ -748,7 +748,7 @@ null,
 "Less effective than NSAIDs.",
 "Antispasmodics don't add analgesic benefit in renal colic."
 ],
-"e": "Rosen's: NSAIDs are first-line agents. They reduce ureteric spasm and renal pelvic pressure. Avoid them in AKI, pregnancy and GI bleeding. IV lidocaine and ketamine are options.",
+"e": "Rosen's: NSAIDs are first-line agents. They reduce ureteric spasm and renal pelvic pressure. Avoid them in AKI, pregnancy and GI bleeding. IV lidocaine and ketamine are options. Key point: NSAID (e.g. IV/PR/IM ketorolac, diclofenac or parecoxib), with opioid if needed.",
 "p": [
 "NSAIDs reduce the need for rescue analgesia."
 ],
@@ -800,10 +800,10 @@ null,
 ],
 "q": "A patient with an obstructing ureteric stone has fever, rigors and hypotension. What is the definitive management?",
 "o": [
-"Antibiotics only",
-"IV antibiotics and emergency decompression (ureteric stent or percutaneous nephrostomy)",
-"Tamsulosin",
-"Lithotripsy now"
+"IV antibiotics alone, then reassess in 24 h",
+"IV antibiotics and urgent decompression",
+"Tamsulosin to aid stone passage",
+"Urgent lithotripsy of the obstructing stone"
 ],
 "a": 1,
 "w": [
@@ -812,7 +812,7 @@ null,
 "Medical expulsive therapy is inappropriate in obstructive pyelonephritis.",
 "Contraindicated with active infection."
 ],
-"e": "An infected obstructed kidney is a urological emergency. Rosen's says obstruction with infection must be relieved promptly. Urine behind the obstruction is a closed abscess: antibiotics alone fail.",
+"e": "An infected obstructed kidney is a urological emergency. Rosen's says obstruction with infection must be relieved promptly. Urine behind the obstruction is a closed abscess: antibiotics alone fail. Key point: IV antibiotics and emergency decompression (ureteric stent or percutaneous nephrostomy).",
 "p": [
 "Stone + fever = emergency."
 ],
@@ -832,10 +832,10 @@ null,
 ],
 "q": "A 68-year-old smoker presents with first-ever 'renal colic'. What must be excluded?",
 "o": [
-"Gastritis",
-"Abdominal aortic aneurysm (leaking)",
-"Pancreatitis",
-"Biliary colic"
+"Gastritis from NSAID use",
+"Leaking abdominal aortic aneurysm",
+"Acute alcoholic pancreatitis",
+"Biliary colic from gallstones"
 ],
 "a": 1,
 "w": [
@@ -864,9 +864,9 @@ null,
 "q": "A man with acute urinary retention has 1200 mL drained by catheter and develops haematuria. What is true?",
 "o": [
 "Clamp the catheter intermittently to prevent haematuria",
-"Rapid complete decompression is safe; transient haematuria and post-obstructive diuresis can occur; monitor and replace fluid if large diuresis",
-"Remove the catheter",
-"Give tamsulosin and discharge without catheter"
+"Rapid full drainage is safe; watch for diuresis",
+"Remove the catheter immediately to stop the bleeding",
+"Give tamsulosin and discharge without a catheter"
 ],
 "a": 1,
 "w": [
@@ -875,7 +875,7 @@ null,
 "Haematuria after decompression is usually transient. Removing the catheter brings back retention.",
 "A trial without catheter comes later."
 ],
-"e": "Rapid decompression is safe; haematuria and hypotension are uncommon and usually mild. Post-obstructive diuresis may need fluid replacement. Start an alpha-blocker before a trial without catheter. Rosen's lists the obstructive causes, including phimosis and paraphimosis. Check for causes: drugs (anticholinergics, opioids), constipation, cord compression.",
+"e": "Rapid decompression is safe; haematuria and hypotension are uncommon and usually mild. Post-obstructive diuresis may need fluid replacement. Start an alpha-blocker before a trial without catheter. Rosen's lists the obstructive causes, including phimosis and paraphimosis. Check for causes: drugs (anticholinergics, opioids), constipation, cord compression. Key point: Rapid complete decompression is safe; transient haematuria and post-obstructive diuresis can occur; monitor and replace fluid if large diuresis.",
 "p": [
 "Retention with back pain or saddle anaesthesia: think cauda equina."
 ],
@@ -894,9 +894,9 @@ null,
 ],
 "q": "A catheterised elderly man has a swollen glans with the foreskin retracted behind it. What is the first step?",
 "o": [
-"Circumcision",
-"Manual reduction after reducing oedema (compression, ice, analgesia/penile block), pushing the glans back while pulling the foreskin forward",
-"Wait for urology next day",
+"Emergency circumcision under general anaesthetic",
+"Reduce the oedema, then reduce the foreskin manually",
+"Wait for urology review the next day",
 "Oral antibiotics and outpatient urology review"
 ],
 "a": 1,
@@ -906,7 +906,7 @@ null,
 "Delay risks glans ischaemia.",
 "Paraphimosis is mechanical. It needs reduction."
 ],
-"e": "Paraphimosis is a urological emergency (Rosen's): the foreskin can't be returned over the glans, causing venous congestion and potential ischaemia. Squeeze out the oedema, then reduce. If that fails: dorsal slit by urology. Always replace the foreskin after catheterisation.",
+"e": "Paraphimosis is a urological emergency (Rosen's): the foreskin can't be returned over the glans, causing venous congestion and potential ischaemia. Squeeze out the oedema, then reduce. If that fails: dorsal slit by urology. Always replace the foreskin after catheterisation. Key point: Manual reduction after reducing oedema (compression, ice, analgesia/penile block), pushing the glans back while pulling the foreskin forward.",
 "p": [
 "Prevention: always return the foreskin."
 ],
@@ -925,10 +925,10 @@ null,
 ],
 "q": "A man has a painful erection for 6 hours after intracavernosal injection. Corporal blood gas is dark and acidotic. What is the treatment?",
 "o": [
-"Ice and wait",
-"Corporal aspiration (with irrigation) and intracavernosal phenylephrine, with cardiac monitoring; urology",
-"Oral pseudoephedrine only",
-"Ice packs and oral analgesia only"
+"Ice packs and wait for detumescence",
+"Corporal aspiration and phenylephrine",
+"Oral pseudoephedrine 60 mg alone",
+"Oral analgesia and review in 4 hours"
 ],
 "a": 1,
 "w": [
@@ -937,7 +937,7 @@ null,
 "Oral agents are insufficient after 6 hours with ischaemic corporal blood.",
 "Ischaemic priapism after 4 hours risks permanent erectile dysfunction. Corporal aspiration is needed now."
 ],
-"e": "Ischaemic (low-flow) priapism is an emergency: after 4–6 hours, irreversible damage begins. Causes: intracavernosal agents, sickle cell disease, antipsychotics, trazodone. Rosen's notes priapism can occur with severe spinal cord injury (neurogenic). Treat with a dorsal penile block, aspiration and phenylephrine (100–200 µg doses). Non-ischaemic (high-flow) priapism after trauma is painless and not an emergency.",
+"e": "Ischaemic (low-flow) priapism is an emergency: after 4–6 hours, irreversible damage begins. Causes: intracavernosal agents, sickle cell disease, antipsychotics, trazodone. Rosen's notes priapism can occur with severe spinal cord injury (neurogenic). Treat with a dorsal penile block, aspiration and phenylephrine (100–200 µg doses). Non-ischaemic (high-flow) priapism after trauma is painless and not an emergency. Key point: Corporal aspiration (with irrigation) and intracavernosal phenylephrine, with cardiac monitoring; urology.",
 "p": [
 "Sickle cell priapism: also give hydration, oxygen and analgesia, but still aspirate."
 ],
@@ -958,10 +958,10 @@ null,
 ],
 "q": "A sexually active 25-year-old has gradual-onset scrotal pain with a tender epididymis and normal Doppler flow. What is the treatment?",
 "o": [
-"Surgery",
-"Ceftriaxone 500 mg IM single dose plus doxycycline 100 mg bd for 14 days (covering gonorrhoea and chlamydia)",
-"Amoxicillin",
-"Analgesia, scrotal support and review if not improving"
+"Urgent scrotal exploration in theatre",
+"Ceftriaxone IM once plus doxycycline for 14 days",
+"Oral amoxicillin 500 mg three times daily",
+"Analgesia, scrotal support and review"
 ],
 "a": 1,
 "w": [
@@ -970,7 +970,7 @@ null,
 "Amoxicillin doesn't cover chlamydia or gonorrhoea reliably.",
 "Untreated epididymitis can cause abscess and infertility."
 ],
-"e": "Under 35 (or sexually active): STI pathogens. Over 35 or insertive anal intercourse: enteric organisms (add or use a quinolone or amoxicillin–clavulanate per Therapeutic Guidelines). Rosen's notes epididymitis can mimic torsion. When in doubt, explore.",
+"e": "Under 35 (or sexually active): STI pathogens. Over 35 or insertive anal intercourse: enteric organisms (add or use a quinolone or amoxicillin–clavulanate per Therapeutic Guidelines). Rosen's notes epididymitis can mimic torsion. When in doubt, explore. Key point: Ceftriaxone 500 mg IM single dose plus doxycycline 100 mg bd for 14 days (covering gonorrhoea and chlamydia).",
 "p": [
 "Test for STIs and treat partners."
 ],
@@ -991,10 +991,10 @@ null,
 ],
 "q": "Which drug should be avoided or dose-adjusted in a patient with eGFR 20?",
 "o": [
-"Paracetamol",
-"Enoxaparin at full treatment dose (accumulates); use reduced dose or unfractionated heparin",
-"Fentanyl",
-"Ondansetron"
+"Regular paracetamol 1 g",
+"Full-dose treatment enoxaparin",
+"IV fentanyl for analgesia",
+"IV ondansetron 4 mg"
 ],
 "a": 1,
 "w": [
@@ -1003,7 +1003,7 @@ null,
 "Generally safe (doesn't accumulate active metabolites).",
 "Ondansetron doesn't need renal dose adjustment."
 ],
-"e": "Many drugs need adjustment: LMWH, gentamicin, morphine (active metabolites), gabapentinoids, metformin, NSAIDs, DOACs. Rosen's notes the importance of checking a renal dosing reference.",
+"e": "Many drugs need adjustment: LMWH, gentamicin, morphine (active metabolites), gabapentinoids, metformin, NSAIDs, DOACs. Rosen's notes the importance of checking a renal dosing reference. Key point: Enoxaparin at full treatment dose (accumulates); use reduced dose or unfractionated heparin.",
 "p": [
 "Morphine metabolites accumulate in renal failure, causing sedation."
 ],
@@ -1023,10 +1023,10 @@ null,
 ],
 "q": "A patient with prolonged vomiting has metabolic alkalosis and urine chloride under 10 mmol/L. What is the treatment?",
 "o": [
-"Acetazolamide",
-"IV normal saline with potassium (chloride-responsive alkalosis)",
-"Spironolactone",
-"Hydrochloric acid"
+"Oral acetazolamide",
+"IV 0.9% saline with potassium",
+"Oral spironolactone",
+"Dilute hydrochloric acid"
 ],
 "a": 1,
 "w": [
@@ -1054,10 +1054,10 @@ null,
 ],
 "q": "An elderly patient with CKD taking magnesium-containing laxatives has hypotension, bradycardia and absent reflexes. What is the treatment?",
 "o": [
-"Magnesium",
-"IV calcium gluconate, stop magnesium, fluids/diuresis, dialysis if severe",
-"Potassium",
-"Insulin"
+"IV magnesium sulfate replacement",
+"IV calcium gluconate; stop magnesium",
+"IV potassium chloride replacement",
+"IV insulin–dextrose infusion"
 ],
 "a": 1,
 "w": [
@@ -1066,7 +1066,7 @@ null,
 "Potassium doesn't antagonise magnesium.",
 "Insulin doesn't shift magnesium significantly."
 ],
-"e": "Rosen's lists iatrogenic causes and impaired excretion (renal failure). Calcium antagonises magnesium's effects. Severe toxicity causes respiratory depression and heart block.",
+"e": "Rosen's lists iatrogenic causes and impaired excretion (renal failure). Calcium antagonises magnesium's effects. Severe toxicity causes respiratory depression and heart block. Key point: IV calcium gluconate, stop magnesium, fluids/diuresis, dialysis if severe.",
 "p": [
 "Loss of reflexes precedes respiratory depression."
 ],
@@ -1374,10 +1374,10 @@ null,
 ],
 "q": "A 28-year-old with typical recurrent renal colic responds to analgesia. What imaging approach is reasonable?",
 "o": [
-"CT KUB for every episode",
-"Point-of-care or formal ultrasound (to look for hydronephrosis), with CT reserved for diagnostic uncertainty, infection, failed analgesia or planned intervention",
-"Repeat non-contrast CT KUB at every presentation",
-"MRI"
+"CT KUB at every episode",
+"Ultrasound for hydronephrosis",
+"Repeat IVP at each attendance",
+"MRI urogram for each episode"
 ],
 "a": 1,
 "w": [
@@ -1386,7 +1386,7 @@ null,
 "Recurrent typical colic responding to analgesia doesn't need repeated CT radiation. Ultrasound for hydronephrosis is enough.",
 "MRI is costly and less available. Ultrasound or low-dose CT is preferred."
 ],
-"e": "An ultrasound-first strategy reduces radiation without worse outcomes (Smith-Bindman, NEJM 2014). Low-dose CT KUB is the gold standard when needed. Consider ultrasound first in young and pregnant patients.",
+"e": "An ultrasound-first strategy reduces radiation without worse outcomes (Smith-Bindman, NEJM 2014). Low-dose CT KUB is the gold standard when needed. Consider ultrasound first in young and pregnant patients. Key point: Point-of-care or formal ultrasound (to look for hydronephrosis), with CT reserved for diagnostic uncertainty, infection, failed analgesia or planned intervention.",
 "p": [
 "Red flags: fever, solitary kidney, AKI, uncontrolled pain."
 ],
@@ -1406,10 +1406,10 @@ null,
 ],
 "q": "A patient has K 1.9 mmol/L with muscle weakness and frequent ventricular ectopics. What is appropriate?",
 "o": [
-"Oral potassium only",
-"IV potassium chloride via central line up to 20–40 mmol/h with continuous cardiac monitoring (or peripheral max 10 mmol/h), plus magnesium",
-"Insulin",
-"Calcium"
+"Oral potassium chloride 1.2 g only",
+"IV potassium with cardiac monitoring",
+"IV insulin–dextrose infusion",
+"IV calcium gluconate 10%"
 ],
 "a": 1,
 "w": [
@@ -1418,7 +1418,7 @@ null,
 "Worsens hypokalaemia.",
 "Calcium doesn't correct hypokalaemia."
 ],
-"e": "Rosen's: severe hypokalaemia can cause arrhythmias, paralysis and rhabdomyolysis. Replace potassium IV with monitoring. Correct magnesium. Avoid glucose-containing carriers initially (insulin release lowers potassium). Consider thyrotoxic periodic paralysis in young Asian men.",
+"e": "Rosen's: severe hypokalaemia can cause arrhythmias, paralysis and rhabdomyolysis. Replace potassium IV with monitoring. Correct magnesium. Avoid glucose-containing carriers initially (insulin release lowers potassium). Consider thyrotoxic periodic paralysis in young Asian men. Key point: IV potassium chloride via central line up to 20–40 mmol/h with continuous cardiac monitoring (or peripheral max 10 mmol/h), plus magnesium.",
 "p": [
 "Each 1 mmol/L fall in serum potassium reflects a large total-body deficit."
 ],

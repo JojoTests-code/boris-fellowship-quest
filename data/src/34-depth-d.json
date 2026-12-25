@@ -11,10 +11,10 @@
 ],
 "q": "A 30-year-old took 40 × 0.5 mg colchicine tablets (about 0.33 mg/kg) 3 hours ago. She has only mild nausea. What is the correct risk assessment and disposition?",
 "o": [
-"Low risk; discharge after psychiatric review",
-"Potentially lethal ingestion: early GI symptoms are followed at 24–72 h by bone marrow suppression, cardiogenic shock and multi-organ failure; give activated charcoal, admit to a monitored/ICU setting with serial FBC, CK, lactate, and supportive care (no specific antidote)",
-"Give an antidote and discharge",
-"Haemodialysis immediately"
+"Low risk: discharge after psychiatric review",
+"Potentially lethal: admit and monitor",
+"Give the specific antidote and discharge",
+"Start haemodialysis immediately"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "No antidote is available in Australia.",
 "Colchicine has a large volume of distribution and is not dialysable."
 ],
-"e": "Colchicine inhibits microtubules in every dividing cell. Rosen's notes its narrow therapeutic index. Mortality is high above 0.8 mg/kg. Clinical course: GI phase (0–24 h), then multi-organ failure (24–72 h, including cardiogenic shock, ARDS and pancytopenia), then recovery (alopecia). Seek early toxicology and ICU input.",
+"e": "Colchicine inhibits microtubules in every dividing cell. Rosen's notes its narrow therapeutic index. Mortality is high above 0.8 mg/kg. Clinical course: GI phase (0–24 h), then multi-organ failure (24–72 h, including cardiogenic shock, ARDS and pancytopenia), then recovery (alopecia). Seek early toxicology and ICU input. Key point: Potentially lethal ingestion: early GI symptoms are followed at 24–72 h by bone marrow suppression, cardiogenic shock and multi-organ failure; give activated charcoal, admit to a monitored/ICU setting with serial FBC, CK, lactate, and supportive care (no specific antidote).",
 "p": [
 "Colchicine looks harmless on day 1 and kills on day 3."
 ],
@@ -46,10 +46,10 @@ null,
 ],
 "q": "An asymptomatic man arrested at the airport has 40 cocaine packets visible on CT, after 6 hours. Later he becomes agitated, tachycardic (150) and hypertensive with seizures. What is the definitive management?",
 "o": [
-"Endoscopic retrieval",
-"Treat sympathomimetic toxicity (benzodiazepines, cooling) and arrange emergency surgical removal of packets, because symptoms indicate packet rupture with ongoing absorption",
+"Endoscopic retrieval of the packets",
+"Benzodiazepines, cooling and emergency surgery",
 "Whole bowel irrigation and observe",
-"Naloxone infusion"
+"A naloxone infusion"
 ],
 "a": 1,
 "w": [
@@ -58,7 +58,7 @@ null,
 "Appropriate for asymptomatic packers, but not with rupture and cocaine toxicity.",
 "Naloxone reverses opioids, not cocaine."
 ],
-"e": "Rosen's describes body packers (large, well-wrapped packets) and stuffers (small, hastily swallowed). Asymptomatic packers are managed conservatively, with WBI and observation until all packets have passed (confirm with imaging). A symptomatic cocaine packer needs surgery. A heroin packer can be managed with a naloxone infusion while the packets pass.",
+"e": "Rosen's describes body packers (large, well-wrapped packets) and stuffers (small, hastily swallowed). Asymptomatic packers are managed conservatively, with WBI and observation until all packets have passed (confirm with imaging). A symptomatic cocaine packer needs surgery. A heroin packer can be managed with a naloxone infusion while the packets pass. Key point: Treat sympathomimetic toxicity (benzodiazepines, cooling) and arrange emergency surgical removal of packets, because symptoms indicate packet rupture with ongoing absorption.",
 "p": [
 "Symptomatic cocaine packer = surgery. Heroin packer = naloxone."
 ],
@@ -81,9 +81,9 @@ null,
 "q": "A 19-year-old ingested 6 g of modified-release bupropion 2 hours ago and is currently asymptomatic. What is the most important aspect of management?",
 "o": [
 "Discharge after 6 hours if asymptomatic",
-"Admit for at least 24 hours of monitoring because seizures and cardiotoxicity (QRS widening, arrhythmia) may be delayed; treat seizures with benzodiazepines; activated charcoal if airway safe; consider WBI",
-"Prophylactic phenytoin",
-"Flumazenil"
+"Admit for at least 24 hours of monitoring",
+"Prophylactic IV phenytoin",
+"Flumazenil 0.2 mg IV"
 ],
 "a": 1,
 "w": [
@@ -92,7 +92,7 @@ null,
 "Not effective for toxic seizures.",
 "Contraindicated, and lowers the seizure threshold."
 ],
-"e": "Bupropion is structurally related to amphetamine. Rosen's notes seizures as its main toxicity. Large modified-release ingestions cause delayed seizures, status epilepticus, sodium-channel blockade (wide QRS, treated with bicarbonate) and cardiac arrest. ECMO has been used in refractory cases.",
+"e": "Bupropion is structurally related to amphetamine. Rosen's notes seizures as its main toxicity. Large modified-release ingestions cause delayed seizures, status epilepticus, sodium-channel blockade (wide QRS, treated with bicarbonate) and cardiac arrest. ECMO has been used in refractory cases. Key point: Admit for at least 24 hours of monitoring because seizures and cardiotoxicity (QRS widening, arrhythmia) may be delayed; treat seizures with benzodiazepines; activated charcoal if airway safe; consider WBI.",
 "p": [
 "Modified-release bupropion: admit and observe for 24 hours."
 ],
@@ -114,10 +114,10 @@ null,
 ],
 "q": "After a propranolol overdose, a patient has HR 45, BP 70/40, QRS 140 ms and a seizure. Which combination is most appropriate?",
 "o": [
-"Atropine only",
-"Sodium bicarbonate for QRS widening, benzodiazepines for seizures, high-dose insulin euglycaemic therapy and vasopressors/inotropes for shock; consider ECMO or pacing for refractory cases",
+"Atropine 0.6 mg IV, repeated as needed",
+"Bicarbonate, benzodiazepines, high-dose insulin",
 "Glucagon alone as definitive therapy",
-"Beta-agonist nebuliser"
+"A nebulised beta-agonist such as salbutamol"
 ],
 "a": 1,
 "w": [
@@ -126,7 +126,7 @@ null,
 "Glucagon has a limited role (nausea, tachyphylaxis, limited supply).",
 "Nebulised beta-agonists don't produce enough systemic effect."
 ],
-"e": "Propranolol is the most toxic beta-blocker. Rosen's explains that its lipophilicity and membrane-stabilising (sodium-channel blocking) activity cause seizures and QRS widening, as in TCA toxicity. Treat each toxic mechanism.",
+"e": "Propranolol is the most toxic beta-blocker. Rosen's explains that its lipophilicity and membrane-stabilising (sodium-channel blocking) activity cause seizures and QRS widening, as in TCA toxicity. Treat each toxic mechanism. Key point: Sodium bicarbonate for QRS widening, benzodiazepines for seizures, high-dose insulin euglycaemic therapy and vasopressors/inotropes for shock; consider ECMO or pacing for refractory cases.",
 "p": [
 "Propranolol acts like a beta-blocker and a TCA. Treat both."
 ],
@@ -148,7 +148,7 @@ null,
 "q": "A 25-year-old took 6 g of quetiapine. GCS 9, HR 130, BP 80/40 despite 2 L of crystalloid. QTc 470 ms. Which vasopressor is most appropriate?",
 "o": [
 "Isoprenaline",
-"Noradrenaline (an alpha-agonist, to counter quetiapine's alpha-1 blockade)",
+"Noradrenaline",
 "Dopamine",
 "Dobutamine"
 ],
@@ -410,10 +410,10 @@ null,
 ],
 "q": "What did the Australian-led PATCH-Trauma trial show about prehospital tranexamic acid in major trauma patients at risk of coagulopathy?",
 "o": [
-"It improved survival with favourable functional outcome at 6 months",
-"It did not increase survival with a favourable functional outcome at 6 months, although early mortality was lower; it supports early TXA in bleeding trauma but tempers expectations",
-"It increased VTE substantially",
-"It harmed TBI patients"
+"Improved favourable outcome at 6 months",
+"No improvement in favourable outcome at 6 months",
+"A substantial increase in VTE",
+"Specific harm in patients with TBI"
 ],
 "a": 1,
 "w": [
@@ -422,7 +422,7 @@ null,
 "No significant increase in thrombotic events.",
 "PATCH-Trauma didn't show specific harm in TBI."
 ],
-"e": "PATCH-Trauma (Gruen et al., NEJM 2023, n=1,310) found more deaths at 24 hours and 28 days in the placebo group, but no difference in favourable functional outcome. CRASH-2 established TXA within 3 hours for bleeding trauma (1 g over 10 minutes, then 1 g over 8 hours). Rosen's discusses TXA in haemorrhage.",
+"e": "PATCH-Trauma (Gruen et al., NEJM 2023, n=1,310) found more deaths at 24 hours and 28 days in the placebo group, but no difference in favourable functional outcome. CRASH-2 established TXA within 3 hours for bleeding trauma (1 g over 10 minutes, then 1 g over 8 hours). Rosen's discusses TXA in haemorrhage. Key point: It did not increase survival with a favourable functional outcome at 6 months, although early mortality was lower; it supports early TXA in bleeding trauma but tempers expectations.",
 "p": [
 "TXA: give it early, and only within 3 hours."
 ],
@@ -445,10 +445,10 @@ null,
 ],
 "q": "A patient with isolated TBI (GCS 12) and small contusions on CT presents 1.5 hours after injury. What did CRASH-3 show?",
 "o": [
-"TXA is harmful in TBI",
-"TXA given within 3 hours reduced head injury-related death in mild to moderate TBI (GCS 9–15), but not in severe TBI or with unreactive pupils; earlier is better",
+"TXA is harmful in all TBI",
+"It reduced death in mild–moderate TBI",
 "TXA benefits only severe TBI",
-"No effect at any time"
+"No effect at any time point"
 ],
 "a": 1,
 "w": [
@@ -457,7 +457,7 @@ null,
 "The benefit was seen in mild to moderate TBI.",
 "A benefit was seen in a prespecified subgroup."
 ],
-"e": "In CRASH-3 (Lancet 2019, n=12,737), the overall primary result fell short of statistical significance. In mild to moderate TBI treated within 3 hours, head injury deaths fell, and each 20 minutes of delay reduced effectiveness. Many guidelines now recommend TXA within 3 hours in TBI with intracranial bleeding.",
+"e": "In CRASH-3 (Lancet 2019, n=12,737), the overall primary result fell short of statistical significance. In mild to moderate TBI treated within 3 hours, head injury deaths fell, and each 20 minutes of delay reduced effectiveness. Many guidelines now recommend TXA within 3 hours in TBI with intracranial bleeding. Key point: TXA given within 3 hours reduced head injury-related death in mild to moderate TBI (GCS 9–15), but not in severe TBI or with unreactive pupils; earlier is better.",
 "p": [
 "TBI within 3 hours with GCS 9–15: TXA."
 ],
@@ -479,9 +479,9 @@ null,
 ],
 "q": "A restrained driver in a high-speed crash has a C2 fracture through the transverse foramen and a GCS of 15. He has no neurological deficit. What further investigation is indicated?",
 "o": [
-"No vascular imaging; it is clinically silent",
-"CT angiography of the neck vessels to screen for blunt cerebrovascular injury (vertebral/carotid), as fractures involving the transverse foramen or C1–C3 meet screening criteria (e.g. Denver/expanded criteria)",
-"MRI lumbar spine",
+"No vascular imaging: it's clinically silent",
+"CT angiography of the neck vessels",
+"MRI of the lumbar spine",
 "Carotid duplex in 1 week"
 ],
 "a": 1,
@@ -491,7 +491,7 @@ null,
 "The lumbar spine isn't relevant to the cervical vascular risk.",
 "Most BCVI strokes occur within 72 hours. Screening must be early."
 ],
-"e": "BCVI screening criteria include cervical spine fractures (especially C1–C3, or those through the transverse foramen), Le Fort II/III fractures, basilar skull fractures involving the carotid canal, DAI with GCS under 6, near-hanging, and a seatbelt sign with neck swelling. Early antithrombotic treatment reduces stroke. Rosen's discusses carotid and vertebral injury in blunt neck trauma.",
+"e": "BCVI screening criteria include cervical spine fractures (especially C1–C3, or those through the transverse foramen), Le Fort II/III fractures, basilar skull fractures involving the carotid canal, DAI with GCS under 6, near-hanging, and a seatbelt sign with neck swelling. Early antithrombotic treatment reduces stroke. Rosen's discusses carotid and vertebral injury in blunt neck trauma. Key point: CT angiography of the neck vessels to screen for blunt cerebrovascular injury (vertebral/carotid), as fractures involving the transverse foramen or C1–C3 meet screening criteria (e.g. Denver/expanded criteria).",
 "p": [
 "Fracture through the transverse foramen = CTA of the neck."
 ],
@@ -513,10 +513,10 @@ null,
 ],
 "q": "A man has a stab wound in the left parasternal region. BP 95/60, HR 120, distended neck veins; eFAST shows a pericardial effusion. Cardiothoracic surgery is in-house. What is the best next step?",
 "o": [
-"CT chest",
-"Immediate transfer to the operating theatre for sternotomy/thoracotomy; pericardiocentesis only as a temporising measure if theatre is not immediately available and he deteriorates; resuscitative thoracotomy if he arrests",
-"Observe for 6 hours with serial echo",
-"Chest drain"
+"CT chest with contrast",
+"Immediate transfer to theatre",
+"Observe with serial echo for 6 hours",
+"Insert a left chest drain"
 ],
 "a": 1,
 "w": [
@@ -525,7 +525,7 @@ null,
 "Tamponade with shock needs immediate surgical decompression.",
 "Does not address tamponade."
 ],
-"e": "Rosen's describes the 'cardiac box' and the use of ultrasound to detect pericardial blood. A positive pericardial FAST in an unstable patient with a precordial wound is a surgical emergency. Pericardiocentesis often fails because the blood is clotted. ED thoracotomy for penetrating cardiac injury with signs of life has the best survival of any indication.",
+"e": "Rosen's describes the 'cardiac box' and the use of ultrasound to detect pericardial blood. A positive pericardial FAST in an unstable patient with a precordial wound is a surgical emergency. Pericardiocentesis often fails because the blood is clotted. ED thoracotomy for penetrating cardiac injury with signs of life has the best survival of any indication. Key point: Immediate transfer to the operating theatre for sternotomy/thoracotomy; pericardiocentesis only as a temporising measure if theatre is not immediately available and he deteriorates; resuscitative thoracotomy if he arrests.",
 "p": [
 "Stab wound to the box + fluid on FAST = theatre."
 ],
@@ -546,9 +546,9 @@ null,
 ],
 "q": "A patient with an open-book pelvic fracture remains hypotensive despite a pelvic binder and 4 units of blood; eFAST is negative. CT shows arterial blush. What is the most appropriate next step?",
 "o": [
-"Remove the binder for examination",
-"Angioembolisation (arterial bleeding) if immediately available; if too unstable or IR delayed, preperitoneal packing ± external fixation in theatre (REBOA as a bridge in some centres)",
-"Laparotomy",
+"Remove the binder to examine the pelvis",
+"Angioembolisation, or preperitoneal packing",
+"An immediate laparotomy",
 "Continue transfusion and observe"
 ],
 "a": 1,
@@ -558,7 +558,7 @@ null,
 "Negative FAST, and laparotomy does not control pelvic bleeding.",
 "Ongoing bleeding needs control."
 ],
-"e": "About 85% of pelvic bleeding is venous or bony, and angioembolisation controls arterial bleeding. Rosen's describes angiography and embolisation for pelvic haemorrhage. Institutional protocols decide between IR and packing. Continue balanced transfusion and TXA.",
+"e": "About 85% of pelvic bleeding is venous or bony, and angioembolisation controls arterial bleeding. Rosen's describes angiography and embolisation for pelvic haemorrhage. Institutional protocols decide between IR and packing. Continue balanced transfusion and TXA. Key point: Angioembolisation (arterial bleeding) if immediately available; if too unstable or IR delayed, preperitoneal packing ± external fixation in theatre (REBOA as a bridge in some centres).",
 "p": [
 "Blush = IR. Too unstable for IR = pack."
 ],
@@ -580,7 +580,7 @@ null,
 "q": "An 82-year-old on metoprolol has a fall from standing height and has a fractured pelvis. BP 118/70, HR 72. Lactate 4.8 mmol/L. How should you interpret this?",
 "o": [
 "Normal vital signs exclude haemorrhage",
-"Occult hypoperfusion is likely: beta-blockade masks tachycardia and a 'normal' BP may represent relative hypotension in a usually hypertensive patient; treat as significant haemorrhage (trauma team, CT, blood)",
+"Occult hypoperfusion masked by beta-blockade",
 "The lactate is due to metformin only",
 "Discharge after analgesia"
 ],
@@ -591,7 +591,7 @@ null,
 "Assume haemorrhage first.",
 "Occult hypoperfusion needs lactate or base deficit and admission."
 ],
-"e": "Older patients are under-triaged. Rosen's describes how medications (beta-blockers, anticoagulants) and comorbidities mask shock. Elevated lactate and base deficit identify occult hypoperfusion. Many systems use SBP below 110 mmHg as the hypotension threshold in patients over 65, and activate the trauma team for low-energy falls with high-risk features.",
+"e": "Older patients are under-triaged. Rosen's describes how medications (beta-blockers, anticoagulants) and comorbidities mask shock. Elevated lactate and base deficit identify occult hypoperfusion. Many systems use SBP below 110 mmHg as the hypotension threshold in patients over 65, and activate the trauma team for low-energy falls with high-risk features. Key point: Occult hypoperfusion is likely: beta-blockade masks tachycardia and a 'normal' BP may represent relative hypotension in a usually hypertensive patient; treat as significant haemorrhage (trauma team, CT, blood).",
 "p": [
 "In older trauma patients, normal vitals can still mean shock."
 ],
@@ -755,7 +755,7 @@ null,
 "q": "During a non-shockable OHCA without suspected hyperkalaemia, hypocalcaemia or CCB toxicity, a colleague suggests routine calcium. What does evidence show?",
 "o": [
 "Routine calcium improves ROSC",
-"Routine calcium did not improve outcomes and may cause harm (COCA trial stopped early); reserve calcium for specific indications",
+"Routine calcium didn't help and may harm",
 "Calcium should replace adrenaline",
 "Calcium improves neurological outcome"
 ],
@@ -766,7 +766,7 @@ null,
 "Calcium doesn't replace adrenaline.",
 "COCA showed a trend to harm, not benefit."
 ],
-"e": "The COCA trial (Vallentin et al., JAMA 2021) found no benefit from calcium in OHCA, with a trend toward harm. Give calcium for hyperkalaemia, hypocalcaemia, hypermagnesaemia or CCB toxicity.",
+"e": "The COCA trial (Vallentin et al., JAMA 2021) found no benefit from calcium in OHCA, with a trend toward harm. Give calcium for hyperkalaemia, hypocalcaemia, hypermagnesaemia or CCB toxicity. Key point: Routine calcium did not improve outcomes and may cause harm (COCA trial stopped early); reserve calcium for specific indications.",
 "p": [
 "Calcium in arrest only if there is a reason: high K, low Ca, CCB or Mg."
 ],
@@ -787,10 +787,10 @@ null,
 ],
 "q": "What did the PARAMEDIC2 trial show about adrenaline in out-of-hospital cardiac arrest?",
 "o": [
-"No effect on any outcome",
-"Adrenaline increased 30-day survival but did not significantly improve survival with favourable neurological outcome; more survivors had severe neurological impairment",
-"It doubled good neurological survival",
-"It reduced ROSC"
+"No effect on survival or any other outcome",
+"Better survival, but not better neurological outcome",
+"It doubled survival with good neurological outcome",
+"It reduced the rate of ROSC"
 ],
 "a": 1,
 "w": [
@@ -799,7 +799,7 @@ null,
 "Favourable neurological survival wasn't significantly different.",
 "ROSC increased with adrenaline."
 ],
-"e": "PARAMEDIC2 (Perkins et al., NEJM 2018, n=8,014) found 30-day survival of 3.2% with adrenaline versus 2.4% with placebo. Favourable neurological outcome was 2.2% versus 1.9%, not significant. Adrenaline remains in ALS algorithms, and its timing matters (early in non-shockable rhythms). Rosen's discusses vasopressors in arrest.",
+"e": "PARAMEDIC2 (Perkins et al., NEJM 2018, n=8,014) found 30-day survival of 3.2% with adrenaline versus 2.4% with placebo. Favourable neurological outcome was 2.2% versus 1.9%, not significant. Adrenaline remains in ALS algorithms, and its timing matters (early in non-shockable rhythms). Rosen's discusses vasopressors in arrest. Key point: Adrenaline increased 30-day survival but did not significantly improve survival with favourable neurological outcome; more survivors had severe neurological impairment.",
 "p": [
 "Adrenaline brings more people back, but not necessarily neurologically intact."
 ],
@@ -820,8 +820,8 @@ null,
 ],
 "q": "Which statement about mechanical chest compression devices is best supported?",
 "o": [
-"They improve survival compared with manual CPR in all settings",
-"RCTs (LINC, PARAMEDIC) showed no survival benefit over high-quality manual CPR; they are useful when manual CPR is impractical or unsafe (transport, cath lab, prolonged resuscitation, bridge to ECPR)",
+"They improve survival in all settings",
+"No survival benefit over good manual CPR",
 "They should never be used",
 "They worsen survival in all trials"
 ],
@@ -832,7 +832,7 @@ null,
 "They have a role in specific settings.",
 "No trial showed consistent harm."
 ],
-"e": "LINC (Rubertsson et al., JAMA 2014) and PARAMEDIC (Perkins et al., Lancet 2015) showed equivalent outcomes. Deploy the device quickly to limit pauses. Rosen's describes mechanical CPR devices.",
+"e": "LINC (Rubertsson et al., JAMA 2014) and PARAMEDIC (Perkins et al., Lancet 2015) showed equivalent outcomes. Deploy the device quickly to limit pauses. Rosen's describes mechanical CPR devices. Key point: RCTs (LINC, PARAMEDIC) showed no survival benefit over high-quality manual CPR; they are useful when manual CPR is impractical or unsafe (transport, cath lab, prolonged resuscitation, bridge to ECPR).",
 "p": [
 "Mechanical CPR helps when manual CPR can't be done well, not because it's better."
 ],
@@ -854,8 +854,8 @@ null,
 ],
 "q": "How should point-of-care ultrasound be used during cardiac arrest?",
 "o": [
-"Continuous scanning with compressions paused as needed",
-"Only during planned rhythm checks (pause <10 s), ideally recording a clip for review; use it to identify reversible causes (tamponade, massive PE, hypovolaemia) and cardiac activity, recognising that cardiac standstill predicts poor outcome but is not absolute",
+"Continuous scanning, pausing compressions as needed",
+"Only during rhythm checks, under 10 seconds",
 "Continuously during compressions",
 "Only after ROSC"
 ],
@@ -866,7 +866,7 @@ null,
 "Scanning during compressions or prolonging pauses increases no-flow time.",
 "Misses causes during the arrest."
 ],
-"e": "Studies show ultrasound use is associated with longer compression pauses. Have a dedicated sonographer, a subxiphoid or TOE view, and clip recording. In REASON (Gaspari et al.), cardiac activity predicted ROSC and survival, but some patients with standstill still survived. Rosen's mentions ultrasound in arrest.",
+"e": "Studies show ultrasound use is associated with longer compression pauses. Have a dedicated sonographer, a subxiphoid or TOE view, and clip recording. In REASON (Gaspari et al.), cardiac activity predicted ROSC and survival, but some patients with standstill still survived. Rosen's mentions ultrasound in arrest. Key point: Only during planned rhythm checks (pause <10 s), ideally recording a clip for review; use it to identify reversible causes (tamponade, massive PE, hypovolaemia) and cardiac activity, recognising that cardiac standstill predicts poor outcome but is not absolute.",
 "p": [
 "Scan during the rhythm check, record a clip, and keep compressing."
 ],
@@ -890,9 +890,9 @@ null,
 "q": "A spontaneously breathing hypotensive patient in AF has had 2 L of fluid. You want to know whether more fluid will increase cardiac output. Which test is most valid?",
 "o": [
 "Pulse pressure variation on the arterial line",
-"Passive leg raise with real-time measurement of cardiac output/stroke volume (e.g. LVOT VTI by echo, increase ≥10%) — valid in spontaneous breathing and arrhythmia",
-"Central venous pressure",
-"IVC diameter alone"
+"Passive leg raise with stroke volume measurement",
+"Central venous pressure trend after a bolus",
+"IVC diameter and collapsibility alone"
 ],
 "a": 1,
 "w": [
@@ -901,7 +901,7 @@ null,
 "Static CVP poorly predicts fluid responsiveness.",
 "Limited accuracy, especially with spontaneous breathing."
 ],
-"e": "A passive leg raise gives a reversible autotransfusion of about 300 mL. It must be judged by a direct measure of cardiac output, not by BP alone. Many patients are not fluid-responsive after initial resuscitation, so avoiding further unnecessary fluid reduces harm.",
+"e": "A passive leg raise gives a reversible autotransfusion of about 300 mL. It must be judged by a direct measure of cardiac output, not by BP alone. Many patients are not fluid-responsive after initial resuscitation, so avoiding further unnecessary fluid reduces harm. Key point: Passive leg raise with real-time measurement of cardiac output/stroke volume (e.g. LVOT VTI by echo, increase ≥10%) — valid in spontaneous breathing and arrhythmia.",
 "p": [
 "Lift the legs, measure the VTI, then decide on more fluid."
 ],
@@ -923,10 +923,10 @@ null,
 ],
 "q": "The family of a man in cardiac arrest asks to be present. What does evidence suggest?",
 "o": [
-"Family presence impairs resuscitation and should be refused",
-"Offering relatives the option to witness CPR (with a support person) reduced PTSD-related symptoms in relatives without affecting resuscitation quality or medicolegal claims (Jabre et al.)",
+"Family presence impairs resuscitation; refuse",
+"Offering presence reduced PTSD symptoms in relatives",
 "Family should be present only after death",
-"Only physicians may decide without discussion"
+"Only physicians decide, without discussion"
 ],
 "a": 1,
 "w": [
@@ -935,7 +935,7 @@ null,
 "The psychological benefit comes from witnessing the resuscitation.",
 "Should be collaborative."
 ],
-"e": "In the French RCT (NEJM 2013), relatives offered the chance to witness CPR had fewer PTSD symptoms at 90 days, and resuscitation characteristics did not change. Assign a staff member to support the family. Rosen's notes the importance of informing family members.",
+"e": "In the French RCT (NEJM 2013), relatives offered the chance to witness CPR had fewer PTSD symptoms at 90 days, and resuscitation characteristics did not change. Assign a staff member to support the family. Rosen's notes the importance of informing family members. Key point: Offering relatives the option to witness CPR (with a support person) reduced PTSD-related symptoms in relatives without affecting resuscitation quality or medicolegal claims (Jabre et al.).",
 "p": [
 "Offer the family the option to be present, with a staff member beside them."
 ],

@@ -12,10 +12,10 @@
 ],
 "q": "A sexually active 20-year-old has lower abdominal pain with cervical motion tenderness and adnexal tenderness. β-hCG is negative and there is no other cause. What is the appropriate management?",
 "o": [
-"Wait for STI NAAT results before treating",
-"Treat empirically for PID now (minimum clinical criteria met): ceftriaxone plus doxycycline plus metronidazole per Australian guidelines; test for chlamydia/gonorrhoea/M. genitalium; partner notification; admit if severe, pregnant, TOA or failed oral therapy",
+"Wait for NAAT results before treating",
+"Treat empirically for PID now",
 "Ultrasound only and discharge",
-"Remove any IUD immediately in all cases"
+"Remove any IUD immediately"
 ],
 "a": 1,
 "w": [
@@ -24,7 +24,7 @@ null,
 "PID meeting minimum criteria needs empirical treatment.",
 "Not routinely required."
 ],
-"e": "Rosen's notes that PID is a clinical diagnosis with a low threshold for treatment, because missing it has serious sequelae. Consider tubo-ovarian abscess if the patient is very unwell or has a mass.",
+"e": "Rosen's notes that PID is a clinical diagnosis with a low threshold for treatment, because missing it has serious sequelae. Consider tubo-ovarian abscess if the patient is very unwell or has a mass. Key point: Treat empirically for PID now (minimum clinical criteria met): ceftriaxone plus doxycycline plus metronidazole per Australian guidelines; test for chlamydia/gonorrhoea/M. genitalium; partner notification; admit if severe, pregnant, TOA or failed oral therapy.",
 "p": [
 "Cervical motion tenderness + negative hCG = treat for PID now."
 ],

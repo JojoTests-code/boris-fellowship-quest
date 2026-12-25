@@ -11,10 +11,10 @@
 ],
 "q": "A patient took multiple supratherapeutic paracetamol doses over 24 hours. The nomogram cannot be applied. When is NAC indicated?",
 "o": [
-"Only if the 4-hour level is above the nomogram line",
-"Start NAC if the paracetamol concentration is >20 mg/L or ALT is elevated (>50 U/L), per Australian guidelines; also for ingestion of ≥10 g or ≥200 mg/kg in 24 hours",
-"Only if jaundiced",
-"Wait 24 hours"
+"Only if the 4-hour level is above the line",
+"Start NAC if level > 20 mg/L or ALT raised",
+"Only if the patient is jaundiced",
+"Wait 24 hours and repeat the level"
 ],
 "a": 1,
 "w": [
@@ -23,7 +23,7 @@ null,
 "Jaundice is a late sign.",
 "Waiting is dangerous."
 ],
-"e": "Rosen's discusses the limitations of the nomogram. The 2020 Australian guidelines include the two-bag NAC regimen and dosing for massive ingestions.",
+"e": "Rosen's discusses the limitations of the nomogram. The 2020 Australian guidelines include the two-bag NAC regimen and dosing for massive ingestions. Key point: Start NAC if the paracetamol concentration is >20 mg/L or ALT is elevated (>50 U/L), per Australian guidelines; also for ingestion of ≥10 g or ≥200 mg/kg in 24 hours.",
 "p": [
 "Staggered overdose: treat if the level is over 20 or ALT is raised."
 ],
@@ -44,10 +44,10 @@ null,
 ],
 "q": "A patient with severe salicylate toxicity (pH 7.30, PaCO2 22) is tiring. What is the key danger with intubation?",
 "o": [
-"Intubation is safe because it removes the work of breathing",
-"Loss of compensatory hyperventilation causes rapid acidaemia, increased CNS salicylate and cardiovascular collapse; if intubation unavoidable, bicarbonate bolus beforehand, match high minute ventilation, and arrange urgent haemodialysis",
-"Hypoglycaemia only",
-"Hyperkalaemia only"
+"Intubation is safe as it removes work of breathing",
+"Losing hyperventilation causes rapid acidaemia",
+"Hypoglycaemia is the only danger",
+"Hyperkalaemia is the only danger"
 ],
 "a": 1,
 "w": [
@@ -56,7 +56,7 @@ null,
 "Neuroglycopenia is a risk in salicylate toxicity, but it is not the danger specific to intubation.",
 "Hypokalaemia is more typical, and potassium is not the main intubation hazard."
 ],
-"e": "Rosen's describes salicylate toxicity and the hazards of intubation. EXTRIP criteria guide dialysis.",
+"e": "Rosen's describes salicylate toxicity and the hazards of intubation. EXTRIP criteria guide dialysis. Key point: Loss of compensatory hyperventilation causes rapid acidaemia, increased CNS salicylate and cardiovascular collapse; if intubation unavoidable, bicarbonate bolus beforehand, match high minute ventilation, and arrange urgent haemodialysis.",
 "p": [
 "Salicylate: intubation can kill. Match the minute ventilation and call for dialysis."
 ],
@@ -77,7 +77,7 @@ null,
 "q": "Which NSAID in large overdose is particularly associated with seizures and metabolic acidosis?",
 "o": [
 "Ibuprofen at any dose",
-"Mefenamic acid (seizures); massive ibuprofen (>400 mg/kg) can cause coma, metabolic acidosis and renal failure",
+"Mefenamic acid",
 "Naproxen",
 "Celecoxib"
 ],
@@ -88,7 +88,7 @@ null,
 "Naproxen overdose usually causes only GI symptoms. Seizures are rare.",
 "COX-2 inhibitors are generally benign in overdose."
 ],
-"e": "Rosen's discusses NSAID toxicity. Most NSAID overdoses are benign.",
+"e": "Rosen's discusses NSAID toxicity. Most NSAID overdoses are benign. Key point: Mefenamic acid (seizures); massive ibuprofen (>400 mg/kg) can cause coma, metabolic acidosis and renal failure.",
 "p": [
 "Mefenamic acid causes fits."
 ],
@@ -108,10 +108,10 @@ null,
 ],
 "q": "A patient with anticholinergic delirium (agitation, mydriasis, dry skin, urinary retention, tachycardia) after a promethazine overdose is not responding to benzodiazepines. What is a treatment option, and what are its precautions?",
 "o": [
-"Haloperidol",
-"Physostigmine (e.g. 0.5–1 mg IV slowly, repeated) to reverse delirium, after ECG review (avoid with QRS widening, e.g. TCA overdose); atropine available for cholinergic excess",
-"Flumazenil",
-"Propofol only"
+"Haloperidol 5 mg IM",
+"Physostigmine, after ECG review",
+"Flumazenil 0.2 mg IV",
+"A propofol infusion alone"
 ],
 "a": 1,
 "w": [
@@ -120,7 +120,7 @@ null,
 "Flumazenil reverses benzodiazepines, not anticholinergics, and may provoke seizures.",
 "Possible but less specific."
 ],
-"e": "Rosen's describes physostigmine as both diagnostic and therapeutic in anticholinergic delirium. It is contraindicated in TCA overdose with conduction delay.",
+"e": "Rosen's describes physostigmine as both diagnostic and therapeutic in anticholinergic delirium. It is contraindicated in TCA overdose with conduction delay. Key point: Physostigmine (e.g. 0.5–1 mg IV slowly, repeated) to reverse delirium, after ECG review (avoid with QRS widening, e.g. TCA overdose); atropine available for cholinergic excess.",
 "p": [
 "Anticholinergic delirium: consider physostigmine, but check the QRS."
 ],
@@ -140,10 +140,10 @@ null,
 ],
 "q": "Which finding best distinguishes anticholinergic from sympathomimetic toxicity?",
 "o": [
-"Tachycardia",
-"Dry, flushed skin (anhidrosis) and absent bowel sounds/urinary retention, versus diaphoresis in sympathomimetic toxicity",
-"Mydriasis",
-"Hyperthermia"
+"Tachycardia above 120/min",
+"Dry skin and urinary retention",
+"Widely dilated pupils",
+"Hyperthermia above 39 °C"
 ],
 "a": 1,
 "w": [
@@ -152,7 +152,7 @@ null,
 "Mydriasis occurs in both.",
 "Hyperthermia occurs in both."
 ],
-"e": "Rosen's describes the anticholinergic toxidrome: red as a beet, dry as a bone, hot as a hare, blind as a bat, mad as a hatter, full as a flask.",
+"e": "Rosen's describes the anticholinergic toxidrome: red as a beet, dry as a bone, hot as a hare, blind as a bat, mad as a hatter, full as a flask. Key point: Dry, flushed skin (anhidrosis) and absent bowel sounds/urinary retention, versus diaphoresis in sympathomimetic toxicity.",
 "p": [
 "Dry skin = anticholinergic. Sweaty = sympathomimetic."
 ],
@@ -238,8 +238,8 @@ null,
 "q": "A 2-year-old swallowed a button battery 1 hour ago and is asymptomatic. X-ray shows it lodged in the oesophagus (double-ring/halo sign). What is the management?",
 "o": [
 "Observe for passage",
-"Emergency endoscopic removal within 2 hours (risk of oesophageal necrosis, perforation, aortoenteric fistula); give honey (10 mL every 10 minutes, up to 6 doses, if >1 year old and within 12 hours) while awaiting removal",
-"Give a laxative to hasten passage",
+"Emergency endoscopic removal",
+"A laxative to hasten passage",
 "Induce vomiting"
 ],
 "a": 1,
@@ -249,7 +249,7 @@ null,
 "Oesophageal batteries won't pass with laxatives, and injury begins within 2 hours.",
 "Inducing vomiting risks aspiration and further oesophageal injury."
 ],
-"e": "Rosen's describes button battery injury. The current generated by the battery causes rapid tissue damage. Honey is a temporising measure.",
+"e": "Rosen's describes button battery injury. The current generated by the battery causes rapid tissue damage. Honey is a temporising measure. Key point: Emergency endoscopic removal within 2 hours (risk of oesophageal necrosis, perforation, aortoenteric fistula); give honey (10 mL every 10 minutes, up to 6 doses, if >1 year old and within 12 hours) while awaiting removal.",
 "p": [
 "Battery in the oesophagus: get it out within 2 hours. Honey in the meantime."
 ],
@@ -269,10 +269,10 @@ null,
 ],
 "q": "Why do strong alkali ingestions typically cause deeper oesophageal injury than acid ingestions?",
 "o": [
-"Alkalis are always ingested in smaller volumes",
-"Alkalis cause liquefactive necrosis with saponification, which lets them penetrate deeply; acids cause coagulation necrosis with a limiting eschar",
+"Alkalis are ingested in smaller volumes",
+"Liquefactive necrosis lets them penetrate deeply",
 "Acids are neutralised by saliva",
-"Alkalis are absorbed systemically before reaching the stomach"
+"Alkalis are absorbed before reaching the stomach"
 ],
 "a": 1,
 "w": [
@@ -281,7 +281,7 @@ null,
 "Saliva doesn't meaningfully neutralise strong acids.",
 "Local tissue injury, not systemic absorption, drives the damage."
 ],
-"e": "Rosen's explains that acids desiccate epithelium and cause coagulation necrosis, forming an eschar that limits penetration. Acids taste bitter, so less is ingested, and they tend to injure the stomach more than the oesophagus. Alkalis cause liquefaction necrosis, fat saponification and protein disruption, allowing deep penetration with risk of perforation and later strictures. Both can be catastrophic in large volumes.",
+"e": "Rosen's explains that acids desiccate epithelium and cause coagulation necrosis, forming an eschar that limits penetration. Acids taste bitter, so less is ingested, and they tend to injure the stomach more than the oesophagus. Alkalis cause liquefaction necrosis, fat saponification and protein disruption, allowing deep penetration with risk of perforation and later strictures. Both can be catastrophic in large volumes. Key point: Alkalis cause liquefactive necrosis with saponification, which lets them penetrate deeply; acids cause coagulation necrosis with a limiting eschar.",
 "p": [
 "Alkali liquefies and goes deep; acid coagulates and forms an eschar."
 ],
@@ -302,9 +302,9 @@ null,
 "q": "When should endoscopy be performed after significant caustic ingestion?",
 "o": [
 "After 1 week",
-"Within 12–24 hours (ideally) to grade injury; avoid 3–21 days (risk of perforation with tissue softening); CT may be used to grade transmural injury",
-"Endoscopy is unnecessary if the patient can drink",
-"Immediately in all including perforation"
+"Within 12–24 hours",
+"Not needed if the patient can drink",
+"Immediately, even with perforation"
 ],
 "a": 1,
 "w": [
@@ -313,7 +313,7 @@ null,
 "Ability to drink does not exclude significant injury. Endoscopic grading guides feeding and risk.",
 "Contraindicated with perforation."
 ],
-"e": "Rosen's describes endoscopic grading. Strictures develop weeks later.",
+"e": "Rosen's describes endoscopic grading. Strictures develop weeks later. Key point: Within 12–24 hours (ideally) to grade injury; avoid 3–21 days (risk of perforation with tissue softening); CT may be used to grade transmural injury.",
 "p": [
 "Caustic: scope within 24 hours, not at day 3–21."
 ],
@@ -334,8 +334,8 @@ null,
 "q": "Which first aid is appropriate after caustic ingestion?",
 "o": [
 "Induce emesis",
-"Rinse mouth, small sips of water or milk only if able to swallow and no airway compromise; avoid neutralisation",
-"Neutralise an alkali with dilute vinegar or citrus",
+"Rinse the mouth; sips of water",
+"Neutralise with vinegar or citrus",
 "Activated charcoal 50 g"
 ],
 "a": 1,
@@ -345,7 +345,7 @@ null,
 "Neutralisation causes an exothermic reaction and worsens the injury.",
 "Caustics don't bind charcoal, and charcoal obscures endoscopy."
 ],
-"e": "Rosen's describes dilution versus neutralisation.",
+"e": "Rosen's describes dilution versus neutralisation. Key point: Rinse mouth, small sips of water or milk only if able to swallow and no airway compromise; avoid neutralisation.",
 "p": [
 "Don't neutralise caustics."
 ],
@@ -365,10 +365,10 @@ null,
 ],
 "q": "A teenager took a 'blotter' sold as LSD and has severe agitation, seizures, hyperthermia and tachycardia. What is likely?",
 "o": [
-"Pure LSD",
-"NBOMe (25I-NBOMe) toxicity, a potent serotonergic hallucinogen causing sympathomimetic toxicity, seizures, rhabdomyolysis; benzodiazepines, cooling, supportive care",
-"Cannabis",
-"GHB"
+"Pure LSD toxicity",
+"NBOMe toxicity",
+"Cannabis toxicity",
+"GHB toxicity"
 ],
 "a": 1,
 "w": [
@@ -377,7 +377,7 @@ null,
 "Cannabis does not cause seizures and severe hyperthermia like this.",
 "GHB causes coma and bradycardia, not sympathomimetic toxicity."
 ],
-"e": "Rosen's describes synthetic hallucinogens. NBOMes have caused deaths in Australia.",
+"e": "Rosen's describes synthetic hallucinogens. NBOMes have caused deaths in Australia. Key point: NBOMe (25I-NBOMe) toxicity, a potent serotonergic hallucinogen causing sympathomimetic toxicity, seizures, rhabdomyolysis; benzodiazepines, cooling, supportive care.",
 "p": [
 "Blotter + seizures = NBOMe, not LSD."
 ],
@@ -398,9 +398,9 @@ null,
 "q": "Which feature distinguishes synthetic cannabinoid toxicity from natural cannabis?",
 "o": [
 "They cause only euphoria with less anxiety",
-"More severe toxicity: agitation, psychosis, seizures, tachycardia, AKI, and cardiac toxicity; not detected on standard urine drug screens",
-"They are sedating and less likely to cause psychosis",
-"They have identical toxicity to cannabis"
+"More severe toxicity, including seizures and AKI",
+"They are sedating and rarely cause psychosis",
+"Their toxicity is identical to cannabis"
 ],
 "a": 1,
 "w": [
@@ -409,7 +409,7 @@ null,
 "Synthetic cannabinoids cause more agitation and psychosis than cannabis.",
 "They are full CB1 agonists with greater potency and toxicity."
 ],
-"e": "Rosen's describes synthetic cannabinoids.",
+"e": "Rosen's describes synthetic cannabinoids. Key point: More severe toxicity: agitation, psychosis, seizures, tachycardia, AKI, and cardiac toxicity; not detected on standard urine drug screens.",
 "p": [
 "Synthetic cannabis is much nastier, and the drug screen will miss it."
 ],
@@ -429,8 +429,8 @@ null,
 ],
 "q": "A chronic recreational ketamine user has dysuria, frequency, haematuria and suprapubic pain with sterile urine. What is the diagnosis?",
 "o": [
-"UTI",
-"Ketamine-induced ulcerative cystitis; abstinence is key; urology referral",
+"Urinary tract infection",
+"Ketamine-induced cystitis",
 "Bladder cancer",
 "Interstitial nephritis"
 ],
@@ -441,7 +441,7 @@ null,
 "Exclude it, but think ketamine.",
 "Interstitial nephritis causes AKI with sterile pyuria and white cell casts, not bladder symptoms."
 ],
-"e": "Rosen's discusses ketamine toxicity.",
+"e": "Rosen's discusses ketamine toxicity. Key point: Ketamine-induced ulcerative cystitis; abstinence is key; urology referral.",
 "p": [
 "Ketamine user with cystitis and sterile urine = ketamine bladder."
 ],
@@ -462,7 +462,7 @@ null,
 "q": "A young woman at a music festival is confused and has a seizure after taking MDMA and drinking lots of water. Na⁺ 118. What is the treatment?",
 "o": [
 "Fluid restriction alone",
-"3% hypertonic saline (100 mL bolus, repeated up to 3 times) for severe symptoms; MDMA causes SIADH and polydipsia",
+"3% saline 100 mL bolus",
 "Normal saline 2 L",
 "Benzodiazepines only"
 ],
@@ -473,7 +473,7 @@ null,
 "Normal saline may worsen hyponatraemia in SIADH.",
 "Benzodiazepines don't correct the sodium."
 ],
-"e": "Rosen's notes that MDMA causes hyponatraemia. Women are at higher risk.",
+"e": "Rosen's notes that MDMA causes hyponatraemia. Women are at higher risk. Key point: 3% hypertonic saline (100 mL bolus, repeated up to 3 times) for severe symptoms; MDMA causes SIADH and polydipsia.",
 "p": [
 "Festival + MDMA + seizure = check the Na and give hypertonic saline."
 ],
@@ -494,8 +494,8 @@ null,
 "q": "A toddler in an old house renovation has abdominal pain, irritability, microcytic anaemia with basophilic stippling, and a blood lead level of 2.5 µmol/L (~50 µg/dL). What is the management?",
 "o": [
 "Iron supplements only",
-"Remove from exposure, notify public health, and chelation (e.g. oral succimer, or IV EDTA/BAL for encephalopathy); X-ray for ingested paint chips",
-"Re-test lead in 3 months without other action",
+"Remove exposure, notify, and chelate",
+"Re-test lead in 3 months, nothing else",
 "High-dose vitamin D and calcium"
 ],
 "a": 1,
@@ -505,7 +505,7 @@ null,
 "This level needs immediate source removal and specialist chelation.",
 "Not treatment for lead toxicity."
 ],
-"e": "Rosen's describes lead toxicity. The NHMRC recommends investigating blood lead levels above 5 µg/dL.",
+"e": "Rosen's describes lead toxicity. The NHMRC recommends investigating blood lead levels above 5 µg/dL. Key point: Remove from exposure, notify public health, and chelation (e.g. oral succimer, or IV EDTA/BAL for encephalopathy); X-ray for ingested paint chips.",
 "p": [
 "Old house + anaemia with stippling = lead."
 ],
@@ -525,10 +525,10 @@ null,
 ],
 "q": "A patient has severe GI symptoms, QT prolongation, and later develops a painful peripheral neuropathy and Mees lines. What is the likely toxin?",
 "o": [
-"Lead",
-"Arsenic: chelation with dimercaprol (BAL) or DMPS/succimer; supportive care",
-"Mercury",
-"Thallium"
+"Lead: succimer",
+"Arsenic: dimercaprol",
+"Mercury: DMPS",
+"Thallium: Prussian blue"
 ],
 "a": 1,
 "w": [
@@ -537,7 +537,7 @@ null,
 "Mercury doesn't fit this pattern.",
 "Alopecia is prominent."
 ],
-"e": "Rosen's describes arsenic poisoning.",
+"e": "Rosen's describes arsenic poisoning. Key point: Arsenic: chelation with dimercaprol (BAL) or DMPS/succimer; supportive care.",
 "p": [
 "Gastroenteritis, then QT prolongation, then neuropathy = arsenic."
 ],
@@ -557,10 +557,10 @@ null,
 ],
 "q": "A child ingested 80 mg/kg elemental iron and has vomiting and haematemesis. What is the management?",
 "o": [
-"Charcoal",
-"Supportive care, serum iron at 4–6 h, abdominal X-ray for tablets, whole bowel irrigation if tablets visible; IV desferrioxamine for systemic toxicity (shock, acidosis, serum iron >90 µmol/L)",
+"Activated charcoal 50 g",
+"Iron level at 4–6 h; X-ray; WBI if tablets",
 "Ipecac-induced emesis",
-"Observe for 6 hours without a serum iron level"
+"Observe 6 hours without an iron level"
 ],
 "a": 1,
 "w": [
@@ -569,7 +569,7 @@ null,
 "Ipecac is no longer used. It delays other care and adds aspiration risk.",
 "This patient is symptomatic. A serum iron level and an X-ray guide desferrioxamine and WBI."
 ],
-"e": "Rosen's describes the stages of iron toxicity. Doses over 60 mg/kg are potentially fatal.",
+"e": "Rosen's describes the stages of iron toxicity. Doses over 60 mg/kg are potentially fatal. Key point: Supportive care, serum iron at 4–6 h, abdominal X-ray for tablets, whole bowel irrigation if tablets visible; IV desferrioxamine for systemic toxicity (shock, acidosis, serum iron >90 µmol/L).",
 "p": [
 "Iron: charcoal is useless. Give desferrioxamine if systemically toxic."
 ],
@@ -588,9 +588,9 @@ null,
 ],
 "q": "Which form of mercury causes acrodynia, tremor and neuropsychiatric symptoms after chronic exposure?",
 "o": [
-"Swallowed elemental mercury from a thermometer",
-"Inhaled elemental mercury vapour and organic mercury (methylmercury); swallowed elemental mercury is poorly absorbed",
-"Topical mercury in skin-lightening creams has no systemic effect",
+"Swallowed thermometer mercury",
+"Inhaled vapour and organic mercury",
+"Topical creams have no systemic effect",
 "Only inorganic mercuric salts"
 ],
 "a": 1,
@@ -600,7 +600,7 @@ null,
 "Absorption through skin from creams can cause nephrotoxicity and neurotoxicity.",
 "Inorganic salts mainly cause GI corrosion and renal injury. Vapour and organic forms cause neurotoxicity."
 ],
-"e": "Rosen's describes the forms of mercury.",
+"e": "Rosen's describes the forms of mercury. Key point: Inhaled elemental mercury vapour and organic mercury (methylmercury); swallowed elemental mercury is poorly absorbed.",
 "p": [
 "Inhaled mercury vapour is the danger. A swallowed thermometer is not."
 ],
@@ -621,7 +621,7 @@ null,
 "q": "A child swallowed kerosene and coughed. Initial X-ray is clear. What is the management?",
 "o": [
 "Gastric lavage",
-"Observe for at least 6 hours; repeat X-ray; no emesis/lavage/charcoal; supportive care for pneumonitis",
+"Observe ≥ 6 h and repeat the X-ray",
 "Induce vomiting",
 "Prophylactic steroids and antibiotics"
 ],
@@ -632,7 +632,7 @@ null,
 "Inducing vomiting increases aspiration risk.",
 "Neither prevents pneumonitis. Antibiotics are only for secondary infection."
 ],
-"e": "Rosen's describes hydrocarbon pneumonitis. Low-viscosity hydrocarbons are aspirated easily.",
+"e": "Rosen's describes hydrocarbon pneumonitis. Low-viscosity hydrocarbons are aspirated easily. Key point: Observe for at least 6 hours; repeat X-ray; no emesis/lavage/charcoal; supportive care for pneumonitis.",
 "p": [
 "Kerosene + cough = 6 hours of observation and a repeat film."
 ],
@@ -653,7 +653,7 @@ null,
 "q": "A man has used a methylene chloride paint stripper in a closed garage. Hours later he has headache and confusion, and his carboxyhaemoglobin is 18%. Where has the carbon monoxide come from?",
 "o": [
 "Smoke from a fire in the garage",
-"Hepatic metabolism of methylene chloride to carbon monoxide, which can cause delayed and prolonged CO toxicity",
+"Metabolism to carbon monoxide",
 "Laboratory artefact from the solvent",
 "Methaemoglobinaemia"
 ],
@@ -664,7 +664,7 @@ null,
 "COHb from methylene chloride is real and clinically significant.",
 "Methaemoglobin is a different haemoglobin species and isn't measured as COHb."
 ],
-"e": "Rosen's notes that methylene chloride, a halogenated hydrocarbon in paint strippers, is metabolised to carbon monoxide. COHb can keep rising after exposure ends, and the effective half-life is longer than with inhaled CO because the solvent is stored in tissues. Treat with high-flow oxygen and consider hyperbaric oxygen using the same criteria as for CO poisoning. Monitor for cardiac toxicity.",
+"e": "Rosen's notes that methylene chloride, a halogenated hydrocarbon in paint strippers, is metabolised to carbon monoxide. COHb can keep rising after exposure ends, and the effective half-life is longer than with inhaled CO because the solvent is stored in tissues. Treat with high-flow oxygen and consider hyperbaric oxygen using the same criteria as for CO poisoning. Monitor for cardiac toxicity. Key point: Hepatic metabolism of methylene chloride to carbon monoxide, which can cause delayed and prolonged CO toxicity.",
 "p": [
 "Paint stripper + high COHb = methylene chloride metabolised to CO."
 ],
@@ -685,7 +685,7 @@ null,
 "q": "Chronic toluene inhalation is associated with which metabolic abnormality?",
 "o": [
 "Metabolic alkalosis with hyperkalaemia",
-"Normal anion gap metabolic acidosis (distal RTA) with severe hypokalaemia",
+"Normal-gap acidosis with hypokalaemia",
 "Hypernatraemia from diabetes insipidus",
 "Hypercalcaemia"
 ],
@@ -696,7 +696,7 @@ null,
 "Diabetes insipidus isn't typical of toluene.",
 "Hypercalcaemia isn't typical."
 ],
-"e": "Rosen's describes toluene toxicity.",
+"e": "Rosen's describes toluene toxicity. Key point: Normal anion gap metabolic acidosis (distal RTA) with severe hypokalaemia.",
 "p": [
 "Glue sniffer + weakness = hypokalaemia from RTA."
 ],
@@ -716,8 +716,8 @@ null,
 ],
 "q": "An older patient on lithium develops confusion, tremor and ataxia after starting an ACE inhibitor and becoming dehydrated. Level is 2.5 mmol/L. What is the management?",
 "o": [
-"Charcoal",
-"IV fluids (careful with nephrogenic DI), stop lithium and interacting drugs; haemodialysis per EXTRIP (e.g. level >4.0 with impaired renal function, or decreased consciousness/seizures/dysrhythmias regardless of level, or level >5.0)",
+"Activated charcoal",
+"IV fluids, stop lithium; dialysis per EXTRIP",
 "IV furosemide to enhance excretion",
 "Observe and repeat the level in 12 hours"
 ],
@@ -728,7 +728,7 @@ null,
 "Diuretics increase lithium reabsorption and worsen toxicity.",
 "Neurotoxicity needs active treatment and a nephrology discussion."
 ],
-"e": "Rosen's describes acute, acute-on-chronic and chronic lithium toxicity. Chronic toxicity is more neurotoxic at lower levels.",
+"e": "Rosen's describes acute, acute-on-chronic and chronic lithium toxicity. Chronic toxicity is more neurotoxic at lower levels. Key point: IV fluids (careful with nephrogenic DI), stop lithium and interacting drugs; haemodialysis per EXTRIP (e.g. level >4.0 with impaired renal function, or decreased consciousness/seizures/dysrhythmias regardless of level, or level >5.0).",
 "p": [
 "Chronic lithium toxicity is worse at lower levels. Check the EXTRIP criteria."
 ],
@@ -749,10 +749,10 @@ null,
 ],
 "q": "A patient on long-term lithium has polyuria and Na⁺ 152. What is the likely cause?",
 "o": [
-"SIADH",
-"Lithium-induced nephrogenic diabetes insipidus; careful fluid management, avoid hypernatraemia; amiloride may help chronically",
-"Primary polydipsia",
-"Cushing's"
+"SIADH caused by lithium",
+"Nephrogenic diabetes insipidus",
+"Primary (psychogenic) polydipsia",
+"Cushing's syndrome"
 ],
 "a": 1,
 "w": [
@@ -761,7 +761,7 @@ null,
 "Causes hyponatraemia, not hypernatraemia.",
 "Causes mild hypernatraemia without marked polyuria. Lithium history is key."
 ],
-"e": "Rosen's describes nephrogenic DI from lithium.",
+"e": "Rosen's describes nephrogenic DI from lithium. Key point: Lithium-induced nephrogenic diabetes insipidus; careful fluid management, avoid hypernatraemia; amiloride may help chronically.",
 "p": [
 "Lithium + polyuria + high sodium = nephrogenic DI."
 ],
@@ -781,10 +781,10 @@ null,
 ],
 "q": "A patient overdosed on illicit fentanyl and is apnoeic. What naloxone dosing approach is appropriate?",
 "o": [
-"Large initial bolus",
-"Ventilate with BVM, then titrate naloxone (e.g. 100–400 µg IV increments) to adequate respiration rather than full arousal; higher doses may be needed for potent synthetics; infusion for long-acting opioids",
-"Avoid naloxone and intubate all fentanyl overdoses",
-"Flumazenil if no response to naloxone"
+"A large initial bolus",
+"Ventilate, then titrate small doses",
+"Avoid naloxone and intubate all",
+"Flumazenil if no response"
 ],
 "a": 1,
 "w": [
@@ -793,7 +793,7 @@ null,
 "Naloxone reverses fentanyl. Intubation is for failure to respond.",
 "Not indicated, and risks seizures."
 ],
-"e": "Rosen's describes naloxone titration.",
+"e": "Rosen's describes naloxone titration. Key point: Ventilate with BVM, then titrate naloxone (e.g. 100–400 µg IV increments) to adequate respiration rather than full arousal; higher doses may be needed for potent synthetics; infusion for long-acting opioids.",
 "p": [
 "Naloxone: aim for breathing, not waking."
 ],
@@ -813,9 +813,9 @@ null,
 ],
 "q": "Two days after recovering from the cholinergic crisis of organophosphate poisoning, a patient develops weakness of neck flexion and proximal limbs, cranial nerve palsies and a falling vital capacity. What is this?",
 "o": [
-"Recurrence of the acute cholinergic crisis, needing more atropine alone",
-"Intermediate syndrome: monitor respiratory function closely, as ventilation may be needed",
-"Organophosphate-induced delayed polyneuropathy",
+"Recurrent cholinergic crisis",
+"Intermediate syndrome",
+"Delayed polyneuropathy",
 "Guillain–Barré syndrome"
 ],
 "a": 1,
@@ -825,7 +825,7 @@ null,
 "Delayed polyneuropathy occurs weeks later with distal sensorimotor features.",
 "The timing after a known organophosphate exposure makes intermediate syndrome much more likely."
 ],
-"e": "Rosen's describes the intermediate syndrome 24–96 hours after organophosphate exposure: proximal muscle weakness, neck flexor and cranial nerve weakness, and respiratory muscle weakness. Respiratory failure can be sudden. Monitor vital capacity or negative inspiratory force and ventilate early. Atropine doesn't treat it. It is distinct from the acute cholinergic crisis and from delayed polyneuropathy (weeks later).",
+"e": "Rosen's describes the intermediate syndrome 24–96 hours after organophosphate exposure: proximal muscle weakness, neck flexor and cranial nerve weakness, and respiratory muscle weakness. Respiratory failure can be sudden. Monitor vital capacity or negative inspiratory force and ventilate early. Atropine doesn't treat it. It is distinct from the acute cholinergic crisis and from delayed polyneuropathy (weeks later). Key point: Intermediate syndrome: monitor respiratory function closely, as ventilation may be needed.",
 "p": [
 "Day 1–4 after OP poisoning with neck and proximal weakness = intermediate syndrome. Watch the breathing."
 ],
@@ -845,10 +845,10 @@ null,
 ],
 "q": "Which management is important in paraquat poisoning?",
 "o": [
-"High-flow oxygen",
-"Avoid supplemental oxygen unless hypoxic (increases lung toxicity); early decontamination; prognosis guided by plasma levels; often fatal",
+"High-flow oxygen for all",
+"Avoid oxygen unless hypoxic",
 "Early haemodialysis is curative",
-"Antidote"
+"Give the specific antidote"
 ],
 "a": 1,
 "w": [
@@ -857,7 +857,7 @@ null,
 "Haemoperfusion or dialysis has not been shown to change outcome once lung injury develops.",
 "There is no antidote."
 ],
-"e": "Rosen's describes paraquat toxicity.",
+"e": "Rosen's describes paraquat toxicity. Key point: Avoid supplemental oxygen unless hypoxic (increases lung toxicity); early decontamination; prognosis guided by plasma levels; often fatal.",
 "p": [
 "Paraquat: withhold oxygen unless hypoxic."
 ],
@@ -878,9 +878,9 @@ null,
 "q": "Large ingestions of glyphosate-surfactant herbicide cause which toxicity?",
 "o": [
 "A cholinergic crisis needing atropine",
-"GI corrosive injury, hypotension, metabolic acidosis, AKI, and pulmonary oedema (surfactant toxicity); supportive care",
+"Corrosive GI injury, shock and AKI",
 "An anticholinergic syndrome",
-"Minimal toxicity, even in large ingestions"
+"Minimal toxicity, even in large doses"
 ],
 "a": 1,
 "w": [
@@ -889,7 +889,7 @@ null,
 "Glyphosate doesn't cause an anticholinergic syndrome.",
 "Large ingestions can be fatal."
 ],
-"e": "Rosen's describes glyphosate toxicity.",
+"e": "Rosen's describes glyphosate toxicity. Key point: GI corrosive injury, hypotension, metabolic acidosis, AKI, and pulmonary oedema (surfactant toxicity); supportive care.",
 "p": [
 "Roundup: the surfactant causes the toxicity."
 ],
@@ -909,10 +909,10 @@ null,
 ],
 "q": "A patient deliberately ingested brodifacoum rodenticide. What is the key management?",
 "o": [
-"Single dose vitamin K",
-"Check INR at 24–48 h; if coagulopathic, high-dose oral vitamin K for weeks to months (long half-life), PCC for bleeding",
+"A single dose of vitamin K",
+"INR at 24–48 h; weeks of oral vitamin K",
 "Heparin to prevent thrombosis",
-"Single INR at 6 hours, and discharge if normal"
+"One INR at 6 hours; discharge if normal"
 ],
 "a": 1,
 "w": [
@@ -921,7 +921,7 @@ null,
 "Heparin is contraindicated in coagulopathy.",
 "Coagulopathy develops after 24–72 hours."
 ],
-"e": "Rosen's describes superwarfarins. Treatment may be needed for months.",
+"e": "Rosen's describes superwarfarins. Treatment may be needed for months. Key point: Check INR at 24–48 h; if coagulopathic, high-dose oral vitamin K for weeks to months (long half-life), PCC for bleeding.",
 "p": [
 "Brodifacoum: vitamin K for months."
 ],
@@ -943,9 +943,9 @@ null,
 "q": "A forager has profuse diarrhoea 12 hours after eating wild mushrooms near oak trees in Canberra, then improves, then develops rising ALT at 48 hours. What is the diagnosis?",
 "o": [
 "Viral gastroenteritis",
-"Amanita phalloides (death cap) amatoxin poisoning: aggressive fluids, multi-dose charcoal, silibinin/NAC per toxicology, early liver transplant referral",
+"Death cap (amatoxin) poisoning",
 "Psilocybin mushroom ingestion",
-"Muscarine-containing mushroom (Inocybe/Clitocybe)"
+"Muscarine mushroom poisoning"
 ],
 "a": 1,
 "w": [
@@ -954,7 +954,7 @@ null,
 "Causes hallucinations within an hour, not liver failure.",
 "Causes early cholinergic symptoms, not hepatotoxicity."
 ],
-"e": "Rosen's describes amatoxin poisoning: delayed GI symptoms more than 6 hours after ingestion, then latent improvement, then hepatic failure. Death cap is found in Canberra and Victoria.",
+"e": "Rosen's describes amatoxin poisoning: delayed GI symptoms more than 6 hours after ingestion, then latent improvement, then hepatic failure. Death cap is found in Canberra and Victoria. Key point: Amanita phalloides (death cap) amatoxin poisoning: aggressive fluids, multi-dose charcoal, silibinin/NAC per toxicology, early liver transplant referral.",
 "p": [
 "Delayed diarrhoea after wild mushrooms = death cap until proven otherwise."
 ],
@@ -974,9 +974,9 @@ null,
 ],
 "q": "A patient ingested oleander leaves and has vomiting, bradycardia and hyperkalaemia. What is the treatment?",
 "o": [
-"Calcium",
-"Digoxin-specific antibody fragments (larger doses may be needed for plant cardiac glycosides); atropine for bradycardia",
-"Charcoal only",
+"IV calcium gluconate",
+"Digoxin-specific Fab",
+"Activated charcoal only",
 "Atropine only"
 ],
 "a": 1,
@@ -986,7 +986,7 @@ null,
 "Charcoal alone is insufficient for cardiac glycoside toxicity.",
 "Atropine alone is insufficient."
 ],
-"e": "Rosen's describes plant cardiac glycosides. Digoxin assays cross-react only partially.",
+"e": "Rosen's describes plant cardiac glycosides. Digoxin assays cross-react only partially. Key point: Digoxin-specific antibody fragments (larger doses may be needed for plant cardiac glycosides); atropine for bradycardia.",
 "p": [
 "Oleander = treat like digoxin toxicity."
 ],
@@ -1006,10 +1006,10 @@ null,
 ],
 "q": "Teenagers drank tea brewed from angel's trumpet flowers and are agitated, flushed and hallucinating. What is the toxidrome?",
 "o": [
-"Cholinergic",
-"Anticholinergic (tropane alkaloids): benzodiazepines, consider physostigmine",
-"Opioid",
-"Sympathomimetic"
+"Cholinergic toxidrome",
+"Anticholinergic toxidrome",
+"Opioid toxidrome",
+"Sympathomimetic toxidrome"
 ],
 "a": 1,
 "w": [
@@ -1018,7 +1018,7 @@ null,
 "Opioids cause sedation and miosis.",
 "Close, but the skin is dry."
 ],
-"e": "Rosen's describes anticholinergic plants.",
+"e": "Rosen's describes anticholinergic plants. Key point: Anticholinergic (tropane alkaloids): benzodiazepines, consider physostigmine.",
 "p": [
 "Angel's trumpet tea = anticholinergic syndrome."
 ],
@@ -1039,8 +1039,8 @@ null,
 "q": "A transplant patient taking St John's wort has rejection with low ciclosporin levels. What is the mechanism?",
 "o": [
 "Inhibition of CYP3A4",
-"Induction of CYP3A4 and P-glycoprotein, reducing levels of ciclosporin, tacrolimus, warfarin, OCP and others",
-"No interaction, because herbals are inert",
+"Induction of CYP3A4 and P-glycoprotein",
+"No interaction: herbals are inert",
 "Increased ciclosporin absorption"
 ],
 "a": 1,
@@ -1050,7 +1050,7 @@ null,
 "St John's wort is a potent inducer.",
 "It lowers ciclosporin levels."
 ],
-"e": "Rosen's describes herbal medications and their interactions.",
+"e": "Rosen's describes herbal medications and their interactions. Key point: Induction of CYP3A4 and P-glycoprotein, reducing levels of ciclosporin, tacrolimus, warfarin, OCP and others.",
 "p": [
 "St John's wort lowers drug levels."
 ],
@@ -1070,10 +1070,10 @@ null,
 ],
 "q": "Which herbal or supplement products are associated with hepatotoxicity?",
 "o": [
-"Herbal products are natural and not hepatotoxic",
-"Kava, green tea extract, comfrey (pyrrolizidine alkaloids), bodybuilding supplements and some traditional medicines",
-"Vitamin C",
-"Fish oil"
+"None: herbal products are natural",
+"Kava, green tea extract, comfrey",
+"High-dose vitamin C",
+"Fish oil capsules"
 ],
 "a": 1,
 "w": [
@@ -1082,7 +1082,7 @@ null,
 "Vitamin C isn't hepatotoxic at usual doses.",
 "Fish oil isn't hepatotoxic."
 ],
-"e": "Rosen's discusses herbal toxicity.",
+"e": "Rosen's discusses herbal toxicity. Key point: Kava, green tea extract, comfrey (pyrrolizidine alkaloids), bodybuilding supplements and some traditional medicines.",
 "p": [
 "Ask about supplements in unexplained hepatitis."
 ],
@@ -1103,7 +1103,7 @@ null,
 "q": "A partygoer has GCS 3 with bradycardia, then wakes abruptly 2 hours later. What is typical of GHB?",
 "o": [
 "Prolonged coma for 24–48 hours",
-"Rapid onset deep coma with abrupt awakening within hours; supportive care (often without intubation if airway maintained); severe withdrawal syndrome in dependent users",
+"Deep coma with abrupt waking (GHB)",
 "Seizures as the main feature",
 "Rapid reversal with naloxone"
 ],
@@ -1114,7 +1114,7 @@ null,
 "Myoclonus can occur, but coma dominates.",
 "Naloxone does not reverse GHB."
 ],
-"e": "Rosen's describes GHB toxicity. Withdrawal resembles alcohol withdrawal and can be severe.",
+"e": "Rosen's describes GHB toxicity. Withdrawal resembles alcohol withdrawal and can be severe. Key point: Rapid onset deep coma with abrupt awakening within hours; supportive care (often without intubation if airway maintained); severe withdrawal syndrome in dependent users.",
 "p": [
 "GHB: deep coma, then wakes up suddenly."
 ],
@@ -1135,7 +1135,7 @@ null,
 "q": "When is flumazenil generally contraindicated?",
 "o": [
 "Pure benzodiazepine sedation reversal",
-"Undifferentiated overdose, benzodiazepine dependence, and co-ingestion of pro-convulsants (e.g. TCAs), because it can precipitate seizures",
+"Undifferentiated overdose or dependence",
 "Paediatric accidental ingestion",
 "Procedural sedation reversal"
 ],
@@ -1146,7 +1146,7 @@ null,
 "Paediatric accidental ingestion may be acceptable.",
 "Reversing procedural sedation is acceptable."
 ],
-"e": "Rosen's describes the risks of flumazenil.",
+"e": "Rosen's describes the risks of flumazenil. Key point: Undifferentiated overdose, benzodiazepine dependence, and co-ingestion of pro-convulsants (e.g. TCAs), because it can precipitate seizures.",
 "p": [
 "Flumazenil can cause seizures. Avoid it in mixed overdose."
 ],
@@ -1166,9 +1166,9 @@ null,
 ],
 "q": "A patient on long-term high-dose alprazolam stops abruptly. What is the risk and management?",
 "o": [
-"No significant risk because alprazolam is short-acting",
-"Seizures and delirium (like alcohol withdrawal); treat with a long-acting benzodiazepine (e.g. diazepam) and taper slowly",
-"An opioid-like withdrawal managed with buprenorphine",
+"No risk, as alprazolam is short-acting",
+"Seizures: give a long-acting benzodiazepine",
+"Opioid-like withdrawal: buprenorphine",
 "Psychosis only"
 ],
 "a": 1,
@@ -1178,7 +1178,7 @@ null,
 "Benzodiazepine withdrawal isn't opioid withdrawal. Buprenorphine has no role.",
 "Seizures and delirium are the main risks, not psychosis only."
 ],
-"e": "Rosen's describes sedative–hypnotic withdrawal.",
+"e": "Rosen's describes sedative–hypnotic withdrawal. Key point: Seizures and delirium (like alcohol withdrawal); treat with a long-acting benzodiazepine (e.g. diazepam) and taper slowly.",
 "p": [
 "Benzo withdrawal can cause fits. Taper with diazepam."
 ],

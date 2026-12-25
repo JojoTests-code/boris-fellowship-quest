@@ -10,10 +10,10 @@
 ],
 "q": "A 66-year-old with a disabling ischaemic stroke is otherwise eligible for IV thrombolysis 2 hours after onset. BP is 198/112. What should be done?",
 "o": [
-"Thrombolysis is contraindicated; proceed to aspirin",
-"Lower BP to under 185/110 (e.g. IV labetalol or GTN) and, if achieved and maintained, give thrombolysis; keep BP under 180/105 for 24 hours afterwards",
-"Lower BP to 120/80 first",
-"Give thrombolysis immediately regardless of BP"
+"Thrombolysis is contraindicated; give aspirin 300 mg instead",
+"Lower BP under 185/110, then lyse and keep it under 180/105",
+"Lower BP to 120/80 mmHg first, then give thrombolysis",
+"Give thrombolysis now regardless of the blood pressure"
 ],
 "a": 1,
 "w": [
@@ -22,7 +22,7 @@ null,
 "Aggressive lowering risks extending the penumbra.",
 "Lysis with BP above 185/110 increases the risk of haemorrhage."
 ],
-"e": "BP must be under 185/110 mmHg before thrombolysis. Rosen's excludes patients whose pressure stays persistently above that despite treatment. Treat with titratable IV agents, then maintain BP under 180/105 for 24 hours after lysis. In patients not receiving reperfusion therapy, permissive hypertension up to 220/120 is usual in the first 24–48 hours.",
+"e": "BP must be under 185/110 mmHg before thrombolysis. Rosen's excludes patients whose pressure stays persistently above that despite treatment. Treat with titratable IV agents, then maintain BP under 180/105 for 24 hours after lysis. In patients not receiving reperfusion therapy, permissive hypertension up to 220/120 is usual in the first 24–48 hours. Key point: Lower BP to under 185/110 (e.g. IV labetalol or GTN) and, if achieved and maintained, give thrombolysis; keep BP under 180/105 for 24 hours afterwards.",
 "p": [
 "Don't drop BP aggressively in ischaemic stroke without lysis: the penumbra depends on perfusion pressure."
 ],
@@ -43,10 +43,10 @@ null,
 ],
 "q": "A 68-year-old had 20 minutes of right arm weakness and slurred speech that have fully resolved. BP 150/90, no diabetes. ECG shows sinus rhythm. What is the best approach?",
 "o": [
-"Discharge with no follow-up as symptoms have resolved",
-"Urgent assessment: brain imaging (ideally MRI with DWI), carotid imaging, ECG/monitoring, start antiplatelet therapy, and specialist TIA clinic review within 24–48 hours",
-"Wait 2 weeks for outpatient neurology",
-"Start warfarin"
+"Discharge without follow-up, as the symptoms have fully resolved",
+"Urgent imaging, antiplatelet therapy and TIA clinic within 24–48 h",
+"Outpatient neurology appointment in 2 weeks, with no medication",
+"Start warfarin now and arrange an outpatient echocardiogram"
 ],
 "a": 1,
 "w": [
@@ -55,7 +55,7 @@ null,
 "Delay misses the window of highest risk.",
 "Anticoagulation is for AF or cardioembolic sources, not routine TIA."
 ],
-"e": "Up to 10% of TIA patients have a stroke within 7 days, often in the first 48 hours. Rapid assessment (imaging, carotid Doppler or CTA, ECG and rhythm monitoring) and early treatment reduce the risk by about 80% (EXPRESS). For high-risk TIA or minor stroke, short-term dual antiplatelet therapy (aspirin plus clopidogrel for 21 days) is recommended. ABCD2 alone shouldn't decide who gets urgent assessment, per current Australian guidelines.",
+"e": "Up to 10% of TIA patients have a stroke within 7 days, often in the first 48 hours. Rapid assessment (imaging, carotid Doppler or CTA, ECG and rhythm monitoring) and early treatment reduce the risk by about 80% (EXPRESS). For high-risk TIA or minor stroke, short-term dual antiplatelet therapy (aspirin plus clopidogrel for 21 days) is recommended. ABCD2 alone shouldn't decide who gets urgent assessment, per current Australian guidelines. Key point: Urgent assessment: brain imaging (ideally MRI with DWI), carotid imaging, ECG/monitoring, start antiplatelet therapy, and specialist TIA clinic review within 24–48 hours.",
 "p": [
 "Carotid stenosis of 50% or more symptomatic: endarterectomy within 2 weeks."
 ],
@@ -76,10 +76,10 @@ null,
 ],
 "q": "A 78-year-old on warfarin (INR 3.2) has a CT-confirmed intracerebral haemorrhage with GCS 13. What is the best immediate reversal?",
 "o": [
-"Vitamin K 10 mg orally and FFP 2 units",
-"Prothrombinex-VF (25–50 units/kg per local protocol) plus IV vitamin K 5–10 mg",
-"Platelet transfusion",
-"Idarucizumab"
+"Oral vitamin K 10 mg and FFP 2 units",
+"Prothrombinex-VF plus IV vitamin K 5–10 mg",
+"Platelet transfusion, 1 adult dose",
+"Idarucizumab 5 g IV in two doses"
 ],
 "a": 1,
 "w": [
@@ -88,7 +88,7 @@ null,
 "Platelets don't reverse warfarin.",
 "Idarucizumab reverses dabigatran, not warfarin."
 ],
-"e": "Warfarin-associated ICH needs urgent reversal with four-factor prothrombin complex concentrate. In Australia, Prothrombinex-VF is a three-factor concentrate, and FFP may be added per ASTH guidance if factor VII is needed. Give IV vitamin K too. Aim for INR under 1.5. Also target SBP of about 140 mmHg (INTERACT2), correct glucose and temperature, and refer to neurosurgery.",
+"e": "Warfarin-associated ICH needs urgent reversal with four-factor prothrombin complex concentrate. In Australia, Prothrombinex-VF is a three-factor concentrate, and FFP may be added per ASTH guidance if factor VII is needed. Give IV vitamin K too. Aim for INR under 1.5. Also target SBP of about 140 mmHg (INTERACT2), correct glucose and temperature, and refer to neurosurgery. Key point: Prothrombinex-VF (25–50 units/kg per local protocol) plus IV vitamin K 5–10 mg.",
 "p": [
 "DOAC reversal: idarucizumab (dabigatran); andexanet or PCC for factor Xa inhibitors."
 ],
@@ -108,10 +108,10 @@ null,
 ],
 "q": "A patient with spontaneous ICH (GCS 14) has BP 210/115. What is the recommended BP target?",
 "o": [
-"Leave untreated",
-"Lower SBP to about 140 mmHg (range 130–150) within an hour, avoiding falls below 130 and large fluctuations",
-"Lower SBP to under 110 mmHg",
-"Lower by 10% over 24 hours"
+"Leave it untreated to maintain cerebral perfusion",
+"Lower SBP to about 140 mmHg within an hour",
+"Lower SBP to under 110 mmHg as quickly as possible",
+"Lower the BP by 10% gradually over 24 hours"
 ],
 "a": 1,
 "w": [
@@ -120,7 +120,7 @@ null,
 "Excessive lowering (under 110–120) was associated with harm in ATACH-2.",
 "Too slow to influence early haematoma expansion."
 ],
-"e": "In acute spontaneous ICH with SBP 150–220 mmHg, lowering SBP to about 140 mmHg is safe and may improve functional outcome (INTERACT2). Avoid dropping below about 130 mmHg (ATACH-2). Use titratable agents (labetalol, GTN, clevidipine). Australian guidelines support rapid, smooth reduction.",
+"e": "In acute spontaneous ICH with SBP 150–220 mmHg, lowering SBP to about 140 mmHg is safe and may improve functional outcome (INTERACT2). Avoid dropping below about 130 mmHg (ATACH-2). Use titratable agents (labetalol, GTN, clevidipine). Australian guidelines support rapid, smooth reduction. Key point: Lower SBP to about 140 mmHg (range 130–150) within an hour, avoiding falls below 130 and large fluctuations.",
 "p": [
 "Haematoma expansion happens mostly in the first hours: speed matters."
 ],
@@ -141,10 +141,10 @@ null,
 ],
 "q": "A 55-year-old has vertigo, diplopia, dysarthria and now a reduced GCS with bilateral limb weakness, 8 hours after onset. CTA shows a basilar occlusion. What is the best management?",
 "o": [
-"Supportive care only",
-"Urgent endovascular thrombectomy (with lysis if eligible); posterior circulation occlusion has a longer treatment window and very high mortality untreated",
-"MRI then review tomorrow",
-"Aspirin and discharge"
+"Supportive care only, as he is outside the treatment window",
+"Urgent endovascular thrombectomy (plus lysis if eligible)",
+"MRI brain today and review by neurology tomorrow",
+"Aspirin 300 mg and admission to the stroke unit"
 ],
 "a": 1,
 "w": [
@@ -153,7 +153,7 @@ null,
 "Delay is inappropriate for a time-critical occlusion.",
 "This is a catastrophic stroke."
 ],
-"e": "Basilar artery occlusion causes brainstem and posterior circulation signs: vertigo, diplopia, dysarthria, ataxia, crossed signs, reduced consciousness, 'locked-in' states. ATTENTION and BAOCHE (2022) showed thrombectomy up to 12–24 hours improves outcomes in moderate–severe basilar occlusion. Rosen's describes posterior circulation anatomy.",
+"e": "Basilar artery occlusion causes brainstem and posterior circulation signs: vertigo, diplopia, dysarthria, ataxia, crossed signs, reduced consciousness, 'locked-in' states. ATTENTION and BAOCHE (2022) showed thrombectomy up to 12–24 hours improves outcomes in moderate–severe basilar occlusion. Rosen's describes posterior circulation anatomy. Key point: Urgent endovascular thrombectomy (with lysis if eligible); posterior circulation occlusion has a longer treatment window and very high mortality untreated.",
 "p": [
 "Fluctuating or stuttering brainstem symptoms can precede basilar occlusion: image the vessels."
 ],
@@ -174,10 +174,10 @@ null,
 ],
 "q": "A stroke patient asks for a drink and her oral medications. What is the correct first step?",
 "o": [
-"Give water and tablets with supervision",
-"Keep nil by mouth until a validated swallow screen is passed (or speech pathology assessment)",
-"Give thickened fluids without assessment",
-"Insert a nasogastric tube for everyone"
+"Give water and tablets with nursing supervision",
+"Nil by mouth until a validated swallow screen is passed",
+"Give thickened fluids without a swallow assessment",
+"Insert a nasogastric tube for all stroke patients"
 ],
 "a": 1,
 "w": [
@@ -206,10 +206,10 @@ null,
 ],
 "q": "A 30-year-old has a first generalised tonic–clonic seizure. He is now back to baseline with a normal examination, normal glucose, sodium and CT. What is the most appropriate plan?",
 "o": [
-"Start lifelong sodium valproate",
-"Discharge with first-seizure clinic follow-up (EEG and MRI), safety advice, and driving restrictions per Austroads",
-"Admit for 1 week of observation",
-"Lumbar puncture for all"
+"Start lifelong sodium valproate before he goes home",
+"Discharge with first-seizure clinic review and driving advice",
+"Admit for 1 week of observation and telemetry",
+"Lumbar puncture to exclude encephalitis, then discharge"
 ],
 "a": 1,
 "w": [
@@ -218,7 +218,7 @@ null,
 "Admission isn't required if back to baseline with normal workup.",
 "LP only if infection or SAH is suspected."
 ],
-"e": "After a first unprovoked seizure, recurrence risk is about 40% within 2 years. Rosen's notes a first adult seizure requires a thorough evaluation. ED workup: glucose, electrolytes, pregnancy test, ECG (to exclude arrhythmic syncope), and CT if indicated. Arrange outpatient EEG and MRI. Advise against driving (Austroads: generally 6 months seizure-free for private licences after a first seizure, subject to specialist review), swimming alone, heights, and bathing unsupervised.",
+"e": "After a first unprovoked seizure, recurrence risk is about 40% within 2 years. Rosen's notes a first adult seizure requires a thorough evaluation. ED workup: glucose, electrolytes, pregnancy test, ECG (to exclude arrhythmic syncope), and CT if indicated. Arrange outpatient EEG and MRI. Advise against driving (Austroads: generally 6 months seizure-free for private licences after a first seizure, subject to specialist review), swimming alone, heights, and bathing unsupervised. Key point: Discharge with first-seizure clinic follow-up (EEG and MRI), safety advice, and driving restrictions per Austroads.",
 "p": [
 "Record the driving advice in the notes."
 ],
@@ -239,10 +239,10 @@ null,
 ],
 "q": "A 45-year-old who drinks heavily has a brief generalised seizure 24 hours after his last drink. What is the preferred drug treatment?",
 "o": [
-"Phenytoin loading",
-"A benzodiazepine (e.g. diazepam), titrated, plus thiamine",
-"Levetiracetam alone",
-"Haloperidol"
+"Phenytoin 20 mg/kg IV loading dose",
+"A titrated benzodiazepine, plus thiamine",
+"Levetiracetam 1 g IV, then twice daily",
+"Haloperidol 5 mg IM for the agitation"
 ],
 "a": 1,
 "w": [
@@ -270,10 +270,10 @@ null,
 ],
 "q": "An elderly woman remains confused 2 hours after a witnessed generalised seizure, with subtle eyelid twitching. What should be considered?",
 "o": [
-"Normal post-ictal state: no action",
-"Non-convulsive status epilepticus: arrange urgent EEG and treat as status",
-"Psychiatric conversion disorder",
-"Drug intoxication alone"
+"A normal post-ictal state that needs no action",
+"Non-convulsive status: urgent EEG and treat",
+"Psychogenic non-epileptic attacks; reassure",
+"Drug intoxication alone; send a drug screen"
 ],
 "a": 1,
 "w": [
@@ -282,7 +282,7 @@ null,
 "No features suggest conversion.",
 "Possible, but NCSE must be excluded."
 ],
-"e": "NCSE presents with altered mental state with or without subtle motor signs (eyelid or facial twitching, nystagmus). It is under-diagnosed, especially in the elderly and ICU patients. EEG confirms it. Treat with benzodiazepines and second-line antiseizure drugs as for convulsive status. Rosen's notes non-convulsive generalised seizures also occur.",
+"e": "NCSE presents with altered mental state with or without subtle motor signs (eyelid or facial twitching, nystagmus). It is under-diagnosed, especially in the elderly and ICU patients. EEG confirms it. Treat with benzodiazepines and second-line antiseizure drugs as for convulsive status. Rosen's notes non-convulsive generalised seizures also occur. Key point: Non-convulsive status epilepticus: arrange urgent EEG and treat as status.",
 "p": [
 "Failure to improve after a seizure: think NCSE, hypoglycaemia, intracranial pathology, drugs."
 ],
@@ -302,10 +302,10 @@ null,
 ],
 "q": "A patient with known epilepsy has left arm weakness after a witnessed seizure. Which statement is correct?",
 "o": [
-"It must be stroke; give thrombolysis",
-"Todd's paresis is usually transient (hours, up to 48); but a stroke must be excluded if the presentation is atypical or the deficit persists",
-"It is always permanent",
-"Seizure excludes stroke"
+"It must be a stroke, so thrombolyse without delay",
+"Todd's paresis is usually transient, but exclude stroke if atypical",
+"Post-seizure weakness is usually permanent once present",
+"A witnessed seizure at onset excludes a stroke as the cause"
 ],
 "a": 1,
 "w": [
@@ -314,7 +314,7 @@ null,
 "Todd's paresis resolves.",
 "Seizures can be the presenting feature of stroke."
 ],
-"e": "Todd's paralysis is a transient focal motor deficit after a seizure (Rosen's), usually resolving within hours to 48 hours. It's a stroke mimic. CT perfusion or CTA can help when a stroke is suspected; a large vessel occlusion supports stroke. Seizure at onset doesn't absolutely exclude reperfusion therapy if imaging confirms an occlusion.",
+"e": "Todd's paralysis is a transient focal motor deficit after a seizure (Rosen's), usually resolving within hours to 48 hours. It's a stroke mimic. CT perfusion or CTA can help when a stroke is suspected; a large vessel occlusion supports stroke. Seizure at onset doesn't absolutely exclude reperfusion therapy if imaging confirms an occlusion. Key point: Todd's paresis is usually transient (hours, up to 48); but a stroke must be excluded if the presentation is atypical or the deficit persists.",
 "p": [
 "Stroke mimics: seizure, hypoglycaemia, migraine, sepsis, functional, tumour."
 ],
@@ -334,10 +334,10 @@ null,
 ],
 "q": "A 42-year-old has a sudden severe headache peaking within a minute, 3 hours ago. She is neurologically normal. Non-contrast CT on a modern scanner is normal. What is correct?",
 "o": [
-"SAH is excluded at any time point",
-"CT within 6 hours of onset, read by an experienced radiologist, has very high sensitivity for SAH in neurologically intact patients; LP may be omitted under the Ottawa/6-hour approach after shared decision",
-"LP is never needed",
-"MRI is mandatory first"
+"A normal CT excludes SAH whatever the time since onset",
+"A normal CT within 6 hours is very sensitive; LP can be omitted",
+"LP is never needed in a neurologically normal patient",
+"MRI brain is mandatory before SAH can be safely excluded"
 ],
 "a": 1,
 "w": [
@@ -346,7 +346,7 @@ null,
 "After 6 hours, LP (or CTA) is still recommended to rule out SAH when CT is negative.",
 "MRI isn't the first-line test."
 ],
-"e": "Perry et al. (BMJ 2011) showed CT within 6 hours has near-100% sensitivity for SAH in alert patients with a thunderclap headache. After 6 hours, LP looking for xanthochromia (12 hours or more after onset) or red cells, or CTA, is needed. Rosen's (2014) advises LP for thunderclap headache after a negative CT, reflecting practice at that time. Also consider other causes: RCVS, cervical artery dissection, CVST, pituitary apoplexy.",
+"e": "Perry et al. (BMJ 2011) showed CT within 6 hours has near-100% sensitivity for SAH in alert patients with a thunderclap headache. After 6 hours, LP looking for xanthochromia (12 hours or more after onset) or red cells, or CTA, is needed. Rosen's (2014) advises LP for thunderclap headache after a negative CT, reflecting practice at that time. Also consider other causes: RCVS, cervical artery dissection, CVST, pituitary apoplexy. Key point: CT within 6 hours of onset, read by an experienced radiologist, has very high sensitivity for SAH in neurologically intact patients; LP may be omitted under the Ottawa/6-hour approach after shared decision.",
 "p": [
 "Ottawa SAH Rule: age 40 or over, neck pain or stiffness, witnessed LOC, onset with exertion, thunderclap, limited neck flexion."
 ],
@@ -367,10 +367,10 @@ null,
 ],
 "q": "A 28-year-old with known migraine presents with a typical attack not relieved by oral triptan. Which is an effective first-line parenteral treatment?",
 "o": [
-"IV morphine",
-"IV prochlorperazine or chlorpromazine (or metoclopramide) with IV fluids",
-"IV pethidine",
-"IV codeine"
+"IV morphine 5–10 mg, repeated as needed for pain",
+"IV prochlorperazine or chlorpromazine with IV fluids",
+"IM pethidine 50–100 mg with an antiemetic",
+"Oral codeine 60 mg with paracetamol 1 g"
 ],
 "a": 1,
 "w": [
@@ -399,10 +399,10 @@ null,
 ],
 "q": "A 38-year-old man has recurrent severe unilateral orbital headaches lasting 45 minutes, with ipsilateral lacrimation, rhinorrhoea and restlessness, occurring at night. What is the best acute treatment?",
 "o": [
-"Oral paracetamol",
-"100% oxygen at 12–15 L/min via a non-rebreather for 15–20 minutes, or subcutaneous sumatriptan 6 mg",
-"Oral codeine",
-"IV morphine"
+"Oral paracetamol 1 g with metoclopramide",
+"100% oxygen at 12–15 L/min, or SC sumatriptan",
+"Oral codeine 60 mg, repeated 4-hourly",
+"IV morphine titrated to pain relief"
 ],
 "a": 1,
 "w": [
@@ -432,10 +432,10 @@ null,
 ],
 "q": "A 26-year-old on the combined oral contraceptive pill has 4 days of worsening headache, vomiting, papilloedema and now a seizure. Non-contrast CT shows a hyperdense sagittal sinus. What is the treatment?",
 "o": [
-"Aspirin",
-"Anticoagulation (LMWH or UFH), even if there is venous haemorrhage",
-"High-dose IV methylprednisolone to reduce cerebral oedema",
-"Thrombolysis for all"
+"Aspirin 300 mg, then 100 mg daily",
+"Anticoagulation, even if there is venous haemorrhage",
+"High-dose IV methylprednisolone for the oedema",
+"Systemic thrombolysis for all patients"
 ],
 "a": 1,
 "w": [
@@ -498,10 +498,10 @@ null,
 ],
 "q": "A malnourished man who drinks heavily is confused, ataxic and has nystagmus. What is the correct treatment?",
 "o": [
-"IV dextrose 50% first, then thiamine tomorrow",
-"High-dose IV thiamine (e.g. 500 mg three times daily for 3–5 days), given before or with glucose",
-"Oral thiamine 100 mg daily",
-"Naloxone"
+"IV 50% dextrose first, then thiamine tomorrow",
+"High-dose IV thiamine, before or with glucose",
+"Oral thiamine 100 mg daily on discharge",
+"IV naloxone 400 micrograms, then observe"
 ],
 "a": 1,
 "w": [
@@ -510,7 +510,7 @@ null,
 "Oral thiamine is poorly absorbed and inadequate for established Wernicke's.",
 "Naloxone treats opioid toxicity, not thiamine deficiency."
 ],
-"e": "Wernicke's encephalopathy is a medical emergency (Rosen's: immediate treatment). The classic triad (confusion, ophthalmoplegia or nystagmus, ataxia) is present in a minority, so treat on suspicion in at-risk patients (alcohol, malnutrition, hyperemesis, bariatric surgery). Untreated, it progresses to Korsakoff syndrome. Correct magnesium, as it's a thiamine cofactor.",
+"e": "Wernicke's encephalopathy is a medical emergency (Rosen's: immediate treatment). The classic triad (confusion, ophthalmoplegia or nystagmus, ataxia) is present in a minority, so treat on suspicion in at-risk patients (alcohol, malnutrition, hyperemesis, bariatric surgery). Untreated, it progresses to Korsakoff syndrome. Correct magnesium, as it's a thiamine cofactor. Key point: High-dose IV thiamine (e.g. 500 mg three times daily for 3–5 days), given before or with glucose.",
 "p": [
 "Treat anyone at risk with altered mental state: the triad is incomplete in most cases."
 ],
@@ -530,10 +530,10 @@ null,
 ],
 "q": "A 35-year-old has 24 hours of complete right facial weakness including the forehead, with no other neurological signs and no rash. What is the evidence-based treatment?",
 "o": [
-"Prednisolone (e.g. 50–60 mg daily for 10 days, or tapering) started within 72 hours, plus eye care",
-"Antivirals alone",
-"Aciclovir alone, without steroids",
-"Urgent CT for all"
+"Prednisolone within 72 hours, plus eye care",
+"Oral valaciclovir alone for 7 days",
+"IV aciclovir alone, without corticosteroids",
+"Urgent CT brain for all patients first"
 ],
 "a": 0,
 "w": [
@@ -542,7 +542,7 @@ null,
 "Antivirals alone don't improve recovery. Steroids within 72 hours do (Sullivan, NEJM 2007), with or without an antiviral.",
 "Imaging isn't needed for typical Bell's palsy."
 ],
-"e": "Bell's palsy: acute unilateral lower motor neurone facial weakness involving the forehead. Steroids within 72 hours improve complete recovery (Sullivan 2007). Eye protection (lubricants, taping at night) prevents corneal injury. Forehead sparing suggests an upper motor neurone (central) lesion. Vesicles in the ear canal suggest Ramsay Hunt syndrome (VZV), treated with steroids and antivirals (Rosen's).",
+"e": "Bell's palsy: acute unilateral lower motor neurone facial weakness involving the forehead. Steroids within 72 hours improve complete recovery (Sullivan 2007). Eye protection (lubricants, taping at night) prevents corneal injury. Forehead sparing suggests an upper motor neurone (central) lesion. Vesicles in the ear canal suggest Ramsay Hunt syndrome (VZV), treated with steroids and antivirals (Rosen's). Key point: Prednisolone (e.g. 50–60 mg daily for 10 days, or tapering) started within 72 hours, plus eye care.",
 "p": [
 "Bilateral facial palsy: think Lyme (not endemic in Australia), sarcoid, GBS, HIV."
 ],
@@ -563,10 +563,10 @@ null,
 ],
 "q": "A 50-year-old has sudden headache and a 'down and out' left eye with ptosis and a dilated, unreactive pupil. What is the priority?",
 "o": [
-"Reassure: diabetic microvascular palsy",
-"Urgent CTA (or MRA) for a posterior communicating artery aneurysm",
-"Outpatient ophthalmology",
-"Diabetic third-nerve palsy; HbA1c and outpatient review"
+"Reassure: this is a diabetic microvascular palsy",
+"Urgent CTA for a posterior communicating aneurysm",
+"Routine outpatient ophthalmology review",
+"Check HbA1c and arrange GP review next week"
 ],
 "a": 1,
 "w": [
@@ -595,10 +595,10 @@ null,
 ],
 "q": "An 80-year-old falls forward, hitting his forehead. He has weakness much greater in the arms than the legs, with variable sensory loss. What is the likely diagnosis?",
 "o": [
-"Anterior cord syndrome",
-"Central cord syndrome from a hyperextension injury in a spondylotic neck",
-"Brown-Séquard syndrome",
-"Cauda equina syndrome"
+"Anterior cord syndrome from flexion injury",
+"Central cord syndrome from hyperextension",
+"Brown-Séquard syndrome from cord hemisection",
+"Cauda equina syndrome from disc prolapse"
 ],
 "a": 1,
 "w": [
@@ -607,7 +607,7 @@ null,
 "Brown-Séquard causes ipsilateral motor and proprioception loss with contralateral pain and temperature loss.",
 "Cauda equina affects the lower limbs, bladder and saddle sensation."
 ],
-"e": "Central cord syndrome (Rosen's lists it with Brown-Séquard and anterior cord syndromes) classically follows hyperextension in older people with cervical spondylosis, often without a fracture. Arm fibres lie more centrally in the corticospinal tract, so the arms are weaker than the legs. Many recover substantially, legs first. Maintain spinal precautions and MAP of 85 mmHg or more as per spinal cord injury care.",
+"e": "Central cord syndrome (Rosen's lists it with Brown-Séquard and anterior cord syndromes) classically follows hyperextension in older people with cervical spondylosis, often without a fracture. Arm fibres lie more centrally in the corticospinal tract, so the arms are weaker than the legs. Many recover substantially, legs first. Maintain spinal precautions and MAP of 85 mmHg or more as per spinal cord injury care. Key point: Central cord syndrome from a hyperextension injury in a spondylotic neck.",
 "p": [
 "Fall onto the face in an elderly person: suspect central cord even with a normal CT; get an MRI."
 ],
@@ -626,9 +626,9 @@ null,
 ],
 "q": "A woman with myasthenia gravis has worsening dysphagia, weak neck flexion and dyspnoea. SpO2 is 97%. What is the most useful bedside measure of respiratory reserve?",
 "o": [
-"SpO2",
-"Forced vital capacity (and negative inspiratory force); intubate if FVC falls to about 15–20 mL/kg or there's bulbar failure",
-"Arterial PaO2",
+"Pulse oximetry (SpO2)",
+"Serial forced vital capacity",
+"Arterial PaO2 on a blood gas",
 "Respiratory rate and SpO2 trend"
 ],
 "a": 1,
@@ -638,7 +638,7 @@ null,
 "PaO2 falls late; hypercapnia is also late.",
 "Saturation stays normal until late in neuromuscular failure, and RR is non-specific. FVC and NIF detect impending failure."
 ],
-"e": "Neuromuscular respiratory failure is insidious: patients maintain saturation until sudden collapse. Rosen's recommends frequent FVC measurements (normal 60–70 mL/kg). The '20/30/40 rule' (FVC under 20 mL/kg, NIF weaker than −30 cmH2O, MEP under 40) predicts need for ventilation. Treat crisis with IVIG or plasma exchange, steroids under specialist guidance, and avoid precipitants (aminoglycosides, magnesium, fluoroquinolones, beta-blockers). Avoid suxamethonium (unpredictable) and use reduced-dose rocuronium.",
+"e": "Neuromuscular respiratory failure is insidious: patients maintain saturation until sudden collapse. Rosen's recommends frequent FVC measurements (normal 60–70 mL/kg). The '20/30/40 rule' (FVC under 20 mL/kg, NIF weaker than −30 cmH2O, MEP under 40) predicts need for ventilation. Treat crisis with IVIG or plasma exchange, steroids under specialist guidance, and avoid precipitants (aminoglycosides, magnesium, fluoroquinolones, beta-blockers). Avoid suxamethonium (unpredictable) and use reduced-dose rocuronium. Key point: Forced vital capacity (and negative inspiratory force); intubate if FVC falls to about 15–20 mL/kg or there's bulbar failure.",
 "p": [
 "Weak neck flexion parallels diaphragm weakness."
 ],
@@ -658,10 +658,10 @@ null,
 ],
 "q": "A 3-year-old from the NSW east coast has an ascending flaccid paralysis with ataxia and a tick is found on the scalp. What is the management?",
 "o": [
-"Pull the tick off with tweezers immediately",
-"Kill the tick in situ (freeze with an ether-containing spray), then remove; observe closely as weakness can worsen for 24–48 hours after removal; support breathing",
-"Give antibiotics",
-"IVIG for presumed Guillain–Barré syndrome"
+"Pull the tick off with fine tweezers immediately, then discharge",
+"Kill the tick in situ, then remove it; observe for 24–48 hours",
+"Start IV antibiotics for presumed tick-borne infection",
+"Give IVIG for presumed Guillain–Barré syndrome"
 ],
 "a": 1,
 "w": [
@@ -670,7 +670,7 @@ null,
 "Antibiotics don't treat neurotoxin.",
 "An attached tick with ascending paralysis is tick paralysis. Removing (killing) the tick is curative. IVIG has no role."
 ],
-"e": "Ixodes holocyclus (Australian paralysis tick) toxin causes ascending paralysis, ataxia, and sometimes ophthalmoplegia or focal facial weakness. Rosen's lists tick paralysis in the differential of GBS. In Australia, unlike North America, weakness may worsen for 24–48 hours after removal, so observe and support. Freeze-dry the tick in situ (ASCIA advice), which also reduces allergic reactions. Search the whole body, especially scalp and ears.",
+"e": "Ixodes holocyclus (Australian paralysis tick) toxin causes ascending paralysis, ataxia, and sometimes ophthalmoplegia or focal facial weakness. Rosen's lists tick paralysis in the differential of GBS. In Australia, unlike North America, weakness may worsen for 24–48 hours after removal, so observe and support. Freeze-dry the tick in situ (ASCIA advice), which also reduces allergic reactions. Search the whole body, especially scalp and ears. Key point: Kill the tick in situ (freeze with an ether-containing spray), then remove; observe closely as weakness can worsen for 24–48 hours after removal; support breathing.",
 "p": [
 "Always search for a tick in a child with acute ataxia or weakness on the east coast."
 ],
@@ -691,10 +691,10 @@ null,
 ],
 "q": "A 50-year-old has 3 days of fever, confusion, odd behaviour and a focal seizure. What should be started without delay?",
 "o": [
-"Antibiotics only",
-"IV aciclovir 10 mg/kg every 8 hours (with meningitis cover until excluded)",
-"IV dexamethasone and await MRI before antivirals",
-"Oral valaciclovir"
+"IV ceftriaxone alone, pending LP",
+"IV aciclovir 10 mg/kg 8-hourly",
+"IV dexamethasone, then await MRI",
+"Oral valaciclovir 1 g three times daily"
 ],
 "a": 1,
 "w": [
@@ -703,7 +703,7 @@ null,
 "Delaying aciclovir in suspected HSV encephalitis increases mortality and morbidity. Steroids aren't routine.",
 "Oral antivirals are inadequate for encephalitis."
 ],
-"e": "HSV encephalitis is the commonest sporadic fatal encephalitis. Untreated mortality is 60–70%, and aciclovir has greatly reduced this (Rosen's). Clues: fever, confusion, personality change, seizures, temporal lobe involvement on MRI or EEG. CSF shows lymphocytes and red cells; HSV PCR confirms. Start aciclovir empirically; adjust dose for renal function and keep the patient hydrated.",
+"e": "HSV encephalitis is the commonest sporadic fatal encephalitis. Untreated mortality is 60–70%, and aciclovir has greatly reduced this (Rosen's). Clues: fever, confusion, personality change, seizures, temporal lobe involvement on MRI or EEG. CSF shows lymphocytes and red cells; HSV PCR confirms. Start aciclovir empirically; adjust dose for renal function and keep the patient hydrated. Key point: IV aciclovir 10 mg/kg every 8 hours (with meningitis cover until excluded).",
 "p": [
 "Don't wait for the LP or MRI to start aciclovir."
 ],
@@ -724,10 +724,10 @@ null,
 ],
 "q": "Which patient with suspected bacterial meningitis should have a CT head before LP?",
 "o": [
-"A 25-year-old with fever, neck stiffness, GCS 15 and normal neurology",
-"A 60-year-old with fever, papilloedema and a new focal deficit",
-"Every adult",
-"A 30-year-old with photophobia only"
+"A 25-year-old with neck stiffness, GCS 15 and normal neurology",
+"A 60-year-old with papilloedema and a new focal deficit",
+"Every adult with suspected meningitis, before any LP",
+"A 30-year-old with fever and photophobia only"
 ],
 "a": 1,
 "w": [
@@ -756,10 +756,10 @@ null,
 ],
 "q": "A 60-year-old has brief (under 1 minute) episodes of vertigo when rolling over in bed. The right Dix–Hallpike test produces upbeating torsional nystagmus lasting 20 seconds. What is the best treatment?",
 "o": [
-"IV prochlorperazine and admission",
-"Epley (canalith repositioning) manoeuvre for right posterior canal BPPV",
-"CT brain",
-"Betahistine long term"
+"IV prochlorperazine and admission for observation",
+"Epley manoeuvre for right posterior canal BPPV",
+"CT brain to exclude posterior fossa pathology",
+"Long-term betahistine 16 mg three times daily"
 ],
 "a": 1,
 "w": [
@@ -768,7 +768,7 @@ null,
 "Imaging isn't required for typical BPPV.",
 "Betahistine doesn't treat BPPV."
 ],
-"e": "Posterior canal BPPV is the commonest cause of positional vertigo: brief episodes triggered by head movement, with a positive Dix–Hallpike (latency, upbeating torsional nystagmus towards the affected ear, fatigable). Rosen's describes the Hallpike test. The Epley manoeuvre resolves most cases. Atypical nystagmus (pure downbeat, non-fatigable) suggests a central cause.",
+"e": "Posterior canal BPPV is the commonest cause of positional vertigo: brief episodes triggered by head movement, with a positive Dix–Hallpike (latency, upbeating torsional nystagmus towards the affected ear, fatigable). Rosen's describes the Hallpike test. The Epley manoeuvre resolves most cases. Atypical nystagmus (pure downbeat, non-fatigable) suggests a central cause. Key point: Epley (canalith repositioning) manoeuvre for right posterior canal BPPV.",
 "p": [
 "Vestibular suppressants delay compensation; avoid long-term use."
 ],
@@ -818,10 +818,10 @@ null,
 ],
 "q": "An unresponsive patient arrives with pinpoint pupils and RR 6. Glucose is 6.2 mmol/L. What is the first treatment?",
 "o": [
-"Flumazenil",
-"Naloxone titrated (e.g. 100–400 microgram IV) to restore adequate breathing, with ventilation support",
-"Thiamine",
-"Physostigmine"
+"Flumazenil 0.2 mg IV, repeated as needed",
+"Naloxone, titrated to restore breathing",
+"Thiamine 300 mg IV, then observe",
+"Physostigmine 1 mg IV slowly"
 ],
 "a": 1,
 "w": [
@@ -850,10 +850,10 @@ null,
 ],
 "q": "An 84-year-old has acute fluctuating confusion and inattention after starting oxybutynin, with a UTI. What is the best initial management?",
 "o": [
-"Haloperidol 5 mg IM for everyone",
-"Identify and treat causes (stop anticholinergic, treat infection), non-pharmacological measures (family, orientation, glasses/hearing aids, sleep), and use antipsychotics only for severe distress or danger",
-"Physical restraint",
-"Benzodiazepines"
+"Haloperidol 5 mg IM for all patients with delirium",
+"Stop the anticholinergic, treat the UTI, reorient her",
+"Physical restraint to prevent falls and line removal",
+"Regular oral lorazepam to settle her overnight"
 ],
 "a": 1,
 "w": [
@@ -862,7 +862,7 @@ null,
 "Restraints worsen delirium and cause injury.",
 "Benzodiazepines worsen delirium, except in alcohol or benzodiazepine withdrawal."
 ],
-"e": "Delirium: acute onset, fluctuating course, inattention, and disorganised thinking or altered consciousness. It is often multifactorial: drugs (anticholinergics, opioids, sedatives), infection, retention, constipation, pain, dehydration, electrolyte disturbance. Screen with 4AT or CAM. Rosen's distinguishes delirium from dementia. Hypoactive delirium is often missed.",
+"e": "Delirium: acute onset, fluctuating course, inattention, and disorganised thinking or altered consciousness. It is often multifactorial: drugs (anticholinergics, opioids, sedatives), infection, retention, constipation, pain, dehydration, electrolyte disturbance. Screen with 4AT or CAM. Rosen's distinguishes delirium from dementia. Hypoactive delirium is often missed. Key point: Identify and treat causes (stop anticholinergic, treat infection), non-pharmacological measures (family, orientation, glasses/hearing aids, sleep), and use antipsychotics only for severe distress or danger.",
 "p": [
 "Delirium in the ED is associated with increased mortality: don't discharge it unexplained."
 ],
@@ -883,10 +883,10 @@ null,
 ],
 "q": "Several people who ate home-preserved vegetables develop diplopia, ptosis, dysphagia and descending symmetrical weakness with dilated pupils. They're afebrile with normal sensation. What is the diagnosis and key treatment?",
 "o": [
-"Guillain–Barré syndrome: IVIG",
-"Foodborne botulism: notify public health and give botulinum antitoxin early, with respiratory monitoring",
-"Myasthenia gravis: pyridostigmine",
-"Tick paralysis"
+"Guillain–Barré syndrome: start IVIG",
+"Foodborne botulism: notify and give antitoxin early",
+"Myasthenia gravis: start pyridostigmine",
+"Tick paralysis: search for an attached tick"
 ],
 "a": 1,
 "w": [
@@ -895,7 +895,7 @@ null,
 "MG doesn't usually affect pupils or occur in clusters.",
 "Tick paralysis is ascending, and a cluster after a meal points to food."
 ],
-"e": "Botulinum toxin blocks presynaptic acetylcholine release, causing descending symmetrical flaccid paralysis starting with cranial nerves, with autonomic features (dilated pupils, dry mouth, constipation) and preserved sensation. Rosen's notes food or travel history may suggest botulism. Antitoxin halts progression but doesn't reverse existing paralysis, so give it early. Monitor FVC.",
+"e": "Botulinum toxin blocks presynaptic acetylcholine release, causing descending symmetrical flaccid paralysis starting with cranial nerves, with autonomic features (dilated pupils, dry mouth, constipation) and preserved sensation. Rosen's notes food or travel history may suggest botulism. Antitoxin halts progression but doesn't reverse existing paralysis, so give it early. Monitor FVC. Key point: Foodborne botulism: notify public health and give botulinum antitoxin early, with respiratory monitoring.",
 "p": [
 "Clusters plus cranial nerve palsies: think botulism and call public health."
 ],
@@ -1146,8 +1146,8 @@ null,
 "o": [
 "Peripheral nerve",
 "Neuromuscular junction",
-"Upper motor neurone (brain or spinal cord)",
-"Muscle"
+"Upper motor neurone",
+"Skeletal muscle"
 ],
 "a": 2,
 "w": [
@@ -1176,10 +1176,10 @@ null,
 ],
 "q": "A 38-year-old has neck pain and headache after a chiropractic manipulation, with a left Horner syndrome. What is the likely diagnosis?",
 "o": [
-"Migraine with aura",
+"Migraine with brainstem aura",
 "Left internal carotid artery dissection",
-"Cluster headache",
-"Bell's palsy"
+"Cluster headache with autonomic features",
+"Left-sided Bell's palsy"
 ],
 "a": 1,
 "w": [
@@ -1208,9 +1208,9 @@ null,
 ],
 "q": "A 30-year-old has 2 days of bilateral leg weakness, a sensory level at T8 and urinary retention, without trauma or fever. What is the first priority?",
 "o": [
-"LP",
-"Urgent MRI of the spine to exclude a compressive lesion",
-"Steroids and discharge",
+"Lumbar puncture for cell count",
+"Urgent MRI of the whole spine",
+"Oral steroids and discharge",
 "Nerve conduction studies"
 ],
 "a": 1,
@@ -1220,7 +1220,7 @@ null,
 "Discharge is inappropriate with retention and a sensory level.",
 "NCS are for peripheral neuropathy."
 ],
-"e": "Acute myelopathy (sensory level, bilateral weakness, sphincter involvement) needs urgent MRI to distinguish compressive causes (abscess, haematoma, tumour, disc) needing surgery from non-compressive ones (transverse myelitis, MS, NMO, vascular). Rosen's covers the approach.",
+"e": "Acute myelopathy (sensory level, bilateral weakness, sphincter involvement) needs urgent MRI to distinguish compressive causes (abscess, haematoma, tumour, disc) needing surgery from non-compressive ones (transverse myelitis, MS, NMO, vascular). Rosen's covers the approach. Key point: Urgent MRI of the spine to exclude a compressive lesion.",
 "p": [
 "Rule out surgical compression first in every myelopathy."
 ],
@@ -1239,10 +1239,10 @@ null,
 ],
 "q": "Which examination sign supports a functional (non-organic) leg weakness?",
 "o": [
-"Extensor plantar response",
-"Hoover's sign: hip extension is weak voluntarily but returns when flexing the opposite hip against resistance",
-"Absent ankle reflex",
-"Muscle wasting"
+"An extensor plantar response",
+"A positive Hoover's sign",
+"An absent ankle reflex",
+"Wasting of the calf muscles"
 ],
 "a": 1,
 "w": [
@@ -1251,7 +1251,7 @@ null,
 "Absent reflexes indicate LMN pathology.",
 "Wasting suggests organic disease."
 ],
-"e": "Functional neurological disorder is common in ED and diagnosed on positive signs, not just by excluding other causes. Hoover's sign, give-way weakness and the hip abductor sign are positive signs. Explain the diagnosis without suggesting the patient is faking, and refer appropriately. Organic and functional disease can coexist. Rosen's discusses somatoform presentations.",
+"e": "Functional neurological disorder is common in ED and diagnosed on positive signs, not just by excluding other causes. Hoover's sign, give-way weakness and the hip abductor sign are positive signs. Explain the diagnosis without suggesting the patient is faking, and refer appropriately. Organic and functional disease can coexist. Rosen's discusses somatoform presentations. Key point: Hoover's sign: hip extension is weak voluntarily but returns when flexing the opposite hip against resistance.",
 "p": [
 "Don't label 'functional' until you've looked for positive signs and red flags."
 ],
@@ -1273,8 +1273,8 @@ null,
 "q": "A 62-year-old with diabetes has acute continuous vertigo, nausea and inability to walk unaided. Head impulse test is normal, nystagmus changes direction with gaze, and skew deviation is present. What is the likely cause?",
 "o": [
 "Vestibular neuritis",
-"Posterior circulation stroke (cerebellar or brainstem)",
-"BPPV",
+"Posterior circulation stroke",
+"Benign paroxysmal positional vertigo",
 "Ménière's disease"
 ],
 "a": 1,
@@ -1284,7 +1284,7 @@ null,
 "BPPV is brief and positional.",
 "Ménière's has episodic vertigo with hearing loss and tinnitus."
 ],
-"e": "HINTS ('INFARCT': Impulse Normal, Fast-phase Alternating, Refixation on Cover Test) suggests a central cause in acute vestibular syndrome, and is more sensitive than early MRI when done by trained examiners. Severe truncal ataxia (unable to sit or walk unaided) also suggests a central cause. Rosen's emphasises distinguishing peripheral from central vertigo.",
+"e": "HINTS ('INFARCT': Impulse Normal, Fast-phase Alternating, Refixation on Cover Test) suggests a central cause in acute vestibular syndrome, and is more sensitive than early MRI when done by trained examiners. Severe truncal ataxia (unable to sit or walk unaided) also suggests a central cause. Rosen's emphasises distinguishing peripheral from central vertigo. Key point: Posterior circulation stroke (cerebellar or brainstem).",
 "p": [
 "A normal head impulse test in acute continuous vertigo is the worrying result."
 ],
@@ -1304,10 +1304,10 @@ null,
 ],
 "q": "Why must glucose be checked before stroke thrombolysis?",
 "o": [
-"High glucose is the only concern",
-"Hypoglycaemia can cause focal deficits that mimic stroke and resolve with glucose; severe hyperglycaemia also increases the risk of haemorrhage with lysis",
-"Glucose doesn't affect stroke assessment",
-"It's needed for CT contrast"
+"Only hyperglycaemia matters, because it increases infarct size",
+"Hypoglycaemia mimics stroke; marked hyperglycaemia adds bleeding risk",
+"Glucose doesn't affect stroke assessment or the decision to lyse",
+"It is needed to decide whether CT contrast can be given safely"
 ],
 "a": 1,
 "w": [
@@ -1316,7 +1316,7 @@ null,
 "Glucose matters in both directions.",
 "Contrast decisions depend on renal function."
 ],
-"e": "Hypoglycaemia can cause hemiparesis, aphasia and reduced consciousness that resolve with glucose. Check glucose in every suspected stroke. Glucose under 2.7 or over 22 mmol/L are classic exclusions for lysis until corrected. Persistent hyperglycaemia worsens stroke outcome.",
+"e": "Hypoglycaemia can cause hemiparesis, aphasia and reduced consciousness that resolve with glucose. Check glucose in every suspected stroke. Glucose under 2.7 or over 22 mmol/L are classic exclusions for lysis until corrected. Persistent hyperglycaemia worsens stroke outcome. Key point: Hypoglycaemia can cause focal deficits that mimic stroke and resolve with glucose; severe hyperglycaemia also increases the risk of haemorrhage with lysis.",
 "p": [
 "'Don't ever forget glucose' applies to stroke codes too."
 ],
@@ -1337,8 +1337,8 @@ null,
 ],
 "q": "A 28-year-old woman has 3 days of painful visual loss in one eye, worse with eye movement, reduced colour vision and a relative afferent pupillary defect. Fundus is normal. What is the likely diagnosis?",
 "o": [
-"Central retinal artery occlusion",
-"Optic neuritis (possible demyelination/MS)",
+"Retinal artery occlusion",
+"Optic neuritis (demyelination)",
 "Acute angle closure",
 "Retinal detachment"
 ],
@@ -1370,10 +1370,10 @@ null,
 ],
 "q": "A patient has horizontal diplopia worse looking to the left, with failure of left eye abduction. What is the significance?",
 "o": [
-"Left CN VI palsy; it can be a false localising sign of raised intracranial pressure",
-"Left CN IV palsy",
-"Right CN III palsy",
-"Always benign"
+"Left CN VI palsy; can falsely localise raised ICP",
+"Left CN IV palsy; usually after head trauma",
+"Right CN III palsy; needs urgent CT angiography",
+"Always a benign microvascular palsy; reassure"
 ],
 "a": 0,
 "w": [
